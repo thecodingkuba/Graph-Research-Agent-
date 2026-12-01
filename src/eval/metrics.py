@@ -1,0 +1,208 @@
+"""Ranking evaluation for the reference-prediction tasks in src/data/splits.py.
+
+Every model or baseline is wrapped as a *score function*:
+
+    score_fn(query, candidates) -> scores          (higher = more likely to be cited)
+        query       LongTensor [B]      node indices of query papers
+        candidates  LongTensor [C]      shared candidate list (full ranking)   -> return [B, C]
+                    LongTensor [B, C]   one candidate row per query (sampled)  -> return [B, C]
+
+Because each task has its own snapshot, `evaluate` takes a factory `make_score_fn(task)`;
+it is called once per task (e.g. to compute GNN embeddings on G_{year-1}).
+
+Modes
+  "full"     rank every paper of G_{year-1}. The headline number; cheap at our scale.
+  "sampled"  rank the query's positives plus its fixed stored negatives.
+
+Subsets
+  "all"      every positive counts.
+  "cross"    only candidates whose label differs from the query's label, and only the cross
+             positives. Queries with no cross positive are skipped. This answers: "among papers of
+             the *other* community, does the model find the ones this paper will cite?"
+
+Metrics, computed per query and macro-averaged over queries
+  p@K   hits in top K / K
+  r@K   hits in top K / number of positives
+  ap    average precision (mean of precision at each positive's rank)
+  mrr   1 / rank of the first positive
+
+Ties are broken uniformly at random (seeded), so constant or coarse scores (e.g. degree) get their
+expected value instead of benefiting from the order of the candidates.
+"""
+
+from __future__ import annotations
+
+from typing import Callable, Iterable
+
+import numpy as np
+import torch
+from torch import Tensor
+from torch_geometric.data import Data
+
+from ..data.splits import LinkTask
+
+ScoreFn = Callable[[Tensor, Tensor], Tensor]
+DEFAULT_KS = (1, 5, 10, 20, 50, 100)
+
+
+def ranking_metrics(scores: Tensor, relevant: Tensor, valid: Tensor | None = None,
+                    ks: Iterable[int] = DEFAULT_KS, generator: torch.Generator | None = None) -> dict[str, Tensor]:
+    """Per-query metrics for a [B, C] score matrix.
+
+    relevant  [B, C] bool, the positives.
+    valid     [B, C] bool, which entries are real candidates (padding / excluded = False).
+    Returns {metric: [B'] tensor} for the B' queries with at least one valid positive,
+    plus "row" = the index of each kept query in the batch.
+    """
+    if torch.isnan(scores).any():
+        raise ValueError("scores contain NaN")
+    scores = scores.float()
+    valid = torch.ones_like(relevant, dtype=torch.bool) if valid is None else valid
+    relevant = relevant & valid
+    scores = scores.masked_fill(~valid, float("-inf"))
+    b, c = scores.shape
+    # Random tie-breaking: shuffle columns, then a stable sort keeps the shuffled order among ties.
+    perm = torch.rand(b, c, generator=generator).argsort(dim=1)
+    scores, relevant, valid = scores.gather(1, perm), relevant.gather(1, perm), valid.gather(1, perm)
+    order = torch.sort(scores, dim=1, descending=True, stable=True).indices
+    hit = relevant.gather(1, order).float()
+    n_valid = valid.sum(1)
+    npos = hit.sum(1)
+    keep = npos > 0
+    hit, npos, n_valid = hit[keep], npos[keep], n_valid[keep]
+    cum = hit.cumsum(1)
+    rank = torch.arange(1, c + 1, dtype=torch.float)
+    out = {
+        "row": torch.nonzero(keep).flatten(),
+        "ap": (cum / rank * hit).sum(1) / npos,
+        "mrr": 1.0 / (hit.argmax(1).float() + 1),
+        "num_pos": npos,
+        "num_cand": n_valid.float(),
+    }
+    for k in ks:
+        hits = cum[:, min(k, c) - 1] if c else torch.zeros(len(npos))
+        out[f"p@{k}"] = hits / k
+        out[f"r@{k}"] = hits / npos
+    return out
+
+
+def _pos_by_query(task: LinkTask) -> dict[int, Tensor]:
+    u, v = task.pos
+    counts = torch.bincount(u)[task.query].tolist()
+    return dict(zip(task.query.tolist(), torch.split(v, counts)))
+
+
+def _sampled_candidates(task: LinkTask) -> tuple[Tensor, Tensor, Tensor]:
+    """[Q, M] candidate matrix = positives + stored negatives, padded with -1."""
+    pos = _pos_by_query(task)
+    width = max((len(p) for p in pos.values()), default=0) + task.neg.size(1)
+    cand = torch.full((len(task.query), width), -1, dtype=torch.long)
+    rel = torch.zeros_like(cand, dtype=torch.bool)
+    for i, u in enumerate(task.query.tolist()):
+        p = pos[u]
+        cand[i, : len(p)] = p
+        cand[i, len(p): len(p) + task.neg.size(1)] = task.neg[i]
+        rel[i, : len(p)] = True
+    return cand, rel, cand >= 0
+
+
+@torch.no_grad()
+def evaluate_task(task: LinkTask, score_fn: ScoreFn, data: Data, labels: Tensor | None = None,
+                  mode: str = "full", ks: Iterable[int] = DEFAULT_KS, batch_size: int = 128,
+                  seed: int = 0) -> dict[str, dict[str, Tensor]]:
+    """Per-query metrics for one task: {subset: {metric: [Q_subset] tensor, "query": node ids}}."""
+    if mode not in ("full", "sampled"):
+        raise ValueError(f"mode must be 'full' or 'sampled', got {mode!r}")
+    gen = torch.Generator().manual_seed(seed * 100_003 + task.year)
+    subsets = ["all"] + (["cross"] if labels is not None else [])
+    collected = {s: [] for s in subsets}
+
+    if mode == "full":
+        cand_all = task.candidates(data)
+        col = torch.full((data.num_nodes,), -1, dtype=torch.long)
+        col[cand_all] = torch.arange(len(cand_all))
+        pos = _pos_by_query(task)
+    else:
+        cand_mat, rel_mat, valid_mat = _sampled_candidates(task)
+
+    for start in range(0, len(task.query), batch_size):
+        q = task.query[start: start + batch_size]
+        if mode == "full":
+            scores = score_fn(q, cand_all)
+            rel = torch.zeros(len(q), len(cand_all), dtype=torch.bool)
+            for i, u in enumerate(q.tolist()):
+                rel[i, col[pos[u]]] = True
+            valid = torch.ones_like(rel)
+            cand = cand_all.expand(len(q), -1)
+        else:
+            cand = cand_mat[start: start + batch_size]
+            rel, valid = rel_mat[start: start + batch_size], valid_mat[start: start + batch_size]
+            scores = score_fn(q, cand.clamp(min=0))
+        if scores.shape != rel.shape:
+            raise ValueError(f"score_fn returned shape {tuple(scores.shape)}, expected {tuple(rel.shape)}")
+        scores = scores.detach().float().cpu()
+        for s in subsets:
+            v = valid
+            if s == "cross":
+                lq, lc = labels[q].unsqueeze(1), labels[cand.clamp(min=0)]
+                v = valid & (lq >= 0) & (lc >= 0) & (lq != lc)
+            m = ranking_metrics(scores, rel, v, ks, gen)
+            m["query"] = q[m.pop("row")]
+            collected[s].append(m)
+
+    out = {}
+    for s, parts in collected.items():
+        keys = parts[0].keys() if parts else ["query"]
+        out[s] = {k: torch.cat([p[k] for p in parts]) if parts else torch.empty(0) for k in keys}
+    return out
+
+
+def summarize(per_query: dict[str, Tensor], ci: bool = False, n_boot: int = 1000, seed: int = 0) -> dict:
+    """Macro-average per-query metrics. With ci=True, each metric also gets a 95% bootstrap CI."""
+    n = len(per_query.get("query", []))
+    out = {"queries": n, "positives": int(per_query["num_pos"].sum()) if n else 0}
+    rng = np.random.default_rng(seed)
+    idx = rng.integers(0, n, size=(n_boot, n)) if ci and n else None
+    for k, v in per_query.items():
+        if k in ("query", "num_pos", "num_cand"):
+            continue
+        out[k] = float(v.mean()) if n else float("nan")
+        if idx is not None:
+            boots = v.numpy()[idx].mean(1)
+            out[f"{k}_ci"] = (float(np.percentile(boots, 2.5)), float(np.percentile(boots, 97.5)))
+    return out
+
+
+def evaluate(tasks: list[LinkTask], make_score_fn: Callable[[LinkTask], ScoreFn], data: Data,
+             labels: Tensor | None = None, mode: str = "full", ks: Iterable[int] = DEFAULT_KS,
+             batch_size: int = 128, seed: int = 0, ci: bool = False) -> dict:
+    """Evaluate on a split (list of tasks, e.g. test = [2023, 2024]).
+
+    Queries from all tasks are pooled before averaging. Returns
+    {subset: summary} plus "per_year": {year: {subset: summary}}.
+    """
+    pooled: dict[str, list] = {}
+    per_year = {}
+    for task in tasks:
+        res = evaluate_task(task, make_score_fn(task), data, labels, mode, ks, batch_size, seed)
+        per_year[task.year] = {s: summarize(m) for s, m in res.items()}
+        for s, m in res.items():
+            pooled.setdefault(s, []).append(m)
+    out = {}
+    for s, parts in pooled.items():
+        merged = {k: torch.cat([p[k] for p in parts if k in p]) for k in parts[0]}
+        out[s] = summarize(merged, ci=ci, seed=seed)
+    out["per_year"] = per_year
+    return out
+
+
+def format_results(results: dict[str, dict], metrics: Iterable[str] = ("mrr", "ap", "p@10", "r@10", "r@50")) -> str:
+    """Table of {method: evaluate() output} with one row per (method, subset)."""
+    metrics = list(metrics)
+    lines = [f"{'method':<24}{'subset':<8}{'queries':>8}" + "".join(f"{m:>9}" for m in metrics)]
+    for name, res in results.items():
+        for s in ("all", "cross"):
+            if s in res:
+                r = res[s]
+                lines.append(f"{name:<24}{s:<8}{r['queries']:>8}" + "".join(f"{r.get(m, float('nan')):>9.4f}" for m in metrics))
+    return "\n".join(lines)

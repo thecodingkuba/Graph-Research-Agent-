@@ -4,9 +4,9 @@ CS224W project: *Learning to Explore Academic Citation Networks*. The question: 
 networks help a research agent identify emerging cross-disciplinary connections more efficiently
 than text retrieval or classic graph heuristics?
 
-**Status: Milestone 1, the data pipeline.** OpenAlex papers and citations are turned into SciBERT node features and a
-PyTorch Geometric graph with aligned metadata. GNNs, link prediction, temporal splits and the agent
-come in later milestones.
+**Status: Milestone 2 in progress.** Done: the data pipeline (OpenAlex papers and citations →
+SciBERT node features → PyTorch Geometric graph) and the temporal link-prediction splits with their
+evaluation code. Next: GNN models, graph-heuristic baselines and the agent.
 
 ## Setup
 
@@ -158,10 +158,66 @@ cross-field edge share and example papers.
   `--per-year` to scale up. Cost grows linearly, and an API key is recommended beyond roughly 50k
   papers.
 
-## Next milestone
-- Build temporal snapshots and splits (train ≤ 2021, validate 2022, test 2023–24)
-- Negative sampling
-- GraphSAGE / GAT encoders with an MLP link predictor
-- Heuristic baselines (PageRank, common neighbors)
-- Cross-field evaluation (P@K, R@K, AP)
+## Splits and evaluation
+
+```bash
+python scripts/build_splits.py                 # -> data/processed/splits/, then prints baseline results
+python scripts/build_splits.py --help          # years, negatives, cross label
+```
+
+**Task: predict a new paper's references.** A paper's reference list is fixed at publication,
+so pairs of papers that both exist at year t gain almost no new edges by t+1. The edges that
+appear in year t+1 come from new papers. Each target year y is therefore one task
+(`src/data/splits.py`):
+
+- The observed graph is the snapshot G_{y-1}: papers with year ≤ y-1 and the edges among them.
+  `snapshot(data, t)` keeps global node indices and adds a `node_mask`.
+- Queries are the papers published in year y. Positives are the papers of G_{y-1} they cite. The
+  model sees the query's text embedding and G_{y-1}, never the query's own edges. This is the
+  inductive setting of ogbl-citation2.
+- References from a query to papers outside G_{y-1} are excluded and counted in the task stats.
+  These are same-year papers (about 8% of references) and reprint-dated "newer" papers.
+- The default splits are train 2016–2021, validation 2022 and test 2023–2024.
+- **Cross-disciplinary** means the two papers have different labels. `--cross-label` selects
+  `group` (ml vs compbio, the default), `field` or `subfield`. The default avoids the field label,
+  because it splits compbio into Biochemistry vs Pharmacology.
+- Each query stores 100 fixed negatives from G_{y-1}: half from the other label, half from the
+  same label. Training should sample fresh negatives instead of reusing these.
+
+Outputs in `<data-dir>/splits/`: `splits.pt` (load with `load_splits`), `splits_info.json`
+(config and per-year statistics) and `positives.parquet` (a readable list of positives with a
+`cross` flag). `validate_splits` runs before saving.
+
+**Evaluation (`src/eval/metrics.py`).** A model is wrapped as
+`score_fn(query [B], candidates [C] or [B, C]) -> scores [B, C]`. `evaluate(tasks, make_score_fn,
+data, labels, mode=...)` builds one score function per task, so each task can use its own
+snapshot.
+
+- `mode="full"` ranks every paper of G_{y-1}. This gives the headline numbers. `"sampled"` ranks
+  each query's positives plus its stored negatives.
+- Metrics are MRR, AP, P@K and R@K, computed per query and macro-averaged. Pass `ci=True` for
+  bootstrap 95% confidence intervals.
+- Two subsets are reported. `all` uses every positive. `cross` ranks only the papers with the
+  other label against the query's cross positives, skipping queries that have none.
+- Ties are broken at random with a fixed seed, so coarse scores such as degree get their expected
+  value rather than benefiting from candidate order.
+
+Sanity baselines are in `src/eval/baselines.py`: random, in-degree inside the snapshot, and SciBERT
+cosine. Test results with full ranking on the default 8k build:
+
+| method | MRR (all) | R@50 (all) | MRR (cross) | R@50 (cross) |
+|---|---|---|---|---|
+| random | 0.014 | 0.009 | 0.003 | 0.010 |
+| in-degree | 0.119 | 0.087 | 0.154 | 0.394 |
+| SciBERT cosine | 0.333 | 0.201 | 0.039 | 0.070 |
+
+Text similarity is the strongest of these for ordinary citations but weak for cross-group ones.
+On those, even raw popularity beats it. This is the gap the graph models need to close. The cross
+subset has only about 140–170 queries per year, so report CIs.
+
+## Next steps
+- GraphSAGE / GAT encoders with an MLP link predictor, trained on the snapshot of each training year
+- Graph heuristic baselines (PageRank, common neighbors / Adamic-Adar via text-nearest neighbors)
+- A text-only MLP baseline
 - The budgeted research agent
+- Scaling the build toward 50k papers
