@@ -5,8 +5,9 @@ networks help a research agent identify emerging cross-disciplinary connections 
 than text retrieval or classic graph heuristics?
 
 **Status: Milestone 2 in progress.** Done: the data pipeline (OpenAlex papers and citations →
-SciBERT node features → PyTorch Geometric graph) and the temporal link-prediction splits with their
-evaluation code. Next: GNN models, graph-heuristic baselines and the agent.
+SciBERT node features → PyTorch Geometric graph), the temporal link-prediction splits and their
+evaluation, and a first round of GraphSAGE / GAT / text-only models. See
+[Results so far](#results-so-far) and [Open tasks](#open-tasks).
 
 ## Setup
 
@@ -215,9 +216,61 @@ Text similarity is the strongest of these for ordinary citations but weak for cr
 On those, even raw popularity beats it. This is the gap the graph models need to close. The cross
 subset has only about 140–170 queries per year, so report CIs.
 
-## Next steps
-- GraphSAGE / GAT encoders with an MLP link predictor, trained on the snapshot of each training year
-- Graph heuristic baselines (PageRank, common neighbors / Adamic-Adar via text-nearest neighbors)
-- A text-only MLP baseline
-- The budgeted research agent
-- Scaling the build toward 50k papers
+## Models and training
+
+```bash
+python scripts/train.py --encoder sage           # GraphSAGE + MLP decoder (proposal default)
+python scripts/train.py --encoder gat
+python scripts/train.py --encoder mlp            # text-only: same model with no message passing
+python scripts/train.py --help                   # direction, age feature, sizes, negatives, ...
+```
+
+- **Encoder** (`src/models/gnn.py`): 2-layer `sage` (mean aggregation), `gat` or `mlp`. The
+  input is standardized SciBERT plus the paper's age relative to the target year (`--no-age`
+  drops the age). Edges are undirected by default (`--direction`).
+- **Decoder:** `mlp` is σ(MLP([z_u ‖ z_v])) with one hidden layer, as in the proposal. Its first
+  layer is split so full ranking stays cheap. `dot` is the alternative.
+- **Training** (`src/models/train.py`): each step takes a minibatch of one training year's
+  positives. The encoder runs full-batch on that year's snapshot, so queries never see their own
+  edges (a test checks this). Each positive gets 5 fresh negatives, half from the other group.
+  The loss is BCE. The best epoch is chosen by validation MRR, with early stopping (patience 5).
+- **Outputs:** `runs/<name>/` (gitignored) holds `config.json`, `history.json`, `results.json`
+  (val/test, full and sampled, with CIs) and `model.pt`.
+
+### Results so far
+
+Single seed, default 8k build. Test 2023–24, full ranking. Brackets are 95% bootstrap CIs.
+
+| model | MRR (all) | R@50 (all) | MRR (cross) | R@50 (cross) |
+|---|---|---|---|---|
+| in-degree | 0.119 | 0.087 | 0.154 | 0.394 |
+| SciBERT cosine | **0.333** | 0.201 | 0.039 | 0.070 |
+| text-only MLP | 0.236 [0.220, 0.252] | 0.233 | **0.330** [0.293, 0.368] | 0.504 |
+| GraphSAGE | 0.268 [0.252, 0.284] | **0.259** | 0.324 [0.288, 0.365] | **0.508** |
+| GAT | 0.150 | 0.196 | 0.194 | 0.378 |
+
+How to read these:
+
+- Training a link predictor is what makes cross-group links findable: MRR rises from 0.04
+  (cosine) to 0.33. GraphSAGE is no better than the text-only MLP on cross links.
+- On all links, GraphSAGE leads the MLP slightly, but the CIs touch.
+- GAT is undertrained: its loss plateaus near 0.59, against about 0.30 for the others. It is not
+  yet a fair comparison.
+
+Suspected reasons and planned fixes:
+
+- Mean aggregation cannot count citations, though in-degree is a strong signal. Planned fix: a
+  snapshot in-degree feature or sum aggregation.
+- At 8k the graph is thin: each paper keeps about 9 of its ~51 references.
+- Each model has a single seed. Planned fix: several seeds and a paired bootstrap over queries.
+
+## Open tasks
+
+| task | notes | owner |
+|---|---|---|
+| Finish the 50k build | Collection is done (`data/raw_50k`). SciBERT has about 3 h left on CPU and resumes: `python scripts/build_dataset.py --per-year 2500 --raw-dir data/raw_50k --out-dir data/processed_50k`, then `python scripts/build_splits.py --data-dir data/processed_50k`. Best run on a GPU or Apple Silicon machine. | open |
+| Graph heuristic baselines | PageRank and common neighbors / Adamic-Adar, added in `src/eval/baselines.py` as score-function factories. A new paper has no edges, so define its neighborhood through its k text-nearest papers in G_{y-1}. | open |
+| Research agent (proposal §4) | Greedy, budgeted frontier exploration (budgets 5/10/15/20) compared with random, semantic top-K and static ranking. Write it against the `score_fn` interface (`src/eval/metrics.py`) so any model plugs in; SciBERT cosine works as a stand-in. First define the metric precisely: future cross-group links recovered per paper read. | open |
+| GAT tuning | Sweep `--lr`, `--heads`, `--dropout` and `--hidden` with `scripts/train.py`. | open |
+| GNN improvements | In-degree feature or sum aggregation, multiple seeds, a paired comparison, and the direction / age ablations. | Claude + David L. |
+| Release processed data | Upload `data/processed*` and the splits (Hugging Face or Zenodo), as promised in the proposal. | open |
