@@ -272,5 +272,5 @@ Suspected reasons and planned fixes:
 | Graph heuristic baselines | PageRank and common neighbors / Adamic-Adar, added in `src/eval/baselines.py` as score-function factories. A new paper has no edges, so define its neighborhood through its k text-nearest papers in G_{y-1}. | open |
 | Research agent (proposal §4) | Greedy, budgeted frontier exploration (budgets 5/10/15/20) compared with random, semantic top-K and static ranking. Write it against the `score_fn` interface (`src/eval/metrics.py`) so any model plugs in; SciBERT cosine works as a stand-in. First define the metric precisely: future cross-group links recovered per paper read. | open |
 | GAT tuning | Sweep `--lr`, `--heads`, `--dropout` and `--hidden` with `scripts/train.py`. | open |
-| GNN improvements | In-degree feature or sum aggregation, multiple seeds, a paired comparison, and the direction / age ablations. | Claude + David L. |
+| GNN improvements | In-degree feature or sum aggregation, multiple seeds, a paired comparison, and the direction / age ablations. | in progress |
 | Release processed data | Upload `data/processed*` and the splits (Hugging Face or Zenodo), as promised in the proposal. | open |
