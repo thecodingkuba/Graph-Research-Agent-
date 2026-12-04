@@ -7,7 +7,11 @@ Query papers have no edges in the snapshot, so their embedding comes from their 
 only. Candidates are embedded from their features and their citation neighborhood.
 
 Node features = SciBERT embedding standardized with statistics of the training-era papers,
-optionally plus the paper's age relative to the target year, (year - paper year) / 10.
+optionally plus
+  - the paper's age relative to the target year, (year - paper year) / 10, and
+  - its in-degree inside the snapshot G_{y-1}, log(1 + #citations) / 4. Mean aggregation cannot
+    count neighbors, so without this a GNN cannot see popularity, which alone is a strong
+    baseline. A query is not in G_{y-1}, so its in-degree is always 0 (no leakage).
 """
 
 from __future__ import annotations
@@ -24,7 +28,7 @@ DECODERS = ("mlp", "dot")
 
 class Encoder(nn.Module):
     def __init__(self, in_dim: int, hidden: int = 256, out_dim: int = 256, layers: int = 2,
-                 kind: str = "sage", heads: int = 4, dropout: float = 0.2):
+                 kind: str = "sage", heads: int = 4, dropout: float = 0.2, aggr: str = "mean"):
         super().__init__()
         if kind not in ENCODERS:
             raise ValueError(f"encoder must be one of {ENCODERS}, got {kind!r}")
@@ -34,7 +38,7 @@ class Encoder(nn.Module):
         for i, (a, b) in enumerate(zip(dims[:-1], dims[1:])):
             last = i == layers - 1
             if kind == "sage":
-                self.convs.append(SAGEConv(a, b, aggr="mean"))
+                self.convs.append(SAGEConv(a, b, aggr=aggr))
             elif kind == "gat":
                 h = 1 if last else heads
                 if b % h:
@@ -95,23 +99,28 @@ class DotDecoder(nn.Module):
 
 class LinkModel(nn.Module):
     def __init__(self, x_mean: Tensor, x_std: Tensor, encoder: str = "sage", decoder: str = "mlp",
-                 hidden: int = 256, layers: int = 2, heads: int = 4, dropout: float = 0.2, use_age: bool = True):
+                 hidden: int = 256, layers: int = 2, heads: int = 4, dropout: float = 0.2, use_age: bool = True,
+                 use_degree: bool = False, aggr: str = "mean"):
         super().__init__()
         if decoder not in DECODERS:
             raise ValueError(f"decoder must be one of {DECODERS}, got {decoder!r}")
         self.register_buffer("x_mean", x_mean)
         self.register_buffer("x_std", x_std)
-        self.use_age = use_age
-        in_dim = x_mean.numel() + int(use_age)
-        self.encoder = Encoder(in_dim, hidden, hidden, layers, encoder, heads, dropout)
+        self.use_age, self.use_degree = use_age, use_degree
+        in_dim = x_mean.numel() + int(use_age) + int(use_degree)
+        self.encoder = Encoder(in_dim, hidden, hidden, layers, encoder, heads, dropout, aggr)
         self.decoder = MLPDecoder(hidden, hidden, dropout) if decoder == "mlp" else DotDecoder()
 
-    def features(self, x: Tensor, paper_year: Tensor, target_year: int) -> Tensor:
-        h = (x - self.x_mean) / self.x_std
+    def features(self, x: Tensor, paper_year: Tensor, target_year: int, in_degree: Tensor | None = None) -> Tensor:
+        h = [(x - self.x_mean) / self.x_std]
         if self.use_age:
-            age = (target_year - paper_year).clamp(min=0).float().unsqueeze(1) / 10
-            h = torch.cat([h, age], dim=1)
-        return h
+            h.append((target_year - paper_year).clamp(min=0).float().unsqueeze(1) / 10)
+        if self.use_degree:
+            if in_degree is None:
+                raise ValueError("use_degree=True needs the snapshot in-degree")
+            h.append(torch.log1p(in_degree.float()).unsqueeze(1) / 4)
+        return torch.cat(h, dim=1)
 
-    def encode(self, x: Tensor, paper_year: Tensor, edge_index: Tensor, target_year: int) -> Tensor:
-        return self.encoder(self.features(x, paper_year, target_year), edge_index)
+    def encode(self, x: Tensor, paper_year: Tensor, edge_index: Tensor, target_year: int,
+               in_degree: Tensor | None = None) -> Tensor:
+        return self.encoder(self.features(x, paper_year, target_year, in_degree), edge_index)

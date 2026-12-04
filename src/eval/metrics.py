@@ -175,11 +175,12 @@ def summarize(per_query: dict[str, Tensor], ci: bool = False, n_boot: int = 1000
 
 def evaluate(tasks: list[LinkTask], make_score_fn: Callable[[LinkTask], ScoreFn], data: Data,
              labels: Tensor | None = None, mode: str = "full", ks: Iterable[int] = DEFAULT_KS,
-             batch_size: int = 128, seed: int = 0, ci: bool = False) -> dict:
+             batch_size: int = 128, seed: int = 0, ci: bool = False, per_query: bool = False) -> dict:
     """Evaluate on a split (list of tasks, e.g. test = [2023, 2024]).
 
     Queries from all tasks are pooled before averaging. Returns
-    {subset: summary} plus "per_year": {year: {subset: summary}}.
+    {subset: summary} plus "per_year": {year: {subset: summary}}. With per_query=True it also
+    returns "per_query": {subset: {"query": ids, metric: values}}, the input to paired_bootstrap.
     """
     pooled: dict[str, list] = {}
     per_year = {}
@@ -192,8 +193,52 @@ def evaluate(tasks: list[LinkTask], make_score_fn: Callable[[LinkTask], ScoreFn]
     for s, parts in pooled.items():
         merged = {k: torch.cat([p[k] for p in parts if k in p]) for k in parts[0]}
         out[s] = summarize(merged, ci=ci, seed=seed)
+        if per_query:
+            out.setdefault("per_query", {})[s] = merged
     out["per_year"] = per_year
     return out
+
+
+def mean_over_runs(runs: list[dict[str, Tensor]]) -> dict[str, Tensor]:
+    """Average per-query metrics over runs (e.g. seeds) on the queries that all runs share."""
+    common = set(runs[0]["query"].tolist())
+    for r in runs[1:]:
+        common &= set(r["query"].tolist())
+    q = torch.tensor(sorted(common), dtype=torch.long)
+    out = {"query": q}
+    for k in runs[0]:
+        if k == "query":
+            continue
+        vals = []
+        for r in runs:
+            pos = {int(u): i for i, u in enumerate(r["query"].tolist())}
+            vals.append(r[k].float()[[pos[int(u)] for u in q.tolist()]])
+        out[k] = torch.stack(vals).mean(0)
+    return out
+
+
+def paired_bootstrap(a: dict[str, Tensor], b: dict[str, Tensor], metric: str = "mrr",
+                     n_boot: int = 10_000, seed: int = 0) -> dict:
+    """Paired bootstrap over queries for mean(a) - mean(b).
+
+    a and b are per-query results (query ids plus metric values) for the same split and subset.
+    Queries are matched by id and resampled jointly, so query difficulty cancels out. This is much
+    tighter than comparing two separate CIs. p is the two-sided bootstrap p-value of "no difference".
+    """
+    ia = {int(u): i for i, u in enumerate(a["query"].tolist())}
+    ib = {int(u): i for i, u in enumerate(b["query"].tolist())}
+    common = sorted(set(ia) & set(ib))
+    if not common:
+        raise ValueError("no queries in common")
+    va = a[metric].float()[[ia[u] for u in common]].numpy()
+    vb = b[metric].float()[[ib[u] for u in common]].numpy()
+    d = va - vb
+    rng = np.random.default_rng(seed)
+    boots = d[rng.integers(0, len(d), size=(n_boot, len(d)))].mean(1)
+    p = 2 * min((boots <= 0).mean(), (boots >= 0).mean())
+    return {"metric": metric, "queries": len(d), "a": float(va.mean()), "b": float(vb.mean()),
+            "diff": float(d.mean()), "ci": (float(np.percentile(boots, 2.5)), float(np.percentile(boots, 97.5))),
+            "p": float(min(1.0, p)), "a_wins": float((d > 0).mean()), "b_wins": float((d < 0).mean())}
 
 
 def format_results(results: dict[str, dict], metrics: Iterable[str] = ("mrr", "ap", "p@10", "r@10", "r@50")) -> str:
