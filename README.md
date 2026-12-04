@@ -53,6 +53,15 @@ Both stages are resumable. Collection writes one JSONL file per (year, group) pl
 marker. Embeddings are written in 1024-row shards. Re-running the command after an interruption
 skips completed work.
 
+**Download the 50k build instead of rebuilding it** (about 300 MB; includes the splits, not the
+embedding cache):
+
+```bash
+mkdir -p data
+curl -L https://storage.googleapis.com/cs224w-graph-agent-public-d64a5a/processed_50k.tgz | tar xz -C data   # -> data/processed_50k
+curl -L https://storage.googleapis.com/cs224w-graph-agent-public-d64a5a/raw_50k.tgz | tar xz -C data         # -> data/raw_50k (optional)
+```
+
 Tests: `pytest -q`. The test marked `slow` downloads and runs SciBERT; use `-m "not slow"` to skip it.
 
 ## Pipeline
@@ -315,4 +324,4 @@ setting tried (default, `--lr 3e-4`, 1 head without dropout, and 8 heads), so it
 | GAT | Four settings were tried on 8k (see the screening table), and none works. With dropout the training loss stays high (0.55–0.57, against 0.27 for GraphSAGE + degree). Without dropout (1 head) it falls to 0.18, but validation MRR stays at 0.24 against 0.39, so the model overfits instead of generalizing. Next: a linear input projection before `GATConv`, a root/skip term like SAGE's, and moderate attention dropout. | open |
 | GNN ablations | `--direction directed/reverse` and `--no-age` for GraphSAGE + degree at 50k, with 3 seeds and `scripts/compare.py`. | open |
 | Faster evaluation | Validation ranking runs on the CPU after every epoch and dominates the run time: the GPU sits near 0%, and a 50k GraphSAGE run takes about 15–25 min. Moving `ranking_metrics` onto the device, or validating on a sample of queries, should give a 2–3× speedup. | open |
-| Release processed data | The 50k build is in a private Google Cloud Storage bucket as `raw_50k.tgz` and `processed_50k.tgz`, along with the 50k runs. Ask for access. Publishing (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |
+| Release processed data | The 50k build can be downloaded from a public link (see [Run](#run)). The 50k and 8k screening runs (`runs/`) are in a private bucket on the CS 229 Google Cloud project. A permanent, citable release (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |
