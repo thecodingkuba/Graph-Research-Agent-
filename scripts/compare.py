@@ -58,13 +58,15 @@ def load_group(pattern: str, split: str) -> tuple[list[dict], list[dict], dict]:
 def baseline_per_query(cfg: dict, split: str, data_dir: Path | None = None) -> dict[str, list[dict]]:
     from src.data import graph, splits as sp
     from src.eval import baselines
+    from src.models.train import pick_device
     data_dir = data_dir or Path(cfg["data_dir"])
     data, _ = graph.load_dataset(data_dir)
     splits_dir = Path(cfg["splits_dir"]) if cfg.get("splits_dir") and cfg["splits_dir"] != "None" else data_dir / "splits"
     splits = sp.load_splits(splits_dir if splits_dir.exists() else data_dir / "splits")
     out = {}
     for name, make in {"in-degree": baselines.popularity(data), "scibert cosine": baselines.text_cosine(data)}.items():
-        r = metrics.evaluate(splits["tasks"][split], make, data, splits["labels"], mode="full", per_query=True)
+        r = metrics.evaluate(splits["tasks"][split], make, data, splits["labels"], mode="full", per_query=True,
+                             device=pick_device(None))
         out[name] = ([r["per_query"]], [{s: r[s] for s in ("all", "cross") if s in r}])
     return out
 

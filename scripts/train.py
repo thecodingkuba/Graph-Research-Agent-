@@ -95,7 +95,8 @@ def main():
     for split in ("val", "test"):
         for mode in ("full", "sampled"):
             res = {m: metrics.evaluate(splits["tasks"][split], make, data, labels, mode=mode,
-                                       seed=args.seed, ci=True, per_query=m == name) for m, make in methods.items()}
+                                       seed=args.seed, ci=True, per_query=m == name, device=device)
+                   for m, make in methods.items()}
             per_query[f"{split}_{mode}"] = res[name].pop("per_query")
             results[f"{split}_{mode}"] = res[name]
             print(f"\n{split.upper()} - {mode} ranking")
