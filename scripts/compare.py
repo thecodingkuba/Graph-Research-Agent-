@@ -38,6 +38,8 @@ def parse_args():
     p.add_argument("--split", default="test", choices=["val", "test"])
     p.add_argument("--metrics", nargs="+", default=["mrr", "r@50"])
     p.add_argument("--baselines", action="store_true", help="also evaluate in-degree and SciBERT cosine")
+    p.add_argument("--data-dir", type=Path, default=None,
+                   help="dataset for --baselines (default: the reference run's data_dir)")
     p.add_argument("--n-boot", type=int, default=10_000)
     p.add_argument("--out", type=Path, default=None, help="write the comparison as JSON")
     return p.parse_args()
@@ -53,11 +55,13 @@ def load_group(pattern: str, split: str) -> tuple[list[dict], list[dict], dict]:
     return pq, res, {"runs": dirs, "config": cfg}
 
 
-def baseline_per_query(cfg: dict, split: str) -> dict[str, list[dict]]:
+def baseline_per_query(cfg: dict, split: str, data_dir: Path | None = None) -> dict[str, list[dict]]:
     from src.data import graph, splits as sp
     from src.eval import baselines
-    data, _ = graph.load_dataset(Path(cfg["data_dir"]))
-    splits = sp.load_splits(Path(cfg["splits_dir"]) if cfg.get("splits_dir") else Path(cfg["data_dir"]) / "splits")
+    data_dir = data_dir or Path(cfg["data_dir"])
+    data, _ = graph.load_dataset(data_dir)
+    splits_dir = Path(cfg["splits_dir"]) if cfg.get("splits_dir") and cfg["splits_dir"] != "None" else data_dir / "splits"
+    splits = sp.load_splits(splits_dir if splits_dir.exists() else data_dir / "splits")
     out = {}
     for name, make in {"in-degree": baselines.popularity(data), "scibert cosine": baselines.text_cosine(data)}.items():
         r = metrics.evaluate(splits["tasks"][split], make, data, splits["labels"], mode="full", per_query=True)
@@ -78,7 +82,7 @@ def main():
     if ref not in groups:
         raise SystemExit(f"reference {ref!r} is not one of {list(groups)}")
     if args.baselines:
-        for name, (pq, res) in baseline_per_query(groups[ref][2]["config"], args.split).items():
+        for name, (pq, res) in baseline_per_query(groups[ref][2]["config"], args.split, args.data_dir).items():
             groups[name] = (pq, res, {"runs": [], "config": {}})
 
     report = {"split": args.split, "reference": ref, "groups": {}}
