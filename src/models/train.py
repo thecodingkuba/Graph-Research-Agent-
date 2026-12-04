@@ -81,7 +81,7 @@ def make_score_fn_factory(model: LinkModel, data: Data, graphs: dict[int, YearGr
         z = model.encode(x, year, yg.edge_index, task.year, yg.in_degree)
 
         def score(query: Tensor, candidates: Tensor) -> Tensor:
-            return model.decoder.score(z[query.to(device)], z, candidates.to(device), chunk).cpu()
+            return model.decoder.score(z[query.to(device)], z, candidates.to(device), chunk)
         return score
     return make
 
@@ -130,7 +130,7 @@ def train(model: LinkModel, data: Data, splits: dict, labels: Tensor, *, epochs:
             count += len(idx)
         rec = {"epoch": epoch, "loss": total / max(count, 1), "time": time.time() - t0}
         if eval_every and epoch % eval_every == 0 and tasks.get("val"):
-            res = metrics.evaluate(tasks["val"], make_score, data, labels, mode="full")
+            res = metrics.evaluate(tasks["val"], make_score, data, labels, mode="full", device=device)
             rec.update({"val_mrr": res["all"]["mrr"], "val_cross_mrr": res.get("cross", {}).get("mrr")})
             if rec["val_mrr"] > best:
                 best, bad = rec["val_mrr"], 0

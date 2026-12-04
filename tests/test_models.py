@@ -120,3 +120,22 @@ def test_paired_bootstrap_and_mean_over_runs():
     r2 = {"query": torch.tensor([3, 1]), "mrr": torch.tensor([0.0, 0.5])}
     m = metrics.mean_over_runs([r1, r2])
     assert m["query"].tolist() == [1, 3] and m["mrr"].tolist() == [0.75, 0.25]
+
+
+ACCEL = [d for d, ok in (("cuda", torch.cuda.is_available()), ("mps", torch.backends.mps.is_available())) if ok]
+
+
+@pytest.mark.skipif(not ACCEL, reason="no GPU / MPS device")
+@pytest.mark.parametrize("mode", ["full", "sampled"])
+def test_evaluate_same_on_every_device(toy, mode):
+    """Ranking on the GPU gives exactly the CPU numbers, including random tie-breaking."""
+    data, papers = toy
+    splits = sp.make_splits(data, papers, {"test": [2019, 2020]}, num_neg=1)
+    coarse = lambda task: lambda q, c: (c.float() % 2).expand(len(q), -1) if c.dim() == 1 else (c % 2).float()
+    ref = metrics.evaluate(splits["tasks"]["test"], coarse, data, splits["labels"], mode=mode, per_query=True)
+    for dev in ACCEL:
+        res = metrics.evaluate(splits["tasks"]["test"], coarse, data, splits["labels"], mode=mode, per_query=True,
+                               device=dev)
+        for s in ("all", "cross"):
+            for k, v in ref["per_query"][s].items():
+                assert torch.equal(v, res["per_query"][s][k]), (dev, s, k)

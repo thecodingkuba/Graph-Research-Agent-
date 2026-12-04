@@ -56,13 +56,15 @@ def ranking_metrics(scores: Tensor, relevant: Tensor, valid: Tensor | None = Non
     """
     if torch.isnan(scores).any():
         raise ValueError("scores contain NaN")
+    dev = scores.device
     scores = scores.float()
-    valid = torch.ones_like(relevant, dtype=torch.bool) if valid is None else valid
-    relevant = relevant & valid
+    valid = torch.ones_like(relevant, dtype=torch.bool) if valid is None else valid.to(dev)
+    relevant = relevant.to(dev) & valid
     scores = scores.masked_fill(~valid, float("-inf"))
     b, c = scores.shape
     # Random tie-breaking: shuffle columns, then a stable sort keeps the shuffled order among ties.
-    perm = torch.rand(b, c, generator=generator).argsort(dim=1)
+    # The random keys are drawn on the CPU so results are identical on every device.
+    perm = torch.rand(b, c, generator=generator).to(dev).argsort(dim=1)
     scores, relevant, valid = scores.gather(1, perm), relevant.gather(1, perm), valid.gather(1, perm)
     order = torch.sort(scores, dim=1, descending=True, stable=True).indices
     hit = relevant.gather(1, order).float()
@@ -71,7 +73,7 @@ def ranking_metrics(scores: Tensor, relevant: Tensor, valid: Tensor | None = Non
     keep = npos > 0
     hit, npos, n_valid = hit[keep], npos[keep], n_valid[keep]
     cum = hit.cumsum(1)
-    rank = torch.arange(1, c + 1, dtype=torch.float)
+    rank = torch.arange(1, c + 1, dtype=torch.float, device=dev)
     out = {
         "row": torch.nonzero(keep).flatten(),
         "ap": (cum / rank * hit).sum(1) / npos,
@@ -80,10 +82,10 @@ def ranking_metrics(scores: Tensor, relevant: Tensor, valid: Tensor | None = Non
         "num_cand": n_valid.float(),
     }
     for k in ks:
-        hits = cum[:, min(k, c) - 1] if c else torch.zeros(len(npos))
+        hits = cum[:, min(k, c) - 1] if c else torch.zeros(len(npos), device=dev)
         out[f"p@{k}"] = hits / k
         out[f"r@{k}"] = hits / npos
-    return out
+    return {k: v.cpu() for k, v in out.items()}
 
 
 def _pos_by_query(task: LinkTask) -> dict[int, Tensor]:
@@ -109,19 +111,25 @@ def _sampled_candidates(task: LinkTask) -> tuple[Tensor, Tensor, Tensor]:
 @torch.no_grad()
 def evaluate_task(task: LinkTask, score_fn: ScoreFn, data: Data, labels: Tensor | None = None,
                   mode: str = "full", ks: Iterable[int] = DEFAULT_KS, batch_size: int = 128,
-                  seed: int = 0) -> dict[str, dict[str, Tensor]]:
-    """Per-query metrics for one task: {subset: {metric: [Q_subset] tensor, "query": node ids}}."""
+                  seed: int = 0, device: str | torch.device = "cpu") -> dict[str, dict[str, Tensor]]:
+    """Per-query metrics for one task: {subset: {metric: [Q_subset] tensor, "query": node ids}}.
+
+    Sorting and metrics run on `device`; results are identical on every device.
+    """
     if mode not in ("full", "sampled"):
         raise ValueError(f"mode must be 'full' or 'sampled', got {mode!r}")
     gen = torch.Generator().manual_seed(seed * 100_003 + task.year)
     subsets = ["all"] + (["cross"] if labels is not None else [])
     collected = {s: [] for s in subsets}
 
+    device = torch.device(device)
+    lab = labels.to(device) if labels is not None else None
     if mode == "full":
         cand_all = task.candidates(data)
         col = torch.full((data.num_nodes,), -1, dtype=torch.long)
         col[cand_all] = torch.arange(len(cand_all))
         pos = _pos_by_query(task)
+        cand_all_dev = cand_all.to(device)
     else:
         cand_mat, rel_mat, valid_mat = _sampled_candidates(task)
 
@@ -129,22 +137,24 @@ def evaluate_task(task: LinkTask, score_fn: ScoreFn, data: Data, labels: Tensor 
         q = task.query[start: start + batch_size]
         if mode == "full":
             scores = score_fn(q, cand_all)
-            rel = torch.zeros(len(q), len(cand_all), dtype=torch.bool)
-            for i, u in enumerate(q.tolist()):
-                rel[i, col[pos[u]]] = True
+            pq = [col[pos[u]] for u in q.tolist()]
+            rows = torch.repeat_interleave(torch.arange(len(q)), torch.tensor([len(p) for p in pq]))
+            rel = torch.zeros(len(q), len(cand_all), dtype=torch.bool, device=device)
+            rel[rows.to(device), torch.cat(pq).to(device)] = True
             valid = torch.ones_like(rel)
-            cand = cand_all.expand(len(q), -1)
+            cand = cand_all_dev.expand(len(q), -1)
         else:
             cand = cand_mat[start: start + batch_size]
             rel, valid = rel_mat[start: start + batch_size], valid_mat[start: start + batch_size]
             scores = score_fn(q, cand.clamp(min=0))
+            cand, rel, valid = cand.to(device), rel.to(device), valid.to(device)
         if scores.shape != rel.shape:
             raise ValueError(f"score_fn returned shape {tuple(scores.shape)}, expected {tuple(rel.shape)}")
-        scores = scores.detach().float().cpu()
+        scores = scores.detach().float().to(device)
         for s in subsets:
             v = valid
             if s == "cross":
-                lq, lc = labels[q].unsqueeze(1), labels[cand.clamp(min=0)]
+                lq, lc = lab[q.to(device)].unsqueeze(1), lab[cand.clamp(min=0)]
                 v = valid & (lq >= 0) & (lc >= 0) & (lq != lc)
             m = ranking_metrics(scores, rel, v, ks, gen)
             m["query"] = q[m.pop("row")]
@@ -175,17 +185,19 @@ def summarize(per_query: dict[str, Tensor], ci: bool = False, n_boot: int = 1000
 
 def evaluate(tasks: list[LinkTask], make_score_fn: Callable[[LinkTask], ScoreFn], data: Data,
              labels: Tensor | None = None, mode: str = "full", ks: Iterable[int] = DEFAULT_KS,
-             batch_size: int = 128, seed: int = 0, ci: bool = False, per_query: bool = False) -> dict:
+             batch_size: int = 128, seed: int = 0, ci: bool = False, per_query: bool = False,
+             device: str | torch.device = "cpu") -> dict:
     """Evaluate on a split (list of tasks, e.g. test = [2023, 2024]).
 
     Queries from all tasks are pooled before averaging. Returns
     {subset: summary} plus "per_year": {year: {subset: summary}}. With per_query=True it also
     returns "per_query": {subset: {"query": ids, metric: values}}, the input to paired_bootstrap.
+    `device` is where ranking runs (e.g. "cuda" or "mps"); the numbers do not depend on it.
     """
     pooled: dict[str, list] = {}
     per_year = {}
     for task in tasks:
-        res = evaluate_task(task, make_score_fn(task), data, labels, mode, ks, batch_size, seed)
+        res = evaluate_task(task, make_score_fn(task), data, labels, mode, ks, batch_size, seed, device)
         per_year[task.year] = {s: summarize(m) for s, m in res.items()}
         for s, m in res.items():
             pooled.setdefault(s, []).append(m)

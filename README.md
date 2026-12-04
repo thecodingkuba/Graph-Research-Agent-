@@ -213,6 +213,10 @@ snapshot.
   other label against the query's cross positives, skipping queries that have none.
 - Ties are broken at random with a fixed seed, so coarse scores such as degree get their expected
   value rather than benefiting from candidate order.
+- `device="cuda"` / `"mps"` runs the sorting and metrics on the GPU. The numbers are identical on
+  every device: the tie-breaking keys are always drawn on the CPU, and a test checks this. Training,
+  `scripts/train.py` and `scripts/compare.py` use the GPU automatically. On the 50k validation year
+  this cuts evaluation from 13.7 s to 5.2 s on an M2 Pro.
 
 Sanity baselines are in `src/eval/baselines.py`: random, in-degree inside the snapshot, and SciBERT
 cosine. Test results with full ranking on the default 8k build:
@@ -323,5 +327,4 @@ setting tried (default, `--lr 3e-4`, 1 head without dropout, and 8 heads), so it
 | Research agent (proposal §4) | Greedy, budgeted frontier exploration (budgets 5/10/15/20) compared with random, semantic top-K and static ranking. Write it against the `score_fn` interface (`src/eval/metrics.py`) so any model plugs in; SciBERT cosine works as a stand-in. First define the metric precisely: future cross-group links recovered per paper read. | open |
 | GAT | Four settings were tried on 8k (see the screening table), and none works. With dropout the training loss stays high (0.55–0.57, against 0.27 for GraphSAGE + degree). Without dropout (1 head) it falls to 0.18, but validation MRR stays at 0.24 against 0.39, so the model overfits instead of generalizing. Next: a linear input projection before `GATConv`, a root/skip term like SAGE's, and moderate attention dropout. | open |
 | GNN ablations | `--direction directed/reverse` and `--no-age` for GraphSAGE + degree at 50k, with 3 seeds and `scripts/compare.py`. | open |
-| Faster evaluation | Validation ranking runs on the CPU after every epoch and dominates the run time: the GPU sits near 0%, and a 50k GraphSAGE run takes about 15–25 min. Moving `ranking_metrics` onto the device, or validating on a sample of queries, should give a 2–3× speedup. | open |
 | Release processed data | The 50k build can be downloaded from a public link (see [Run](#run)). The 50k and 8k screening runs (`runs/`) are in a private bucket on the CS 229 Google Cloud project. A permanent, citable release (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |
