@@ -6,8 +6,10 @@ than text retrieval or classic graph heuristics?
 
 **Status: Milestone 2 in progress.** Done: the data pipeline (OpenAlex papers and citations →
 SciBERT node features → PyTorch Geometric graph), the temporal link-prediction splits and their
-evaluation, and a first round of GraphSAGE / GAT / text-only models. See
-[Results so far](#results-so-far) and [Open tasks](#open-tasks).
+evaluation, the 50k-paper build, and GraphSAGE / GAT / text-only models compared over 3 seeds with
+paired tests. On 50k papers, GraphSAGE with an in-degree feature beats both SciBERT cosine and the
+text-only model, including on cross-group links. See [Results so far](#results-so-far) and
+[Open tasks](#open-tasks).
 
 ## Setup
 
@@ -50,6 +52,15 @@ Useful flags:
 Both stages are resumable. Collection writes one JSONL file per (year, group) plus a `.done`
 marker. Embeddings are written in 1024-row shards. Re-running the command after an interruption
 skips completed work.
+
+**Download the 50k build instead of rebuilding it** (about 300 MB; includes the splits, not the
+embedding cache):
+
+```bash
+mkdir -p data
+curl -L https://storage.googleapis.com/cs224w-graph-agent-public-d64a5a/processed_50k.tgz | tar xz -C data   # -> data/processed_50k
+curl -L https://storage.googleapis.com/cs224w-graph-agent-public-d64a5a/raw_50k.tgz | tar xz -C data         # -> data/raw_50k (optional)
+```
 
 Tests: `pytest -q`. The test marked `slow` downloads and runs SciBERT; use `-m "not slow"` to skip it.
 
@@ -155,9 +166,9 @@ cross-field edge share and example papers.
 - **Fields.** With the default groups, `primary_field` is mostly two-valued (Computer Science vs.
   Biochemistry/Genetics/Molecular Biology, plus a few others). `subfield` and `topic` give finer
   labels for defining "cross-disciplinary".
-- **Scale.** The default build targets about 8k papers, below the proposal's 50–100k. Increase
-  `--per-year` to scale up. Cost grows linearly, and an API key is recommended beyond roughly 50k
-  papers.
+- **Scale.** The default build targets about 8k papers, below the proposal's 50–100k. The 50k
+  build (`--per-year 2500`, 50,000 papers, 447k edges) is the one results are reported on. Cost
+  grows linearly, and an API key is recommended beyond roughly 50k papers.
 
 ## Splits and evaluation
 
@@ -222,12 +233,18 @@ subset has only about 140–170 queries per year, so report CIs.
 python scripts/train.py --encoder sage           # GraphSAGE + MLP decoder (proposal default)
 python scripts/train.py --encoder gat
 python scripts/train.py --encoder mlp            # text-only: same model with no message passing
-python scripts/train.py --help                   # direction, age feature, sizes, negatives, ...
+python scripts/train.py --encoder sage --degree --seed 1 --name sage_deg_s1   # best model so far
+python scripts/train.py --help                   # direction, age, degree, aggregation, sizes, ...
 ```
 
-- **Encoder** (`src/models/gnn.py`): 2-layer `sage` (mean aggregation), `gat` or `mlp`. The
-  input is standardized SciBERT plus the paper's age relative to the target year (`--no-age`
-  drops the age). Edges are undirected by default (`--direction`).
+- **Encoder** (`src/models/gnn.py`): 2-layer `sage`, `gat` or `mlp`. GraphSAGE aggregation is
+  `--aggr mean` (default), `sum` or `max`. The input is standardized SciBERT plus the paper's age
+  relative to the target year (`--no-age` drops the age). Edges are undirected by default
+  (`--direction`).
+- **In-degree feature** (`--degree`): log(1 + citations received inside G_{y-1}) / 4. Mean
+  aggregation cannot count neighbors, so without it a GNN cannot see popularity. A query is not in
+  G_{y-1}, so its in-degree is always 0, and nothing about its own references leaks (a test
+  checks this).
 - **Decoder:** `mlp` is σ(MLP([z_u ‖ z_v])) with one hidden layer, as in the proposal. Its first
   layer is split so full ranking stays cheap. `dot` is the alternative.
 - **Training** (`src/models/train.py`): each step takes a minibatch of one training year's
@@ -235,42 +252,76 @@ python scripts/train.py --help                   # direction, age feature, sizes
   edges (a test checks this). Each positive gets 5 fresh negatives, half from the other group.
   The loss is BCE. The best epoch is chosen by validation MRR, with early stopping (patience 5).
 - **Outputs:** `runs/<name>/` (gitignored) holds `config.json`, `history.json`, `results.json`
-  (val/test, full and sampled, with CIs) and `model.pt`.
+  (val/test, full and sampled, with CIs), `per_query.pt` (per-query metrics) and `model.pt`.
+
+**Comparing models (`scripts/compare.py`).** Train each model with several `--seed`s, then:
+
+```bash
+python scripts/compare.py mlp='runs/mlp_s*' sage_deg='runs/sage_deg_s*' --reference mlp --baselines
+```
+
+Each `NAME=GLOB` is one model, and the matching runs are its seeds. The script prints the mean ± sd
+over seeds, and a paired bootstrap of (model − reference) on per-query metrics averaged over seeds
+(`metrics.paired_bootstrap`). Matching queries cancels out query difficulty, so this test is much
+tighter than comparing two separate CIs. `--baselines` adds in-degree and SciBERT cosine, and
+`--out` writes JSON.
 
 ### Results so far
 
-Single seed, default 8k build. Test 2023–24, full ranking. Brackets are 95% bootstrap CIs.
+**50k build, 3 seeds per model.** Test 2023–24, full ranking over about 40k candidates, with 9,751
+queries (2,106 with cross-group positives). The numbers are mean ± sd over seeds. Δ is the paired
+bootstrap difference against the text-only MLP, with its 95% CI.
 
-| model | MRR (all) | R@50 (all) | MRR (cross) | R@50 (cross) |
-|---|---|---|---|---|
-| in-degree | 0.119 | 0.087 | 0.154 | 0.394 |
-| SciBERT cosine | **0.333** | 0.201 | 0.039 | 0.070 |
-| text-only MLP | 0.236 [0.220, 0.252] | 0.233 | **0.330** [0.293, 0.368] | 0.504 |
-| GraphSAGE | 0.268 [0.252, 0.284] | **0.259** | 0.324 [0.288, 0.365] | **0.508** |
-| GAT | 0.150 | 0.196 | 0.194 | 0.378 |
+| model | MRR (all) | R@50 (all) | MRR (cross) | R@50 (cross) | Δ MRR all vs MLP | Δ MRR cross vs MLP |
+|---|---|---|---|---|---|---|
+| in-degree | 0.093 | 0.067 | 0.117 | 0.287 | | |
+| SciBERT cosine | 0.265 | 0.128 | 0.027 | 0.041 | | |
+| text-only MLP | 0.191 ± 0.009 | 0.151 | 0.213 ± 0.014 | 0.388 | (reference) | (reference) |
+| MLP + degree | 0.221 ± 0.008 | 0.171 | 0.213 ± 0.004 | 0.389 | +0.030 [+0.026, +0.033] | −0.001 [−0.007, +0.005] |
+| GraphSAGE | 0.245 ± 0.015 | 0.197 | 0.246 ± 0.023 | 0.415 | +0.055 [+0.051, +0.058] | +0.033 [+0.025, +0.040] |
+| **GraphSAGE + degree** | **0.276 ± 0.007** | **0.218** | **0.250 ± 0.004** | **0.430** | **+0.086 [+0.081, +0.090]** | **+0.036 [+0.029, +0.044]** |
+
+Paired tests with GraphSAGE + degree as the reference:
+
+- **vs SciBERT cosine:** +0.011 MRR on all links [+0.002, +0.020], p = 0.014, and +0.089 R@50. On
+  cross links the gap is +0.22 MRR.
+- **vs plain GraphSAGE:** +0.031 MRR on all links [+0.028, +0.034]. On cross links, +0.004 MRR,
+  which is not significant (p = 0.17), and +0.015 R@50 [+0.009, +0.021].
 
 How to read these:
 
-- Training a link predictor is what makes cross-group links findable: MRR rises from 0.04
-  (cosine) to 0.33. GraphSAGE is no better than the text-only MLP on cross links.
-- On all links, GraphSAGE leads the MLP slightly, but the CIs touch.
-- GAT is undertrained: its loss plateaus near 0.59, against about 0.30 for the others. It is not
-  yet a fair comparison.
+- **The graph helps once it is dense enough.** At 8k, GraphSAGE and the text-only MLP tied on
+  cross links. At 50k, message passing adds +0.03 cross MRR in every comparison.
+- **The degree feature helps ordinary links, not cross links.** It adds about +0.03 MRR on all
+  links for both models. It does not change cross-link MRR, but it makes GraphSAGE much more
+  stable across seeds (sd 0.007 instead of 0.015).
+- **GraphSAGE + degree is the first model to beat SciBERT cosine on all links,** although only
+  narrowly on MRR. Its larger advantage is recall: R@50 is 0.218 against 0.128.
+- Absolute numbers are lower than at 8k because the candidate pool is about 6× larger. They are
+  not comparable across builds, or with ogbl-citation2's sampled-negative MRR.
 
-Suspected reasons and planned fixes:
+**8k screening, single seed.** The 8k screening runs were used to choose what to run at 50k.
+Test MRR on all / cross links:
 
-- Mean aggregation cannot count citations, though in-degree is a strong signal. Planned fix: a
-  snapshot in-degree feature or sum aggregation.
-- At 8k the graph is thin: each paper keeps about 9 of its ~51 references.
-- Each model has a single seed. Planned fix: several seeds and a paired bootstrap over queries.
+| model | all | cross |
+|---|---|---|
+| text-only MLP | 0.247 | 0.314 |
+| MLP + degree | 0.271 | 0.371 |
+| GraphSAGE (mean) | 0.282 | 0.376 |
+| GraphSAGE + degree | 0.304 | 0.369 |
+| GraphSAGE + degree, `sum` / `max` | 0.230 / 0.258 | 0.357 / 0.341 |
+| GAT + degree, best of 4 settings (8 heads) | 0.183 | 0.291 |
+
+Sum and max aggregation were worse than mean and were dropped. GAT remains far behind in every
+setting tried (default, `--lr 3e-4`, 1 head without dropout, and 8 heads), so it was not run at 50k.
 
 ## Open tasks
 
 | task | notes | owner |
 |---|---|---|
-| Finish the 50k build | Collection is done (`data/raw_50k`). SciBERT has about 3 h left on CPU and resumes: `python scripts/build_dataset.py --per-year 2500 --raw-dir data/raw_50k --out-dir data/processed_50k`, then `python scripts/build_splits.py --data-dir data/processed_50k`. Best run on a GPU or Apple Silicon machine. | open |
 | Graph heuristic baselines | PageRank and common neighbors / Adamic-Adar, added in `src/eval/baselines.py` as score-function factories. A new paper has no edges, so define its neighborhood through its k text-nearest papers in G_{y-1}. | open |
 | Research agent (proposal §4) | Greedy, budgeted frontier exploration (budgets 5/10/15/20) compared with random, semantic top-K and static ranking. Write it against the `score_fn` interface (`src/eval/metrics.py`) so any model plugs in; SciBERT cosine works as a stand-in. First define the metric precisely: future cross-group links recovered per paper read. | open |
-| GAT tuning | Sweep `--lr`, `--heads`, `--dropout` and `--hidden` with `scripts/train.py`. | open |
-| GNN improvements | In-degree feature or sum aggregation, multiple seeds, a paired comparison, and the direction / age ablations. | in progress |
-| Release processed data | Upload `data/processed*` and the splits (Hugging Face or Zenodo), as promised in the proposal. | open |
+| GAT | Four settings were tried on 8k (see the screening table), and none works. With dropout the training loss stays high (0.55–0.57, against 0.27 for GraphSAGE + degree). Without dropout (1 head) it falls to 0.18, but validation MRR stays at 0.24 against 0.39, so the model overfits instead of generalizing. Next: a linear input projection before `GATConv`, a root/skip term like SAGE's, and moderate attention dropout. | open |
+| GNN ablations | `--direction directed/reverse` and `--no-age` for GraphSAGE + degree at 50k, with 3 seeds and `scripts/compare.py`. | open |
+| Faster evaluation | Validation ranking runs on the CPU after every epoch and dominates the run time: the GPU sits near 0%, and a 50k GraphSAGE run takes about 15–25 min. Moving `ranking_metrics` onto the device, or validating on a sample of queries, should give a 2–3× speedup. | open |
+| Release processed data | The 50k build can be downloaded from a public link (see [Run](#run)). The 50k and 8k screening runs (`runs/`) are in a private bucket on the CS 229 Google Cloud project. A permanent, citable release (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |

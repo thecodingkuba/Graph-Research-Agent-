@@ -3,10 +3,12 @@
     python scripts/train.py --encoder sage                  # GraphSAGE + MLP decoder (proposal default)
     python scripts/train.py --encoder gat
     python scripts/train.py --encoder mlp                   # text-only baseline, same decoder
+    python scripts/train.py --encoder sage --degree --seed 1 --name sage_deg_s1   # + in-degree feature
     python scripts/train.py --data-dir data/processed_50k --encoder sage --name sage_50k
 
 Needs <data-dir>/splits from scripts/build_splits.py. Writes runs/<name>/ with config.json,
-history.json, results.json and model.pt, and prints val/test results next to the sanity baselines.
+history.json, results.json, per_query.pt (input to scripts/compare.py) and model.pt, and prints
+val/test results next to the sanity baselines.
 """
 
 from __future__ import annotations
@@ -37,6 +39,8 @@ def parse_args():
     p.add_argument("--decoder", choices=gnn.DECODERS, default="mlp")
     p.add_argument("--direction", choices=["undirected", "directed", "reverse"], default="undirected")
     p.add_argument("--no-age", action="store_true", help="drop the paper-age feature")
+    p.add_argument("--degree", action="store_true", help="add the snapshot in-degree feature")
+    p.add_argument("--aggr", choices=["mean", "sum", "max"], default="mean", help="GraphSAGE aggregation")
     p.add_argument("--hidden", type=int, default=256)
     p.add_argument("--layers", type=int, default=2)
     p.add_argument("--heads", type=int, default=4)
@@ -69,7 +73,7 @@ def main():
     last_train = max(t.year for t in splits["tasks"]["train"])
     mean, std = tr.feature_stats(data, last_train)  # training-era papers only
     model = gnn.LinkModel(mean, std, args.encoder, args.decoder, args.hidden, args.layers, args.heads,
-                          args.dropout, use_age=not args.no_age)
+                          args.dropout, use_age=not args.no_age, use_degree=args.degree, aggr=args.aggr)
     config = {**{k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()},
               "device": device, "split_meta": splits["meta"],
               "parameters": sum(p.numel() for p in model.parameters())}
@@ -87,15 +91,17 @@ def main():
     if not args.no_baselines:
         methods.update({"popularity (in-degree)": baselines.popularity(data),
                         "scibert cosine": baselines.text_cosine(data)})
-    results = {}
+    results, per_query = {}, {}
     for split in ("val", "test"):
         for mode in ("full", "sampled"):
             res = {m: metrics.evaluate(splits["tasks"][split], make, data, labels, mode=mode,
-                                       seed=args.seed, ci=True) for m, make in methods.items()}
+                                       seed=args.seed, ci=True, per_query=m == name) for m, make in methods.items()}
+            per_query[f"{split}_{mode}"] = res[name].pop("per_query")
             results[f"{split}_{mode}"] = res[name]
             print(f"\n{split.upper()} - {mode} ranking")
             print(metrics.format_results(res))
     results["best_val_mrr"] = out["best_val_mrr"]
+    torch.save(per_query, run_dir / "per_query.pt")
     (run_dir / "results.json").write_text(json.dumps(results, indent=2, default=str))
     log.info("Saved %s", run_dir)
 

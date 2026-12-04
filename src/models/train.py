@@ -34,11 +34,13 @@ class YearGraph:
     edge_index: Tensor
     pool: Tensor  # nodes of G_{y-1}
     cross_pool: dict  # label -> nodes of G_{y-1} with a different known label
+    in_degree: Tensor  # [N] citations received inside G_{y-1} (0 for papers outside it)
 
 
 def year_graph(data: Data, task: LinkTask, labels: Tensor, direction: str, device) -> YearGraph:
     snap = snapshot(data, task.snapshot_year)
     ei = snap.edge_index
+    in_degree = torch.bincount(ei[1], minlength=data.num_nodes)  # before any direction change
     if direction == "undirected":
         ei = to_undirected(ei, num_nodes=data.num_nodes)
     elif direction == "reverse":  # messages flow cited -> citing
@@ -48,7 +50,7 @@ def year_graph(data: Data, task: LinkTask, labels: Tensor, direction: str, devic
     pool = torch.nonzero(snap.node_mask).flatten()
     pl = labels[pool]
     cross = {int(l): pool[(pl >= 0) & (pl != l)].to(device) for l in torch.unique(labels).tolist() if l >= 0}
-    return YearGraph(task, ei.to(device), pool.to(device), cross)
+    return YearGraph(task, ei.to(device), pool.to(device), cross, in_degree.to(device))
 
 
 def sample_negatives(yg: YearGraph, u: Tensor, labels: Tensor, num_neg: int, cross_frac: float,
@@ -75,7 +77,8 @@ def make_score_fn_factory(model: LinkModel, data: Data, graphs: dict[int, YearGr
     @torch.no_grad()
     def make(task: LinkTask):
         model.eval()
-        z = model.encode(x, year, graphs[task.year].edge_index, task.year)
+        yg = graphs[task.year]
+        z = model.encode(x, year, yg.edge_index, task.year, yg.in_degree)
 
         def score(query: Tensor, candidates: Tensor) -> Tensor:
             return model.decoder.score(z[query.to(device)], z, candidates.to(device), chunk).cpu()
@@ -115,7 +118,7 @@ def train(model: LinkModel, data: Data, splits: dict, labels: Tensor, *, epochs:
             yg = graphs[y]
             u, v = yg.task.pos[:, idx].to(device)
             neg = sample_negatives(yg, u, labels_dev, num_neg, neg_cross_frac, gen)
-            z = model.encode(x, year, yg.edge_index, y)
+            z = model.encode(x, year, yg.edge_index, y, yg.in_degree)
             pos_logit = model.decoder(z[u], z[v])
             neg_logit = model.decoder(z[u].repeat_interleave(num_neg, 0), z[neg.flatten()])
             loss = (F.binary_cross_entropy_with_logits(pos_logit, torch.ones_like(pos_logit))

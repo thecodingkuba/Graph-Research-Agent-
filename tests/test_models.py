@@ -74,3 +74,49 @@ def test_train_end_to_end(toy, encoder, decoder):
     res = metrics.evaluate(splits["tasks"]["val"], out["make_score"], data, splits["labels"], mode="sampled")
     assert res["all"]["queries"] == 2 and 0 < res["all"]["mrr"] <= 1
     assert model.training is False  # evaluation leaves the model in eval mode
+
+
+def test_in_degree_feature_uses_snapshot_only(toy):
+    """In-degree counts citations inside G_{y-1} only. Queries (year y) get 0, so nothing leaks."""
+    data, papers = toy
+    labels = sp.node_labels(data, papers)
+    task = sp.make_splits(data, papers, {"test": [2020]}, num_neg=1)["tasks"]["test"][0]
+    for direction in ("undirected", "directed", "reverse"):
+        yg = tr.year_graph(data, task, labels, direction, "cpu")
+        # G_2019 edges: 2 -> 0 and 3 -> 0 (2 -> 5 points to a 2020 paper and is dropped).
+        assert yg.in_degree.tolist() == [2, 0, 0, 0, 0, 0, 0]
+    model = make_model(data, "sage", use_degree=True).eval()
+    h = model.features(data.x, data.year, 2020, yg.in_degree)
+    assert h.shape == (7, 8 + 2)
+    assert h[0, -1].item() == pytest.approx(torch.log1p(torch.tensor(2.0)).item() / 4)
+    with pytest.raises(ValueError):
+        model.features(data.x, data.year, 2020)
+
+
+@pytest.mark.parametrize("aggr", ["mean", "sum", "max"])
+def test_train_with_degree_and_aggr(toy, aggr):
+    data, papers = toy
+    splits = sp.make_splits(data, papers, {"train": [2019], "val": [2020]}, num_neg=1)
+    model = make_model(data, "sage", use_degree=True, aggr=aggr)
+    out = tr.train(model, data, splits, splits["labels"], epochs=2, batch_size=2, num_neg=2, patience=0)
+    res = metrics.evaluate(splits["tasks"]["val"], out["make_score"], data, splits["labels"], mode="full",
+                           per_query=True)
+    pq = res["per_query"]["all"]
+    assert len(pq["query"]) == res["all"]["queries"] and pq["mrr"].mean().item() == pytest.approx(res["all"]["mrr"])
+
+
+def test_paired_bootstrap_and_mean_over_runs():
+    q = torch.tensor([10, 11, 12, 13, 14, 15, 16, 17])
+    a = {"query": q, "mrr": torch.tensor([1.0, 0.5, 1.0, 0.5, 1.0, 0.5, 1.0, 0.5])}
+    b = {"query": q.flip(0), "mrr": (a["mrr"] - 0.25).flip(0)}  # same queries, different order
+    t = metrics.paired_bootstrap(a, b, "mrr", n_boot=2000)
+    # Every query improves by exactly 0.25, so the paired CI collapses onto 0.25.
+    assert t["diff"] == pytest.approx(0.25) and t["ci"] == pytest.approx((0.25, 0.25)) and t["p"] == 0.0
+    assert t["a_wins"] == 1.0 and t["queries"] == 8
+    same = metrics.paired_bootstrap(a, a, "mrr", n_boot=200)
+    assert same["diff"] == 0.0 and same["p"] == 1.0
+
+    r1 = {"query": torch.tensor([1, 2, 3]), "mrr": torch.tensor([1.0, 0.0, 0.5])}
+    r2 = {"query": torch.tensor([3, 1]), "mrr": torch.tensor([0.0, 0.5])}
+    m = metrics.mean_over_runs([r1, r2])
+    assert m["query"].tolist() == [1, 3] and m["mrr"].tolist() == [0.75, 0.25]
