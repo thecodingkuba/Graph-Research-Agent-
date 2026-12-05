@@ -8,8 +8,10 @@ than text retrieval or classic graph heuristics?
 SciBERT node features → PyTorch Geometric graph), the temporal link-prediction splits and their
 evaluation, the 50k-paper build, and GraphSAGE / GAT / text-only models compared over 3 seeds with
 paired tests. On 50k papers, GraphSAGE with an in-degree feature beats both SciBERT cosine and the
-text-only model, including on cross-group links. See [Results so far](#results-so-far) and
-[Open tasks](#open-tasks).
+text-only model, including on cross-group links. **Milestone 3 (research agent) has started:** a
+budgeted exploration agent guided by the GNN finds 12× more cross-disciplinary connections per
+inspected paper than semantic top-K. See [Results so far](#results-so-far),
+[Research agent](#research-agent-milestone-3-in-progress) and [Open tasks](#open-tasks).
 
 ## Setup
 
@@ -319,12 +321,70 @@ Test MRR on all / cross links:
 Sum and max aggregation were worse than mean and were dropped. GAT remains far behind in every
 setting tried (default, `--lr 3e-4`, 1 head without dropout, and 8 heads), so it was not run at 50k.
 
+## Research agent (Milestone 3, in progress)
+
+```bash
+python scripts/run_agent.py --data-dir data/processed_50k --gnn-runs 'runs/sage_deg_s*' --hybrid 0.5 \
+    --out runs/agent_cross_test.json          # tunes on 2022, reports 2023-24; about 7 min on an M2 Pro
+python scripts/run_agent.py --help            # --mode all, budgets, grids, fixed --beta/--gamma/--delta
+```
+
+**Simulation (`src/agent/explore.py`).** One episode is one research query: a paper q from the
+target year y. The agent sees q's text and the snapshot G_{y-1}, never q's references. Reading
+("inspecting") a paper reveals whether q cites it, and that hit or miss is the agent's only
+evidence. In `cross` mode (the default) the agent may inspect only papers from the other group, so
+every hit is a cross-disciplinary connection that appeared in year y. Each step inspects the
+uninspected paper with the highest
+
+    score(v) = base(v) + β·mean_hits sim(h, v) − γ·mean_misses sim(m, v) + δ·[v is a G_{y-1} neighbor of a hit]
+
+Here `base` is the scorer: SciBERT cosine, the trained link predictor (`src/agent/scorers.py`, which
+loads `runs/<name>/`), or a hybrid z(GNN) + w·z(text). All terms are z-scored over the pool.
+Similarity is computed in the scorer's space; for the GNN, that is the decoder's candidate
+projection.
+
+- **Static ranking** (semantic top-K, static GNN) is the same loop with β = γ = δ = 0.
+- **Adaptive agents** have β, γ, δ tuned on 2022 (a grid on 500 queries) separately for each
+  scorer, then frozen for the test years.
+- **Budgets.** Decisions do not depend on the budget, so one 20-step episode gives budgets 5, 10,
+  15 and 20 as prefixes.
+- **Metric.** The key metric is **eff@b = connections found / b** (per inspected paper), along
+  with recall@b and success@b (at least one connection found). Strategies are compared with the
+  paired bootstrap over queries. GNN strategies are averaged over the 3 GraphSAGE + degree seeds.
+
+**First results** (test 2023–24, cross mode, 2,106 queries)
+
+| strategy | eff@5 | eff@10 | eff@15 | eff@20 | success@20 |
+|---|---|---|---|---|---|
+| random | 0.0002 | 0.0003 | 0.0003 | 0.0002 | 0.4% |
+| semantic top-K | 0.0079 | 0.0051 | 0.0043 | 0.0037 | 6.5% |
+| adaptive text (γ = 0.25, δ = 2) | 0.0101 | 0.0075 | 0.0064 | 0.0056 | 7.3% |
+| static GNN | 0.0934 | 0.0626 | 0.0481 | 0.0398 | 52.3% |
+| static hybrid (w = 0.5) | 0.0826 | 0.0578 | 0.0449 | 0.0374 | 49.5% |
+| **adaptive GNN (β = 0.5)** | **0.0952** | **0.0638** | **0.0494** | **0.0408** | 52.3% |
+
+- **The GNN is what makes cross-disciplinary discovery work.** Static GNN ranking finds 12× more
+  connections per inspected paper than semantic top-K at budget 5 (paired Δ +0.086 [+0.080,
+  +0.092]), and it finds at least one connection within 20 papers for 52% of queries, against 6.5%.
+- **Adaptivity helps, but only a little.** Adaptive GNN beats static GNN at every budget, and the
+  difference is significant (eff@5 +0.0018 [+0.0006, +0.0031], p = 0.003), but it is only about
+  2% relative. Feedback can only act after the first hit, so success@20 is unchanged. The
+  proposal's hypothesis of a *significantly better* adaptive agent is so far supported only in the
+  statistical sense.
+- **Adding text hurts on cross links.** The hybrid is worse than the GNN alone, as expected from
+  cosine's weak cross-link performance.
+- **The tuned settings differ by scorer.** For text, the citation frontier (δ) is what helps. For
+  the GNN, tuning chose relevance feedback in its own space (β) and no frontier.
+- **There is room for more.** About 55% of cross queries have at least 2 cross targets, and in about
+  half of those a target is a direct G_{y-1} neighbor of another. So better use of the first hit is
+  where any adaptive gain must come from.
+
 ## Open tasks
 
 | task | notes | owner |
 |---|---|---|
 | Graph heuristic baselines | PageRank and common neighbors / Adamic-Adar, added in `src/eval/baselines.py` as score-function factories. A new paper has no edges, so define its neighborhood through its k text-nearest papers in G_{y-1}. | open |
-| Research agent (proposal §4) | Greedy, budgeted frontier exploration (budgets 5/10/15/20) compared with random, semantic top-K and static ranking. Write it against the `score_fn` interface (`src/eval/metrics.py`) so any model plugs in; SciBERT cosine works as a stand-in. First define the metric precisely: future cross-group links recovered per paper read. | open |
+| Research agent (proposal §4) | Simulation, strategies, tuning and first results are done (see [Research agent](#research-agent-milestone-3-in-progress)). Next: run `--mode all`; try stronger uses of a hit, such as scoring candidates by the link predictor *from* the hit, a larger δ grid, or a hard frontier; check per-year stability; and try "updating the link predictor with additional historical outcomes" (proposal, if time permits). | in progress |
 | GAT | Four settings were tried on 8k (see the screening table), and none works. With dropout the training loss stays high (0.55–0.57, against 0.27 for GraphSAGE + degree). Without dropout (1 head) it falls to 0.18, but validation MRR stays at 0.24 against 0.39, so the model overfits instead of generalizing. Next: a linear input projection before `GATConv`, a root/skip term like SAGE's, and moderate attention dropout. | open |
 | GNN ablations | `--direction directed/reverse` and `--no-age` for GraphSAGE + degree at 50k, with 3 seeds and `scripts/compare.py`. | open |
 | Release processed data | The 50k build can be downloaded from a public link (see [Run](#run)). The 50k and 8k screening runs (`runs/`) are in a private bucket on the CS 229 Google Cloud project. A permanent, citable release (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |
