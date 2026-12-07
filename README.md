@@ -60,6 +60,7 @@ embedding cache):
 mkdir -p data
 curl -L https://storage.googleapis.com/cs224w-graph-agent-public-d64a5a/processed_50k.tgz | tar xz -C data   # -> data/processed_50k
 curl -L https://storage.googleapis.com/cs224w-graph-agent-public-d64a5a/raw_50k.tgz | tar xz -C data         # -> data/raw_50k (optional)
+curl -L https://storage.googleapis.com/cs224w-graph-agent-public-d64a5a/runs_50k.tgz | tar xz                 # -> runs/ (all trained runs, ~95 MB)
 ```
 
 Tests: `pytest -q`. The test marked `slow` downloads and runs SciBERT; use `-m "not slow"` to skip it.
@@ -482,8 +483,14 @@ are colorblind-safe as a set). Every chart has one y-axis.
 
 ## Open tasks
 
+**Picking up the project? Read [HANDOFF.md](HANDOFF.md)** for the branches, setup, step-by-step
+plans and known traps.
+
 | task | notes | owner |
 |---|---|---|
-| Pair-aware scoring | Query kNN edges (k = 100) add +0.017 MRR but close only about 15% of the gap to the heuristics (see [kNN query edges](#graphsage-with-text-knn-query-edges)). Next: a val-tuned mix of the GraphSAGE + kNN-edge and Adamic-Adar scores (no retraining), then a decoder that also sees the common-neighbor overlap of the query and the candidate (NCN-style). | open |
-| Research agent (proposal §4) | Greedy, budgeted frontier exploration (budgets 5/10/15/20) compared with random, semantic top-K and static ranking. Write it against the `score_fn` interface (`src/eval/metrics.py`) so any model plugs in; SciBERT cosine works as a stand-in. First define the metric precisely: future cross-group links recovered per paper read. | open |
-| Release processed data | The 50k build can be downloaded from a public link (see [Run](#run)). The 50k and 8k screening runs (`runs/`) are in a private bucket on the CS 229 Google Cloud project. A permanent, citable release (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |
+| Merge this branch | PR `graph-baselines-ablations` → `main`, then rebase `milestone-3-research-agent` onto it (README conflicts only). | open |
+| GAT retry (optional) | Add a root/skip term, a GATv2 option and a separate attention dropout, then run at 50k with `--degree --query-knn 100` (see [HANDOFF.md §4.2](HANDOFF.md#42-gat-retry-optional-about-152-h-12-on-one-l4)). | open |
+| Research agent (proposal §4) | On `milestone-3-research-agent`; first results done. Next: fix `gnn_scorer` to keep `query_knn`, add Adamic-Adar and GNN + Adamic-Adar scorers, stronger adaptivity, agent figure (see [HANDOFF.md §4.3](HANDOFF.md#43-research-agent-milestone-3-about-36-h)). | open |
+| Write-up | Five figures ready in `figures/`; the agent figure is missing (see [HANDOFF.md §4.4](HANDOFF.md#44-write-up)). | open |
+| Release processed data | The 50k build and all runs can be downloaded from public links (see [Run](#run)). A permanent, citable release (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |
+| Pair-aware scoring (tabled) | Query kNN edges (k = 100) add +0.017 MRR but close only about 15% of the gap to the heuristics (see [kNN query edges](#graphsage-with-text-knn-query-edges)). A decoder that sees the query–candidate common-neighbor overlap (NCN-style) is the real fix. | tabled |
