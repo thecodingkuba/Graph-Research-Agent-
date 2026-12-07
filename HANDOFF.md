@@ -8,12 +8,12 @@ is left, how to set it up, and the traps we already hit.
 
 | branch | state | contains |
 |---|---|---|
-| `main` | merged PRs #2, #3 | data pipeline, splits, evaluation, GraphSAGE / MLP / GAT, 50k results over 3 seeds, GPU evaluation |
-| `graph-baselines-ablations` | **pushed, no PR yet, ahead of `main`** | graph heuristics, ablations, `--query-knn` stand-in edges, GAT negative result, clean graph view, figures, this file |
+| `main` | merged PRs #2, #3, #4 | data pipeline, splits, evaluation, GraphSAGE / MLP / GAT, 50k results over 3 seeds, GPU evaluation, graph heuristics, ablations, `--query-knn` stand-in edges, GAT negative result, clean graph view, figures, this file |
+| `graph-baselines-ablations` | merged into `main` as PR #4 | (nothing new; start from `main`) |
 | `milestone-3-research-agent` | pushed, no PR, branched from `main` **before** the graph work | budgeted research agent (simulation, scorers, tuning, first results) |
 
-Merge order: open a PR for `graph-baselines-ablations` into `main` and merge it. Then rebase
-`milestone-3-research-agent` onto the new `main` (see 4.1).
+Start new work from `main`. Before working on the agent, rebase `milestone-3-research-agent` onto
+`main` (see 4.1).
 
 ## 2. Setup: data and trained runs (no retraining needed)
 
@@ -65,9 +65,9 @@ The story so far:
 
 ## 4. What is left
 
-### 4.1 Merge and rebase (about 30 min)
+### 4.1 Rebase the agent branch (about 20 min)
 
-- PR `graph-baselines-ablations` → `main`.
+- `graph-baselines-ablations` is already merged (PR #4).
 - Rebase `milestone-3-research-agent` onto `main`.
   - The conflicts will be in `README.md`: both branches edit "Open tasks", and the agent branch
     still lists heuristics, GAT and ablations as open.

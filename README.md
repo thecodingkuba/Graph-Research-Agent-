@@ -488,7 +488,7 @@ plans and known traps.
 
 | task | notes | owner |
 |---|---|---|
-| Merge this branch | PR `graph-baselines-ablations` → `main`, then rebase `milestone-3-research-agent` onto it (README conflicts only). | open |
+| Rebase the agent branch | Rebase `milestone-3-research-agent` onto `main` (README conflicts only; see [HANDOFF.md §4.1](HANDOFF.md#41-rebase-the-agent-branch-about-20-min)). | open |
 | GAT retry (optional) | Add a root/skip term, a GATv2 option and a separate attention dropout, then run at 50k with `--degree --query-knn 100` (see [HANDOFF.md §4.2](HANDOFF.md#42-gat-retry-optional-about-152-h-12-on-one-l4)). | open |
 | Research agent (proposal §4) | On `milestone-3-research-agent`; first results done. Next: fix `gnn_scorer` to keep `query_knn`, add Adamic-Adar and GNN + Adamic-Adar scorers, stronger adaptivity, agent figure (see [HANDOFF.md §4.3](HANDOFF.md#43-research-agent-milestone-3-about-36-h)). | open |
 | Write-up | Five figures ready in `figures/`; the agent figure is missing (see [HANDOFF.md §4.4](HANDOFF.md#44-write-up)). | open |
