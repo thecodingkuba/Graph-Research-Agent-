@@ -139,3 +139,33 @@ def test_evaluate_same_on_every_device(toy, mode):
         for s in ("all", "cross"):
             for k, v in ref["per_query"][s].items():
                 assert torch.equal(v, res["per_query"][s][k]), (dev, s, k)
+
+
+def test_query_knn_edges_do_not_leak(toy):
+    """Pseudo-edges point from G_{y-1} papers into year-y papers only, so candidates are unchanged."""
+    data, papers = toy
+    labels = sp.node_labels(data, papers)
+    splits = sp.make_splits(data, papers, {"train": [2019], "test": [2020]}, num_neg=1)
+    task = splits["tasks"]["test"][0]
+    ei = tr.query_knn_edges(data, 2020, k=2)
+    new = torch.nonzero(data.year == 2020).flatten()
+    assert ei.size(1) == 2 * len(new)
+    assert (data.year[ei[0]] <= 2019).all() and (data.year[ei[1]] == 2020).all()
+    # each new paper gets its 2 most similar earlier papers
+    z = torch.nn.functional.normalize(data.x.float(), dim=1)
+    pool = torch.nonzero(data.year <= 2019).flatten()
+    for q in new.tolist():
+        want = set(pool[(z[q] @ z[pool].T).topk(2).indices].tolist())
+        assert set(ei[0, ei[1] == q].tolist()) == want
+    base = tr.year_graph(data, task, labels, "undirected", "cpu")
+    knn = tr.year_graph(data, task, labels, "undirected", "cpu", query_knn=2)
+    assert knn.num_knn_edges == 2 * len(new) and torch.equal(base.in_degree, knn.in_degree)
+    model = make_model(data, "sage", use_degree=True).eval()
+    with torch.no_grad():
+        z0 = model.encode(data.x, data.year, base.edge_index, 2020, base.in_degree)
+        z1 = model.encode(data.x, data.year, knn.edge_index, 2020, knn.in_degree)
+    assert torch.allclose(z0[pool], z1[pool])  # candidates: identical embeddings
+    assert not torch.allclose(z0[new], z1[new])  # new papers now see their neighborhood
+    out = tr.train(make_model(data, "sage", use_degree=True), data, splits, labels, epochs=2, batch_size=2,
+                   num_neg=1, patience=0, query_knn=2)
+    assert out["graphs"][2019].num_knn_edges > 0

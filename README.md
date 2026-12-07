@@ -60,6 +60,7 @@ embedding cache):
 mkdir -p data
 curl -L https://storage.googleapis.com/cs224w-graph-agent-public-d64a5a/processed_50k.tgz | tar xz -C data   # -> data/processed_50k
 curl -L https://storage.googleapis.com/cs224w-graph-agent-public-d64a5a/raw_50k.tgz | tar xz -C data         # -> data/raw_50k (optional)
+curl -L https://storage.googleapis.com/cs224w-graph-agent-public-d64a5a/runs_50k.tgz | tar xz                 # -> runs/ (all trained runs, ~95 MB)
 ```
 
 Tests: `pytest -q`. The test marked `slow` downloads and runs SciBERT; use `-m "not slow"` to skip it.
@@ -319,12 +320,177 @@ Test MRR on all / cross links:
 Sum and max aggregation were worse than mean and were dropped. GAT remains far behind in every
 setting tried (default, `--lr 3e-4`, 1 head without dropout, and 8 heads), so it was not run at 50k.
 
+### Graph heuristics
+
+```bash
+python scripts/eval_heuristics.py --data-dir data/processed_50k     # tunes k on 2022 -> runs/heur_<name>/
+python scripts/compare.py sage_deg='runs/sage_deg_s[0-9]' aa='runs/heur_adamic-adar' \
+    cn='runs/heur_common_neighbors' ppr='runs/heur_personalized_pagerank' --reference sage_deg --baselines
+```
+
+The heuristics are the "handcrafted graph features" comparison from the proposal
+(`src/eval/baselines.py`, no training). A query paper is new and has no edges, so its
+neighborhood is defined as its **k SciBERT-nearest papers in G_{y-1}**. The heuristics are then:
+
+- **Common neighbors:** |kNN(q) ∩ N(v)|.
+- **Adamic-Adar:** each shared neighbor w counts 1 / log(1 + deg w).
+- **Personalized PageRank:** a random walk with restart to kNN(q), on the undirected G_{y-1}.
+- **PageRank:** global, the same for every query.
+
+k is chosen on 2022 from {5, …, 200} by the mean of all-link and cross-link MRR, which picked k =
+100 for all three kNN heuristics.
+
+Test 2023–24, full ranking. Δ is the paired bootstrap difference against GraphSAGE + degree (3 seeds).
+
+| method | MRR (all) | R@50 (all) | MRR (cross) | R@50 (cross) | Δ MRR all | Δ MRR cross | Δ R@50 cross |
+|---|---|---|---|---|---|---|---|
+| PageRank | 0.052 | 0.022 | 0.049 | 0.139 | −0.225 | −0.201 | −0.291 |
+| personalized PageRank | 0.340 | 0.224 | 0.235 | 0.403 | +0.064 [+0.058, +0.071] | −0.015 [−0.025, −0.005] | −0.026 [−0.040, −0.012] |
+| common neighbors | 0.384 | 0.253 | **0.262** | 0.371 | +0.108 [+0.101, +0.114] | +0.012 [+0.002, +0.023] | −0.059 [−0.074, −0.045] |
+| **Adamic-Adar** | **0.391** | **0.262** | 0.261 | 0.374 | **+0.115 [+0.108, +0.122]** | +0.011 [+0.000, +0.022] | −0.055 [−0.070, −0.041] |
+| GraphSAGE + degree | 0.276 | 0.218 | 0.250 | **0.430** | (reference) | (reference) | (reference) |
+
+This is the most important baseline result so far, and it changes the story:
+
+- **On all links, the kNN heuristics beat every trained model by a wide margin** (+0.11 MRR). "Papers
+  cited by the papers most similar to mine" is a very strong predictor of a new paper's references.
+- **On cross-group links it is close.** The heuristics edge out GraphSAGE + degree on MRR
+  (+0.011, p ≈ 0.03–0.05), but GraphSAGE + degree finds clearly more cross links in its top 50
+  (R@50 0.430 vs 0.374).
+- **Why the GNN loses:** a query has no edges, so GraphSAGE embeds it from its own text alone, and
+  its decoder compares two separately computed node vectors. The heuristics score the *pair*: how
+  many of the query's text neighbors are linked to this candidate, and how selective those
+  neighbors are. Mean aggregation keeps the topic of a neighborhood but not the identity of its
+  members, so two on-topic candidates with the same profile get similar embeddings even if only
+  one is cited by the query's neighbors. Giving the query pseudo-edges helps only a little (see
+  [kNN query edges](#graphsage-with-text-knn-query-edges)).
+- Global PageRank is weak (0.05 MRR), below simple in-degree (0.09).
+
+### GAT: negative result
+
+GAT is reported as a negative result. Four settings were tried on the 8k build: the default,
+`--lr 3e-4`, 1 head without dropout, and 8 heads. All were far below GraphSAGE: the best reached
+0.183 test MRR on all links, against 0.304 for GraphSAGE + degree. The failure has two forms:
+
+- **With dropout, GAT barely fits:** the training loss stays at 0.55–0.57, against 0.27 for
+  GraphSAGE + degree.
+- **Without dropout, it overfits:** the loss falls to 0.18, but validation MRR stays at 0.24,
+  against 0.39.
+
+A likely cause is that the attention is computed from 770-d inputs (standardized SciBERT plus age and degree) with no
+self/root term. GraphSAGE keeps a separate root weight, so a paper's own features always pass
+through. Because GAT lost every 8k comparison, it was not run at 50k. Fixing it (an input
+projection, a skip term, moderate attention dropout) is left as future work.
+
+### Ablations
+
+GraphSAGE + degree at 50k, changing one setting at a time, 3 seeds each (`--direction directed`,
+`--direction reverse`, `--no-age`, and the earlier runs without `--degree`). Test 2023–24, full
+ranking; Δ is the paired bootstrap difference against the default (95% CI). Saved in
+`runs/compare_50k_ablations.json`; figure `figures/ablations`.
+
+| variant | MRR (all) | R@50 (all) | MRR (cross) | R@50 (cross) | Δ MRR all | Δ MRR cross | Δ R@50 cross |
+|---|---|---|---|---|---|---|---|
+| **default** (undirected, age, degree) | **0.276** | **0.218** | **0.250** | **0.430** | (reference) | (reference) | (reference) |
+| directed edges (a paper aggregates the papers citing it) | 0.234 | 0.187 | 0.233 | 0.408 | −0.043 [−0.046, −0.039] | −0.017 [−0.022, −0.012] | −0.022 [−0.029, −0.015] |
+| reversed edges (a paper aggregates its references) | 0.219 | 0.179 | 0.229 | 0.395 | −0.057 [−0.061, −0.053] | −0.021 [−0.028, −0.014] | −0.035 [−0.043, −0.027] |
+| no age feature | 0.251 | 0.210 | 0.234 | 0.426 | −0.026 [−0.029, −0.022] | −0.016 [−0.021, −0.010] | −0.003 [−0.008, +0.002] |
+| no degree feature | 0.245 | 0.197 | 0.246 | 0.415 | −0.031 [−0.034, −0.028] | −0.004 [−0.009, +0.002] | −0.015 [−0.021, −0.009] |
+
+- **Every component helps on all links** (all p < 0.001), so the default stays.
+- **Both directions matter.** A candidate's embedding needs both the papers it cites (its topic)
+  and the papers citing it (its audience). Dropping either costs 0.04–0.06 MRR, more than any
+  feature.
+- **Age and degree mainly help the top of the ranking.** Removing them lowers MRR, but cross-group
+  R@50 barely moves without age, and the cross MRR change without degree is not significant.
+
+### GraphSAGE with text-kNN query edges
+
+`--query-knn k` gives every paper of the target year k incoming edges from its k SciBERT-nearest
+papers in G_{y-1}, in training and evaluation alike. The edges point only into the new papers, so
+candidate embeddings are unchanged and no target-year citation is used (tested in
+`tests/test_models.py`). With 2 layers, the query then sees its text neighbors and their
+references, which is the signal the kNN heuristics use.
+
+k was chosen on validation with seed 0 (val MRR all / cross: k = 10: 0.303 / 0.252, k = 30:
+0.309 / 0.294, **k = 100: 0.320 / 0.308**, k = 200: 0.287 / 0.292), then k = 100 was run with 3
+seeds. Test 2023–24, full ranking, paired against GraphSAGE + degree (`runs/compare_50k_query_knn.json`):
+
+| model | seeds | MRR (all) | R@50 (all) | MRR (cross) | R@50 (cross) | Δ MRR all | Δ MRR cross | Δ R@50 cross |
+|---|---|---|---|---|---|---|---|---|
+| GraphSAGE + degree | 3 | 0.276 | 0.218 | 0.250 | 0.430 | (reference) | (reference) | (reference) |
+| + kNN query edges, k = 10 | 1 | 0.275 | 0.222 | 0.240 | 0.419 | −0.001 [−0.006, +0.003] | −0.009 [−0.017, −0.002] | −0.010 [−0.018, −0.003] |
+| + kNN query edges, k = 30 | 1 | 0.275 | 0.224 | 0.251 | 0.421 | −0.001 [−0.006, +0.004] | +0.002 [−0.006, +0.009] | −0.009 [−0.017, −0.001] |
+| **+ kNN query edges, k = 100** | 3 | **0.293** | **0.229** | **0.254** | **0.442** | **+0.017 [+0.013, +0.020]** | +0.005 [−0.001, +0.010] | **+0.013 [+0.006, +0.019]** |
+| + kNN query edges, k = 200 | 1 | 0.273 | 0.194 | 0.254 | 0.405 | −0.004 [−0.009, +0.001] | +0.005 [−0.004, +0.013] | −0.024 [−0.032, −0.017] |
+| Adamic-Adar (text kNN, k = 100) | — | 0.391 | 0.262 | 0.261 | 0.374 | +0.115 | +0.011 | −0.055 |
+
+- **With enough neighbors it helps.** At k = 100, GraphSAGE + degree + kNN query edges is the best
+  trained model: +0.017 MRR on all links and +0.013 cross R@50 (both p < 0.001). Its cross R@50
+  (0.442) is the best of every method, 0.068 above Adamic-Adar. Cross MRR is not significantly
+  different from GraphSAGE + degree (p = 0.13) or from Adamic-Adar (p = 0.25).
+- **Few neighbors do nothing,** and k = 200 is worse (the k = 200 run stopped early after 10
+  epochs).
+- **It closes only about 15% of the gap on all links:** Adamic-Adar is still 0.098 MRR ahead. Mean
+  aggregation keeps the topic of the neighbors' references but not which papers they are, so the
+  decoder still cannot count overlaps. Closing the gap needs pair-aware scoring: a decoder that
+  sees the common-neighbor overlap of the query and the candidate (as in SEAL, NCN or BUDDY), or a
+  learned mix of the GNN and Adamic-Adar scores.
+- **The two are complementary.** Per test query, GraphSAGE + degree beats Adamic-Adar on 38% of
+  queries (all links) and on 57% of cross-group queries. On the cross-group queries where
+  Adamic-Adar is nearly blind (MRR < 0.05, half of them), the GNN averages 0.051 against 0.006.
+
+## Figures and graph exports
+
+```bash
+pip install matplotlib                                 # only needed for figures
+python scripts/make_figures.py                         # -> figures/*.pdf and *.png
+python scripts/export_graph.py --top 400 --english --name top400   # -> figures/graph/top400.graphml + CSVs
+```
+
+**Clean view (`src/data/viz.py`).** Models train on the raw graph, and its node order is fixed by
+the splits. Figures and graph-drawing tools use a separate cleaned view, with these changes on the
+50k build:
+
+- **Duplicate versions merged:** 57 papers. A merge requires the same normalized title AND (the
+  same abstract OR one version is a preprint), with years at most 3 apart. Edges are re-pointed to
+  the journal version, else the earliest.
+- **Generic titles are not merged.** These are really different works: the annual "GenBank" and
+  "Database resources of the NCBI" papers (7 and 8 copies), or two unrelated papers both titled
+  "Deep learning".
+- **Notices dropped:** 2 records (corrections, errata, retractions, addenda, comments).
+- **Largest component only:** 96.2% of papers are in one connected component. The next largest
+  has 10 papers, and 1,660 papers have no in-dataset edges at all.
+- **Readable labels:** ALL-CAPS titles are re-cased (102 papers) and long titles are truncated. A
+  language filter is optional; 99.7% of papers are English.
+
+Result: 48,065 papers and 446,244 edges, 3.0% of which cross groups. `export_graph.py` writes
+GraphML (Gephi, Cytoscape, yEd, networkx) and node and edge CSVs with year, group,
+field/subfield/topic, in-degree, out-degree and `merged_from`. `--top N` keeps the N most-cited
+papers, split evenly between groups, within their connected core.
+
+**Figures (`scripts/make_figures.py`).** Every figure is drawn from data on disk. Blue is ML,
+orange is comp-bio and aqua is cross-group (the first three validated categorical colors, which
+are colorblind-safe as a set). Every chart has one y-axis.
+
+| file | shows |
+|---|---|
+| `dataset` | citation edges per citing year, and the cross-group share (0.6% in 2015 → 4.1% in 2024) |
+| `degree` | in-degree CCDF per group (heavy-tailed; ML has the larger hubs: Adam 2,326, AlexNet 2,178) |
+| `network` | the 400 most-cited papers (374 in the connected core) and their citations, cross-group in aqua |
+| `linkpred` | test MRR with 95% CIs for every baseline, heuristic and model, all vs cross links |
+| `ablations` | GraphSAGE + degree against its direction, age and degree ablations |
+
 ## Open tasks
+
+**Picking up the project? Read [HANDOFF.md](HANDOFF.md)** for the branches, setup, step-by-step
+plans and known traps.
 
 | task | notes | owner |
 |---|---|---|
-| Graph heuristic baselines | PageRank and common neighbors / Adamic-Adar, added in `src/eval/baselines.py` as score-function factories. A new paper has no edges, so define its neighborhood through its k text-nearest papers in G_{y-1}. | open |
-| Research agent (proposal §4) | Greedy, budgeted frontier exploration (budgets 5/10/15/20) compared with random, semantic top-K and static ranking. Write it against the `score_fn` interface (`src/eval/metrics.py`) so any model plugs in; SciBERT cosine works as a stand-in. First define the metric precisely: future cross-group links recovered per paper read. | open |
-| GAT | Four settings were tried on 8k (see the screening table), and none works. With dropout the training loss stays high (0.55–0.57, against 0.27 for GraphSAGE + degree). Without dropout (1 head) it falls to 0.18, but validation MRR stays at 0.24 against 0.39, so the model overfits instead of generalizing. Next: a linear input projection before `GATConv`, a root/skip term like SAGE's, and moderate attention dropout. | open |
-| GNN ablations | `--direction directed/reverse` and `--no-age` for GraphSAGE + degree at 50k, with 3 seeds and `scripts/compare.py`. | open |
-| Release processed data | The 50k build can be downloaded from a public link (see [Run](#run)). The 50k and 8k screening runs (`runs/`) are in a private bucket on the CS 229 Google Cloud project. A permanent, citable release (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |
+| Merge this branch | PR `graph-baselines-ablations` → `main`, then rebase `milestone-3-research-agent` onto it (README conflicts only). | open |
+| GAT retry (optional) | Add a root/skip term, a GATv2 option and a separate attention dropout, then run at 50k with `--degree --query-knn 100` (see [HANDOFF.md §4.2](HANDOFF.md#42-gat-retry-optional-about-152-h-12-on-one-l4)). | open |
+| Research agent (proposal §4) | On `milestone-3-research-agent`; first results done. Next: fix `gnn_scorer` to keep `query_knn`, add Adamic-Adar and GNN + Adamic-Adar scorers, stronger adaptivity, agent figure (see [HANDOFF.md §4.3](HANDOFF.md#43-research-agent-milestone-3-about-36-h)). | open |
+| Write-up | Five figures ready in `figures/`; the agent figure is missing (see [HANDOFF.md §4.4](HANDOFF.md#44-write-up)). | open |
+| Release processed data | The 50k build and all runs can be downloaded from public links (see [Run](#run)). A permanent, citable release (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |
+| Pair-aware scoring (tabled) | Query kNN edges (k = 100) add +0.017 MRR but close only about 15% of the gap to the heuristics (see [kNN query edges](#graphsage-with-text-knn-query-edges)). A decoder that sees the query–candidate common-neighbor overlap (NCN-style) is the real fix. | tabled |
