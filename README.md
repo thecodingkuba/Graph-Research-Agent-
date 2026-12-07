@@ -361,8 +361,8 @@ This is the most important baseline result so far, and it changes the story:
   many of the query's text neighbors are linked to this candidate, and how selective those
   neighbors are. Mean aggregation keeps the topic of a neighborhood but not the identity of its
   members, so two on-topic candidates with the same profile get similar embeddings even if only
-  one is cited by the query's neighbors. Giving the query pseudo-edges does not fix this (see
-  [kNN query edges](#graphsage-with-text-knn-query-edges-negative-result)).
+  one is cited by the query's neighbors. Giving the query pseudo-edges helps only a little (see
+  [kNN query edges](#graphsage-with-text-knn-query-edges)).
 - Global PageRank is weak (0.05 MRR), below simple in-degree (0.09).
 
 ### GAT: negative result
@@ -403,7 +403,7 @@ ranking; Δ is the paired bootstrap difference against the default (95% CI). Sav
 - **Age and degree mainly help the top of the ranking.** Removing them lowers MRR, but cross-group
   R@50 barely moves without age, and the cross MRR change without degree is not significant.
 
-### GraphSAGE with text-kNN query edges: negative result
+### GraphSAGE with text-kNN query edges
 
 `--query-knn k` gives every paper of the target year k incoming edges from its k SciBERT-nearest
 papers in G_{y-1}, in training and evaluation alike. The edges point only into the new papers, so
@@ -411,13 +411,33 @@ candidate embeddings are unchanged and no target-year citation is used (tested i
 `tests/test_models.py`). With 2 layers, the query then sees its text neighbors and their
 references, which is the signal the kNN heuristics use.
 
-It does not help. With k = 30 (seed 0), test MRR is 0.275 on all links and 0.251 on cross links,
-against 0.276 and 0.250 for the default. Neither difference is significant (p = 0.61 and 0.68),
-and cross R@50 is slightly lower (0.421 vs 0.430). Validation MRR was 0.309, within the range of
-the default seeds (0.292–0.312). Averaging the neighbors' references into the query's vector keeps
-their topic but loses which papers they cite, so the decoder still cannot count overlaps. This
-points to pair-aware scoring instead: a decoder that sees the common-neighbor overlap of the query
-and candidate (as in SEAL, NCN or BUDDY), or a learned mix of the GNN and Adamic-Adar scores.
+k was chosen on validation with seed 0 (val MRR all / cross: k = 10: 0.303 / 0.252, k = 30:
+0.309 / 0.294, **k = 100: 0.320 / 0.308**, k = 200: 0.287 / 0.292), then k = 100 was run with 3
+seeds. Test 2023–24, full ranking, paired against GraphSAGE + degree (`runs/compare_50k_query_knn.json`):
+
+| model | seeds | MRR (all) | R@50 (all) | MRR (cross) | R@50 (cross) | Δ MRR all | Δ MRR cross | Δ R@50 cross |
+|---|---|---|---|---|---|---|---|---|
+| GraphSAGE + degree | 3 | 0.276 | 0.218 | 0.250 | 0.430 | (reference) | (reference) | (reference) |
+| + kNN query edges, k = 10 | 1 | 0.275 | 0.222 | 0.240 | 0.419 | −0.001 [−0.006, +0.003] | −0.009 [−0.017, −0.002] | −0.010 [−0.018, −0.003] |
+| + kNN query edges, k = 30 | 1 | 0.275 | 0.224 | 0.251 | 0.421 | −0.001 [−0.006, +0.004] | +0.002 [−0.006, +0.009] | −0.009 [−0.017, −0.001] |
+| **+ kNN query edges, k = 100** | 3 | **0.293** | **0.229** | **0.254** | **0.442** | **+0.017 [+0.013, +0.020]** | +0.005 [−0.001, +0.010] | **+0.013 [+0.006, +0.019]** |
+| + kNN query edges, k = 200 | 1 | 0.273 | 0.194 | 0.254 | 0.405 | −0.004 [−0.009, +0.001] | +0.005 [−0.004, +0.013] | −0.024 [−0.032, −0.017] |
+| Adamic-Adar (text kNN, k = 100) | — | 0.391 | 0.262 | 0.261 | 0.374 | +0.115 | +0.011 | −0.055 |
+
+- **With enough neighbors it helps.** At k = 100, GraphSAGE + degree + kNN query edges is the best
+  trained model: +0.017 MRR on all links and +0.013 cross R@50 (both p < 0.001). Its cross R@50
+  (0.442) is the best of every method, 0.068 above Adamic-Adar. Cross MRR is not significantly
+  different from GraphSAGE + degree (p = 0.13) or from Adamic-Adar (p = 0.25).
+- **Few neighbors do nothing,** and k = 200 is worse (the k = 200 run stopped early after 10
+  epochs).
+- **It closes only about 15% of the gap on all links:** Adamic-Adar is still 0.098 MRR ahead. Mean
+  aggregation keeps the topic of the neighbors' references but not which papers they are, so the
+  decoder still cannot count overlaps. Closing the gap needs pair-aware scoring: a decoder that
+  sees the common-neighbor overlap of the query and the candidate (as in SEAL, NCN or BUDDY), or a
+  learned mix of the GNN and Adamic-Adar scores.
+- **The two are complementary.** Per test query, GraphSAGE + degree beats Adamic-Adar on 38% of
+  queries (all links) and on 57% of cross-group queries. On the cross-group queries where
+  Adamic-Adar is nearly blind (MRR < 0.05, half of them), the GNN averages 0.051 against 0.006.
 
 ## Figures and graph exports
 
@@ -464,6 +484,6 @@ are colorblind-safe as a set). Every chart has one y-axis.
 
 | task | notes | owner |
 |---|---|---|
-| Pair-aware scoring | Query kNN edges did not close the gap to the heuristics (see [kNN query edges](#graphsage-with-text-knn-query-edges-negative-result)). Next: a val-tuned mix of the GraphSAGE + degree and Adamic-Adar scores (no retraining), then a decoder that also sees the common-neighbor overlap of the query and the candidate (NCN-style). | open |
+| Pair-aware scoring | Query kNN edges (k = 100) add +0.017 MRR but close only about 15% of the gap to the heuristics (see [kNN query edges](#graphsage-with-text-knn-query-edges)). Next: a val-tuned mix of the GraphSAGE + kNN-edge and Adamic-Adar scores (no retraining), then a decoder that also sees the common-neighbor overlap of the query and the candidate (NCN-style). | open |
 | Research agent (proposal §4) | Greedy, budgeted frontier exploration (budgets 5/10/15/20) compared with random, semantic top-K and static ranking. Write it against the `score_fn` interface (`src/eval/metrics.py`) so any model plugs in; SciBERT cosine works as a stand-in. First define the metric precisely: future cross-group links recovered per paper read. | open |
 | Release processed data | The 50k build can be downloaded from a public link (see [Run](#run)). The 50k and 8k screening runs (`runs/`) are in a private bucket on the CS 229 Google Cloud project. A permanent, citable release (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |

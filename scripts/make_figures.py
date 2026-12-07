@@ -222,7 +222,8 @@ def fig_linkpred(data, papers, splits, out):
             "Adamic-Adar (text kNN)": "runs/heur_adamic-adar",
             "personalized PageRank (text kNN)": "runs/heur_personalized_pagerank"}
     models = {"text-only MLP": "runs/mlp_s[0-9]", "MLP + degree": "runs/mlp_deg_s[0-9]",
-              "GraphSAGE": "runs/sage_s[0-9]", "GraphSAGE + degree": "runs/sage_deg_s[0-9]"}
+              "GraphSAGE": "runs/sage_s[0-9]", "GraphSAGE + degree": "runs/sage_deg_s[0-9]",
+              "GraphSAGE + degree + kNN query edges": "runs/sage_deg_knn100_s[0-9]"}
     rows.update(method_rows(heur, data, splits))
     rows.update(method_rows(models, data, splits))
     dot_panels(rows, set(models), "Reference prediction on the 50k build, test 2023–24", out, "linkpred",
