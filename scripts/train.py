@@ -5,6 +5,7 @@
     python scripts/train.py --encoder mlp                   # text-only baseline, same decoder
     python scripts/train.py --encoder sage --degree --seed 1 --name sage_deg_s1   # + in-degree feature
     python scripts/train.py --data-dir data/processed_50k --encoder sage --name sage_50k
+    python scripts/train.py --data-dir data/processed_50k --degree --query-knn 20 --name sage_deg_knn20_s0
 
 Needs <data-dir>/splits from scripts/build_splits.py. Writes runs/<name>/ with config.json,
 history.json, results.json, per_query.pt (input to scripts/compare.py) and model.pt, and prints
@@ -41,6 +42,8 @@ def parse_args():
     p.add_argument("--no-age", action="store_true", help="drop the paper-age feature")
     p.add_argument("--degree", action="store_true", help="add the snapshot in-degree feature")
     p.add_argument("--aggr", choices=["mean", "sum", "max"], default="mean", help="GraphSAGE aggregation")
+    p.add_argument("--query-knn", type=int, default=0,
+                   help="pseudo-edges into each new paper from its k most similar earlier papers (0 = off)")
     p.add_argument("--hidden", type=int, default=256)
     p.add_argument("--layers", type=int, default=2)
     p.add_argument("--heads", type=int, default=4)
@@ -82,11 +85,13 @@ def main():
 
     out = tr.train(model, data, splits, labels, epochs=args.epochs, lr=args.lr, weight_decay=args.weight_decay,
                    batch_size=args.batch_size, num_neg=args.num_neg, neg_cross_frac=args.neg_cross_frac,
-                   direction=args.direction, patience=args.patience, seed=args.seed, device=device)
+                   direction=args.direction, patience=args.patience, seed=args.seed, device=device,
+                   query_knn=args.query_knn)
     torch.save(model.state_dict(), run_dir / "model.pt")
     (run_dir / "history.json").write_text(json.dumps(out["history"], indent=2))
 
-    tr.add_eval_graphs(out["graphs"], data, splits["tasks"]["test"], labels, args.direction, device)
+    tr.add_eval_graphs(out["graphs"], data, splits["tasks"]["test"], labels, args.direction, device,
+                       args.query_knn)
     methods = {name: out["make_score"]}
     if not args.no_baselines:
         methods.update({"popularity (in-degree)": baselines.popularity(data),

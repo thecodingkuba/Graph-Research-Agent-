@@ -5,6 +5,12 @@ G_{y-1}). For every step, a minibatch of positives is drawn from one year. The e
 full-batch on that year's snapshot, so a query never sees its own edges. Each positive gets
 `num_neg` fresh negatives from G_{y-1}. A share `neg_cross_frac` of them comes from papers whose
 label differs from the query's, mirroring the evaluation.
+
+With `query_knn = k > 0`, every paper published in the target year also receives k pseudo-edges
+from its k most similar papers in G_{y-1} (SciBERT cosine on the raw features, the same rule as
+the kNN heuristics in src/eval/baselines.py). The edges point only into the new papers, so the
+embeddings of G_{y-1} papers (the candidates) are unchanged, and no citation of a target-year
+paper is used. A 2-layer encoder then sees query -> similar papers -> their references.
 """
 
 from __future__ import annotations
@@ -35,9 +41,28 @@ class YearGraph:
     pool: Tensor  # nodes of G_{y-1}
     cross_pool: dict  # label -> nodes of G_{y-1} with a different known label
     in_degree: Tensor  # [N] citations received inside G_{y-1} (0 for papers outside it)
+    num_knn_edges: int = 0  # pseudo-edges added into the target-year papers
 
 
-def year_graph(data: Data, task: LinkTask, labels: Tensor, direction: str, device) -> YearGraph:
+@torch.no_grad()
+def query_knn_edges(data: Data, year: int, k: int, device="cpu", chunk: int = 2048) -> Tensor:
+    """[2, Q*k] edges (similar paper -> new paper) for every paper published in `year`.
+
+    Similar papers come from G_{year-1} only, ranked by cosine similarity of the raw SciBERT features.
+    """
+    new = torch.nonzero(data.year == year).flatten()
+    pool = torch.nonzero(data.year <= year - 1).flatten()
+    if k <= 0 or not len(new) or not len(pool):
+        return torch.zeros(2, 0, dtype=torch.long)
+    z = F.normalize(data.x.float().to(device), dim=1)
+    zp, k = z[pool.to(device)], min(k, len(pool))
+    nbrs = torch.cat([(z[new[i: i + chunk].to(device)] @ zp.T).topk(k, dim=1).indices.cpu()
+                      for i in range(0, len(new), chunk)])
+    return torch.stack([pool[nbrs].flatten(), new.repeat_interleave(k)])
+
+
+def year_graph(data: Data, task: LinkTask, labels: Tensor, direction: str, device,
+               query_knn: int = 0) -> YearGraph:
     snap = snapshot(data, task.snapshot_year)
     ei = snap.edge_index
     in_degree = torch.bincount(ei[1], minlength=data.num_nodes)  # before any direction change
@@ -47,10 +72,12 @@ def year_graph(data: Data, task: LinkTask, labels: Tensor, direction: str, devic
         ei = ei.flip(0)
     elif direction != "directed":  # citing -> cited: a paper aggregates the papers that cite it
         raise ValueError(f"unknown direction {direction!r}")
+    knn = query_knn_edges(data, task.year, query_knn, device)
+    ei = torch.cat([ei, knn], dim=1)
     pool = torch.nonzero(snap.node_mask).flatten()
     pl = labels[pool]
     cross = {int(l): pool[(pl >= 0) & (pl != l)].to(device) for l in torch.unique(labels).tolist() if l >= 0}
-    return YearGraph(task, ei.to(device), pool.to(device), cross, in_degree.to(device))
+    return YearGraph(task, ei.to(device), pool.to(device), cross, in_degree.to(device), knn.size(1))
 
 
 def sample_negatives(yg: YearGraph, u: Tensor, labels: Tensor, num_neg: int, cross_frac: float,
@@ -89,14 +116,14 @@ def make_score_fn_factory(model: LinkModel, data: Data, graphs: dict[int, YearGr
 def train(model: LinkModel, data: Data, splits: dict, labels: Tensor, *, epochs: int = 50,
           lr: float = 1e-3, weight_decay: float = 1e-5, batch_size: int = 1024, num_neg: int = 5,
           neg_cross_frac: float = 0.5, direction: str = "undirected", eval_every: int = 1,
-          patience: int = 5, seed: int = 0, device: str = "cpu") -> dict:
+          patience: int = 5, seed: int = 0, device: str = "cpu", query_knn: int = 0) -> dict:
     """Train on splits['tasks']['train'], select on val full-ranking MRR. Returns history + best state."""
     torch.manual_seed(seed)
     gen = torch.Generator().manual_seed(seed)
     model.to(device)
     labels_dev = labels.to(device)
     tasks = splits["tasks"]
-    graphs = {t.year: year_graph(data, t, labels, direction, device)
+    graphs = {t.year: year_graph(data, t, labels, direction, device, query_knn)
               for name in ("train", "val") for t in tasks.get(name, [])}
     x, year = data.x.to(device), data.year.to(device)
     opt = torch.optim.Adam(model.parameters(), lr=lr, weight_decay=weight_decay)
@@ -154,10 +181,11 @@ def feature_stats(data: Data, last_train_year: int) -> tuple[Tensor, Tensor]:
     return x.mean(0), x.std(0).clamp(min=1e-6)
 
 
-def add_eval_graphs(graphs: dict, data: Data, tasks: list[LinkTask], labels: Tensor, direction: str, device):
+def add_eval_graphs(graphs: dict, data: Data, tasks: list[LinkTask], labels: Tensor, direction: str, device,
+                    query_knn: int = 0):
     for t in tasks:
         if t.year not in graphs:
-            graphs[t.year] = year_graph(data, t, labels, direction, device)
+            graphs[t.year] = year_graph(data, t, labels, direction, device, query_knn)
 
 
 def pick_device(name: str | None) -> str:
@@ -171,4 +199,4 @@ def pick_device(name: str | None) -> str:
 
 
 __all__ = ["train", "feature_stats", "make_score_fn_factory", "add_eval_graphs", "pick_device", "year_graph",
-           "sample_negatives"]
+           "sample_negatives", "query_knn_edges"]
