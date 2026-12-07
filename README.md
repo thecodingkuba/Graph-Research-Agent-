@@ -356,10 +356,13 @@ This is the most important baseline result so far, and it changes the story:
 - **On cross-group links it is close.** The heuristics edge out GraphSAGE + degree on MRR
   (+0.011, p ≈ 0.03–0.05), but GraphSAGE + degree finds clearly more cross links in its top 50
   (R@50 0.430 vs 0.374).
-- **Why the GNN loses:** in our setup a query has no edges, so GraphSAGE embeds it from its own text
-  alone. The heuristics instead borrow the citation neighborhoods of the query's text neighbors.
-  The obvious next model is GraphSAGE with **pseudo-edges from each query to its k text-nearest
-  papers**, so message passing can use the same signal (see [Open tasks](#open-tasks)).
+- **Why the GNN loses:** a query has no edges, so GraphSAGE embeds it from its own text alone, and
+  its decoder compares two separately computed node vectors. The heuristics score the *pair*: how
+  many of the query's text neighbors are linked to this candidate, and how selective those
+  neighbors are. Mean aggregation keeps the topic of a neighborhood but not the identity of its
+  members, so two on-topic candidates with the same profile get similar embeddings even if only
+  one is cited by the query's neighbors. Giving the query pseudo-edges does not fix this (see
+  [kNN query edges](#graphsage-with-text-knn-query-edges-negative-result)).
 - Global PageRank is weak (0.05 MRR), below simple in-degree (0.09).
 
 ### GAT: negative result
@@ -377,6 +380,44 @@ A likely cause is that the attention is computed from 770-d inputs (standardized
 self/root term. GraphSAGE keeps a separate root weight, so a paper's own features always pass
 through. Because GAT lost every 8k comparison, it was not run at 50k. Fixing it (an input
 projection, a skip term, moderate attention dropout) is left as future work.
+
+### Ablations
+
+GraphSAGE + degree at 50k, changing one setting at a time, 3 seeds each (`--direction directed`,
+`--direction reverse`, `--no-age`, and the earlier runs without `--degree`). Test 2023–24, full
+ranking; Δ is the paired bootstrap difference against the default (95% CI). Saved in
+`runs/compare_50k_ablations.json`; figure `figures/ablations`.
+
+| variant | MRR (all) | R@50 (all) | MRR (cross) | R@50 (cross) | Δ MRR all | Δ MRR cross | Δ R@50 cross |
+|---|---|---|---|---|---|---|---|
+| **default** (undirected, age, degree) | **0.276** | **0.218** | **0.250** | **0.430** | (reference) | (reference) | (reference) |
+| directed edges (a paper aggregates the papers citing it) | 0.234 | 0.187 | 0.233 | 0.408 | −0.043 [−0.046, −0.039] | −0.017 [−0.022, −0.012] | −0.022 [−0.029, −0.015] |
+| reversed edges (a paper aggregates its references) | 0.219 | 0.179 | 0.229 | 0.395 | −0.057 [−0.061, −0.053] | −0.021 [−0.028, −0.014] | −0.035 [−0.043, −0.027] |
+| no age feature | 0.251 | 0.210 | 0.234 | 0.426 | −0.026 [−0.029, −0.022] | −0.016 [−0.021, −0.010] | −0.003 [−0.008, +0.002] |
+| no degree feature | 0.245 | 0.197 | 0.246 | 0.415 | −0.031 [−0.034, −0.028] | −0.004 [−0.009, +0.002] | −0.015 [−0.021, −0.009] |
+
+- **Every component helps on all links** (all p < 0.001), so the default stays.
+- **Both directions matter.** A candidate's embedding needs both the papers it cites (its topic)
+  and the papers citing it (its audience). Dropping either costs 0.04–0.06 MRR, more than any
+  feature.
+- **Age and degree mainly help the top of the ranking.** Removing them lowers MRR, but cross-group
+  R@50 barely moves without age, and the cross MRR change without degree is not significant.
+
+### GraphSAGE with text-kNN query edges: negative result
+
+`--query-knn k` gives every paper of the target year k incoming edges from its k SciBERT-nearest
+papers in G_{y-1}, in training and evaluation alike. The edges point only into the new papers, so
+candidate embeddings are unchanged and no target-year citation is used (tested in
+`tests/test_models.py`). With 2 layers, the query then sees its text neighbors and their
+references, which is the signal the kNN heuristics use.
+
+It does not help. With k = 30 (seed 0), test MRR is 0.275 on all links and 0.251 on cross links,
+against 0.276 and 0.250 for the default. Neither difference is significant (p = 0.61 and 0.68),
+and cross R@50 is slightly lower (0.421 vs 0.430). Validation MRR was 0.309, within the range of
+the default seeds (0.292–0.312). Averaging the neighbors' references into the query's vector keeps
+their topic but loses which papers they cite, so the decoder still cannot count overlaps. This
+points to pair-aware scoring instead: a decoder that sees the common-neighbor overlap of the query
+and candidate (as in SEAL, NCN or BUDDY), or a learned mix of the GNN and Adamic-Adar scores.
 
 ## Figures and graph exports
 
@@ -423,6 +464,6 @@ are colorblind-safe as a set). Every chart has one y-axis.
 
 | task | notes | owner |
 |---|---|---|
-| GraphSAGE with text-kNN query edges | The kNN heuristics beat every trained model on all links (see [Graph heuristics](#graph-heuristics)), because a query has no edges in G_{y-1}. Connect each query (and, for training, each training-year paper) to its k SciBERT-nearest papers in G_{y-1} before message passing, then retrain at 50k with 3 seeds. This is the most promising model change. | open |
+| Pair-aware scoring | Query kNN edges did not close the gap to the heuristics (see [kNN query edges](#graphsage-with-text-knn-query-edges-negative-result)). Next: a val-tuned mix of the GraphSAGE + degree and Adamic-Adar scores (no retraining), then a decoder that also sees the common-neighbor overlap of the query and the candidate (NCN-style). | open |
 | Research agent (proposal §4) | Greedy, budgeted frontier exploration (budgets 5/10/15/20) compared with random, semantic top-K and static ranking. Write it against the `score_fn` interface (`src/eval/metrics.py`) so any model plugs in; SciBERT cosine works as a stand-in. First define the metric precisely: future cross-group links recovered per paper read. | open |
 | Release processed data | The 50k build can be downloaded from a public link (see [Run](#run)). The 50k and 8k screening runs (`runs/`) are in a private bucket on the CS 229 Google Cloud project. A permanent, citable release (Hugging Face or Zenodo), as promised in the proposal, is still to do. | open |
