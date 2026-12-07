@@ -133,3 +133,33 @@ def test_baselines(toy):
     assert torch.allclose(per_query[0], full[0, :2]) and per_query[1, 0] == pytest.approx(full[1, 2].item())
     rnd = baselines.random_scores(data)(task)
     assert rnd(q, torch.tensor([0, 1, 2])).shape == (2, 3)
+
+
+def test_graph_heuristics(toy):
+    """CN / AA against brute force; PageRank and PPR are proper distributions on G_2019."""
+    from src.eval import baselines as bl
+    import math
+    data, papers = toy
+    task = sp.make_splits(data, papers, {"test": [2020]}, num_neg=1)["tasks"]["test"][0]
+    q, c = task.query, task.candidates(data)  # queries 4, 5; G_2019 = nodes 0..3, edges 2-0, 3-0
+    nbrs = {0: {2, 3}, 1: set(), 2: {0}, 3: {0}}
+    deg = {v: len(n) for v, n in nbrs.items()}
+    knn = bl._text_knn(data, task, q, 2)
+    assert set(knn.flatten().tolist()) <= {0, 1, 2, 3}
+    cn = bl.common_neighbors(data, k=2)(task)(q, c)
+    aa = bl.adamic_adar(data, k=2)(task)(q, c)
+    for i in range(len(q)):
+        kn = set(knn[i].tolist())
+        for j, v in enumerate(c.tolist()):
+            shared = kn & nbrs[v]
+            assert cn[i, j].item() == len(shared)
+            assert aa[i, j].item() == pytest.approx(sum(1 / math.log1p(deg[w]) for w in shared), abs=1e-5)
+    # per-query candidate matrices give the same numbers
+    assert torch.equal(bl.common_neighbors(data, k=2)(task)(q, c.expand(2, -1)), cn)
+
+    pr = bl.pagerank(data)(task)(q, c)
+    assert pr[0].sum().item() == pytest.approx(1.0, abs=1e-4) and pr[0].argmax().item() == 0  # 0 is cited twice
+    ppr = bl.personalized_pagerank(data, k=2)(task)(q, torch.arange(7))
+    assert torch.allclose(ppr.sum(1), torch.ones(2), atol=1e-4) and (ppr[:, 4:] == 0).all()
+    res = metrics.evaluate([task], bl.personalized_pagerank(data, k=2), data, sp.node_labels(data, papers))
+    assert 0 < res["all"]["mrr"] <= 1
