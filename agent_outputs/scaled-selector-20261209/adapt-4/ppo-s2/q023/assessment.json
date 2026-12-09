@@ -1,0 +1,196 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we propose Task-Adaptive Attention module for image captioning, which can alleviate this misleading problem and learn implicit non-visual clues which can be helpful for the generation of non-visual words.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"which can alleviate this misleading problem and learn implicit non-visual clues which can be helpful for the generation of non-visual words.\"",
+      "reason": "The excerpt directly supports the finding by stating that the Task-Adaptive Attention module can alleviate the misleading problem and learn implicit non-visual clues that are helpful for generating non-visual words.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Existing automatic evaluation metrics are primarily sensitive to n-gram overlap, which is neither necessary nor sufficient for the task of simulating human judgment.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"Existing automatic evaluation metrics are primarily sensitive to n-gram overlap, which is neither necessary nor sufficient for the task of simulating human judgment.\"",
+      "reason": "The excerpt directly supports the finding by stating that existing automatic evaluation metrics are sensitive to n-gram overlap, which is not sufficient for simulating human judgment.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We use CLIP encoding as a prefix to the caption, by employing a simple mapping network, and then fine-tunes a language model to generate the image captions.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"We use CLIP encoding as a prefix to the caption, by employing a simple mapping network, and then fine-tunes a language model to generate the image captions.\"",
+      "reason": "The excerpt directly states the method used for automatic image caption generation, which matches the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Surprisingly, our method works well even when only the mapping network is trained, while both CLIP and the language model remain frozen, allowing a lighter architecture with less trainable parameters.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Surprisingly, our method works well even when only the mapping network is trained, while both CLIP and the language model remain frozen, allowing a lighter architecture with less trainable parameters.",
+      "reason": "The excerpt directly supports the finding by stating that the method works well when only the mapping network is trained, and both CLIP and the language model are frozen, resulting in a lighter architecture with fewer trainable parameters.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "mapping network is trained",
+          "margin": -9.162415504455566,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we propose Task-Adaptive Attention module for image captioning, which can alleviate this misleading problem and learn implicit non-visual clues which can be helpful for the generation of non-visual words.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the Task-Adaptive Attention module can alleviate misleading problems and learn implicit non-visual clues, which are directly relevant to the claim about image caption generation."
+      },
+      {
+        "text": "“Existing automatic evaluation metrics are primarily sensitive to n-gram overlap, which is neither necessary nor sufficient for the task of simulating human judgment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim, stating that existing automatic evaluation metrics are sensitive to n-gram overlap, which is also noted as neither necessary nor sufficient for simulating human judgment."
+      },
+      {
+        "text": "“We use CLIP encoding as a prefix to the caption, by employing a simple mapping network, and then fine-tunes a language model to generate the image captions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by describing the same method of using CLIP encoding as a prefix and fine-tuning a language model for image caption generation."
+      },
+      {
+        "text": "“Surprisingly, our method works well even when only the mapping network is trained, while both CLIP and the language model remain frozen, allowing a lighter architecture with less trainable parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same statement used in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Task-Adaptive Attention module with existing automatic evaluation metrics, measuring improvement in non-gram overlap sensitivity.",
+        "basis": "The source text provides a recognizable basis for the proposed method, as it mentions the Task-Adaptive Attention module and its potential to improve non-gram overlap sensitivity in image captioning.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare CLIP Prefix with frozen CLIP and language model, measuring lighter architecture with fewer trainable parameters.",
+        "basis": "The proposal draws on the use of CLIP encoding as a prefix to generate image captions, which is mentioned in the source text.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Automatic Image Caption Generation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Image Captioning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Automatic Image Caption Generation and Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Automatic Image Caption Generation and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "automatic image caption generation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "automatic image caption generation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "image caption generation and layout optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "automatic image caption generation",
+  "index": 23,
+  "family": "Multimodal Machine Learning Applications",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "950ad45141f069dc6b71e656a0948a047913ba36b232b680fe7aeca86847e40d"
+}

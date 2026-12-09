@@ -1,0 +1,148 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We present NeuroSAT, a message passing neural network that learns to solve SAT problems after only being trained as a classifier to predict satisfiability.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We present NeuroSAT, a message passing neural network that learns to solve SAT problems after only being trained as a classifier to predict satisfiability.\"",
+      "reason": "The excerpt directly supports the finding by stating that NeuroSAT learns to solve SAT problems after being trained only to predict satisfiability.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Although it is not competitive with state-of-the-art SAT solvers, NeuroSAT can solve problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Although it is not competitive with state-of-the-art SAT solvers, NeuroSAT can solve problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.\"",
+      "reason": "The excerpt directly supports the finding by stating that NeuroSAT can solve problems larger and more difficult than it was trained on, by simply running for more iterations.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We present NeuroSAT, a message passing neural network that learns to solve SAT problems after only being trained as a classifier to predict satisfiability.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that NeuroSAT learns to solve SAT problems after being trained as a classifier to predict satisfiability."
+      },
+      {
+        "text": "“Although it is not competitive with state-of-the-art SAT solvers, NeuroSAT can solve problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that NeuroSAT can solve problems larger and more difficult than it was trained on, simply by running for more iterations."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare NeuroSAT with state-of-the-art SAT solvers, measuring solving problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.",
+        "basis": "The proposal suggests comparing NeuroSAT with state-of-the-art SAT solvers, which aligns with the source text that mentions NeuroSAT can solve problems larger and more difficult than it trained on. However, the source does not explicitly propose this",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and SAT Solvers",
+          "plausible": true
+        },
+        "search": {
+          "topic": "SAT solver optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Artificial Intelligence and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Satellite imagery and machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Neural Networks and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "SAT and QSAT",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "SAT problem and constraint satisfaction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "sat from single bit supervision",
+  "index": 25,
+  "family": "Constraint Satisfaction and Optimization",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "950ad45141f069dc6b71e656a0948a047913ba36b232b680fe7aeca86847e40d"
+}

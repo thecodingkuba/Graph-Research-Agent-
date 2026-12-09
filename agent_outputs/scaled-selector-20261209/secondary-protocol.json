@@ -1,0 +1,9 @@
+{
+  "declared_utc": "2026-12-09T22:56:43.230646+00:00",
+  "question": "Does the graph-specific PPO adaptation itself improve final answers relative to the PPO search initialization?",
+  "reason": "The primary comparison reports only the validation-selected PPO stage. Measuring the other stage makes the incremental effect of six graph updates observable.",
+  "endpoint": "Run the remaining fixed PPO checkpoint on the same twenty questions and all three seeds with identical budget, sources and frozen grader. Compare six graph updates minus search-initialized PPO, averaging seeds and paired questions within family. Report the direction and interval either way. The validation-selected primary arm, grader and writeup winner rule remain as registered.",
+  "tuning": "No extra training, re-ranking, prompt edits, filtering, checkpoint selection or test-driven retries of completed trajectories.",
+  "budget": "Use the existing eight-worker limit and absolute 15:55 PST deadline, in sequence after primary evaluation.",
+  "state_at_declaration": "All graph updates completed. No validation comparison or held-out result has been inspected."
+}

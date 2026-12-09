@@ -1,0 +1,366 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.\"",
+      "reason": "The excerpt directly supports the finding by stating that post-training quantization methods have been applied to large language models and have been shown to perform well even down to 8-bits, addressing the handling of large activations and preserving model's",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We observe large improvements over training-free methods, especially in the low-bit settings.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We observe large improvements over training-free methods, especially in the low-bit settings.\"",
+      "reason": "The excerpt directly supports the finding by stating that post-training quantization methods show large improvements, particularly in low-bit settings, over training-free methods.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“By rearranging the channels and quantizing them in clusters, RPTQ effectively mitigates the impact of range differences between channels.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"By rearranging the channels and quantizing them in clusters, RPTQ effectively mitigates the impact of range differences between channels.\"",
+      "reason": "The excerpt directly supports the finding by stating that RPTQ mitigates the impact of range differences between channels by rearranging channels and quantizing them in clusters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In our experiments, RPTQ achieved a significant breakthrough by utilizing 3-bit activation in LLMs for the first time, resulting in a substantial reduction in memory usage.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "In our experiments, RPTQ achieved a significant breakthrough by utilizing 3-bit activation in LLMs for the first time, resulting in a substantial reduction in memory usage.",
+      "reason": "The excerpt directly supports the finding by stating that RPTQ utilized 3-bit activation in LLMs for the first time, which is a concrete part of the answer to how post-training quantization methods handle unusually large activations while preserving language-­",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "reduction in memory usage",
+          "margin": -2.4238688945770264,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Specifically, ASVD manages activation outliers by transforming the weight matrix based on the activation distribution.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"Specifically, ASVD manages activation outliers by transforming the weight matrix based on the activation distribution.\"",
+      "reason": "This excerpt directly supports the finding by stating that ASVD handles activation outliers by transforming the weight matrix based on the activation distribution, which is a concrete method for dealing with large activations while preserving language-modeling",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that post-training quantization methods have been applied to large language models and have performed well down to 8-bits."
+      },
+      {
+        "text": "“We observe large improvements over training-free methods, especially in the low-bit settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that improvements are observed over training-free methods, especially in low-bit settings, which aligns with the claim about large improvements."
+      },
+      {
+        "text": "“By rearranging the channels and quantizing them in clusters, RPTQ effectively mitigates the impact of range differences between channels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that rearranging channels and quantizing them in clusters effectively mitigates the impact of range differences between channels, which is relevant to handling unusually large activations while preserving language-model accuracy."
+      },
+      {
+        "text": "“In our experiments, RPTQ achieved a significant breakthrough by utilizing 3-bit activation in LLMs for the first time, resulting in a substantial reduction in memory usage.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that RPTQ achieved a significant breakthrough by using 3-bit activation in LLMs for the first time, which reduces memory usage. This directly addresses how RPTQ handles large activations and preserves language-model accuracy."
+      },
+      {
+        "text": "“Specifically, ASVD manages activation outliers by transforming the weight matrix based on the activation distribution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ASVD manages activation outliers by transforming the weight matrix based on the activation distribution, which is relevant to the context of handling unusually large activations while preserving language-model accuracy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RPTQ with training-free methods, measuring significant breakthrough in 3-bit activation usage for LLMs, reducing memory usage substantially.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method of RPTQ (Rapid Post-Training Quantization). It mentions that RPTQ achieved a breakthrough by using 3-bit activation in LLMs, which is directly related to the proposed experiment's aim.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare QuIP with existing post-training quantization methods, measuring achieves comparable prediction accuracy to 32-bit counterparts, with 2-bit activations achieving $51 extbackslash extpercent$ top-1 accuracy.",
+        "basis": "The proposal draws on the QuIP method introduced in the source text, which is based on the idea of quantization benefiting from incoherent weight and Hessian matrices. The proposal suggests comparing QuIP with existing methods and measures its top-1 ",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Open Language Model Post-Training and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Large Language Models and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Quantization and Optimization in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Loss aware post-training quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Quantized Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Large Language Models and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models, particularly in 2-bit quantization context for language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Quantization and Activation Management in Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Large Language Models and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Activation Optimization and Compression in Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Integer Quantization in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Quantization and Activation Management in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Deep Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Deep Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Quantization Techniques and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Quantization of Large Language Models (LLMs) and their impact on activation sizes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Post-Training Quantization and Large Activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Transformer Neural Machine Translation Model and Quantization Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Post-training quantization methods and their impact on neural network activations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Quantization Techniques and Activation Management in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Handling large activations in quantized models",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do post-training quantization methods handle unusually large activations while preserving language-model accuracy?",
+  "index": 0,
+  "family": "quantization",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "73653aa1ced96b04d4b8ea67d0608b387489ec44da69bad3e1fac126db6de569"
+}

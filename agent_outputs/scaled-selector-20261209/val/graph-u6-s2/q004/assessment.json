@@ -1,0 +1,392 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Many recent works in the field of graph machine learning have introduced pooling operators to reduce the size of graphs.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Many recent works in the field of graph machine learning have introduced pooling operators to reduce the size of graphs.\"",
+      "reason": "The excerpt directly supports the finding by stating that recent works in graph machine learning have introduced pooling operators to reduce the size of graphs, which is a concrete part of answering how graph pooling operators produce a graph-level from a set,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Then the pooling operation adaptively selects a subset of nodes to form an induced subgraph based on the ranking list.”",
+      "refs": [
+        7
+      ],
+      "direct": true,
+      "witness": "Then the pooling operation adaptively selects a subset of nodes to form an induced subgraph based on the ranking list.",
+      "reason": "The excerpt directly supports the finding by stating that graph pooling operators select a subset of nodes to form an induced subgraph based on a ranking list, which answers how graph pooling operators produce a graph-level representation.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "adaptively selects a subset of nodes to form an induced subgraph based on the ranking list",
+          "margin": 3.0405640602111816,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“In this paper, we introduce a dummy super node that is connected with all nodes in the graph by a directed edge as the representation of the graph and modify the graph operation to help the dummy super node learn graph-level feature.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "In this paper, we introduce a dummy super node that is connected with all nodes in the graph by a directed edge as the representation of the graph and modify the graph operation to help the dummy super node learn graph-level feature.",
+      "reason": "The excerpt directly supports the finding by describing how a dummy super node is used to represent the graph and how the graph operation is modified to learn graph-level features from this super node.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "modify the graph operation",
+          "margin": -8.895750045776367,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We show that EdgePool outperforms alternative pooling methods, can be easily integrated into most GNN models, and improves performance on both node and graph classification.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "We show that EdgePool outperforms alternative pooling methods, can be easily integrated into most GNN models, and improves performance on both node and graph classification.",
+      "reason": "The excerpt directly supports the finding by stating that EdgePool outperforms alternative pooling methods and improves performance on both node and graph classification, which answers how graph pooling operators produce a graph-level representation from a set",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classification",
+          "margin": -5.7406840324401855,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Here we combine several recent advances in graph neural network design to demonstrate that competitive hierarchical graph classification results are possible without sacrificing sparsity.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions competitive hierarchical graph classification results without sacrificing sparsity, but it does not specifically address how graph pooling operators produce a graph-level representation from a variable number of nodes. The excerpt focuses,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Many recent works in the field of graph machine learning have introduced pooling operators to reduce the size of graphs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that many recent works in graph machine learning have introduced pooling operators to reduce the size of graphs, which is relevant to understanding how graph pooling operators produce a graph-level representation from a variable number of nodes."
+      },
+      {
+        "text": "“Then the pooling operation adaptively selects a subset of nodes to form an induced subgraph based on the ranking list.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the pooling operation selects a subset of nodes based on a ranking list to form an induced subgraph, which answers the question about how graph pooling operators produce a graph-level representation from a variable number of nodes."
+      },
+      {
+        "text": "“In this paper, we introduce a dummy super node that is connected with all nodes in the graph by a directed edge as the representation of the graph and modify the graph operation to help the dummy super node learn graph-level feature.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source paper directly supports the claim by describing the use of a dummy super node connected to all nodes in the graph as the graph-level representation and how the graph operation is modified to help this node learn graph-level features."
+      },
+      {
+        "text": "“We show that EdgePool outperforms alternative pooling methods, can be easily integrated into most GNN models, and improves performance on both node and graph classification.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence that EdgePool outperforms alternative pooling methods and improves performance on both node and graph classification."
+      },
+      {
+        "text": "“Here we combine several recent advances in graph neural network design to demonstrate that competitive hierarchical graph classification results are possible without sacrificing sparsity.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses hierarchical graph classification without mentioning graph pooling operators or their role in producing graph-level representations. It does not directly or indirectly support the claim about graph pooling operators."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare LaPool with alternative pooling methods, measuring improved molecular representation.",
+        "basis": "The proposal suggests comparing LaPool with alternative pooling methods to measure improved molecular representation. The excerpt provides context about the limitations of GNNs in capturing interactions between molecular substructures and the need to",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare EdgePool with alternative pooling methods, measuring improved performance on both node and graph classification.",
+        "basis": "The sources provide background on graph pooling operations and mention the importance of these operations in learning hierarchical representations. However, they do not explicitly discuss EdgePool or provide details on how EdgePool compares to other,",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      9,
+      14,
+      18,
+      19,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Neural Networks and Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Pooling and Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph-level representation and graph pooling in graph neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Very Deep Convolutional Networks for Natural Language Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Pooling and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Pooling and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Convolutional Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph U-Nets",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph-level representation and graph pooling operators in network analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Representations and Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Then the pooling operation adaptively selects a subset of nodes to form an induced subgraph based on the ranking list.”",
+        "refs": [
+          7
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of LaPool on the relative importance of interactions between molecular substructures?",
+      "How does EdgePool's localized and sparse hard pooling transform compare to alternative pooling methods in terms of performance on graph classification tasks?"
+    ]
+  },
+  "query": "How do graph pooling operators produce a graph-level representation from a variable number of nodes?",
+  "index": 4,
+  "family": "graph-pooling",
+  "seed": 2,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "85bf81fc75f7a2cff7c89bf827d22587566bbaae99738e75d339d58f6b334887"
+}

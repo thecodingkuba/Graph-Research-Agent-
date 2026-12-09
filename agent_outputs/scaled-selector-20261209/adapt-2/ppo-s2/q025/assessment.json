@@ -1,0 +1,208 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In the first method, the slice with largest area of tumor is determined and the state-of-the-art mask R-CNN model is employed for tumor grading.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In the first method, the slice with largest area of tumor is determined and the state-of-the-art mask R-CNN model is employed for tumor grading.\"",
+      "reason": "The excerpt directly supports the finding by stating that the largest tumor area slice is identified and a state-of-the-art mask R-CNN model is used for tumor grading.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In the second method, denoted as 3DConvNet, a 3D volumetric CNNs is applied directly on bounding image regions of segmented tumor for classification, which can fully leverage the 3D spatial contextual information of volumetric image data.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"In the second method, denoted as 3DConvNet, a 3D volumetric CNNs is applied directly on bounding image regions of segmented tumor for classification, which can fully leverage the 3D spatial contextual information of volumetric image data.\"",
+      "reason": "The excerpt directly supports the finding by describing the 3DConvNet method and its application on bounding image regions of segmented tumor, highlighting the use of 3D spatial contextual information.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The results showed a reasonable performance in characterizing the brain medical images with an accuracy of 91.16%.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"The results showed a reasonable performance in characterizing the brain medical images with an accuracy of 91.16%.",
+      "reason": "The excerpt directly supports the finding with the stated accuracy of 91.16%.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Whereas deep learning methods can be designed in a way to not require any handcrafted feature extraction while achieving accurate classification results.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Whereas deep learning methods can be designed in a way to not require any handcrafted feature extraction while achieving accurate classification results.\"",
+      "reason": "The excerpt directly supports the finding by stating that deep learning methods can achieve accurate classification results without the need for handcrafted feature extraction.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our experimental results indicate that our models achieve up to 97.8% and 100% classification accuracy for our employed datasets, respectively, exceeding all other state-of-the-art models.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"Our experimental results indicate that our models achieve up to 97.8% and 100% classification accuracy for our employed datasets, respectively, exceeding all other state-of-the-art models.\"",
+      "reason": "The excerpt directly supports the finding by stating the classification accuracy of the models and comparing it to other state-of-the-art models, which matches the claim in the research question.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In the first method, the slice with largest area of tumor is determined and the state-of-the-art mask R-CNN model is employed for tumor grading.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that in the first method, the slice with the largest area of tumor is determined and the state-of-the-art mask R-CNN model is used for tumor grading."
+      },
+      {
+        "text": "“In the second method, denoted as 3DConvNet, a 3D volumetric CNNs is applied directly on bounding image regions of segmented tumor for classification, which can fully leverage the 3D spatial contextual information of volumetric image data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by describing the application of a 3D volumetric CNN on bounding image regions of segmented tumor for classification, which fully leverages the 3D spatial contextual information of volumetric image data."
+      },
+      {
+        "text": "“The results showed a reasonable performance in characterizing the brain medical images with an accuracy of 91.16%.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim about the performance of a conventional neural network in characterizing brain medical images with an accuracy of 91.16%."
+      },
+      {
+        "text": "“Whereas deep learning methods can be designed in a way to not require any handcrafted feature extraction while achieving accurate classification results.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that deep learning methods can be designed to not require handcrafted feature extraction while achieving accurate classification results, which aligns with the claim about conventional neural networks for brain tumor gliomas."
+      },
+      {
+        "text": "“Our experimental results indicate that our models achieve up to 97.8% and 100% classification accuracy for our employed datasets, respectively, exceeding all other state-of-the-art models.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing the same experimental results for classification accuracy of the models."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare 3DConvNet with slice with largest area of tumor, measuring classification accuracy.",
+        "basis": "The proposal draws on the provided source text, which describes a 3DConvNet method applied to brain tumor segmentation. The source text mentions that 3DConvNet is a 3D volumetric CNN applied directly on bounding image regions of segmented tumor, thus",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Deep Convolutional Neural Network (CNN) with segmented tumor regions, measuring segmentation accuracy.",
+        "basis": "The source text provides a recognizable basis for the proposed method as it mentions a deep convolutional neural network (CNN) used for brain tumor segmentation in MRIs.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Neural Networks and Brain Tumors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and brain tumors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Brain tumor segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and brain tumors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Brain Tumor Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and brain tumors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Convolutional Neural Networks in Medical Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and brain tumors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Convolutional Neural Networks in Medical Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and brain tumors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Brain Tumor and Glioma Grade Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and brain tumors",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Conventional neural network  for brain tumor gliomas",
+  "index": 25,
+  "family": "Brain Tumor Detection and Classification",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "d19ee93a35164add74e3d18eee4fc097507df57f0846b7e8e34df1a59de72e51"
+}

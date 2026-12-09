@@ -1,0 +1,214 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In the lossless mode, the DLPR coding system first performs lossy compression and then lossless coding of residuals.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In the lossless mode, the DLPR coding system first performs lossy compression and then lossless coding of residuals.\"",
+      "reason": "The excerpt directly supports the finding by stating the sequence of operations in the lossless mode of DLPR coding system.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In the near-lossless mode, we quantize the original residuals to satisfy a given ℓ∞ error bound, and propose a scalable near-lossless compression scheme that works for variable ℓ∞ bounds instead of training multiple networks.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"In the near-lossless mode, we quantize the original residuals to satisfy a given ℓ∞ error bound, and propose a scalable near-lossless compression scheme that works for variable ℓ∞ bounds instead of training multiple networks.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method involves quantizing residuals to satisfy a given ℓ∞ error bound, which is a key part of the proposed scalable near-lossless compression scheme.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“By introducing a coarse-to-fine hyperprior model for entropy estimation and signal reconstruction, we achieve improved rate-distortion performance, especially on high-resolution images.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"By introducing a coarse-to-fine hyperprior model for entropy estimation and signal reconstruction, we achieve improved rate-distortion performance, especially on high-resolution images.\"",
+      "reason": "The excerpt directly supports the finding by stating that the use of a coarse-to-fine hyperprior model leads to improved rate-distortion performance, particularly on high-resolution images.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Based on VAEs, we develop a new scheme for lossy image compression, which we name quantization-aware ResNet VAE (QARV).”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "Based on VAEs, we develop a new scheme for lossy image compression, which we name quantization-aware ResNet VAE (QARV).",
+      "reason": "This excerpt directly supports the finding by stating that the authors developed a new scheme for lossy image compression using VAEs, and named it QARV.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "quantization-aware ResNet VAE",
+          "margin": -5.244356632232666,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Our method incorporates a hierarchical VAE architecture integrated with test-time quantization and quantization-aware training, without which efficient entropy coding would not be possible.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Our method incorporates a hierarchical VAE architecture integrated with test-time quantization and quantization-aware training, without which efficient entropy coding would not be possible.\"",
+      "reason": "The excerpt directly supports the finding by stating that the hierarchical VAE architecture, test-time quantization, and quantization-aware training are necessary components for efficient entropy coding, which is a key aspect of lossy image compression.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In the lossless mode, the DLPR coding system first performs lossy compression and then lossless coding of residuals.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the title 'Deep Lossy Plus Residual Coding for Lossless and Near-Lossless Image Compression' directly supports the claim that in the lossless mode, the DLPR coding system first performs lossy compression and then lossless coding of residuals."
+      },
+      {
+        "text": "“In the near-lossless mode, we quantize the original residuals to satisfy a given ℓ∞ error bound, and propose a scalable near-lossless compression scheme that works for variable ℓ∞ bounds instead of training multiple networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method quantizes residuals to satisfy a given ℓ∞ error bound and proposes a scalable scheme for variable ℓ∞ bounds."
+      },
+      {
+        "text": "“By introducing a coarse-to-fine hyperprior model for entropy estimation and signal reconstruction, we achieve improved rate-distortion performance, especially on high-resolution images.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the use of a coarse-to-fine hyperprior model leads to improved rate-distortion performance, particularly on high-resolution images."
+      },
+      {
+        "text": "“Based on VAEs, we develop a new scheme for lossy image compression, which we name quantization-aware ResNet VAE (QARV).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the scheme for lossy image compression, named QARV, is developed based on VAEs."
+      },
+      {
+        "text": "“Our method incorporates a hierarchical VAE architecture integrated with test-time quantization and quantization-aware training, without which efficient entropy coding would not be possible.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the hierarchical VAE architecture, test-time quantization, and quantization-aware training are essential components of the method, which is necessary for efficient entropy coding."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare introduce a coarse-to-fine hyperprior model with no coarse-to-fine hyperprior model, measuring improved rate-distortion performance, especially on high-resolution images.",
+        "basis": "The source text mentions quantization and near-lossless compression, but does not provide a detailed explanation of a coarse-to-fine hyperprior model. It also does not explicitly compare the performance of a coarse-to-fine hyperprior model with no co",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare develop a new scheme for lossy image compression with no new scheme, measuring achieving improved rate-distortion performance.",
+        "basis": "The proposal mentions a coarse-to-fine hyperprior model for entropy estimation and signal reconstruction, which is a recognized method for improving lossy image compression performance.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "image compression and lossy compression techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "JPEG Compression and Image Processing",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Learning End-to-End Lossy Image Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image compression and error mitigation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Compression and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image compression and error mitigation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image compression and error mitigation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "image compression and floating-point data compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lossy image compression techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "image compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lossy image compression techniques",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "learning lossy image compression",
+  "index": 21,
+  "family": "Advanced Data Compression Techniques",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "b97993079ab9c11a1199723dda83a871d67f39f780a84a135006e92db3194e0c"
+}

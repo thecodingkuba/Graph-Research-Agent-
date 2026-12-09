@@ -1,0 +1,171 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Here, a novel generative model was proposed by integrating the three-dimensional (3D) structural information of the protein binding pocket into the conditional RNN (cRNN) model to control the generation of drug-like molecules.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "Here, a novel generative model was proposed by integrating the three-dimensional (3D) structural information of the protein binding pocket into the conditional RNN (cRNN) model to control the generation of drug-like molecules.",
+      "reason": "The excerpt directly supports the finding by describing the integration of 3D structural information of protein binding pockets into a conditional RNN model for controlling the generation of drug-like molecules.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "control the generation of drug-like molecules",
+          "margin": 0.6450965404510498,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“PocketFlow can generate high-quality drug-like molecules with 100% chemical validity.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"PocketFlow can generate high-quality drug-like molecules with 100% chemical validity.\"",
+      "reason": "The excerpt directly supports the finding by stating that PocketFlow can generate high-quality drug-like molecules with 100% chemical validity.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Here, a novel generative model was proposed by integrating the three-dimensional (3D) structural information of the protein binding pocket into the conditional RNN (cRNN) model to control the generation of drug-like molecules.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing the integration of 3D structural information of protein binding pockets into a conditional RNN (cRNN) model for generating drug-like molecules."
+      },
+      {
+        "text": "“PocketFlow can generate high-quality drug-like molecules with 100% chemical validity.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that PocketFlow can generate high-quality drug-like molecules with 100% chemical validity, which is exactly what the claim asserts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare W4392653998 with randomly generated molecules, measuring chemical validity of generated molecules.",
+        "basis": "The proposal does not directly use the W4392653998 model or its chemical validity as a basis. The sources provided are about PocketFlow, which is a different model and has a different chemical validity claim. Therefore, the excerpt does not supply a ",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare W4283075725 with ligand-centric DL-based generative models, measuring novel drug-like molecules.",
+        "basis": "The proposal suggests comparing a W4283075725 model with ligand-centric DL-based generative models, indicating a potential connection to the RELATION model mentioned in the sources.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [
+      3,
+      4
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "De Novo Drug Design",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Wavenet and related generative models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Molecular Generative Models and Protein Binding Sites",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Wavenet and related generative models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "molecular modeling and generative models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "molecular generation and protein binding sites",
+          "plausible": false
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Generative Models and Drug Design",
+          "plausible": true
+        },
+        "search": {
+          "topic": "molecular generation and protein binding sites",
+          "plausible": false
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "deep molecular generative models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "protein binding sites",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "protein modeling and machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "protein binding sites",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Here, a novel generative model was proposed by integrating the three-dimensional (3D) structural information of the protein binding pocket into the conditional RNN (cRNN) model to control the generation of drug-like molecules.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific advantages of using the 3D information of protein binding pockets in the molecular generative model?",
+      "How does the use of deep learning models in molecular design affect the chemical validity of the generated molecules?"
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "wavenet generative model for",
+  "index": 19,
+  "family": "Speech Recognition and Synthesis",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "0fd0aa054ca74c9ba4b35bdf5a411029f1cadc2de735ba04e45e33898b90a7a1"
+}

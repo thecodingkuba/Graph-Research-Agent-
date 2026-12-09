@@ -1,0 +1,312 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“As a first approach, we focus on the task of confidence scaling, specifically on post-hoc methods that generalize Temperature Scaling, which we refer to as the Adaptive Temperature Scaling family.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"As a first approach, we focus on the task of confidence scaling, specifically on post-hoc methods that generalize Temperature Scaling, which we refer to as the Adaptive Temperature Scaling family.\"",
+      "reason": "The excerpt directly mentions post-hoc methods for confidence scaling, which aligns with the requested post-processing methods for calibrating a classifier's confidence.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Results show that our method obtains state-of-the-art performance and is robust against data scarcity.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Results show that our method obtains state-of-the-art performance and is robust against data scarcity.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method obtains state-of-the-art performance and is robust against data scarcity, which are post-processing methods that calibrate a classifier's confidence.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“As a first approach, we focus on the task of confidence scaling, specifically on post-hoc methods that generalize Temperature Scaling, which we refer to as the Adaptive Temperature Scaling family.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning Adaptive Temperature Scaling as a post-hoc method for confidence scaling, which is relevant to calibrating a classifier's confidence using labeled validation examples."
+      },
+      {
+        "text": "“Results show that our method obtains state-of-the-art performance and is robust against data scarcity.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the method obtains state-of-the-art performance and is robust against data scarcity, which are relevant aspects of calibrating a classifier's confidence."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Adaptive Temperature Scaling with misclassified in-distribution examples, measuring state-of-the-art performance and robustness against data scarcity.",
+        "basis": "The proposal draws on the source text's suggestion to use misclassified in-distribution examples as a proxy for out-of-distribution examples, which aligns with the idea of calibrating a classifier's confidence using labeled validation examples.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare BQSR with regions of high divergence, measuring improved precision rate.",
+        "basis": "The proposal draws on the provided source text, which discusses BQSR (Base Quality Score Recalibration) and its impact on SNP calling sensitivity and precision in regions of high divergence.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      9,
+      12,
+      17,
+      18,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Classifier Calibration and Post-Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "classifier calibration and validation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Neural Networks and Out-of-Distribution Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-hoc calibration methods for multiclass classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Adaptive temperature scaling and deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-hoc calibration methods for multiclass classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Calibration of binary classifiers",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-hoc calibration methods for multiclass classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Learning and Confidence Calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-hoc calibration methods for multiclass classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Measuring Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Deep Medical Image Segmentation and Confidence Calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Image Forgery Detection and Post-Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Calibration and Confidence Calibration in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Computational Errors and Biases in Short Read Next Generation Sequencing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "genomics and bioinformatics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Deep Learning in Medical Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-hoc calibration methods for multiclass classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-hoc calibration methods for multiclass classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Image Processing and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Deep Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Monte Carlo QSAR models for predicting organophosphate inhibition of acetycholinesterase",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Neural Networks and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which post-processing methods calibrate a classifier's confidence using labeled validation examples?",
+  "index": 6,
+  "family": "probabilistic-calibration",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

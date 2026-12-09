@@ -1,0 +1,317 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The state-of-the-art for this task balances two disparate sources of similarity: lexical, defined as the pairwise similarity between mentions in the text and names of entities in the KG; and semantic, defined through some graph-theoretic property of a subgraph of the KG induced by the choice of entities for each mention.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "The state-of-the-art for this task balances two disparate sources of similarity: lexical, defined as the pairwise similarity between mentions in the text and names of entities in the KG; and semantic, defined through some graph-theoretic property of a subgraph of the KG induced by the choice of entities for each mention.",
+      "reason": "The excerpt directly supports the finding by stating that the state-of-the-art system balances lexical and semantic similarity. The lexical similarity is defined as the similarity between mentions in the text and entity names in the KG, while the semantic is a",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "semantic",
+          "margin": -3.44523286819458,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Departing from previous work, our notion of semantic similarity is rooted in Information Theory and is defined as the mutual information between random walks on the disambiguation graph induced by choice of entities for each mention.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"Departing from previous work, our notion of semantic similarity is rooted in Information Theory and is defined as the mutual information between random walks on the disambiguation graph induced by choice of entities for each mention.\"",
+      "reason": "The excerpt directly supports the finding by stating that the mutual information between random walks on the disambiguation graph is used to define semantic similarity, which is how entity linking systems distinguish entities with the same name using context.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The state-of-the-art for this task balances two disparate sources of similarity: lexical, defined as the pairwise similarity between mentions in the text and names of entities in the KG; and semantic, defined through some graph-theoretic property of a subgraph of the KG induced by the choice of entities for each mention.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the state-of-the-art for named entity disambiguation balances lexical and semantic similarity. The lexical similarity is defined as the pairwise similarity between mentions in the text and names of entities in the KG, while the semantic similarity is defined by a "
+      },
+      {
+        "text": "“Departing from previous work, our notion of semantic similarity is rooted in Information Theory and is defined as the mutual information between random walks on the disambiguation graph induced by choice of entities for each mention.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the notion of semantic similarity is defined as the mutual information between random walks on the disambiguation graph induced by choice of entities for each mention, which is exactly what the claim asserts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare random walks with previous work, measuring improved robustness to data noise and reduced domain bias.",
+        "basis": "The sources provide a general understanding of entity linking systems and their components, but do not specifically address how systems distinguish entities with the same name using context.",
+        "motivated": false,
+        "tentative": false
+      },
+      {
+        "text": "Compare mutual information with lexical similarity, measuring better semantic similarity.",
+        "basis": "The sources suggest that entity linking systems use both lexical and semantic similarity to distinguish entities with the same name.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      11
+    ],
+    "drifting_searches": [
+      19,
+      20
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for name disambiguation in text",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Neural entity linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for name disambiguation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Nested Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for name disambiguation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "named entity disambiguation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for name disambiguation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for name disambiguation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Information Extraction and Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust named entity disambiguation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust named entity disambiguation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Entity Linking Systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Neural Collective Entity Linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Entity Linking Systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Named Entity Recognition and Contextual Matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust named entity disambiguation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Knowledge Graphs and Entity Linking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "robust named entity disambiguation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Named Entity Recognition and Relation Extraction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Entity Linking Systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Entity Disambiguation and Contextual Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Entity Linking Systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust named entity disambiguation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Named Entity Recognition (NER) and Entity Linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust named entity disambiguation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Entity Linking Systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Relation Extraction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Entity Linking Systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Entity Linking and Contextual Matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Entity Linking Systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Entity Linking and Knowledge Graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "entity semantic relatedness",
+          "plausible": false
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Named Entity Recognition (NER) and Entity Linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "entity semantic relatedness",
+          "plausible": false
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do entity linking systems distinguish entities with the same name using the context of a mention?",
+  "index": 8,
+  "family": "entity-linking",
+  "seed": 0,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "81cc542e6dfdc8ce43e0931febe6dfbc125d8d201ee2d27d0ae26bff4bb75adc"
+}

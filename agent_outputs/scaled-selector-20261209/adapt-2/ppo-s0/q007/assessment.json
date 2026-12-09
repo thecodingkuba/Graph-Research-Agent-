@@ -1,0 +1,214 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8333333333333334,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“But unlike traditional methods that handle each component separately, our method jointly optimizes all layers.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"But unlike traditional methods that handle each component separately, our method jointly optimizes all layers.\"'}",
+      "reason": "The excerpt directly supports the finding by stating that the method jointly optimizes all layers, which is the key part of the requested answer.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our deep CNN has a lightweight structure, yet demonstrates state-of-the-art restoration quality, and achieves fast speed for practical on-line usage.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Our deep CNN has a lightweight structure, yet demonstrates state-of-the-art restoration quality, and achieves fast speed for practical on-line usage.\"",
+      "reason": "The excerpt directly supports the finding by stating that the deep CNN has a lightweight structure, demonstrates state-of-the-art restoration quality, and achieves fast speed for practical on-line usage.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Results: We show that deep convolutional networks can be used to predict the ranking of model structures solely on the basis of their raw three-dimensional atomic densities, without any feature tuning.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "Results: We show that deep convolutional networks can be used to predict the ranking of model structures solely on the basis of their raw three-dimensional atomic densities, without any feature tuning.",
+      "reason": "The excerpt directly supports the finding by stating that deep convolutional networks can predict model structure rankings based on raw atomic densities without feature tuning.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "raw three-dimensional atomic densities",
+          "margin": -5.160486698150635,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“While the network learns to assess structural decoys globally and does not rely on any predefined features, it can be analyzed to show that it implicitly identifies regions that deviate from the native structure.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"While the network learns to assess structural decoys globally and does not rely on any predefined features, it can be analyzed to show that it implicitly identifies regions that deviate from the native structure.\"",
+      "reason": "This excerpt directly supports the finding by stating that the network implicitly identifies regions that deviate from the native structure, which is the key part of the requested answer.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We show that our proposed architecture, P rotein GCN, is capable of predicting both local and global accuracies in protein models at state-of-the-art levels.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"We show that our proposed architecture, P rotein GCN, is capable of predicting both local and global accuracies in protein models at state-of-the-art levels.\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed architecture, Protein GCN, is capable of predicting both local and global accuracies in protein models at state-of-the-art levels.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“But unlike traditional methods that handle each component separately, our method jointly optimizes all layers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method jointly optimizes all layers, which is what the claim asserts."
+      },
+      {
+        "text": "“Our deep CNN has a lightweight structure, yet demonstrates state-of-the-art restoration quality, and achieves fast speed for practical on-line usage.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the deep CNN has a lightweight structure, demonstrates state-of-the-art restoration quality, and achieves fast speed for practical on-line usage."
+      },
+      {
+        "text": "“Results: We show that deep convolutional networks can be used to predict the ranking of model structures solely on the basis of their raw three-dimensional atomic densities, without any feature tuning.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim in the stated setting, as it confirms the use of deep convolutional networks to predict the ranking of protein model structures based solely on raw three-dimensional atomic densities without any feature tuning."
+      },
+      {
+        "text": "“While the network learns to assess structural decoys globally and does not rely on any predefined features, it can be analyzed to show that it implicitly identifies regions that deviate from the native structure.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the network implicitly identifies regions that deviate from the native structure, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“We show that our proposed architecture, P rotein GCN, is capable of predicting both local and global accuracies in protein models at state-of-the-art levels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed architecture, Protein GCN, is capable of predicting both local and global accuracies in protein models at state-of-the-art levels."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare training a graph convolutional network with traditional methods, measuring state-of-the-art prediction accuracy and fast speed for practical on-line usage.",
+        "basis": "The source text suggests a comparison between deep convolutional networks and traditional methods for image superresolution, but it does not explicitly mention graph convolutional networks. The proposed experiment is tentative and suggests exploring ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2
+    ],
+    "drifting_searches": [
+      4,
+      5,
+      6
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Super-Resolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quality Assessment Metrics for Image Superresolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Deep Convolutional Networks in Image Superresolution",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Quality Assessment Metrics for Image Superresolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Superresolution and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quality Assessment Metrics for Image Superresolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Learning and Image Superresolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Superresolution",
+          "plausible": false
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Protein modeling and image superresolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Superresolution",
+          "plausible": false
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Learning and Image Superresolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Superresolution",
+          "plausible": false
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Quality Assessment for Image Superresolution Using Deep Convolutional Networks.",
+  "index": 7,
+  "family": "Image and Video Quality Assessment",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "5b94054c1a9cf1d665e28dfba50f070552a02a4a52d8340a6038c5d49a371327"
+}

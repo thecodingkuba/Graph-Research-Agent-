@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Compared with local interpretable model-agnostic explanations (LIME), a popular XAI model, TRUST is shown to be superior in the context of performance, speed, and the method of explainability.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Compared with local interpretable model-agnostic explanations (LIME), a popular XAI model, TRUST is shown to be superior in the context of performance, speed, and the method of explainability.",
+      "reason": "The excerpt directly supports the finding by comparing TRUST to LIME and stating that TRUST is superior in performance, speed, and method of explainability.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "LIME",
+          "margin": -10.64106559753418,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Machine and deep learning survival models demonstrate similar or even improved time-to-event prediction capabilities compared to classical statistical learning methods yet are too complex to be interpreted by humans.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"Machine and deep learning survival models demonstrate similar or even improved time-to-event prediction capabilities compared to classical statistical learning methods yet are too complex to be interpreted by humans.\"",
+      "reason": "The excerpt directly supports the finding by comparing the performance of machine and deep learning survival models to classical statistical learning methods, and it explicitly states that these models are too complex to be interpreted by humans.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Compared with local interpretable model-agnostic explanations (LIME), a popular XAI model, TRUST is shown to be superior in the context of performance, speed, and the method of explainability.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim by stating that TRUST is superior to LIME in performance, speed, and method of explainability."
+      },
+      {
+        "text": "“Machine and deep learning survival models demonstrate similar or even improved time-to-event prediction capabilities compared to classical statistical learning methods yet are too complex to be interpreted by humans.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim by stating that machine and deep learning survival models are too complex to be interpreted by humans, which is in line with the claim provided."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare TRUST XAI with LIME, measuring performance, speed, and the method of explainability.",
+        "basis": "The proposal draws on the provided sources, which state that TRUST XAI models the statistical behavior of AI outputs and is compared favorably to LIME in terms of performance, speed, and explainability.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare SurvSHAP(t) with classical statistical learning methods, measuring time-to-event prediction capabilities.",
+        "basis": "The sources suggest that machine and deep learning survival models can predict time-to-event better than classical methods but are hard to interpret. Local interpretable model-agnostic explanations (LIME) are proposed to address this interpretability",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Trustworthy Explainable Artificial Intelligence (XAI) and its application in Industrial Internet of Things (IIoT) security",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Local interpretable model-agnostic explanations (LIME) limitations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Survival analysis and machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Local interpretable model-agnostic explanations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning and Interpretability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Local interpretable model-agnostic explanations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Local interpretable model-agnostic explanations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Local interpretable model-agnostic explanations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Feature Importance and Explanation Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Local interpretable model-agnostic explanations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Model-Agnostic Interpretability of Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Local interpretable model-agnostic explanations",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Local interpretable model-agnostic explanations",
+  "index": 31,
+  "family": "Explainable Artificial Intelligence (XAI)",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "5ea9806571482b8a0950a239dc604e3f8a7cd274870640cb6999f9154bf83ffb"
+}

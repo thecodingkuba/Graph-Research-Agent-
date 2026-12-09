@@ -1,0 +1,172 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“This paper introduces Reduced Noise-SMOTE (RN-SMOTE) for pre-processing imbalanced data.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"This paper introduces Reduced Noise-SMOTE (RN-SMOTE) for pre-processing imbalanced data.\"",
+      "reason": "The excerpt directly supports the finding by stating that the paper introduces RN-SMOTE for pre-processing imbalanced data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“RN-SMOTE firstly, oversamples the training data using SMOTE which introduces noisy oversampled synthetic instances in the minority class.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "RN-SMOTE firstly, oversamples the training data using SMOTE which introduces noisy oversampled synthetic instances in the minority class.",
+      "reason": "The excerpt directly supports the finding by stating that RN-SMOTE uses SMOTE to oversample the training data, resulting in noisy synthetic instances in the minority class.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "noisy oversampled synthetic instances in the minority class",
+          "margin": -8.841668128967285,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Results of the conducted experimental study indicate that the proposed algorithm usually outperforms the conventional oversampling approaches, especially when the detection of minority examples is considered.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"Results of the conducted experimental study indicate that the proposed algorithm usually outperforms the conventional oversampling approaches, especially when the detection of minority examples is considered.\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed algorithm outperforms conventional oversampling approaches, particularly in detecting minority examples.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“This paper introduces Reduced Noise-SMOTE (RN-SMOTE) for pre-processing imbalanced data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper introduces Reduced Noise-SMOTE (RN-SMOTE) for pre-processing imbalanced data."
+      },
+      {
+        "text": "“RN-SMOTE firstly, oversamples the training data using SMOTE which introduces noisy oversampled synthetic instances in the minority class.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that RN-SMOTE oversamples the training data using SMOTE and introduces noisy oversampled synthetic instances in the minority class."
+      },
+      {
+        "text": "“Results of the conducted experimental study indicate that the proposed algorithm usually outperforms the conventional oversampling approaches, especially when the detection of minority examples is considered.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim, stating that the proposed algorithm outperforms conventional oversampling approaches, especially in detecting minority examples."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Interpolation-based oversampling with Conventional oversampling approaches, measuring Improved classification performance.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method of Interpolation-based oversampling, specifically mentioning Reduced Noise-SMOTE (RN-SMOTE) which introduces noisy oversampled synthetic instances in the minority class.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "imbalanced data classification and oversampling techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "imbalanced data oversampling techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Imbalanced Data Learning and Oversampling Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "imbalanced data classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "imbalanced data classification and oversampling techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "imbalanced data oversampling techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "imbalanced data learning and oversampling techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "imbalanced data oversampling techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "ensemble learning and data augmentation for imbalanced data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "imbalanced data learning and oversampling techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine Learning and Imbalanced Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "imbalanced data learning and oversampling techniques",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Improving interpolation-based oversampling for imbalanced data learning",
+  "index": 13,
+  "family": "Imbalanced Data Classification Techniques",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "a675a8dac6de32daf459d90c92d09cb2ae697fa36aa6123807a48bbe25e4ac47"
+}

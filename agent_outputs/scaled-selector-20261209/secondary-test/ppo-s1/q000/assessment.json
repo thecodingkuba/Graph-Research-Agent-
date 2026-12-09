@@ -1,0 +1,372 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.\"",
+      "reason": "The excerpt directly supports the finding by stating that post-training quantization methods have been applied to large language models and have been shown to perform well even down to 8-bits, addressing the handling of large activations and preserving model's",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We observe large improvements over training-free methods, especially in the low-bit settings.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We observe large improvements over training-free methods, especially in the low-bit settings.\"",
+      "reason": "The excerpt directly supports the finding by stating that post-training quantization methods show large improvements, particularly in low-bit settings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Moreover, we quantize the parameter gradients to 6-bits as well which enables gradients computation using only bit-wise operation.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"Moreover, we quantize the parameter gradients to 6-bits as well which enables gradients computation using only bit-wise operation.\"",
+      "reason": "This excerpt directly supports the finding by stating that quantizing parameter gradients to 6-bits enables bit-wise operation for gradients computation, which is relevant to handling large activations and preserving accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We target the quantization of both activations and weights and suggest three complementary methods for minimizing quantization error at the tensor level, two of whom obtain a closed-form analytical solution.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "We target the quantization of both activations and weights and suggest three complementary methods for minimizing quantization error at the tensor level, two of whom obtain a closed-form analytical solution.",
+      "reason": "The excerpt directly supports the finding by stating that the methods for quantization error minimization include two with a closed-form analytical solution, which addresses the handling of activations and preservation of accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "minimizing quantization error at the tensor level, two of whom obtain a closed-form analytical solution",
+          "margin": -2.7969374656677246,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Here, we present a method for training such networks, Learned Step Size Quantization, that achieves the highest accuracy to date on the ImageNet dataset when using models, from a variety of architectures, with weights and activations quantized to 2-, 3- or 4-bits of precision, and that can train 3-bit models that reach full precision baseline accuracy.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "Here, we present a method for training such networks, Learned Step Size Quantization, that achieves the highest accuracy to date on the ImageNet dataset when using models, from a variety of architectures, with weights and activations quantized to 2-, 3- or 4-bits of precision, and that can train 3-bit models that reach full precision baseline accuracy.",
+      "reason": "The excerpt directly supports the finding by stating that Learned Step Size Quantization achieves the highest accuracy on the ImageNet dataset when using models with weights and activations quantized to 2-, 3-, or 4-bits of precision, including 3-bit models.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "quantized to 2-, 3- or 4-bits of precision, and that can train 3-bit models that reach full precision baseline accuracy",
+          "margin": -5.380505561828613,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that post-training quantization methods have been applied to large language models and have performed well down to 8-bits."
+      },
+      {
+        "text": "“We observe large improvements over training-free methods, especially in the low-bit settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that improvements over training-free methods are observed, especially in low-bit settings, which aligns with the claim about large improvements."
+      },
+      {
+        "text": "“Moreover, we quantize the parameter gradients to 6-bits as well which enables gradients computation using only bit-wise operation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the parameter gradients are quantized to 6-bits, which enables gradients computation using only bit-wise operations. This directly addresses how post-training quantization methods handle gradients, which are related to the handling of activations in neural network"
+      },
+      {
+        "text": "“We target the quantization of both activations and weights and suggest three complementary methods for minimizing quantization error at the tensor level, two of whom obtain a closed-form analytical solution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that both activations and weights are targeted for quantization and that two of the suggested methods obtain a closed-form analytical solution, which is relevant to handling quantization error and preserving accuracy."
+      },
+      {
+        "text": "“Here, we present a method for training such networks, Learned Step Size Quantization, that achieves the highest accuracy to date on the ImageNet dataset when using models, from a variety of architectures, with weights and activations quantized to 2-, 3- or 4-bits of precision, and that can train 3-bit models that reach full precision baseline accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method achieves the highest accuracy on the ImageNet dataset and can train 3-bit models that reach full precision baseline accuracy, which are consistent with the claim's claims about achieving high accuracy and full precision accuracy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Learned Step Size Quantization with state-of-the-art baseline, measuring accuracy that is just a few percents less than the baseline across a wide range of convolutional models.",
+        "basis": "The proposed experiment draws on the basis of the paper that introduces a novel quantization scheme for activations during training, which enables neural networks to work well with ultra low precision weights and activations without any significant (",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Post training 4-bit quantization of convolutional networks with state-of-the-art baseline, measuring accuracy that is just a few percents less than the baseline across a wide range of convolutional models.",
+        "basis": "The proposal does not directly provide a recognizable basis for the proposed method or connection from the given excerpt. The excerpt discusses post-training quantization methods but does not specifically address the handling of unusually large activ",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Open Language Model Post-Training and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Large Language Models and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Quantization and Optimization in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Loss aware post-training quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Quantized Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Activation Optimization and Compression in Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Post-training quantization methods and their impact on neural network activations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Model Compression and Activation Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Learned Step Size Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Activation quantization and model compression in neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Trained Ternary Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Large Language Models and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Quantization Techniques and Activation Management in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Deep Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Large Language Models and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Large Language Models and Quantization Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quantization Techniques in Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Model Compression and Efficient Inference for Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Low-bit quantization and activation management in large language models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and quantization techniques",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do post-training quantization methods handle unusually large activations while preserving language-model accuracy?",
+  "index": 0,
+  "family": "quantization",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

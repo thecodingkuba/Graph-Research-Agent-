@@ -1,0 +1,629 @@
+{
+  "query": "multi view Clustering via kernel",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "gnn",
+  "selector": "ppo",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 6,
+  "seed": 0,
+  "initial_anchors": [
+    "W4393380945",
+    "W2301166038",
+    "W4399039465",
+    "W2808465901",
+    "W4400524870"
+  ],
+  "training": true,
+  "focus_terms": [
+    "multi-view clustering",
+    "kernel methods",
+    "data fusion"
+  ],
+  "focused_retry": false,
+  "required_concepts": [],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "multi view kernel fusion for clustering accuracy",
+      "picked": "W2780925023",
+      "title": "A Survey on Multi-View Clustering",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4393380945",
+        "W2301166038",
+        "W4399039465",
+        "W2808465901",
+        "W4400524870"
+      ],
+      "shortlist": [
+        {
+          "id": "W2780925023",
+          "score": 0.06967695059244355,
+          "ranks": {
+            "question": 11,
+            "gap": 10,
+            "citation": 15,
+            "embedding": 12
+          }
+        },
+        {
+          "id": "W4367016851",
+          "score": 0.0633630558314024,
+          "ranks": {
+            "question": 12,
+            "gap": 35,
+            "citation": 4,
+            "embedding": 46
+          }
+        },
+        {
+          "id": "W4214876032",
+          "score": 0.051544566544566545,
+          "ranks": {
+            "question": 15,
+            "citation": 12,
+            "embedding": 31
+          }
+        },
+        {
+          "id": "W2301166038",
+          "score": 0.04595669465311533,
+          "ranks": {
+            "question": 2,
+            "gap": 13
+          }
+        }
+      ],
+      "evidence_ids": [
+        1
+      ],
+      "reward": 1,
+      "reward_reason": "new excerpt provides a survey on multi-view clustering which is relevant to the query"
+    },
+    {
+      "step": 2,
+      "gap": "multi view clustering accuracy enhancement techniques",
+      "picked": "W2921065608",
+      "title": "GMC: Graph-Based Multi-View Clustering",
+      "bank_size_before": 1,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4393380945",
+        "W2301166038",
+        "W4399039465",
+        "W2808465901",
+        "W4400524870",
+        "W2780925023"
+      ],
+      "shortlist": [
+        {
+          "id": "W3165231040",
+          "score": 0.06798702232898032,
+          "ranks": {
+            "question": 23,
+            "gap": 21,
+            "citation": 6,
+            "embedding": 1
+          }
+        },
+        {
+          "id": "W3118054267",
+          "score": 0.06484205283626693,
+          "ranks": {
+            "question": 31,
+            "gap": 25,
+            "citation": 1,
+            "embedding": 8
+          }
+        },
+        {
+          "id": "W2921065608",
+          "score": 0.06086136086136086,
+          "ranks": {
+            "question": 39,
+            "gap": 31,
+            "citation": 5,
+            "embedding": 10
+          }
+        },
+        {
+          "id": "W3089039599",
+          "score": 0.054458874458874464,
+          "ranks": {
+            "question": 17,
+            "gap": 15,
+            "embedding": 6
+          }
+        }
+      ],
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "reward": 0,
+      "reward_reason": "The source check found insufficient support for a distinct contribution to this query."
+    },
+    {
+      "step": 3,
+      "gap": "multi view clustering accuracy enhancement techniques",
+      "picked": "W4401878734",
+      "title": "Dual Contrast-Driven Deep Multi-View Clustering",
+      "bank_size_before": 3,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4393380945",
+        "W2301166038",
+        "W4399039465",
+        "W2808465901",
+        "W4400524870",
+        "W2780925023",
+        "W2921065608"
+      ],
+      "shortlist": [
+        {
+          "id": "W3165231040",
+          "score": 0.06846050717746517,
+          "ranks": {
+            "question": 23,
+            "gap": 21,
+            "citation": 4,
+            "embedding": 1
+          }
+        },
+        {
+          "id": "W3118054267",
+          "score": 0.06484205283626693,
+          "ranks": {
+            "question": 31,
+            "gap": 25,
+            "citation": 1,
+            "embedding": 8
+          }
+        },
+        {
+          "id": "W3047358409",
+          "score": 0.05918677763852737,
+          "ranks": {
+            "question": 32,
+            "gap": 28,
+            "citation": 22,
+            "embedding": 12
+          }
+        },
+        {
+          "id": "W4401878734",
+          "score": 0.053535542779592264,
+          "ranks": {
+            "question": 33,
+            "gap": 24,
+            "citation": 43,
+            "embedding": 36
+          }
+        }
+      ],
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: Specifically, our method employs dual contrasting losses: a dynamic cluster diffusion loss to maximize the distance between different clusters and a reliable neighbor-guided positive alignment loss to enhance compactness within each cluster."
+    },
+    {
+      "step": 4,
+      "gap": "multi view clustering accuracy enhancement techniques",
+      "picked": "W4360753265",
+      "title": "Efficient Multi-View Clustering via Unified and Discrete Bipartite Graph Learning",
+      "bank_size_before": 5,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4393380945",
+        "W2301166038",
+        "W4399039465",
+        "W2808465901",
+        "W4400524870",
+        "W2780925023",
+        "W2921065608",
+        "W4401878734"
+      ],
+      "shortlist": [
+        {
+          "id": "W3165231040",
+          "score": 0.06754138953040635,
+          "ranks": {
+            "question": 23,
+            "gap": 21,
+            "citation": 8,
+            "embedding": 1
+          }
+        },
+        {
+          "id": "W3118054267",
+          "score": 0.06498210885867589,
+          "ranks": {
+            "question": 31,
+            "gap": 24,
+            "citation": 1,
+            "embedding": 8
+          }
+        },
+        {
+          "id": "W4360753265",
+          "score": 0.0646498599439776,
+          "ranks": {
+            "question": 8,
+            "gap": 40,
+            "citation": 15,
+            "embedding": 24
+          }
+        },
+        {
+          "id": "W4287891019",
+          "score": 0.06433047669611791,
+          "ranks": {
+            "question": 16,
+            "gap": 14,
+            "citation": 11,
+            "embedding": 36
+          }
+        }
+      ],
+      "evidence_ids": [
+        6,
+        7
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: Specifically, the anchor-based subspace learning is incorporated to learn the view-specific bipartite graphs from multiple views, upon which the bipartite graph fusion is leveraged to learn a view-consensus bipartite graph with adaptive weight learning."
+    },
+    {
+      "step": 5,
+      "gap": "multi view clustering accuracy enhancement techniques",
+      "picked": "W3165231040",
+      "title": "Consensus Graph Learning for Multi-View Clustering",
+      "bank_size_before": 7,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4393380945",
+        "W2301166038",
+        "W4399039465",
+        "W2808465901",
+        "W4400524870",
+        "W2780925023",
+        "W2921065608",
+        "W4401878734",
+        "W4360753265"
+      ],
+      "shortlist": [
+        {
+          "id": "W3165231040",
+          "score": 0.0678352478906767,
+          "ranks": {
+            "question": 22,
+            "gap": 21,
+            "citation": 8,
+            "embedding": 1
+          }
+        },
+        {
+          "id": "W3118054267",
+          "score": 0.06480614103564925,
+          "ranks": {
+            "question": 30,
+            "gap": 24,
+            "citation": 1,
+            "embedding": 10
+          }
+        },
+        {
+          "id": "W4287891019",
+          "score": 0.06457396557294917,
+          "ranks": {
+            "question": 15,
+            "gap": 14,
+            "citation": 11,
+            "embedding": 37
+          }
+        },
+        {
+          "id": "W4212873158",
+          "score": 0.06449788362611321,
+          "ranks": {
+            "question": 18,
+            "gap": 13,
+            "citation": 20,
+            "embedding": 19
+          }
+        }
+      ],
+      "evidence_ids": [
+        8,
+        9
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: However, most existing methods directly learn a similarity graph from original multi-view features, which inevitably contain noises and redundancy information."
+    },
+    {
+      "step": 6,
+      "gap": "multi view clustering accuracy enhancement techniques",
+      "picked": "W4319878807",
+      "title": "Projective Incomplete Multi-View Clustering",
+      "bank_size_before": 9,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4393380945",
+        "W2301166038",
+        "W4399039465",
+        "W2808465901",
+        "W4400524870",
+        "W2780925023",
+        "W2921065608",
+        "W4401878734",
+        "W4360753265",
+        "W3165231040"
+      ],
+      "shortlist": [
+        {
+          "id": "W4367016851",
+          "score": 0.06749125385554888,
+          "ranks": {
+            "question": 10,
+            "gap": 7,
+            "citation": 10,
+            "embedding": 43
+          }
+        },
+        {
+          "id": "W4289341676",
+          "score": 0.06453152111046848,
+          "ranks": {
+            "question": 20,
+            "gap": 16,
+            "citation": 5,
+            "embedding": 31
+          }
+        },
+        {
+          "id": "W4320713010",
+          "score": 0.053969494693830285,
+          "ranks": {
+            "question": 35,
+            "gap": 30,
+            "citation": 24,
+            "embedding": 41
+          }
+        },
+        {
+          "id": "W4319878807",
+          "score": 0.05366913437021803,
+          "ranks": {
+            "question": 42,
+            "gap": 37,
+            "citation": 48,
+            "embedding": 9
+          }
+        }
+      ],
+      "evidence_ids": [
+        10,
+        11
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: It limits the application of MVC, because there are always missing views in practical situations."
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W2780925023",
+      "title": "A Survey on Multi-View Clustering",
+      "abstract_sha256": "e27981f4957bed4c6871e0083593e9df93460679b9df4ec56f21264c4b8ec664",
+      "start": 319,
+      "end": 477,
+      "excerpt": "Although recently, multi-view clustering (MVC) methods have been developed rapidly, there has not been a survey to summarize and analyze the current progress.",
+      "facet": "short topic",
+      "claim": "there has not been a survey to summarize and analyze the current progress of multi-view clustering",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W2921065608",
+      "title": "GMC: Graph-Based Multi-View Clustering",
+      "abstract_sha256": "12b61aca3ce77641aad5fdc15a9b5969fd94f6af78250da8a55bba34fa12336a",
+      "start": 91,
+      "end": 261,
+      "excerpt": "However, most existing methods do not give sufficient consideration to weights of different views and require an additional clustering step to produce the final clusters.",
+      "facet": "short topic",
+      "claim": "most existing methods do not give sufficient consideration to weights of different views and require an additional clustering step to produce the final clusters",
+      "qualifier": "",
+      "relation": "conflicts"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W2921065608",
+      "title": "GMC: Graph-Based Multi-View Clustering",
+      "abstract_sha256": "12b61aca3ce77641aad5fdc15a9b5969fd94f6af78250da8a55bba34fa12336a",
+      "start": 463,
+      "end": 560,
+      "excerpt": "GMC takes the data graph matrices of all views and fuses them to generate a unified graph matrix.",
+      "facet": "short topic",
+      "claim": "GMC takes the data graph matrices of all views and fuses them to generate a unified graph matrix",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 4,
+      "paper_id": "W4401878734",
+      "title": "Dual Contrast-Driven Deep Multi-View Clustering",
+      "abstract_sha256": "674007631710ee0be8434b57cbfa089d756135f8f77fffeb51391032eeb62c9d",
+      "start": 328,
+      "end": 481,
+      "excerpt": "To tackle this issue, we propose a new deep multi-view clustering network with a dual contrastive mechanism to learn clustering-friendly representations.",
+      "facet": "short topic",
+      "claim": "proposes a new deep multi-view clustering network",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 5,
+      "paper_id": "W4401878734",
+      "title": "Dual Contrast-Driven Deep Multi-View Clustering",
+      "abstract_sha256": "674007631710ee0be8434b57cbfa089d756135f8f77fffeb51391032eeb62c9d",
+      "start": 482,
+      "end": 723,
+      "excerpt": "Specifically, our method employs dual contrasting losses: a dynamic cluster diffusion loss to maximize the distance between different clusters and a reliable neighbor-guided positive alignment loss to enhance compactness within each cluster.",
+      "facet": "short topic",
+      "claim": "employs dual contrasting losses",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 6,
+      "paper_id": "W4360753265",
+      "title": "Efficient Multi-View Clustering via Unified and Discrete Bipartite Graph Learning",
+      "abstract_sha256": "823e09dcc5b9ba15928e5703242673dfa6af67496c8c97c7905b772c3452c6be",
+      "start": 156,
+      "end": 277,
+      "excerpt": "First, they often suffer from high computational complexity, which restricts their applications in large-scale scenarios.",
+      "facet": "short topic",
+      "claim": "First, they often suffer from high computational complexity, which restricts their applications in large-scale scenarios.",
+      "qualifier": "",
+      "relation": "conflicts"
+    },
+    {
+      "evidence_id": 7,
+      "paper_id": "W4360753265",
+      "title": "Efficient Multi-View Clustering via Unified and Discrete Bipartite Graph Learning",
+      "abstract_sha256": "823e09dcc5b9ba15928e5703242673dfa6af67496c8c97c7905b772c3452c6be",
+      "start": 781,
+      "end": 1034,
+      "excerpt": "Specifically, the anchor-based subspace learning is incorporated to learn the view-specific bipartite graphs from multiple views, upon which the bipartite graph fusion is leveraged to learn a view-consensus bipartite graph with adaptive weight learning.",
+      "facet": "short topic",
+      "claim": "Third, many of them rely on the k -means for discretization of the spectral embeddings, which lack the ability to directly learn the graph with discrete cluster structure.",
+      "qualifier": "",
+      "relation": "conflicts"
+    },
+    {
+      "evidence_id": 8,
+      "paper_id": "W3165231040",
+      "title": "Consensus Graph Learning for Multi-View Clustering",
+      "abstract_sha256": "292c8cd41f22ad4734acd415df18627e1b7cf14f9d087f69b6e78a2fb67ea30a",
+      "start": 137,
+      "end": 296,
+      "excerpt": "However, most existing methods directly learn a similarity graph from original multi-view features, which inevitably contain noises and redundancy information.",
+      "facet": "short topic",
+      "claim": "To address the issue of inaccurate similarity graph learned from original multi-view features, a novel multi-view clustering method is proposed.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 9,
+      "paper_id": "W3165231040",
+      "title": "Consensus Graph Learning for Multi-View Clustering",
+      "abstract_sha256": "292c8cd41f22ad4734acd415df18627e1b7cf14f9d087f69b6e78a2fb67ea30a",
+      "start": 297,
+      "end": 422,
+      "excerpt": "The learned similarity graph is inaccurate and is insufficient to depict the underlying cluster structure of multi-view data.",
+      "facet": "short topic",
+      "claim": "The learned similarity graph is inaccurate and insufficient to depict the underlying cluster structure of multi-view data.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 10,
+      "paper_id": "W4319878807",
+      "title": "Projective Incomplete Multi-View Clustering",
+      "abstract_sha256": "35d96531124af86ad0bee6751bf97a754d4965307d11f2682fdfc9f45c74c3f1",
+      "start": 244,
+      "end": 395,
+      "excerpt": "Compared with single-view clustering, MVC improves clustering performance by exploiting complementary and consistent information among different views.",
+      "facet": "short topic",
+      "claim": "improves clustering performance by exploiting complementary and consistent information among different views",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 11,
+      "paper_id": "W4319878807",
+      "title": "Projective Incomplete Multi-View Clustering",
+      "abstract_sha256": "35d96531124af86ad0bee6751bf97a754d4965307d11f2682fdfc9f45c74c3f1",
+      "start": 517,
+      "end": 614,
+      "excerpt": "It limits the application of MVC, because there are always missing views in practical situations.",
+      "facet": "short topic",
+      "claim": "solves the incomplete MVC problem",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {},
+  "tokens": 24365,
+  "stop_reason": "read budget",
+  "answer": {
+    "findings": [
+      {
+        "text": "“Although recently, multi-view clustering (MVC) methods have been developed rapidly, there has not been a survey to summarize and analyze the current progress.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“To tackle this issue, we propose a new deep multi-view clustering network with a dual contrastive mechanism to learn clustering-friendly representations.”",
+        "refs": [
+          4
+        ]
+      },
+      {
+        "text": "“Specifically, our method employs dual contrasting losses: a dynamic cluster diffusion loss to maximize the distance between different clusters and a reliable neighbor-guided positive alignment loss to enhance compactness within each cluster.”",
+        "refs": [
+          5
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "text": "Compare Dual Contrast-Driven Deep Multi-View Clustering with existing methods, measuring improved clustering performance.",
+        "refs": [
+          4,
+          5
+        ]
+      }
+    ],
+    "limitations": [
+      "How does the dynamic cluster diffusion loss contribute to the clustering process?",
+      "What is the impact of the reliable neighbor-guided positive alignment loss on the clustering outcome?"
+    ]
+  }
+}

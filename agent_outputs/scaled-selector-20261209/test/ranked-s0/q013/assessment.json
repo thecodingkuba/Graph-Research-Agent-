@@ -1,0 +1,362 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“It combines a fully direct probabilistic model (minimizing a photometric error) with consistent, joint optimization of all model parameters, including geometry-represented as inverse depth in a reference frame-and camera motion.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"It combines a fully direct probabilistic model (minimizing a photometric error) with consistent, joint optimization of all model parameters, including geometry-represented as inverse depth in a reference frame-and camera motion.\"",
+      "reason": "\"It combines a fully direct probabilistic model (minimizing a photometric error) with consistent, joint optimization of all model parameters, including geometry-represented as inverse depth in a reference frame-and camera motion.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.\"",
+      "reason": "The excerpt directly supports the finding by stating that the semidirect VO (SVO) uses direct methods for tracking and triangulating pixels with high image gradients, while relying on feature-based methods for joint optimization of structure and motion.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our algorithm successfully leverages the outstanding properties of event cameras to track fast camera motions while recovering a semidense three-dimensional (3-D) map of the environment.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Our algorithm successfully leverages the outstanding properties of event cameras to track fast camera motions while recovering a semidense three-dimensional (3-D) map of the environment.\"",
+      "reason": "The excerpt directly supports the finding by stating that the algorithm tracks fast camera motions using event cameras, which is relevant to the question of how visual odometry systems estimate camera motion when some objects move independently of the camera.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To achieve this, we combine a novel, event-based tracking approach based on image-to-model alignment with a recent event-based 3-D reconstruction algorithm in a parallel fashion.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"To achieve this, we combine a novel, event-based tracking approach based on image-to-model alignment with a recent event-based 3-D reconstruction algorithm in a parallel fashion.\"",
+      "reason": "\"To achieve this, we combine a novel, event-based tracking approach based on image-to-model alignment with a recent event-based 3-D reconstruction algorithm in a parallel fashion.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our method can recover NeRFs during very fast motion and in high-dynamic-range conditions where frame-based approaches fail.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"Our method can recover NeRFs during very fast motion and in high-dynamic-range conditions where frame-based approaches fail.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method can recover NeRFs during fast motion and high dynamic range conditions, which aligns with the question about visual odometry systems estimating camera motion in fast and dynamic scenarios.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“It combines a fully direct probabilistic model (minimizing a photometric error) with consistent, joint optimization of all model parameters, including geometry-represented as inverse depth in a reference frame-and camera motion.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a fully direct probabilistic model (minimizing photometric error) is combined with consistent, joint optimization of all model parameters, including camera motion and geometry (represented as inverse depth in a reference frame)."
+      },
+      {
+        "text": "“Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a semidirect VO (SVO) that uses direct methods for tracking and triangulating pixels with high image gradients, and relies on feature-based methods for joint optimization of structure and motion, which addresses the scenario where some objects move independently of a"
+      },
+      {
+        "text": "“Our algorithm successfully leverages the outstanding properties of event cameras to track fast camera motions while recovering a semidense three-dimensional (3-D) map of the environment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the algorithm successfully tracks fast camera motions using event cameras, which is relevant to estimating camera motion when objects move independently of the camera."
+      },
+      {
+        "text": "“To achieve this, we combine a novel, event-based tracking approach based on image-to-model alignment with a recent event-based 3-D reconstruction algorithm in a parallel fashion.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a novel, event-based tracking approach based on image-to-model alignment is combined with a recent event-based 3-D reconstruction algorithm in a parallel fashion, which is consistent with the claim."
+      },
+      {
+        "text": "“Our method can recover NeRFs during very fast motion and in high-dynamic-range conditions where frame-based approaches fail.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method can recover NeRFs during very fast motion and in high-dynamic-range conditions, which are relevant to the question of estimating camera motion in scenarios where objects move independently of the camera."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Event-Based Stereo Visual Inertial Odometry (ESVIO) with State-of-the-art approaches, measuring Higher quality NeRFs under severe motion blur.",
+        "basis": "The proposal draws on the concept of ESVIO, which is presented in a letter as a novel event-based stereo visual-inertial odometry method. The source text provides a recognizable basis for the proposed method, as it introduces ESVIO as a new approach.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Direct Sparse Odometry with Feature-based methods, measuring Joint optimization of structure and motion.",
+        "basis": "The sources provide a basis for the proposed method by explaining how Direct Sparse Odometry (DSO) combines a probabilistic model with joint optimization of parameters, including camera motion and structure. The sources also suggest a semidirect VO (",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Computer Vision and Robotics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of camera motion in visual odometry systems with partially independent object movements",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Visual Odometry and Camera Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Visual Odometry and Autonomous Navigation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Monocular Visual Odometry and Camera Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Event-Based Stereo Visual Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Computer Vision and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Visual Odometry and Camera Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Event-Based Stereo Visual Inertial Odometry (ESVIO)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Visual Odometry and Simultaneous Localization and Mapping (SLAM)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Visual Odometry and Simultaneous Localization and Mapping (SLAM)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Visual Odometry and Camera Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Visual Odometry and Structure from Motion (SfM)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "RGB-D Visual Odometry and Background Modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do visual odometry systems estimate camera motion when some objects move independently of the camera?",
+  "index": 13,
+  "family": "visual-odometry",
+  "seed": 0,
+  "arm": "ranked",
+  "checkpoint_sha256": null
+}

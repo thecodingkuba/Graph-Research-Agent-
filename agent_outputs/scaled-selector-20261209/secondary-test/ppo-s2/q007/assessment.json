@@ -1,0 +1,391 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Adaptive binning schemes lead to more stablity of metric rank ordering when the number of bins vary, and is also recommended.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "Adaptive binning schemes lead to more stablity of metric rank ordering when the number of bins vary, and is also recommended.",
+      "reason": "The excerpt directly supports the finding by stating that adaptive binning schemes improve stability in metric rank ordering, which is relevant to evaluating probability calibration in scenarios with varying numbers of bins.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Adaptive binning schemes",
+          "margin": -2.625223159790039,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.”",
+      "refs": [
+        4
+      ],
+      "direct": true,
+      "witness": "We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.",
+      "reason": "The excerpt directly supports the finding by stating that conditioning on the class and using the L2 norm improve calibration evaluations and metric consistency.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "conditioning on the class",
+          "margin": 0.8835477828979492,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“We examine three strong generative models—T5, BART, and GPT-2—and study whether their probabilities on QA tasks are well calibrated, finding the answer is a relatively emphatic no.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "We examine three strong generative models—T5, BART, and GPT-2—and study whether their probabilities on QA tasks are well calibrated, finding the answer is a relatively emphatic no.",
+      "reason": "The excerpt directly supports the finding by evaluating three generative models (T5, BART, and GPT-2) and finding that their probabilities on QA tasks are not well calibrated.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "relatively emphatic no",
+          "margin": -0.2909255027770996,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We then fit calibration parameters that cause the prediction for this input to be uniform across answers.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"We then fit calibration parameters that cause the prediction for this input to be uniform across answers.\"",
+      "reason": "The excerpt directly supports the finding by stating that calibration parameters are fitted to make predictions uniform across answers, which is a method for evaluating probability calibration.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.\"",
+      "reason": "The excerpt directly supports the finding by stating that the existing definition for calibration of regression uncertainty has limitations in distinguishing between informative and non-informative predictions, which is relevant to evaluating and calibrating a",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Adaptive binning schemes lead to more stablity of metric rank ordering when the number of bins vary, and is also recommended.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that adaptive binning schemes lead to more stability of metric rank ordering when the number of bins vary, which is consistent with the claim that adaptive binning schemes are recommended."
+      },
+      {
+        "text": "“We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that conditioning on the class leads to more effective calibration evaluations and that using the L2 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency."
+      },
+      {
+        "text": "“We examine three strong generative models—T5, BART, and GPT-2—and study whether their probabilities on QA tasks are well calibrated, finding the answer is a relatively emphatic no.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim by examining three strong generative models (T5, BART, and GPT-2) and finding that their probabilities on QA tasks are not well calibrated, which aligns with the claim."
+      },
+      {
+        "text": "“We then fit calibration parameters that cause the prediction for this input to be uniform across answers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that calibration parameters are fitted to make predictions uniform across answers, which is relevant to evaluating probability calibration in settings with few examples in confidence bins."
+      },
+      {
+        "text": "“We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions, which aligns with the claim about the limitations of the existing definition for model's "
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Adaptive binning schemes with L2 norm, measuring More stable metric rank ordering and improved calibration evaluations.",
+        "basis": "The proposal draws on the sources' discussion of adaptive binning schemes and the L2 norm for improving calibration evaluations. However, the sources do not explicitly compare Adaptive binning schemes with L2 norm in the context of handling few bins.",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Conditioning on the class with No conditioning, measuring More effective calibration evaluations.",
+        "basis": "The proposal suggests comparing two methods (Conditioning on the class with No conditioning) to evaluate model's probability calibration. The sources suggest that adaptive binning schemes can improve the stability of metric rank ordering when the bin",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12,
+      14,
+      15,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Classifier calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Few-shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Measuring Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Model Calibration and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Model Calibration and Few-Shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Evaluating and Calibrating Uncertainty Prediction in Regression Tasks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Neural Networks and Out-of-Distribution Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Deep Neural Networks and Class Imbalanced Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "model evaluation and calibration",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Adaptive temperature scaling and deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Probability Calibration and Calibration Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "model calibration and evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Evaluation of Model Calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Model Evaluation and Calibration",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.”",
+        "refs": [
+          4
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of using adaptive binning schemes on the stability of metric rank ordering?",
+      "How does conditioning on the class affect the effectiveness of calibration evaluations?"
+    ]
+  },
+  "query": "How can a model's probability calibration be evaluated when some confidence bins contain few examples?",
+  "index": 7,
+  "family": "probabilistic-calibration",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "73653aa1ced96b04d4b8ea67d0608b387489ec44da69bad3e1fac126db6de569"
+}

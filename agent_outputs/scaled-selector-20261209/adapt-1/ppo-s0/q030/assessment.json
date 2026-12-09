@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.8333333333333334,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“PSNNs with single/cascaded photonic spiking neurons are experimentally demonstrated to realize hardware-algorithm collaborative computing, showing the capability to perform classification tasks with a supervised learning algorithm, which paves the way for a multilayer PSNN that can handle complex tasks.”",
+      "refs": [
+        2
+      ],
+      "direct": true,
+      "witness": "PSNNs with single/cascaded photonic spiking neurons are experimentally demonstrated to realize hardware-algorithm collaborative computing, showing the capability to perform classification tasks with a supervised learning algorithm, which paves the way for a multilayer PSNN that can handle complex tasks.",
+      "reason": "The excerpt directly supports the finding by stating that PSNNs with single/cascaded photonic spiking neurons can perform classification tasks with a supervised learning algorithm, which is a concrete part of the answer to the task of learning in spiking neu-",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classification",
+          "margin": 3.7256064414978027,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“We experimentally trained a three-layer, four-port silicon photonic neural network with programmable phase shifters and optical power monitoring to solve classification tasks using \"in situ backpropagation,\" a photonic analog of the most popular method to train conventional neural networks.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"We experimentally trained a three-layer, four-port silicon photonic neural network with programmable phase shifters and optical power monitoring to solve classification tasks using \"in situ backpropagation,\" a photonic analog of the most popular method to train conventional neural networks.\"",
+      "reason": "This excerpt directly supports the finding by providing a precise description of the experimental training process and the method used, which is in situ backpropagation.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“PSNNs with single/cascaded photonic spiking neurons are experimentally demonstrated to realize hardware-algorithm collaborative computing, showing the capability to perform classification tasks with a supervised learning algorithm, which paves the way for a multilayer PSNN that can handle complex tasks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that PSNNs with single/cascaded photonic spiking neurons are experimentally demonstrated to realize hardware-algorithm collaborative computing and perform classification tasks with a supervised learning algorithm, which is consistent with the claim."
+      },
+      {
+        "text": "“We experimentally trained a three-layer, four-port silicon photonic neural network with programmable phase shifters and optical power monitoring to solve classification tasks using \"in situ backpropagation,\" a photonic analog of the most popular method to train conventional neural networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing experimental evidence that a three-layer, four-port silicon photonic neural network was trained using in situ backpropagation, which is consistent with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare in situ backpropagation with conventional neural networks, measuring solve classification tasks.",
+        "basis": "The sources provide evidence of the nonlinear dynamics and fundamental building blocks of spiking neural networks (PSNN), which could support the proposed experiment. However, the sources do not explicitly compare in situ backpropagation with other, ",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare photonic in-memory platform with isolated computing devices, measuring emulate a spiking neural network.",
+        "basis": "The source text provides experimental demonstrations of nonlinear neuron-like dynamics, including temporal integration, threshold, spike generation, refractory period, inhibitory behavior, and cascadability. These dynamics are crucial for the spiking",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Neural Networks and Spiking Neurons",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spiking neural networks and spike-timing dependent plasticity",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Photonic Spiking Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Task-driven Spiking Neural Networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Photonic Neural Networks and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spiking neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Neural Networks and Computing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spiking neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "neural networks and learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "spiking neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Neural Networks and Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spiking neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“PSNNs with single/cascaded photonic spiking neurons are experimentally demonstrated to realize hardware-algorithm collaborative computing, showing the capability to perform classification tasks with a supervised learning algorithm, which paves the way for a multilayer PSNN that can handle complex tasks.”",
+        "refs": [
+          2
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the limitations of the photonic in-memory platform in terms of scalability and integration with existing computing systems?",
+      "How does the performance of the PSNN hardware compare to traditional neural network implementations in terms of energy efficiency and speed?"
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Task  Learning in Spiking Neural Networks",
+  "index": 30,
+  "family": "Domain Adaptation and Few-Shot Learning",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "0fd0aa054ca74c9ba4b35bdf5a411029f1cadc2de735ba04e45e33898b90a7a1"
+}

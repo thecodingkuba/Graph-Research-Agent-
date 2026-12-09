@@ -203,7 +203,7 @@ def episode(corpus, job, weights, base):
     db = next(Path("/inputs/bm25").glob("*.db"))
     clone.lexical.db = sqlite3.connect(db.as_uri() + "?mode=ro&immutable=1", uri=True)
     # Give each independently scheduled rollout a recorded reproducible action stream.
-    gen = torch.Generator().manual_seed(job["action_seed"] if not job.get("kind") else job["seed"])
+    gen = torch.Generator().manual_seed(job.get("action_seed", job["seed"]))
 
     class Policy(Selector):
         def forward(self, features):
@@ -211,12 +211,16 @@ def episode(corpus, job, weights, base):
             dist.sample = lambda: torch.multinomial(dist.probs, 1, generator=gen).squeeze(0)
             return dist, value
 
-    model = Policy().eval()
-    model.load_state_dict(torch.load(io.BytesIO(weights), weights_only=True))
     llm = ScopedRewardModel(base, cache_dir=Path("/tmp/research-llm-cache") / str(job["seed"]))
     try:
         with tempfile.TemporaryDirectory() as scratch:
             directory = Path(scratch)
+            if job.get("search_phase"):
+                from src.research.search_rollout import research_rollout
+
+                return research_rollout(clone, job, weights, llm, directory, gen)
+            model = Policy().eval()
+            model.load_state_dict(torch.load(io.BytesIO(weights), weights_only=True))
             if job.get("kind"):
                 return evaluate_trace(clone, job, model, llm, directory)
             state, trajectory = run_session(
@@ -257,7 +261,7 @@ def episode(corpus, job, weights, base):
     gpu="L40S",
     volumes={"/inputs": inputs},
     cpu=(2, 2),
-    memory=(8192, 8192),
+    memory=(8192, 16384),
     max_containers=8,
     timeout=600,
     startup_timeout=90,

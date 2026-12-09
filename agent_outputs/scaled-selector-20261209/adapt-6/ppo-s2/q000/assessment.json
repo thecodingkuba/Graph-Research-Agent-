@@ -1,0 +1,172 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Unlike existing joint or alignment multi-view representation learning methods that cannot simultaneously utilize the consensus and complementary properties of multi-view data to learn inter-view shared and intra-view specific representations, SMDDRL comprehensively exploits the consensus and complementary properties as well as learns both shared and specific representations by employing the shared and specific representation learning network.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Unlike existing joint or alignment multi-view representation learning methods that cannot simultaneously utilize the consensus and complementary properties of multi-view data to learn inter-view shared and intra-view specific representations, SMDDRL comprehensively exploits the consensus and complementary properties as well as learns both shared andspecific",
+      "reason": "The excerpt directly supports the finding by comparing SMDDRL to existing methods and stating that SMDDRL learns both shared and specific representations.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Instead of directly fusing multiple affinity matrices, COMVSC optimally integrates discriminative partition-level information, which is helpful to eliminate noise among data.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Instead of directly fusing multiple affinity matrices, COMVSC optimally integrates discriminative partition-level information, which is helpful to eliminate noise among data.",
+      "reason": "The excerpt directly supports the finding by stating that COMVSC optimally integrates discriminative partition-level information, which is stated to be helpful for eliminating noise among data.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "COMVSC optimally integrates discriminative partition-level information",
+          "margin": -13.961277961730957,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Moreover, the affinity matrices, consensus representation and final clustering labels matrix are learned simultaneously in a unified framework.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Moreover, the affinity matrices, consensus representation and final clustering labels matrix are learned simultaneously in a unified framework.\"",
+      "reason": "This excerpt directly supports the finding by stating that all three components (affinity matrices, consensus representation, and final clustering labels matrix) are learned together in a unified framework.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Unlike existing joint or alignment multi-view representation learning methods that cannot simultaneously utilize the consensus and complementary properties of multi-view data to learn inter-view shared and intra-view specific representations, SMDDRL comprehensively exploits the consensus and complementary properties as well as learns both shared and specific representations by employing the shared and specific representation learning network.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by rephrasing and reinforcing the statement about SMDDRL's ability to utilize consensus and complementary properties of multi-view data, and its capability to learn both shared and specific representations."
+      },
+      {
+        "text": "“Instead of directly fusing multiple affinity matrices, COMVSC optimally integrates discriminative partition-level information, which is helpful to eliminate noise among data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the title 'Consensus One-Step Multi-View Subspace Clustering' directly supports the claim by stating that COMVSC optimally integrates discriminative partition-level information, which is helpful to eliminate noise among data."
+      },
+      {
+        "text": "“Moreover, the affinity matrices, consensus representation and final clustering labels matrix are learned simultaneously in a unified framework.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the affinity matrices, consensus representation, and final clustering labels matrix are learned simultaneously in a unified framework."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Multi-view Semi-Supervised Learning with Consensus with Direct fusion of multiple affinity matrices, measuring Improved robustness and integration of discriminative partition-level information.",
+        "basis": "The proposal draws on the concept of Multi-view Semi-Supervised Learning with Consensus (SMDDRL) from the source text, which emphasizes the importance of both consensus and complementary properties of multi-view data. It also mentions the direct use,",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Multi-view Semi-supervised Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-view Semi-supervised Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Multi-view Semi-supervised Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-view Semi-supervised Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Semi-supervised Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-view Semi-supervised Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Semi-Supervised Learning and Subspace Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-view Semi-supervised Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Multi-view Semi-supervised Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-view Semi-supervised Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Multi-View Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-view Semi-supervised Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "Multi-view Semi-supervised Learning with Consensus",
+  "index": 0,
+  "family": "Face and Expression Recognition",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "efe3a01e2ee189b7f90e64ad5232634e462d205f59d8b50c5337f2809fc39116"
+}

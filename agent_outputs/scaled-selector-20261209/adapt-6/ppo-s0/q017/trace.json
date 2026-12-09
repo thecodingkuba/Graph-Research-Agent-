@@ -1,0 +1,576 @@
+{
+  "query": "detection of lung nodules with a unet convolutional neural network",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "gnn",
+  "selector": "ppo",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 6,
+  "seed": 0,
+  "initial_anchors": [
+    "W3217412913",
+    "W2997315966",
+    "W4391878291",
+    "W2734776202",
+    "W2971017576"
+  ],
+  "training": true,
+  "focus_terms": [
+    "lung nodule detection",
+    "UNET CNN",
+    "CT imaging"
+  ],
+  "focused_retry": false,
+  "required_concepts": [],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "identification of optimal hyperparameters for UNet architectures",
+      "picked": "W2732063980",
+      "title": "Central focused convolutional neural networks: Developing a data-driven model for lung nodule segmentation",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W3217412913",
+        "W2997315966",
+        "W4391878291",
+        "W2734776202",
+        "W2971017576"
+      ],
+      "shortlist": [
+        {
+          "id": "W2732063980",
+          "score": 0.05603706861166367,
+          "ranks": {
+            "question": 9,
+            "citation": 8,
+            "embedding": 21
+          }
+        },
+        {
+          "id": "W2524399695",
+          "score": 0.05076106689009915,
+          "ranks": {
+            "question": 28,
+            "citation": 2,
+            "embedding": 24
+          }
+        },
+        {
+          "id": "W2999759831",
+          "score": 0.0410958904109589,
+          "ranks": {
+            "question": 13,
+            "embedding": 13
+          }
+        },
+        {
+          "id": "W2322371438",
+          "score": 0.04048982816511949,
+          "ranks": {
+            "question": 23,
+            "citation": 1
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "reward": 0,
+      "reward_reason": "No supported excerpt."
+    },
+    {
+      "step": 2,
+      "gap": "optimization of UNet hyperparameters for lung nodule detection",
+      "picked": "W2751924564",
+      "title": "Lung Cancer Detection and Classification with 3D Convolutional Neural Network (3D-CNN)",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W3217412913",
+        "W2997315966",
+        "W4391878291",
+        "W2734776202",
+        "W2971017576"
+      ],
+      "shortlist": [
+        {
+          "id": "W2598574140",
+          "score": 0.04940510298142527,
+          "ranks": {
+            "question": 17,
+            "gap": 29,
+            "embedding": 22
+          }
+        },
+        {
+          "id": "W2751924564",
+          "score": 0.04514401999901483,
+          "ranks": {
+            "question": 41,
+            "gap": 36,
+            "embedding": 7
+          }
+        },
+        {
+          "id": "W2424373391",
+          "score": 0.0419047619047619,
+          "ranks": {
+            "question": 10,
+            "gap": 15
+          }
+        },
+        {
+          "id": "W2770853452",
+          "score": 0.03866146848602989,
+          "ranks": {
+            "question": 16,
+            "gap": 21
+          }
+        }
+      ],
+      "evidence_ids": [
+        1
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: a modified U-Net trained on LUNA16 data (CT scans with labeled nodules) was used to first detect nodule candidates in the Kaggle CT scans."
+    },
+    {
+      "step": 3,
+      "gap": "optimization of UNet hyperparameters for lung nodule segmentation",
+      "picked": "W2598574140",
+      "title": "Multiview convolutional neural networks for lung nodule classification",
+      "bank_size_before": 1,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W3217412913",
+        "W2997315966",
+        "W4391878291",
+        "W2734776202",
+        "W2971017576",
+        "W2751924564"
+      ],
+      "shortlist": [
+        {
+          "id": "W2598574140",
+          "score": 0.05130671797338464,
+          "ranks": {
+            "question": 17,
+            "gap": 17,
+            "embedding": 21
+          }
+        },
+        {
+          "id": "W4380537486",
+          "score": 0.040032982890125746,
+          "ranks": {
+            "question": 38,
+            "gap": 45,
+            "embedding": 39
+          }
+        },
+        {
+          "id": "W3126588155",
+          "score": 0.04732525991168032,
+          "ranks": {
+            "question": 29,
+            "gap": 22,
+            "embedding": 19
+          }
+        },
+        {
+          "id": "W2566620708",
+          "score": 0.06690660760428202,
+          "ranks": {
+            "question": 26,
+            "gap": 24,
+            "citation": 3,
+            "embedding": 3
+          }
+        }
+      ],
+      "evidence_ids": [
+        2
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: To find a better way to screen early lung cancer, motivated by the great success of deep learning, we empirically investigate the challenge of classifying lung nodules in computed tomography (CT) in an end‐to‐end manner."
+    },
+    {
+      "step": 4,
+      "gap": "optimization of UNet hyperparameters for lung nodule detection",
+      "picked": "W2999759831",
+      "title": "Deep Learning for Lung Cancer Nodules Detection and Classification in CT Scans",
+      "bank_size_before": 2,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W3217412913",
+        "W2997315966",
+        "W4391878291",
+        "W2734776202",
+        "W2971017576",
+        "W2751924564",
+        "W2598574140"
+      ],
+      "shortlist": [
+        {
+          "id": "W2911282375",
+          "score": 0.06544803592018822,
+          "ranks": {
+            "question": 23,
+            "gap": 27,
+            "citation": 6,
+            "embedding": 8
+          }
+        },
+        {
+          "id": "W2999759831",
+          "score": 0.05595238095238095,
+          "ranks": {
+            "question": 12,
+            "gap": 10,
+            "embedding": 12
+          }
+        },
+        {
+          "id": "W4391878291",
+          "score": 0.04813947436898257,
+          "ranks": {
+            "question": 3,
+            "gap": 1
+          }
+        },
+        {
+          "id": "W2971017576",
+          "score": 0.046153846153846156,
+          "ranks": {
+            "question": 5,
+            "gap": 5
+          }
+        }
+      ],
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: They are divided into two categories—(1) Nodule detection systems, which from the original CT scan detect candidate nodules; and (2) False positive reduction systems, which from a set of given candidate nodules classify them into benign or malignant tumors."
+    },
+    {
+      "step": 5,
+      "gap": "optimization of UNet hyperparameters for lung nodule segmentation",
+      "picked": "W2911282375",
+      "title": "Improving Accuracy of Lung Nodule Classification Using Deep Learning with Focal Loss",
+      "bank_size_before": 4,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W3217412913",
+        "W2997315966",
+        "W4391878291",
+        "W2734776202",
+        "W2971017576",
+        "W2751924564",
+        "W2598574140",
+        "W2999759831"
+      ],
+      "shortlist": [
+        {
+          "id": "W2743008510",
+          "score": 0.06934491192886716,
+          "ranks": {
+            "question": 17,
+            "gap": 18,
+            "citation": 7,
+            "embedding": 4
+          }
+        },
+        {
+          "id": "W2911282375",
+          "score": 0.06723465439390834,
+          "ranks": {
+            "question": 22,
+            "gap": 17,
+            "citation": 6,
+            "embedding": 8
+          }
+        },
+        {
+          "id": "W4393002189",
+          "score": 0.06548697451690227,
+          "ranks": {
+            "question": 21,
+            "gap": 25,
+            "citation": 16,
+            "embedding": 3
+          }
+        },
+        {
+          "id": "W1832115302",
+          "score": 0.062381517998547256,
+          "ranks": {
+            "question": 26,
+            "gap": 20,
+            "citation": 3,
+            "embedding": 33
+          }
+        }
+      ],
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: Our method uses a novel 15-layer 2D deep convolutional neural network architecture for automatic feature extraction and classification of pulmonary candidates as nodule or nonnodule."
+    },
+    {
+      "step": 6,
+      "gap": "optimization of UNet hyperparameters for lung nodule segmentation",
+      "picked": "W4391878291",
+      "title": "Effective lung nodule detection using deep CNN with dual attention mechanisms",
+      "bank_size_before": 6,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W3217412913",
+        "W2997315966",
+        "W4391878291",
+        "W2734776202",
+        "W2971017576",
+        "W2751924564",
+        "W2598574140",
+        "W2999759831",
+        "W2911282375"
+      ],
+      "shortlist": [
+        {
+          "id": "W4321369474",
+          "score": 0.054714215925745,
+          "ranks": {
+            "question": 9,
+            "gap": 29,
+            "citation": 9
+          }
+        },
+        {
+          "id": "W2897755679",
+          "score": 0.06322854466690082,
+          "ranks": {
+            "question": 18,
+            "gap": 13,
+            "citation": 12,
+            "embedding": 40
+          }
+        },
+        {
+          "id": "W1832115302",
+          "score": 0.06304859466898692,
+          "ranks": {
+            "question": 25,
+            "gap": 19,
+            "citation": 4,
+            "embedding": 29
+          }
+        },
+        {
+          "id": "W4391878291",
+          "score": 0.046671404880360104,
+          "ranks": {
+            "question": 3,
+            "gap": 7
+          }
+        }
+      ],
+      "evidence_ids": [
+        7,
+        8
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: These CAD systems are designed to improve lung nodule diagnosis efficiency and accuracy."
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W2751924564",
+      "title": "Lung Cancer Detection and Classification with 3D Convolutional Neural Network (3D-CNN)",
+      "abstract_sha256": "b5a68e22beaf522b4ed6fbf37d1d90ac574a41ec890d82003551086ff2a2a1c7",
+      "start": 483,
+      "end": 630,
+      "excerpt": "Instead, a modified U-Net trained on LUNA16 data (CT scans with labeled nodules) was used to first detect nodule candidates in the Kaggle CT scans.",
+      "facet": "short topic",
+      "claim": "The U-Net nodule detection produced many false positives.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W2598574140",
+      "title": "Multiview convolutional neural networks for lung nodule classification",
+      "abstract_sha256": "78bc9f2cbc01516584775587bbfd66bbae31890a719a4aa00c5ca7a81675642c",
+      "start": 0,
+      "end": 220,
+      "excerpt": "To find a better way to screen early lung cancer, motivated by the great success of deep learning, we empirically investigate the challenge of classifying lung nodules in computed tomography (CT) in an end‐to‐end manner.",
+      "facet": "short topic",
+      "claim": "optimization of UNet hyperparameters for lung nodule segmentation",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W2999759831",
+      "title": "Deep Learning for Lung Cancer Nodules Detection and Classification in CT Scans",
+      "abstract_sha256": "16899841813062f46240de82680a961a9f6fb1d836d69abab488687440cf7f46",
+      "start": 633,
+      "end": 890,
+      "excerpt": "They are divided into two categories—(1) Nodule detection systems, which from the original CT scan detect candidate nodules; and (2) False positive reduction systems, which from a set of given candidate nodules classify them into benign or malignant tumors.",
+      "facet": "short topic",
+      "claim": "optimization of UNet hyperparameters for lung nodule detection",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 4,
+      "paper_id": "W2999759831",
+      "title": "Deep Learning for Lung Cancer Nodules Detection and Classification in CT Scans",
+      "abstract_sha256": "16899841813062f46240de82680a961a9f6fb1d836d69abab488687440cf7f46",
+      "start": 1059,
+      "end": 1130,
+      "excerpt": "Comparison between the different techniques is presented and discussed.",
+      "facet": "short topic",
+      "claim": "optimization of UNet hyperparameters for lung nodule detection",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 5,
+      "paper_id": "W2911282375",
+      "title": "Improving Accuracy of Lung Nodule Classification Using Deep Learning with Focal Loss",
+      "abstract_sha256": "5b13b7e55e173ef44e809bfc1b29c5fa1ce659a4be603f6b0c785703881c699c",
+      "start": 299,
+      "end": 481,
+      "excerpt": "Our method uses a novel 15-layer 2D deep convolutional neural network architecture for automatic feature extraction and classification of pulmonary candidates as nodule or nonnodule.",
+      "facet": "short topic",
+      "claim": "application of UNet architecture for lung nodule segmentation",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 6,
+      "paper_id": "W2911282375",
+      "title": "Improving Accuracy of Lung Nodule Classification Using Deep Learning with Focal Loss",
+      "abstract_sha256": "5b13b7e55e173ef44e809bfc1b29c5fa1ce659a4be603f6b0c785703881c699c",
+      "start": 482,
+      "end": 588,
+      "excerpt": "Focal loss function is then applied to the training process to boost classification accuracy of the model.",
+      "facet": "short topic",
+      "claim": "application of focal loss function for training deep learning models",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 7,
+      "paper_id": "W4391878291",
+      "title": "Effective lung nodule detection using deep CNN with dual attention mechanisms",
+      "abstract_sha256": "243e517e5f3fdc1a344e5639aa6c8f5b072645f85244c62bc98afc65cb54ec79",
+      "start": 742,
+      "end": 948,
+      "excerpt": "In this study, a bespoke convolutional neural network (CNN) with a dual attention mechanism was created, which was especially crafted to concentrate on the most important elements in images of lung nodules.",
+      "facet": "short topic",
+      "claim": "a bespoke convolutional neural network (CNN) with a dual attention mechanism was created",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 8,
+      "paper_id": "W4391878291",
+      "title": "Effective lung nodule detection using deep CNN with dual attention mechanisms",
+      "abstract_sha256": "243e517e5f3fdc1a344e5639aa6c8f5b072645f85244c62bc98afc65cb54ec79",
+      "start": 653,
+      "end": 741,
+      "excerpt": "These CAD systems are designed to improve lung nodule diagnosis efficiency and accuracy.",
+      "facet": "short topic",
+      "claim": "these systems make use of cutting-edge deep learning architectures",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {},
+  "tokens": 22665,
+  "stop_reason": "read budget",
+  "answer": {
+    "findings": [
+      {
+        "text": "“Instead, a modified U-Net trained on LUNA16 data (CT scans with labeled nodules) was used to first detect nodule candidates in the Kaggle CT scans.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“To find a better way to screen early lung cancer, motivated by the great success of deep learning, we empirically investigate the challenge of classifying lung nodules in computed tomography (CT) in an end‐to‐end manner.”",
+        "refs": [
+          2
+        ]
+      },
+      {
+        "text": "“Our method uses a novel 15-layer 2D deep convolutional neural network architecture for automatic feature extraction and classification of pulmonary candidates as nodule or nonnodule.”",
+        "refs": [
+          5
+        ]
+      },
+      {
+        "text": "“Focal loss function is then applied to the training process to boost classification accuracy of the model.”",
+        "refs": [
+          6
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "text": "Compare Unet convolutional neural network with False positive reduction systems, measuring Accuracy of nodule detection.",
+        "refs": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "text": "Compare Focal loss function with No specific comparator mentioned, measuring Classification accuracy of the model.",
+        "refs": [
+          5,
+          6
+        ]
+      }
+    ],
+    "limitations": [
+      "What is the impact of dual attention mechanisms on the accuracy of lung nodule detection?",
+      "How does the use of a 15-layer 2D deep convolutional neural network architecture affect the detection of lung nodules?"
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Learning a single multilingual model with fewer parameters is therefore a challenging but potentially beneficial objective.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Learning a single multilingual model with fewer parameters is therefore a challenging but potentially beneficial objective.\"",
+      "reason": "The excerpt directly supports the finding by stating that learning a single multilingual model with fewer parameters is challenging but potentially beneficial.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The multilingual models outperform strong monolingual ones in low-resource as well as full-resource settings, and use fewer parameters, thus confirming their computational efficiency and the utility of cross-language transfer.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The multilingual models outperform strong monolingual ones in low-resource as well as full-resource settings, and use fewer parameters, thus confirming their computational efficiency and the utility of cross-language transfer.\"",
+      "reason": "The excerpt directly supports the finding by stating that multilingual models outperform monolingual models in both low-resource and full-resource settings, and uses fewer parameters, thus confirming their computational efficiency and the utility of cross-ling",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Learning a single multilingual model with fewer parameters is therefore a challenging but potentially beneficial objective.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim from the source text."
+      },
+      {
+        "text": "“The multilingual models outperform strong monolingual ones in low-resource as well as full-resource settings, and use fewer parameters, thus confirming their computational efficiency and the utility of cross-language transfer.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that multilingual models outperform monolingual ones in both low-resource and full-resource settings, and uses fewer parameters, thus confirming computational efficiency and the utility of cross-language transfer."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare GeDi with large LMs, measuring safer and more controllable generation.",
+        "basis": "The excerpt from the sources provides a recognizable basis for the proposed method of GeDi. It explains how GeDi uses smaller LMs to guide generation from larger LMs, making them safer and more controllable. However, the sources do not explicitly tie",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare TriForce with auto-regressive LLMs, measuring high utilization of computational cores and low latency.",
+        "basis": "The proposal suggests comparing TriForce with auto-regressive LLMs, focusing on computational core utilization and latency. The sources indicate that auto-regressive LLMs load the entire KV cache for every generated token, which leads to low core use",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Multilingual Hierarchical Attention Networks for Document Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hierarchical Document Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Hierarchical Document Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multilingual hierarchical attention networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Hierarchical Document Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hierarchical Document Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Document Classification and Feature Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hierarchical Document Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Document Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hierarchical Document Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Document Classification and Sequence Generation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hierarchical Document Classification",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Hierarchical Document Classification as a Sequence Generation Task",
+  "index": 18,
+  "family": "Text and Document Classification Technologies",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "2e2527eadb45157b501aac033a1718429c36505b9036cdda6f2ac9be3c5b677c"
+}

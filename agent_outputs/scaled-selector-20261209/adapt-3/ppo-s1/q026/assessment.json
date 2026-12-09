@@ -1,0 +1,208 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“With these simple techniques, our Caffe2-based system trains ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, while matching small minibatch accuracy.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"With these simple techniques, our Caffe2-based system trains ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, while matching small minibatch accuracy.\"'}",
+      "reason": "The excerpt directly supports the finding by stating that the system trains ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, matching small minibatch accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We demonstrate that training ResNet-50 on ImageNet for 90 epochs can be achieved in 15 minutes with 1024 Tesla P100 GPUs.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We demonstrate that training ResNet-50 on ImageNet for 90 epochs can be achieved in 15 minutes with 1024 Tesla P100 GPUs.\"",
+      "reason": "The excerpt directly supports the finding by stating that training ResNet-50 on ImageNet for 90 epochs can be completed in 15 minutes using 1024 Tesla P100 GPUs.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This was made possible by using a large minibatch size of 32k.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"This was made possible by using a large minibatch size of 32k.\"",
+      "reason": "The excerpt directly supports the finding by stating that a large minibatch size of 32k was used to achieve the result of training ImageNet in 15 minutes.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We address the instability of the large mini-batch training with batch-size control and label smoothing.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"We address the instability of the large mini-batch training with batch-size control and label smoothing.\"",
+      "reason": "The excerpt directly supports the finding by stating that the instability of large mini-batch training is addressed through batch-size control and label smoothing.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We address the overhead of the gradient synchronization with 2D-Torus all-reduce.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"We address the overhead of the gradient synchronization with 2D-Torus all-reduce.\"",
+      "reason": "The excerpt directly supports the finding by stating that the authors address the overhead of gradient synchronization using a 2D-Torus all-reduce method.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“With these simple techniques, our Caffe2-based system trains ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, while matching small minibatch accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about training ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, matching small minibatch accuracy."
+      },
+      {
+        "text": "“We demonstrate that training ResNet-50 on ImageNet for 90 epochs can be achieved in 15 minutes with 1024 Tesla P100 GPUs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that training ResNet-50 on ImageNet for 90 epochs can be done in 15 minutes with 1024 Tesla P100 GPUs, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“This was made possible by using a large minibatch size of 32k.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a large minibatch size of 32k was used to achieve the feat of training ResNet-50 on ImageNet in 15 minutes, which is similar to training ImageNet in 1 hour as claimed."
+      },
+      {
+        "text": "“We address the instability of the large mini-batch training with batch-size control and label smoothing.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning the use of batch-size control and label smoothing to address instability in large mini-batch training, which is relevant to training ImageNet in a short time frame."
+      },
+      {
+        "text": "“We address the overhead of the gradient synchronization with 2D-Torus all-reduce.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the overhead of gradient synchronization is addressed with 2D-Torus all-reduce, which is relevant to the context of training ImageNet in a short time."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Use a large minibatch size of 32k with Small minibatch, measuring Achieve training ResNet-50 on ImageNet in 15 minutes with 1024 Tesla P100 GPUs.",
+        "basis": "The proposed experiment draws on the source text's demonstration of training ResNet-50 on ImageNet in 15 minutes with a large minibatch size of 32k and 1024 Tesla P100 GPUs. However, the source does not explicitly compare the use of a large minibatch",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Use 2D-Torus all-reduce to address gradient synchronization overhead with Without 2D-Torus all-reduce, measuring Massively Distributed SGD: ImageNet/ResNet-50 Training in a Flash.",
+        "basis": "The proposal suggests comparing the use of 2D-Torus all-reduce for gradient synchronization in a massively distributed SGD setting, which is directly related to the excerpt's focus on addressing gradient synchronization overhead. However, the excerpt",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Large Minibatch Training for ImageNet",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning training techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Large Batch Training in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Learning and Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Learning and Image Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Learning and Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Data-Efficient Image Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Learning and Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Self-supervised Pretraining of Visual Features in the Wild",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Learning and Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Learning Earth Observation Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Learning and Image Recognition",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "Training ImageNet in 1 Hour",
+  "index": 26,
+  "family": "Stochastic Gradient Optimization Techniques",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "b97993079ab9c11a1199723dda83a871d67f39f780a84a135006e92db3194e0c"
+}

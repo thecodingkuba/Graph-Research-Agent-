@@ -1,0 +1,176 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.8333333333333334,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“PSNNs with single/cascaded photonic spiking neurons are experimentally demonstrated to realize hardware-algorithm collaborative computing, showing the capability to perform classification tasks with a supervised learning algorithm, which paves the way for a multilayer PSNN that can handle complex tasks.”",
+      "refs": [
+        3
+      ],
+      "direct": true,
+      "witness": "PSNNs with single/cascaded photonic spiking neurons are experimentally demonstrated to realize hardware-algorithm collaborative computing, showing the capability to perform classification tasks with a supervised learning algorithm, which paves the way for a multilayer PSNN that can handle complex tasks.",
+      "reason": "The excerpt directly supports the finding by stating that PSNNs with single/cascaded photonic spiking neurons can perform classification tasks with a supervised learning algorithm, which is a concrete part of the answer to the task of learning in spiking neu-",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classification",
+          "margin": 3.7256064414978027,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“The nonlinear neuron-like dynamics including temporal integration, threshold and spike generation, a refractory period, inhibitory behavior and cascadability are experimentally demonstrated, which offers an indispensable fundamental building block to construct the PSNN hardware.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "The nonlinear neuron-like dynamics including temporal integration, threshold and spike generation, a refractory period, inhibitory behavior and cascadability are experimentally demonstrated, which offers an indispensable fundamental building block to construct the PSNN hardware.",
+      "reason": "The excerpt directly supports the finding by describing the experimental demonstration of the nonlinear neuron-like dynamics, which are crucial for constructing PSNN hardware.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "spike generation",
+          "margin": -4.55582857131958,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“PSNNs with single/cascaded photonic spiking neurons are experimentally demonstrated to realize hardware-algorithm collaborative computing, showing the capability to perform classification tasks with a supervised learning algorithm, which paves the way for a multilayer PSNN that can handle complex tasks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that PSNNs with single/cascaded photonic spiking neurons are experimentally demonstrated to perform classification tasks with a supervised learning algorithm, which is consistent with the empirical claim."
+      },
+      {
+        "text": "“The nonlinear neuron-like dynamics including temporal integration, threshold and spike generation, a refractory period, inhibitory behavior and cascadability are experimentally demonstrated, which offers an indispensable fundamental building block to construct the PSNN hardware.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing experimental demonstration of the nonlinear neuron-like dynamics, including temporal integration, threshold, spike generation, refractory period, inhibitory behavior, and cascadability, which are essential for constructing PSNN hardware."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Supervised learning algorithm with Unsupervised learning algorithm, measuring Accuracy improvement in classification tasks.",
+        "basis": "The source text mentions PSNNs with photonic spiking neurons that can perform classification tasks with a supervised learning algorithm. This suggests a recognizable basis for comparing supervised and unsupervised learning algorithms in the context.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Multilayer PSNN with Single-layer PSNN, measuring Complex task handling capability.",
+        "basis": "The source text provides experimental demonstrations of the nonlinear neuron-like dynamics in spiking neural networks, which can serve as a basis for understanding and comparing different architectures like Multilayer PSNN and Single-layer PSNN. The ",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Neural Networks and Spiking Neurons",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spike-timing dependent plasticity and spatiotemporal integration mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Neural Networks and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Task-driven Spiking Neural Networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Spiking Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Networks and Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Photonic Spiking Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spiking neural networks and task learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Neural Networks and Multi-Task Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spiking neural networks and task learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Neural Networks and Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spiking neural networks and task learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“PSNNs with single/cascaded photonic spiking neurons are experimentally demonstrated to realize hardware-algorithm collaborative computing, showing the capability to perform classification tasks with a supervised learning algorithm, which paves the way for a multilayer PSNN that can handle complex tasks.”",
+        "refs": [
+          3
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the effect of varying the refractory period on the learning efficiency of spiking neural networks?",
+      "How does the integration of photonic components affect the energy efficiency of spiking neural networks?"
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Task  Learning in Spiking Neural Networks",
+  "index": 30,
+  "family": "Domain Adaptation and Few-Shot Learning",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

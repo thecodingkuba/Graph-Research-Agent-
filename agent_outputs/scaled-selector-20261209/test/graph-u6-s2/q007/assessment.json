@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Experiments on a diverse range of datasets demonstrate the effectiveness of our methods.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"Experiments on a diverse range of datasets demonstrate the effectiveness of our methods.\"",
+      "reason": "The excerpt directly supports the finding by stating that experiments on various datasets show the effectiveness of the methods being discussed.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We examine three strong generative models—T5, BART, and GPT-2—and study whether their probabilities on QA tasks are well calibrated, finding the answer is a relatively emphatic no.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "We examine three strong generative models—T5, BART, and GPT-2—and study whether their probabilities on QA tasks are well calibrated, finding the answer is a relatively emphatic no.",
+      "reason": "The excerpt directly supports the finding by evaluating the calibration of three generative models (T5, BART, and GPT-2) on QA tasks and concluding that their probabilities are not well calibrated.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "relatively emphatic no",
+          "margin": -0.2909255027770996,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Recent work has shown that modern neural networks that possess high predictive capability are poorly calibrated and produce unreliable model predictions.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "\"Recent work has shown that modern neural networks that possess high predictive capability are poorly calibrated and produce unreliable model predictions.\"",
+      "reason": "The excerpt directly supports the finding by stating that modern neural networks, which have high predictive capability, are poorly calibrated and unreliable.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Ideal deep models should have not only high predictive performance but also be well calibrated.”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "\"Ideal deep models should have not only high predictive performance but also be well calibrated.\"",
+      "reason": "The finding states that ideal deep models should be well calibrated, which is supported by the excerpt from the survey on calibration in deep learning.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We find that these models are poorly calibrated, yet we show that likelihood of correctness can accurately be predicted.”",
+      "refs": [
+        21
+      ],
+      "direct": false,
+      "witness": "\"We find that these models are poorly calibrated, yet we show that likelihood of correctness can accurately be predicted.\"",
+      "reason": "The excerpt directly supports the finding by stating that the models are poorly calibrated, and also that the likelihood of correctness can be accurately predicted, which is a concrete evaluation of the model's probability calibration.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Experiments on a diverse range of datasets demonstrate the effectiveness of our methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that experiments on diverse datasets demonstrate the effectiveness of the methods, which is relevant to evaluating probability calibration in language models."
+      },
+      {
+        "text": "“We examine three strong generative models—T5, BART, and GPT-2—and study whether their probabilities on QA tasks are well calibrated, finding the answer is a relatively emphatic no.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim by examining three strong generative models (T5, BART, and GPT-2) and finding that their probabilities on QA tasks are not well calibrated, which aligns with the stated claim."
+      },
+      {
+        "text": "“Recent work has shown that modern neural networks that possess high predictive capability are poorly calibrated and produce unreliable model predictions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that modern neural networks with high predictive capability are poorly calibrated and unreliable, which aligns with the claim about the poor calibration of models with high predictive capability."
+      },
+      {
+        "text": "“Ideal deep models should have not only high predictive performance but also be well calibrated.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that ideal deep models should have both high predictive performance and be well calibrated."
+      },
+      {
+        "text": "“We find that these models are poorly calibrated, yet we show that likelihood of correctness can accurately be predicted.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the models are poorly calibrated and that the likelihood of correctness can be accurately predicted, addressing the question of evaluating probability calibration in models with few examples in confidence bins."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Adaptive temperature scaling with prior works, measuring more expressive methods learn a relationship between the entropy of a prediction and its level of overconfidence, and based on this, propose.",
+        "basis": "The proposal draws on the source text's discussion of confidence scaling and temperature scaling methods, suggesting a comparison with prior works.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Training confidence-calibrated classifiers with prior works, measuring the performance of prior works highly depends on how to train the classifiers.",
+        "basis": "The proposal suggests comparing training confidence-calibrated classifiers with prior works, which is based on the source text that mentions prior works' performance depends on how they train classifiers.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      11,
+      16
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Classifier calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Model Calibration and Evaluation in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Metagenomics and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Probability Calibration and Calibration Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Model Calibration and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Evaluating and Calibrating Uncertainty Prediction in Regression Tasks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Deep Neural Networks and Class Imbalanced Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "machine-learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Adaptive temperature scaling and deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "model calibration and evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Evaluation of Model Calibration and Linguistic Calibration in Conversational Agents",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Evaluation of Model Calibration",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Few-shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Few-Shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Model Calibration and Few-Shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Machine Learning, specifically focusing on model calibration and evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How can a model's probability calibration be evaluated when some confidence bins contain few examples?",
+  "index": 7,
+  "family": "probabilistic-calibration",
+  "seed": 2,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "85bf81fc75f7a2cff7c89bf827d22587566bbaae99738e75d339d58f6b334887"
+}

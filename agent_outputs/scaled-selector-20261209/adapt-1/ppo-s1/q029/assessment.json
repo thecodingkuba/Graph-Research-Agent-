@@ -1,0 +1,172 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We call this problem stereo magnification, and propose a learning framework that leverages a new layered representation that we call multiplane images (MPIs).”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We call this problem stereo magnification, and propose a learning framework that leverages a new layered representation that we call multiplane images (MPIs).\"",
+      "reason": "The excerpt directly supports the finding by stating that the problem is called stereo magnification and that a new layered representation called multiplane images (MPIs) is proposed to leverage a learning framework.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Using data mined from such videos, we train a deep network that predicts an MPI from an input stereo image pair.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Using data mined from such videos, we train a deep network that predicts an MPI from an input stereo image pair.\"",
+      "reason": "The excerpt directly supports the finding by stating that data from videos is used to train a deep network to predict an MPI from a stereo image pair.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Instead, we propose an algorithm for view synthesis from an irregular grid of sampled views that first expands each sampled view into a local light field via a multiplane image (MPI) scene representation, then renders novel views by blending adjacent local light fields.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"Instead, we propose an algorithm for view synthesis from an irregular grid of sampled views that first expands each sampled view into a local light field via a multiplane image (MPI) scene representation, then renders novel views by blending adjacent local light fields.\"",
+      "reason": "The excerpt directly supports the finding by describing the proposed algorithm for view synthesis using multiplane images, which involves expanding sampled views into local light fields and rendering novel views by blending adjacent local light fields.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We call this problem stereo magnification, and propose a learning framework that leverages a new layered representation that we call multiplane images (MPIs).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the definition of stereo magnification and the new layered representation called multiplane images (MPIs)."
+      },
+      {
+        "text": "“Using data mined from such videos, we train a deep network that predicts an MPI from an input stereo image pair.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that data from videos is used to train a deep network that predicts an MPI from an input stereo image pair, which is exactly what the claim states."
+      },
+      {
+        "text": "“Instead, we propose an algorithm for view synthesis from an irregular grid of sampled views that first expands each sampled view into a local light field via a multiplane image (MPI) scene representation, then renders novel views by blending adjacent local light fields.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing the same algorithm for view synthesis using multiplane images (MPI) as stated in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare expand each sampled view into a local light field via a multiplane image (MPI) scene representation with prescriptive sampling guidelines, measuring high-quality novel views.",
+        "basis": "The sources suggest that matching across large changes in scene appearance is easier when both the query and database images depict the scene from approximately the same viewpoint. This aligns with the proposed method of using multiplane images (MPI)",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare use two sequential convolutional neural networks to model the two components with brute force feature matching, measuring inferior performance.",
+        "basis": "displayed sources do not provide a recognizable basis for the proposed method or connection",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "view synthesis and multiplane images",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multiplane Image Reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "View Synthesis and Multiplane Images",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multiplane Image Reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "View Synthesis and Multiplane Images",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multiplane Image Reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "view synthesis and 3D reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multiplane Image Reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "View Synthesis and Multiplane Images",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multiplane Image Reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "View Synthesis and Multiplane Images",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multiplane Image Reconstruction",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "view synthesis using multiplane images",
+  "index": 29,
+  "family": "Advanced Vision and Imaging",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

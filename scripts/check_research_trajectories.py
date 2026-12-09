@@ -9,6 +9,7 @@ from pathlib import Path
 
 import torch
 from run_research import ROOT, load_selector
+from src.research.search_selector import corpus_for_selector
 from src.research.language import LanguageModel, local_endpoint
 from src.research.retrieval import Corpus
 from src.research.session import run_session, save_json
@@ -46,6 +47,7 @@ def main():
         for protocol in args.protocols:
             os.environ["RESEARCH_RETRIEVAL"] = protocol
             corpus = Corpus(ROOT / "data/processed_50k", checkpoint=ROOT / "runs/sage_deg_knn100_s0")
+            corpus = corpus_for_selector(corpus, policy)
             for family, q in zip(args.families, questions):
                 for arm in ("ranked", "ppo"):
                     dst = args.out / protocol / (family + "-" + arm)

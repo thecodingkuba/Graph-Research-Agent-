@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.\"",
+      "reason": "The excerpt directly supports the finding by stating that the semidirect VO (SVO) uses direct methods for tracking and triangulating pixels with high image gradients, while relying on feature-based methods for joint optimization of structure and motion.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Direct methods for visual odometry (VO) have gained popularity for their capability to exploit information from all intensity gradients in the image.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Direct methods for visual odometry (VO) have gained popularity for their capability to exploit information from all intensity gradients in the image.",
+      "reason": "The excerpt directly supports the finding by stating that direct methods for visual odometry can utilize all intensity gradients in the image, which is relevant to estimating camera motion when some objects move independently of the camera.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "information from all intensity gradients in the image",
+          "margin": -2.434161901473999,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Since our method does not depend on keypoint detectors or descriptors, it can naturally sample pixels from across all image regions that have intensity gradient, including edges or smooth intensity variations on essentially featureless walls.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"Since our method does not depend on keypoint detectors or descriptors, it can naturally sample pixels from across all image regions that have intensity gradient, including edges or smooth intensity variations on essentially featureless walls.\"",
+      "reason": "The excerpt directly supports the finding by explaining how the method can sample pixels from regions with intensity gradients, including edges and smooth variations, which can be used to estimate camera motion even when some objects move independently of the",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Compared with point features, lines provide significantly more geometrical structure information on the environment.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Compared with point features, lines provide significantly more geometrical structure information on the environment.\"",
+      "reason": "The excerpt directly supports the finding by stating that lines provide more geometrical structure information compared to point features, which is relevant to how visual odometry systems estimate camera motion when some objects move independently of the fixed",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Objects can provide long-range geometric and scale constraints to improve camera pose estimation and reduce monocular drift.”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "\"Objects can provide long-range geometric and scale constraints to improve camera pose estimation and reduce monocular drift.\"",
+      "reason": "The excerpt directly supports the finding by stating that objects can provide constraints to improve camera pose estimation and reduce drift, which addresses the need for independent object motion in estimating camera motion.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a semidirect VO (SVO) that uses direct methods for tracking and triangulating pixels with high image gradients, and relies on feature-based methods for joint optimization of structure and motion, which aligns with the claim."
+      },
+      {
+        "text": "“Direct methods for visual odometry (VO) have gained popularity for their capability to exploit information from all intensity gradients in the image.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that direct methods for visual odometry have gained popularity for exploiting information from all intensity gradients in the image, which is relevant to how visual odometry systems estimate camera motion, even when some objects move independently of the camera."
+      },
+      {
+        "text": "“Since our method does not depend on keypoint detectors or descriptors, it can naturally sample pixels from across all image regions that have intensity gradient, including edges or smooth intensity variations on essentially featureless walls.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method can sample pixels from across all image regions that have an intensity gradient, including edges or smooth variations on featureless walls, which is relevant to the context of estimating camera motion when objects move independently of the camera."
+      },
+      {
+        "text": "“Compared with point features, lines provide significantly more geometrical structure information on the environment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that lines provide significantly more geometrical structure information on the environment compared to point features, which is relevant to the context of estimating camera motion in visual odometry systems."
+      },
+      {
+        "text": "“Objects can provide long-range geometric and scale constraints to improve camera pose estimation and reduce monocular drift.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that objects can provide long-range geometric and scale constraints to improve camera pose estimation and reduce monocular drift, which is relevant to the question of how visual odometry systems estimate camera motion when some objects move."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare point-line visual-inertial odometry (PL-VIO) with point features, measuring more geometrical structure information on the environment.",
+        "basis": "The proposal compares PL-VIO with point features, which is supported by the source that introduces PL-VIO as a system that uses both point and line features.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare semidirect visual odometry (SVO) with feature-based methods, measuring exploit information from all intensity gradients in the image.",
+        "basis": "The proposal compares semidirect visual odometry (SVO) with feature-based methods, leveraging the exploitation of all intensity gradients in the image.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      13,
+      14
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Event-Based Stereo Visual Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of camera motion in visual odometry systems with partially independent object movements",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Computer Vision and Robotics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Visual Odometry and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Monocular Visual Odometry and Camera Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Robot Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Visual Odometry and Camera Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Visual Odometry and Camera Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Visual Odometry and Depth Estimation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Visual Odometry and Camera Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Visual Odometry and Mapping",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "3D Object Tracking and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Visual Odometry and Autonomous Navigation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Structure from Motion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do visual odometry systems estimate camera motion when some objects move independently of the camera?",
+  "index": 13,
+  "family": "visual-odometry",
+  "seed": 2,
+  "arm": "supervised",
+  "checkpoint_sha256": "3a7fc4718e9cb4f6bd317f721a7b863b2f02b8192ccc952c89b0c0f23887a6e7"
+}

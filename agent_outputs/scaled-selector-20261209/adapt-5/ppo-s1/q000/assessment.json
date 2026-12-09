@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“This paper investigates the ability of artificial neural networks to judge the grammatical acceptability of a sentence, with the goal of testing their linguistic competence.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"This paper investigates the ability of artificial neural networks to judge the grammatical acceptability of a sentence, with the goal of testing their linguistic competence.\"",
+      "reason": "The excerpt directly supports the finding by stating the investigation's goal of testing the linguistic competence of artificial neural networks through sentence acceptability judgments.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“(2023) (\"DGL\") prompt several LLMs (\"Is the following sentence grammatically correct in English?\") to elicit grammaticality judgments of 80 English sentences, concluding that LLMs demonstrate a \"yes-response bias\" and a \"failure to distinguish grammatical from ungrammatical sentences\".”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "(2023) (\"DGL\") prompt several LLMs (\"Is the following sentence grammatically correct in English?\") to elicit grammaticality judgments of 80 English sentences, concluding that LLMs demonstrate a \"yes-response bias\" and a \"failure to distinguish grammatical from ungrammatical sentences\".",
+      "reason": "The excerpt directly supports the finding by stating that the LLMs exhibit a \"yes-response bias\" and a \"failure to distinguish grammatical from ungrammatical sentences\" when asked to judge grammaticality of English sentences.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "LLMs",
+          "margin": -13.809154510498047,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“This paper investigates the ability of artificial neural networks to judge the grammatical acceptability of a sentence, with the goal of testing their linguistic competence.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper investigates the ability of artificial neural networks to judge grammatical acceptability of sentences with the goal of testing their linguistic competence, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“(2023) (\"DGL\") prompt several LLMs (\"Is the following sentence grammatically correct in English?\") to elicit grammaticality judgments of 80 English sentences, concluding that LLMs demonstrate a \"yes-response bias\" and a \"failure to distinguish grammatical from ungrammatical sentences\".”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that LLMs demonstrate a 'yes-response bias' and a 'failure to distinguish grammatical from ungrammatical sentences' when asked to judge the grammaticality of English sentences."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare imposing hard constraints with human judgments, measuring grammatical acceptability judgments.",
+        "basis": "The proposal draws on the idea of imposing constraints on neural network outputs, which is mentioned in the source text. However, it does not clearly specify the setting or the tentative nature of the suggestion.",
+        "motivated": false,
+        "tentative": false
+      },
+      {
+        "text": "Compare soft decision tree with neural network, measuring explainable decisions.",
+        "basis": "The sources suggest that neural networks are effective for classification tasks, but they are not easily explainable. This aligns with the proposed experiment's aim to compare a soft decision tree with a neural network to measure explainable decision",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Neural Networks and Sentiment Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Network Acceptability Judgment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Neural Networks and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Networks and Language Processing",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Natural Language Processing and Grammar Judgments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Network Acceptability Judgment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Learning and Machine Learning in Chemistry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Network Acceptability Judgment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Network Acceptability Judgment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Neural Networks and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Networks and Linguistic Processing",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "Neural Network Acceptability Judgment",
+  "index": 0,
+  "family": "Natural Language Processing Techniques",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "f64eb06f3e814655264551fa56aaf4197298476526015f54ba57f93b12c14f9c"
+}

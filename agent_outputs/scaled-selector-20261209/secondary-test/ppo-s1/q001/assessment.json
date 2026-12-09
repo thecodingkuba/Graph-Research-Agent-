@@ -1,0 +1,328 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We focus on quantization techniques that are amenable to acceleration by processors with high-throughput integer math pipelines.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We focus on quantization techniques that are amenable to acceleration by processors with high-throughput integer math pipelines.\"",
+      "reason": "The excerpt mentions quantization techniques that are suitable for processors with high-throughput integer math pipelines, but does not specify any error measurements that can guide per-channel quantization.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We propose a data-free distillation method that leverages generations produced by the pre-trained model, which better preserves the original output distribution and allows quantizing any generative model independent of its training data, similar to post-training quantization methods.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"which error measurements can guide per-channel quantization when only a small calibration set is available?\" is not addressed in the excerpt. The excerpt discusses a data-free distillation method that leverages generations produced by a pre-trained model, which better preserves the original output distribution and allows quantizing any generative model, but",
+      "reason": "The excerpt does not provide any information about error measurements or per-channel quantization. It focuses on a data-free distillation method and its application to quantizing generative models independent of their training data, which is not relevant to an",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We experiment with LLaMA models of sizes 7B, 13B, and 30B, at quantization levels down to 4-bits.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt discusses experiments with LLaMA models of different sizes at quantization levels down to 4-bits. This information does not specify any error measurements or guide for per-channel quantization with a small calibration set. The finding is about the",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We focus on quantization techniques that are amenable to acceleration by processors with high-throughput integer math pipelines.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses quantization techniques that are suitable for processors with high-throughput integer math pipelines, but it does not mention error measurements or per-channel quantization. It does not directly support or inform the claim about error measurements for per-channel quantization."
+      },
+      {
+        "text": "“We propose a data-free distillation method that leverages generations produced by the pre-trained model, which better preserves the original output distribution and allows quantizing any generative model independent of its training data, similar to post-training quantization methods.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses data-free distillation and post-training quantization methods for generative models, but does not mention error measurements or per-channel quantization. It does not directly or indirectly support the claim about error measurements guiding per-channel quantization."
+      },
+      {
+        "text": "“We experiment with LLaMA models of sizes 7B, 13B, and 30B, at quantization levels down to 4-bits.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses experiments with LLaMA models of different sizes at quantization levels down to 4-bits, but it does not provide any information about error measurements or per-channel quantization when only a small calibration set is available."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare per-channel quantization with post-training quantization methods, measuring preservation of original output distribution and quantization accuracy.",
+        "basis": "The proposal suggests comparing per-channel quantization with post-training quantization methods, which is based on the source text that mentions post-training quantization methods. However, the source text does not provide a recognizable basis for a",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare data-free distillation with quantization methods requiring calibration data, measuring quantization of generative models independent of training data.",
+        "basis": "The proposal draws inspiration from the source text, which discusses a data-free distillation method for quantization of generative models. However, it is not clearly stated whether this method is intended for a specific setting or if it is a general",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      6,
+      10,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deep Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "error measurements for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Network Quantization and Error Metrics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "per-channel quantization error metrics with sparse calibration datasets",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Error Measurements and Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Integer Quantization in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Trained Ternary Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "error measurements for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Monocular Visual–Inertial State Estimation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "error measurements for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Quantization and Error Metrics in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Quantizing deep convolutional networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Quantization methods for neural network inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Error Measurements and Quantization Techniques",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Deep Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Quantization in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Machine Learning and Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "error measurements for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Machine Learning and Quantization Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "error measurements for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Model compression and quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Neural Network Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Quantization and Error Measurements in Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Deep Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Low-bit Quantization and Error Measurements in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which error measurements can guide per-channel quantization when only a small calibration set is available?",
+  "index": 1,
+  "family": "quantization",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

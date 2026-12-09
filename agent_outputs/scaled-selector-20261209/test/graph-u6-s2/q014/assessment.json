@@ -1,0 +1,376 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“A widely-used practice in relevant work assumes that a smaller-norm parameter or feature plays a less informative role at the inference time.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"A widely-used practice in relevant work assumes that a smaller-norm parameter or feature plays a less informative role at the inference time.\"",
+      "reason": "The excerpt directly supports the finding by stating that smaller-norm parameters or features are considered less informative at inference time, which is relevant to pruning criteria that remove whole channels based on their norm.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our observations are consistent for multiple network architectures, datasets, and tasks, which imply that: 1) training a large, over-parameterized model is often not necessary to obtain an efficient final model, 2) learned \"important\" weights of the large model are typically not useful for the small pruned model, 3) the pruned architecture itself, rather than a set of inherited \"important\" weights, is more crucial to the efficiency in the final model, which suggests that in some cases pruning can be useful as an architecture search paradigm.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Our observations are consistent for multiple network architectures, datasets, and tasks, which imply that: 1) training a large, over-parameterized model is often not necessary to obtain an efficient final model, 2) learned \"important\" weights of the large model are typically not useful for the small pruned model, 3) the pruned architecture itself, ratherthan",
+      "reason": "The excerpt directly supports the finding by stating that the pruned architecture itself, rather than a set of inherited \"important\" weights, is more crucial to the efficiency in the final model. This implies that pruning can be a useful approach for selecting",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“FBS-augmented networks are trained with conventional stochastic gradient descent, making it readily available for many state-of-the-art CNNs.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"FBS-augmented networks are trained with conventional stochastic gradient descent, making it readily available for many state-of-the-art CNNs.\"",
+      "reason": "The excerpt shows that FBS-augmented networks can be trained using conventional stochastic gradient descent, which is a method that can be applied to many state-of-the-art CNNs. This implies that pruning criteria that use FBS-augmentation can be used to remove",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In contrast to channel pruning methods which permanently remove channels, it preserves the full network structures and accelerates convolution by dynamically skipping unimportant input and output channels.”",
+      "refs": [
+        8
+      ],
+      "direct": true,
+      "witness": "In contrast to channel pruning methods which permanently remove channels, it preserves the full network structures and accelerates convolution by dynamically skipping unimportant input and output channels.",
+      "reason": "The excerpt directly supports the finding by explaining that dynamic channel pruning preserves the full network structures and accelerates convolution by skipping unimportant channels, which aligns with the claim of preserving whole channels while maintaining/",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "channel",
+          "margin": 0.9517335891723633,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“We present an acceleration method for CNNs, where we prune filters from CNNs that are identified as having a small effect on the output accuracy.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"We prune filters from CNNs that are identified as having a small effect on the output accuracy.\"",
+      "reason": "The excerpt directly supports the finding by stating that filters (which can be interpreted as channels) are pruned if they have a small effect on the output accuracy, thus removing whole channels while preserving accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“A widely-used practice in relevant work assumes that a smaller-norm parameter or feature plays a less informative role at the inference time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a widely-used practice in relevant work assumes smaller-norm parameters or features play a less informative role at inference time, which is relevant to the context of pruning whole channels from a convolutional network."
+      },
+      {
+        "text": "“Our observations are consistent for multiple network architectures, datasets, and tasks, which imply that: 1) training a large, over-parameterized model is often not necessary to obtain an efficient final model, 2) learned \"important\" weights of the large model are typically not useful for the small pruned model, 3) the pruned architecture itself, rather than a set of inherited \"important\" weights, is more crucial to the efficiency in the final model, which suggests that in some cases pruning can be useful as an architecture search paradigm.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing observations consistent across multiple network architectures, datasets, and tasks, which align with the three points made in the claim."
+      },
+      {
+        "text": "“FBS-augmented networks are trained with conventional stochastic gradient descent, making it readily available for many state-of-the-art CNNs.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses the training method of FBS-augmented networks with conventional stochastic gradient descent, but it does not provide any information about pruning criteria or how they can remove whole channels from a convolutional network while preserving accuracy."
+      },
+      {
+        "text": "“In contrast to channel pruning methods which permanently remove channels, it preserves the full network structures and accelerates convolution by dynamically skipping unimportant input and output channels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that dynamic channel pruning preserves the full network structures and accelerates convolution by skipping unimportant channels, which aligns with the claim."
+      },
+      {
+        "text": "“We present an acceleration method for CNNs, where we prune filters from CNNs that are identified as having a small effect on the output accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that filters (which can be interpreted as channels) are pruned from CNNs if they have a small effect on the output accuracy, thus supporting the idea of removing whole channels while preserving accuracy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Dynamic Channel Pruning with Permanent Channel Pruning, measuring Acceleration and feature boosting without losing accuracy.",
+        "basis": "The sources provide a basis for the proposed method, mentioning Dynamic Channel Pruning and Permanent Channel Pruning. They also suggest comparing these methods.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Discrimination-aware Channel Pruning with Standard Channel Pruning, measuring Enhanced model efficiency and discriminative power.",
+        "basis": "The proposal draws on the concept of discrimination-aware channel pruning (DCP) from the source text, suggesting a comparison with standard pruning methods.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      16
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Channel Pruning in Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Structured Pruning for Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Pruning Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Network Pruning and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Discrimination-aware Network Pruning for Deep Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Deep Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "CNN Pruning and Filter Removal",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Structured Pruning of Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Convolutional Neural Networks (CNNs) and pruning methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Convolutional Neural Networks and Training Techniques",
+          "plausible": false
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Convolutional Neural Networks (CNN) and Pruning Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for convolutional neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“In contrast to channel pruning methods which permanently remove channels, it preserves the full network structures and accelerates convolution by dynamically skipping unimportant input and output channels.”",
+        "refs": [
+          8
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the optimal pruning rate for dynamic channel pruning in different network architectures?",
+      "How does intra-kernel strided sparsity affect the performance of convolutional neural networks?"
+    ]
+  },
+  "query": "Which pruning criteria can remove whole channels from a convolutional network while preserving accuracy?",
+  "index": 14,
+  "family": "model-pruning",
+  "seed": 2,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "85bf81fc75f7a2cff7c89bf827d22587566bbaae99738e75d339d58f6b334887"
+}

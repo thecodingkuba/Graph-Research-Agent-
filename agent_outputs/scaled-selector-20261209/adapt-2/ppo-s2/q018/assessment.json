@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We develop a variational inference framework for these \\textit{neural SDEs} via stochastic automatic differentiation in Wiener space, where the variational approximations to the posterior are obtained by Girsanov (mean-shift) transformation of the standard Wiener process and the computation of gradients is based on the theory of stochastic flows.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We develop a variational inference framework for these \\textit{neural SDEs} via stochastic automatic differentiation in Wiener space, where the variational approximations to the posterior are obtained by Girsanov (mean-shift) transformation of the standard Wiener process and the computation of gradients is based on the theory of stochastic flows.\"",
+      "reason": "\"We develop a variational inference framework for these \\textit{neural SDEs}\" directly supports the finding by stating the development of a variational inference framework specifically for neural SDEs.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“RESULTS: Here, we propose PI-SDE, a physics-informed neural stochastic differential equation (SDE) framework that combines the Hamilton-Jacobi (HJ) equation and neural SDE to learn cellular dynamics.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "RESULTS: Here, we propose PI-SDE, a physics-informed neural stochastic differential equation (SDE) framework that combines the Hamilton-Jacobi (HJ) equation and neural SDE to learn cellular dynamics.",
+      "reason": "The excerpt directly supports the finding by stating that the proposed PI-SDE framework combines the Hamilton-Jacobi equation and neural SDE to learn cellular dynamics, which is the concrete part of the answer to the requested setting.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "physics-informed",
+          "margin": -8.643346786499023,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We develop a variational inference framework for these \\textit{neural SDEs} via stochastic automatic differentiation in Wiener space, where the variational approximations to the posterior are obtained by Girsanov (mean-shift) transformation of the standard Wiener process and the computation of gradients is based on the theory of stochastic flows.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about the variational inference framework for neural SDEs, including the use of Girsanov transformation and stochastic flows for gradient computation."
+      },
+      {
+        "text": "“RESULTS: Here, we propose PI-SDE, a physics-informed neural stochastic differential equation (SDE) framework that combines the Hamilton-Jacobi (HJ) equation and neural SDE to learn cellular dynamics.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a description of PI-SDE, which combines the Hamilton-Jacobi equation and neural SDE to learn cellular dynamics, matching the statement in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare neural SDEs with standard Wiener process, measuring accuracy of the posterior approximations and likelihood of image generation.",
+        "basis": "The sources provide a basis for the proposed method, as they discuss variational inference for neural SDEs and the use of Girsanov transformation with the standard Wiener process.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare neural ordinary differential equations with embedding-independent method, measuring predicting gene expression states in single cells.",
+        "basis": "The sources provide a basis for the proposed method by introducing neural stochastic differential equations (SDEs) and neural ordinary differential equations (ODEs). The first source discusses variational inference for neural SDEs, while the second, ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Neural Stochastic Differential Equations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for stochastic differential equations in neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "neural ordinary differential equations and transcriptomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for neural stochastic differential equations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Stochastic Chemical Kinetics and Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for neural stochastic differential equations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Score-Based Generative Modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for neural stochastic differential equations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep learning in molecular biology and genetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for neural stochastic differential equations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "neural stochastic differential equations and their application in biological data analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for neural stochastic differential equations",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "variational neural stochastic differential equations",
+  "index": 18,
+  "family": "Gaussian Processes and Bayesian Inference",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "d19ee93a35164add74e3d18eee4fc097507df57f0846b7e8e34df1a59de72e51"
+}

@@ -1,0 +1,363 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“the norm of kernel weights or feature map activation, for pruning large CNNs after adaptation to fine-grained classification tasks (Birds-200 and Flowers-102) relaying only on the first order gradient information.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"the norm of kernel weights or feature map activation, for pruning large CNNs after adaptation to fine-grained classification tasks (Birds-200 and Flowers-102) relaying only on the first order gradient information.\"",
+      "reason": "This excerpt directly supports the finding by describing the method used for pruning large CNNs, which involves evaluating the norm of kernel weights or feature map activation, and it specifies the tasks (Birds-200 and Flowers-102) and the reliance on first-­‐",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We also show that pruning can lead to more than 10x theoretical (5x practical) reduction in adapted 3D-convolutional filters with a small drop in accuracy in a recurrent gesture classifier.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We also show that pruning can lead to more than 10x theoretical (5x practical) reduction in adapted 3D-convolutional filters with a small drop in accuracy in a recurrent gesture classifier.\"",
+      "reason": "The excerpt directly supports the finding by stating that pruning can lead to a more than 10x reduction in 3D-convolutional filters with a small drop in accuracy in a recurrent gesture classifier, which is a concrete evaluation method for assessing latency and",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To decide the importance of network connections and paths, the proposed method uses a particle filtering approach.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"To decide the importance of network connections and paths, the proposed method uses a particle filtering approach.\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed method uses a particle filtering approach to decide the importance of network connections and paths.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“While implementing convolutions as matrix products, we particularly show that intra-kernel strided sparsity with a simple constraint can significantly reduce the size of the kernel and feature map tensors.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"While implementing convolutions as matrix products, we particularly show that intra-kernel strided sparsity with a simple constraint can significantly reduce the size of the kernel and feature map tensors.\"",
+      "reason": "The excerpt directly supports the finding by explaining how intra-kernel strided sparsity can reduce the size of the kernel and feature map tensors, which is relevant to evaluating latency gains on real hardware through structured network pruning.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To overcome these challenges, we propose Scalpel that customizes DNN pruning to the underlying hardware by matching the pruned network structure to the data-parallel hardware organization.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"To overcome these challenges, we propose Scalpel that customizes DNN pruning to the underlying hardware by matching the pruned network structure to the data-parallel hardware organization.\"",
+      "reason": "The excerpt directly supports the finding by stating that Scalpel customizes DNN pruning to the underlying hardware by matching the pruned network structure to the data-parallel hardware organization, which is exactly how researchers evaluate whether network-­",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“the norm of kernel weights or feature map activation, for pruning large CNNs after adaptation to fine-grained classification tasks (Birds-200 and Flowers-102) relaying only on the first order gradient information.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by mentioning the use of the norm of kernel weights or feature map activation for pruning large CNNs, which is relevant to evaluating latency gains on real hardware."
+      },
+      {
+        "text": "“We also show that pruning can lead to more than 10x theoretical (5x practical) reduction in adapted 3D-convolutional filters with a small drop in accuracy in a recurrent gesture classifier.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a quantitative example of the reduction in 3D-convolutional filters and the corresponding drop in accuracy in a recurrent gesture classifier, which aligns with the claim's statement."
+      },
+      {
+        "text": "“To decide the importance of network connections and paths, the proposed method uses a particle filtering approach.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed method uses a particle filtering approach to decide the importance of network connections and paths."
+      },
+      {
+        "text": "“While implementing convolutions as matrix products, we particularly show that intra-kernel strided sparsity with a simple constraint can significantly reduce the size of the kernel and feature map tensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by demonstrating that intra-kernel strided sparsity can reduce the size of the kernel and feature map tensors, which is relevant to evaluating latency gains in real hardware through structured network pruning."
+      },
+      {
+        "text": "“To overcome these challenges, we propose Scalpel that customizes DNN pruning to the underlying hardware by matching the pruned network structure to the data-parallel hardware organization.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that Scalpel customizes DNN pruning to the underlying hardware by matching the pruned network structure to the data-parallel hardware organization, which is relevant to evaluating whether structured network pruning produces latency gains on real hardware."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare particle filtering approach with randomly initialized weights, measuring pruned model performance compared to fine-tuned pruned model.",
+        "basis": "The proposal suggests comparing a particle filtering approach with randomly initialized weights, which aligns with the source text that states fine-tuning a pruned model often results in comparable or worse performance than training with randomly int",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare strided sparsity with dense kernels, measuring reduction in kernel and feature map tensors size.",
+        "basis": "The proposal draws on the source text's assertion that intra-kernel strided sparsity can reduce the size of kernel and feature map tensors.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      7,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Pruning Convolutional Neural Networks for Resource Efficient Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Structured Pruning for Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Neural Network Pruning and Hardware Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sparsity in Deep Learning: Pruning and growth for efficient inference and training in neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Network Pruning and Hardware Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Neural Network Pruning and Edge Devices",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Hardware/Software Implementation of Fuzzy-Neural-Network Self-Learning Control Methods for Brushless DC Motor Drives",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Structured Pruning of Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Structured Network Pruning and Hardware Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Model Compression and Hardware Acceleration for Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Deep Neural Network Pruning and Hardware Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Model Compression and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Structured Network Pruning and Hardware Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Non-Structured DNN Weight Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "model compression and pruning techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Convolutional Neural Networks (ConvNets) and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Deep Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Network Pruning and Hardware Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Network Pruning and Hardware Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Deep Learning and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Structured Network Pruning and Hardware Evaluation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do researchers evaluate whether structured network pruning produces latency gains on real hardware?",
+  "index": 15,
+  "family": "model-pruning",
+  "seed": 0,
+  "arm": "prior",
+  "checkpoint_sha256": "03db6b0b2bfa790ffa741f743d4de8b103815651dab817d80d17f72568a80f55"
+}

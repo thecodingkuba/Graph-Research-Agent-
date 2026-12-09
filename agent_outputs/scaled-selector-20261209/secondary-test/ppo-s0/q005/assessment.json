@@ -1,0 +1,331 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“SME provides interpretation that is consistent with the understanding of chemists, alerts them to unreliable performance, and guides them in structural optimization for target properties.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"SME provides interpretation that is consistent with the understanding of chemists, alerts them to unreliable performance, and guides them in structural optimization for target properties.\"",
+      "reason": "The excerpt directly supports the finding by stating that SME (Subgraph Explanation) provides interpretation that aligns with chemists' understanding and guides them in structural optimization for target properties, which is a concrete way to check if a sub- (",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“GraphLIME is a generic GNN-model explanation framework that learns a nonlinear interpretable model locally in the subgraph of the node being explained.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"GraphLIME is a generic GNN-model explanation framework that learns a nonlinear interpretable model locally in the subgraph of the node being explained.\"",
+      "reason": "This excerpt directly supports the finding by stating that GraphLIME learns a nonlinear interpretable model locally in the subgraph of the node being explained, which is a method for checking whether a subgraph explanation captures what actually drove a graph.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our novel explanation method, which we denote by GNN-LRP, is applicable to a broad range of graph neural networks and lets us extract practically relevant insights on sentiment analysis of text data, structure-property relationships in quantum chemistry, and image classification.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Our novel explanation method, which we denote by GNN-LRP, is applicable to a broad range of graph neural networks and lets us extract practically relevant insights on sentiment analysis of text data, structure-property relationships in quantum chemistry, and image classification.\"",
+      "reason": "The excerpt directly supports the finding by stating that the GNN-LRP method is applicable to various domains including sentiment analysis, structure-property relationships in quantum chemistry, and image classification, indicating its versatility for checking",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“SME provides interpretation that is consistent with the understanding of chemists, alerts them to unreliable performance, and guides them in structural optimization for target properties.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that SME (Subgraph Explanation) provides interpretation consistent with chemists' understanding, which can guide them in structural optimization for target properties."
+      },
+      {
+        "text": "“GraphLIME is a generic GNN-model explanation framework that learns a nonlinear interpretable model locally in the subgraph of the node being explained.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that GraphLIME learns a nonlinear interpretable model locally in the subgraph of the node being explained, which is relevant to checking whether a subgraph explanation captures what drove a graph model's prediction."
+      },
+      {
+        "text": "“Our novel explanation method, which we denote by GNN-LRP, is applicable to a broad range of graph neural networks and lets us extract practically relevant insights on sentiment analysis of text data, structure-property relationships in quantum chemistry, and image classification.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the GNN-LRP method is applicable to various domains including sentiment analysis of text data, which is relevant to the question of how to check subgraph explanations."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Subgraph Explanation with Alternative Baseline Approaches, measuring Explanation Accuracy.",
+        "basis": "The proposal suggests comparing the subgraph explanation with alternative baseline approaches to measure explanation accuracy, which aligns with the provided sources that show GraphLIME outperforms alternative approaches in explanation accuracy.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Relevant Walks with No Explanation Method, measuring Insights on Structure-Property Relationships.",
+        "basis": "The excerpt suggests that the proposed method, GNN-LRP, is applicable to various domains including sentiment analysis, structure-property relationships, and image classification. However, it does not explicitly compare the relevant walks with a no-ex",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      6,
+      10,
+      16,
+      17,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Theory and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Knowledge Graphs and Subgraph Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph models and molecular toxicity prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Causal Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Convolutional Networks and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "ArXiv dataset and its use in machine learning research",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine learning and drug discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Deep learning in pharmacokinetics and toxicity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Multiscale weighted colored graphs",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Neural Networks in Chemistry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph Neural Networks and Explainability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Interpretability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph Neural Networks and Subgraph Explanations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for graph neural network subgraph explanations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Learning Causality and Graph Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for graph neural network subgraph explanations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Network Analysis and Subgraph Explanations",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for graph neural network subgraph explanations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Machine Learning and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Neural Networks and Explainable AI",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How can researchers check whether a subgraph explanation captures what actually drove a graph model's prediction?",
+  "index": 5,
+  "family": "graph-explanations",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "0fd0aa054ca74c9ba4b35bdf5a411029f1cadc2de735ba04e45e33898b90a7a1"
+}

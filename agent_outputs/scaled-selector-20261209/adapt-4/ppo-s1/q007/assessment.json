@@ -1,0 +1,208 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We give an algorithm to train a ReLU DNN with one hidden layer to *global optimality* with runtime polynomial in the data size albeit exponential in the input dimension.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We give an algorithm to train a ReLU DNN with one hidden layer to *global optimality* with runtime polynomial in the data size albeit exponential in the input dimension.\"",
+      "reason": "The excerpt directly supports the finding by stating that the algorithm trains a ReLU DNN to global optimality with runtime polynomial in the data size.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Further, we improve on the known lower bounds on size (from exponential to super exponential) for approximating a ReLU deep net function by a shallower ReLU net.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Further, we improve on the known lower bounds on size (from exponential to super exponential) for approximating a ReLU deep net function by a shallower ReLU net.\"",
+      "reason": "The excerpt directly supports the finding by stating that the lower bounds on size for approximating a ReLU deep net function are improved from exponential to super exponential when using a shallower ReLU net.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our framework also provides a partial theoretical justification for the increasingly common use of Rectified Linear Units (ReLUs) in deep neural networks and offers guidance on deep network architectures and regularization strategies to facilitate efficient optimization.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"Our framework also provides a partial theoretical justification for the increasingly common use of Rectified Linear Units (ReLUs) in deep neural networks and offers guidance on deep network architectures and regularization strategies to facilitate efficient optimization.\"",
+      "reason": "The excerpt directly supports the finding by stating that the framework provides theoretical justification for ReLUs in deep neural networks and offers guidance on network architectures and regularization strategies for efficient optimization.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“However, ELUs have improved learning characteristics compared to the units with other activation functions.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"However, ELUs have improved learning characteristics compared to the units with other activation functions.\"",
+      "reason": "This excerpt directly supports the finding by stating that ELUs have improved learning characteristics compared to other activation functions.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Mean shifts toward zero speed up learning by bringing the normal gradient closer to the unit natural gradient because of a reduced bias shift effect.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Mean shifts toward zero speed up learning by bringing the normal gradient closer to the unit natural gradient because of a reduced bias shift effect.\"",
+      "reason": "The excerpt directly supports the finding by stating that mean shifts towards zero improve learning by aligning the normal gradient closer to the unit natural gradient, which reduces bias shift effect.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We give an algorithm to train a ReLU DNN with one hidden layer to *global optimality* with runtime polynomial in the data size albeit exponential in the input dimension.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that an algorithm to train a ReLU DNN with one hidden layer to global optimality is provided, with runtime polynomial in the data size and exponential in the input dimension."
+      },
+      {
+        "text": "“Further, we improve on the known lower bounds on size (from exponential to super exponential) for approximating a ReLU deep net function by a shallower ReLU net.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the known lower bounds on size for approximating a ReLU deep net function by a shallower ReLU net have been improved from exponential to super exponential."
+      },
+      {
+        "text": "“Our framework also provides a partial theoretical justification for the increasingly common use of Rectified Linear Units (ReLUs) in deep neural networks and offers guidance on deep network architectures and regularization strategies to facilitate efficient optimization.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing a partial theoretical justification for the use of Rectified Linear Units (ReLUs) in deep neural networks and offering guidance on deep network architectures and regularization strategies to facilitate efficient optimization."
+      },
+      {
+        "text": "“However, ELUs have improved learning characteristics compared to the units with other activation functions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that ELUs have improved learning characteristics compared to other activation functions."
+      },
+      {
+        "text": "“Mean shifts toward zero speed up learning by bringing the normal gradient closer to the unit natural gradient because of a reduced bias shift effect.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the title 'Fast and Accurate Deep Network Learning by Exponential Linear Units (ELUs)' directly supports the claim about mean shifts toward zero speeding up learning by bringing the normal gradient closer to the unit natural gradient due to a reduced bias shift effect."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare ELUs with ReLU, measuring learning characteristics improvement.",
+        "basis": "The sources provide information about ELUs having improved learning characteristics compared to other activation functions, and the reason being a reduced bias shift effect due to mean shifts towards zero.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare PReLU with ReLU, measuring performance improvement.",
+        "basis": "The source text provides a basis for comparing PReLU with ReLU in the context of convolutional neural networks, mentioning these activation functions and their performance in a paper.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deep Neural Networks and Rectified Linear Units",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rectified activations in deep neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Tensor Factorization and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Learning and Activation Functions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Learning and Rectified Functions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Learning and Molecular Design",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "deep learning with rectified",
+  "index": 7,
+  "family": "Neural Networks and Applications",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "03bc3fe010790f3de0d061d04c324f01122139e167d55448f412c7035f05be01"
+}

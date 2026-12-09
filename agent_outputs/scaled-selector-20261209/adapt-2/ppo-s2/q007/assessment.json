@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8333333333333334,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“But unlike traditional methods that handle each component separately, our method jointly optimizes all layers.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"But unlike traditional methods that handle each component separately, our method jointly optimizes all layers.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method jointly optimizes all layers, which is a concrete part of the answer to the question.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our deep CNN has a lightweight structure, yet demonstrates state-of-the-art restoration quality, and achieves fast speed for practical on-line usage.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Our deep CNN has a lightweight structure, yet demonstrates state-of-the-art restoration quality, and achieves fast speed for practical on-line usage.\"",
+      "reason": "The excerpt directly supports the finding by stating that the deep CNN has a lightweight structure, demonstrates state-of-the-art restoration quality, and achieves fast speed for practical on-line usage.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“But unlike traditional methods that handle each component separately, our method jointly optimizes all layers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method jointly optimizes all layers, which is what the claim asserts."
+      },
+      {
+        "text": "“Our deep CNN has a lightweight structure, yet demonstrates state-of-the-art restoration quality, and achieves fast speed for practical on-line usage.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the deep CNN has a lightweight structure, demonstrates state-of-the-art restoration quality, and achieves fast speed for practical on-line usage."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare ProteinGCN with traditional methods, measuring quality assessment of protein models.",
+        "basis": "displayed_text",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare 3D oriented convolutional neural networks with ornate, measuring quality assessment of protein models.",
+        "basis": "The proposed experiment uses a graph convolutional network (GCN) to predict protein models, which is a different approach from the image superresolution method mentioned in the source text. The source text does not provide a recognizable basis for a ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2
+    ],
+    "drifting_searches": [
+      4,
+      5,
+      6
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Super-Resolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quality Assessment Metrics for Image Superresolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Deep Convolutional Networks in Image Superresolution",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Quality Assessment Metrics for Image Superresolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Superresolution and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quality Assessment Metrics for Image Superresolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Learning and Image Superresolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Superresolution",
+          "plausible": false
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Learning and Image Superresolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Superresolution",
+          "plausible": false
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image Superresolution and Noise Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Superresolution",
+          "plausible": false
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Quality Assessment for Image Superresolution Using Deep Convolutional Networks.",
+  "index": 7,
+  "family": "Image and Video Quality Assessment",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "d19ee93a35164add74e3d18eee4fc097507df57f0846b7e8e34df1a59de72e51"
+}

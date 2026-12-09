@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Recently, {\\it stochastic momentum} methods have been widely adopted in training deep neural networks.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Recently, {\\it stochastic momentum} methods have been widely adopted in training deep neural networks.\"",
+      "reason": "The excerpt directly supports the finding by stating that stochastic momentum methods have been widely adopted in training deep neural networks, which is the specific claim made in the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This paper fills the gap between practice and theory by developing a basic convergence analysis of two stochastic momentum methods, namely stochastic heavy-ball method and the stochastic variant of Nesterov's accelerated gradient method.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "This paper fills the gap between practice and theory by developing a basic convergence analysis of two stochastic momentum methods, namely stochastic heavy-ball method and the stochastic variant of Nesterov's accelerated gradient method.",
+      "reason": "The excerpt directly supports the finding by stating that the paper fills the gap between practice and theory by developing a convergence analysis for the specified stochastic momentum methods.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "stochastic heavy-ball method and the stochastic variant of Nesterov's accelerated gradient method",
+          "margin": -9.80385971069336,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Recently, {\\it stochastic momentum} methods have been widely adopted in training deep neural networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that stochastic momentum methods have been widely adopted in training deep neural networks, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“This paper fills the gap between practice and theory by developing a basic convergence analysis of two stochastic momentum methods, namely stochastic heavy-ball method and the stochastic variant of Nesterov's accelerated gradient method.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper fills the gap between practice and theory by developing a basic convergence analysis of the stochastic heavy-ball method and the stochastic variant of Nesterov's accelerated gradient method."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare stochastic heavy-ball method with stochastic variant of Nesterov's accelerated gradient method, measuring convergence to stationary points of the stochastic objective.",
+        "basis": "The sources suggest that stochastic momentum methods have been adopted in training deep neural networks, which provides a recognizable basis for comparing the stochastic heavy-ball method with the stochastic variant of Nesterov's accelerated gradient",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Convex and Non-convex Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convex Optimization in Stochastic Programming",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convex Optimization and Stochastic Optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Convex and Stochastic Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convex and Stochastic Optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Convex Optimization and Conditional Gradient Algorithm",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convex and Stochastic Optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convex and Stochastic Optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Stochastic Quasi-Newton Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convex and Stochastic Optimization",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Convex and Stochastic Optimization",
+  "index": 29,
+  "family": "Stochastic Gradient Optimization Techniques",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "5ea9806571482b8a0950a239dc604e3f8a7cd274870640cb6999f9154bf83ffb"
+}

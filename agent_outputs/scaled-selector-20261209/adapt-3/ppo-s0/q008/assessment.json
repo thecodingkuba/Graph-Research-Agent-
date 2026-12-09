@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“VER-Net scored 91%, 92%, 91%, and 91.3% when tested for accuracy, precision, recall, and F1-score, respectively.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"VER-Net scored 91%, 92%, 91%, and 91.3% when tested for accuracy, precision, recall, and F1-score, respectively.\"",
+      "reason": "The excerpt directly supports the finding with the exact percentages and scores for accuracy, precision, recall, and F1-score.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“METHODS: In this work, we build a novel transfer learning model (VER-Net) by stacking three different transfer learning models to detect lung cancer using lung CT scan images.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "METHODS: In this work, we build a novel transfer learning model (VER-Net) by stacking three different transfer learning models to detect lung cancer using lung CT scan images.",
+      "reason": "The excerpt directly states the method used in the research, which matches the finding provided.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "VER-Net) by stacking three different transfer learning models to detect lung cancer using lung CT scan images",
+          "margin": -7.860756874084473,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“VER-Net scored 91%, 92%, 91%, and 91.3% when tested for accuracy, precision, recall, and F1-score, respectively.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same numerical values for accuracy, precision, recall, and F1-score as stated in the claim."
+      },
+      {
+        "text": "“METHODS: In this work, we build a novel transfer learning model (VER-Net) by stacking three different transfer learning models to detect lung cancer using lung CT scan images.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the novel transfer learning model (VER-Net) was built by stacking three different transfer learning models for lung cancer detection using lung CT scan images, which matches the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare stacking three different transfer learning models with other transfer learning models, measuring accuracy, precision, recall, and F1-score.",
+        "basis": "The sources provide a basis for the proposed method as they mention the use of stacking multiple transfer learning models, which aligns with the proposed experiment.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare pretrained models on MRI brain tumor images dataset with no pretrained models, measuring performance analysis of tumor cells.",
+        "basis": "The source text provides a recognizable basis for the proposed method of comparing pretrained models with no pretrained models on the MRI brain tumor images dataset.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine learning and medical imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "transfer learning and deep learning models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Deep Learning and Transfer Learning in Medical Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lung cancer detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Transfer Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lung cancer detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Transfer Learning in Medical Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Learning and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Learning and Medical Applications",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lung cancer detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Trash Classification Using Deep Transfer Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for hybrid deep transfer learning models in medical imaging (specifically lung cancer detection)",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "A hybrid deep transfer learning model with machine",
+  "index": 8,
+  "family": "Face recognition and analysis",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "5ea9806571482b8a0950a239dc604e3f8a7cd274870640cb6999f9154bf83ffb"
+}

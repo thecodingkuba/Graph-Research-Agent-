@@ -1,0 +1,324 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Hence, we believe that SME empowers chemists to confidently mine structure-activity relationship (SAR) from reliable GNNs through a transparent inspection on how GNNs pick up useful signals when learning from data.”",
+      "refs": [
+        6
+      ],
+      "direct": true,
+      "witness": "Hence, we believe that SME empowers chemists to confidently mine structure-activity relationship (SAR) from reliable GNNs through a transparent inspection on how GNNs pick up useful signals when learning from data.",
+      "reason": "The excerpt directly supports the finding by stating that SME (Subgraph Explanation Method) empowers chemists to inspect how GNNs (Graph Neural Networks) pick up useful signals from data, which is a form of checking whether a subgraph explanation captures what",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "transparent inspection on how GNNs pick up useful signals when learning from data",
+          "margin": 1.2518446445465088,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Here we propose GnnExplainer, the first general, model-agnostic approach for providing interpretable explanations for predictions of any GNN-based model on any graph-based machine learning task.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions GnnExplainer as a method for generating explanations for any GNN-based model, but it does not specify how to check whether a subgraph explanation captures what actually drove the model's prediction. The excerpt does not provide details on",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Hence, we believe that SME empowers chemists to confidently mine structure-activity relationship (SAR) from reliable GNNs through a transparent inspection on how GNNs pick up useful signals when learning from data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that SME (Subgraph Explanation) empowers chemists to inspect how GNNs learn useful signals from data, which is relevant to checking whether a subgraph explanation captures what drove a graph model's prediction."
+      },
+      {
+        "text": "“Here we propose GnnExplainer, the first general, model-agnostic approach for providing interpretable explanations for predictions of any GNN-based model on any graph-based machine learning task.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing GnnExplainer as a method for generating interpretable explanations for any GNN-based model on any graph-based machine learning task, which aligns with the question of how to check subgraph explanations."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare GNNExplainer with no explanation, measuring model performance improvement.",
+        "basis": "The proposal draws on the provided source text, which mentions GnnExplainer identifying crucial subgraph structures and node features for GNN predictions.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare substructure masking with no substructure masking, measuring interpretability improvement.",
+        "basis": "The proposal suggests comparing substructure masking with no substructure masking to measure interpretability improvement, which aligns with the sources that emphasize the importance of interpretability and transparency in chemists' understanding ofG",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      16,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Theory and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Knowledge Graphs",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Models and Subgraph Explanations in Molecular Toxicity Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Causal Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Convolutional Networks and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Neural Networks and Causal Mechanisms in Gene Regulation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Causal Reasoning and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in causal graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "neural networks and graph models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in causal graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine learning and drug discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "database and bioinformatics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Deep Learning and Graph Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating subgraph explanations in causal graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Causal Inference and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating subgraph explanations in causal graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Neural Networks in Chemistry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "causal inference",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating subgraph explanations in causal graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Neural Networks and Explainability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating subgraph explanations in causal graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Graph Neural Networks and Subgraph Explanations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "causal graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Gated Graph Sequence Neural Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "causal graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Deep learning in pharmacokinetics and toxicity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "causal graph models",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Hence, we believe that SME empowers chemists to confidently mine structure-activity relationship (SAR) from reliable GNNs through a transparent inspection on how GNNs pick up useful signals when learning from data.”",
+        "refs": [
+          6
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How can we ensure that the subgraph explanations provided by GNNExplainer are reliable and not just coincidental?",
+      "What are the limitations of GNNExplainer when applied to graphs with complex structures or large datasets?"
+    ]
+  },
+  "query": "How can researchers check whether a subgraph explanation captures what actually drove a graph model's prediction?",
+  "index": 5,
+  "family": "graph-explanations",
+  "seed": 2,
+  "arm": "supervised",
+  "checkpoint_sha256": "3a7fc4718e9cb4f6bd317f721a7b863b2f02b8192ccc952c89b0c0f23887a6e7"
+}

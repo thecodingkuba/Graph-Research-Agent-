@@ -1,0 +1,374 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.\"",
+      "reason": "The excerpt directly supports the finding by stating that post-training quantization methods have been applied to large language models and have been shown to perform well even down to 8-bits, addressing the handling of large activations and preserving model's",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In our experiments, RPTQ achieved a significant breakthrough by utilizing 3-bit activation in LLMs for the first time, resulting in a substantial reduction in memory usage.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "In our experiments, RPTQ achieved a significant breakthrough by utilizing 3-bit activation in LLMs for the first time, resulting in a substantial reduction in memory usage.",
+      "reason": "The excerpt directly supports the finding by stating that RPTQ utilized 3-bit activation in LLMs for the first time, which is a concrete part of the answer to how post-training quantization methods handle unusually large activations while preserving language-­",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "reduction in memory usage",
+          "margin": -2.423915386199951,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“For instance, quantizing OPT-175b can lead to a memory consumption reduction of up to 80%.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "For instance, quantizing OPT-175b can lead to a memory consumption reduction of up to 80%.",
+      "reason": "The excerpt directly supports the finding by providing a specific example (OPT-175b) and the magnitude of memory reduction (up to 80%) achieved through quantization, which is relevant to handling unusually large activations and preserving language-modeling.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "memory consumption reduction",
+          "margin": -6.015861511230469,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We introduce quantization with incoherence processing (QuIP), a new method based on the insight that quantization benefits from incoherent weight and Hessian matrices, i.e., from the weights being even in magnitude and the directions in which it is important to round them accurately being unaligned with the coordinate axes.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"We introduce quantization with incoherence processing (QuIP), a new method based on the insight that quantization benefits from incoherent weight and Hessian matrices, i.e., from the weights being even in magnitude and the directions in which it is important to round them accurately being unaligned with the coordinate axes.\"",
+      "reason": "The excerpt directly supports the finding by explaining that QuIP is a method based on the idea that quantization improves when weights are incoherent, meaning they are even in magnitude and the directions of rounding are unaligned with the coordinate axes. It",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“QuIP consists of two steps: (1) an adaptive rounding procedure minimizing a quadratic proxy objective; (2) efficient pre- and post-processing that ensures weight and Hessian incoherence via multiplication by random orthogonal matrices.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"(2) efficient pre- and post-processing that ensures weight and Hessian incoherence via multiplication by random orthogonal matrices.\"",
+      "reason": "The excerpt directly supports the finding by providing the second step of QuIP, which involves post-processing to ensure weight and Hessian incoherence through multiplication by random orthogonal matrices. This addresses the handling of unusually large activat",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that several post-training quantization methods have been applied to large language models and have performed well down to 8-bits."
+      },
+      {
+        "text": "“In our experiments, RPTQ achieved a significant breakthrough by utilizing 3-bit activation in LLMs for the first time, resulting in a substantial reduction in memory usage.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that RPTQ achieved a significant breakthrough by using 3-bit activation in LLMs for the first time, which reduces memory usage."
+      },
+      {
+        "text": "“For instance, quantizing OPT-175b can lead to a memory consumption reduction of up to 80%.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing an example of memory consumption reduction for quantizing a large model (OPT-175b), which is relevant to the question about handling large activations and preserving language-model accuracy."
+      },
+      {
+        "text": "“We introduce quantization with incoherence processing (QuIP), a new method based on the insight that quantization benefits from incoherent weight and Hessian matrices, i.e., from the weights being even in magnitude and the directions in which it is important to round them accurately being unaligned with the coordinate axes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by explaining how QuIP, a post-training quantization method, handles incoherent weight and Hessian matrices to benefit from quantization, specifically by ensuring weights are even in magnitude and rounding directions are unaligned with the coordinate axes."
+      },
+      {
+        "text": "“QuIP consists of two steps: (1) an adaptive rounding procedure minimizing a quadratic proxy objective; (2) efficient pre- and post-processing that ensures weight and Hessian incoherence via multiplication by random orthogonal matrices.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a detailed description of the two steps in QuIP, which are consistent with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RPTQ with training-free methods, measuring memory consumption reduction of up to 80% for OPT-175b.",
+        "basis": "The proposal draws on the source text's observations and examples, suggesting a comparison between RPTQ and training-free methods. The text mentions improvements over training-free methods and specific examples like 3-bit activation in LLMs and a 80%",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare QuIP with current post-training quantization methods, measuring substantial reduction in memory usage and comparable prediction accuracy to 32-bit counterparts.",
+        "basis": "The proposal draws on the QuIP method described in the sources, which is a new approach to post-training quantization. The sources provide a clear basis for the proposed method, as QuIP is introduced and explained in detail.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Open Language Model Post-Training and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Large Language Models and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Quantization and Optimization in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Loss aware post-training quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Quantized Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Activation quantization and model compression in neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "preserving large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Large Language Models and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "preserving large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Post-training quantization methods and their impact on neural network activations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "preserving large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Trained Ternary Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "preserving large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "preserving large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quantization Techniques in Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Quantization of Large Language Models (LLMs) and their impact on activation sizes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quantization Techniques in Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Model Compression and Efficient Inference for Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Large Language Models and Quantization Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Activation Optimization and Compression in Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Large Language Models and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Model Compression and Activation Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "N/A",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Quantization Techniques in Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Large Language Models and Quantization Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quantization Techniques in Machine Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do post-training quantization methods handle unusually large activations while preserving language-model accuracy?",
+  "index": 0,
+  "family": "quantization",
+  "seed": 1,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "b97f2bc39aa47aae407558fb9b3368af0767ada840ded291f2c6f50a005008b6"
+}

@@ -1,0 +1,172 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We use multilingual pre-training with random-projection quantization and speech-text modality matching to achieve state-of-the-art performance on downstream multilingual ASR and speech-to-text translation tasks.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We use multilingual pre-training with random-projection quantization and speech-text modality matching to achieve state-of-the-art performance on downstream multilingual ASR and speech-to-text translation tasks.\"",
+      "reason": "The excerpt directly supports the finding by stating the method used (multilingual pre-training with random-projection quantization and speech-text modality matching) and the outcome (state-of-the-art performance on downstream multilingual ASR and speech-to-文本",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“After preprocessing the input speech/text through the pre-nets, the shared encoder-decoder network models the sequence-to-sequence transformation, and then the post-nets generate the output in the speech/text modality based on the output of the decoder.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"After preprocessing the input speech/text through the pre-nets, the shared encoder-decoder network models the sequence-to-sequence transformation, and then the post-nets generate the output in the speech/text modality based on the output of the decoder.\"",
+      "reason": "The excerpt directly supports the finding by describing the sequence-to-sequence transformation and the role of post-nets in generating the output in the speech/text modality based on the decoder's output.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We demonstrate that initializing AudioPaLM with the weights of a text-only large language model improves speech processing, successfully leveraging the larger quantity of text training data used in pretraining to assist with the speech tasks.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"We demonstrate that initializing AudioPaLM with the weights of a text-only large language model improves speech processing, successfully leveraging the larger quantity of text training data used in pretraining to assist with the speech tasks.\"",
+      "reason": "The excerpt directly supports the finding by stating that initializing AudioPaLM with text-only large language model weights improves speech processing and utilizes the larger text training data to assist with speech tasks.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We use multilingual pre-training with random-projection quantization and speech-text modality matching to achieve state-of-the-art performance on downstream multilingual ASR and speech-to-text translation tasks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that multilingual pre-training with random-projection quantization and speech-text modality matching achieve state-of-the-art performance on downstream multilingual ASR and speech-to-text translation tasks."
+      },
+      {
+        "text": "“After preprocessing the input speech/text through the pre-nets, the shared encoder-decoder network models the sequence-to-sequence transformation, and then the post-nets generate the output in the speech/text modality based on the output of the decoder.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing a detailed description of the sequence-to-sequence transformation and output generation process using a shared encoder-decoder network with post-nets."
+      },
+      {
+        "text": "“We demonstrate that initializing AudioPaLM with the weights of a text-only large language model improves speech processing, successfully leveraging the larger quantity of text training data used in pretraining to assist with the speech tasks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by demonstrating that initializing AudioPaLM with the weights of a text-only large language model improves speech processing, which is in line with the empirical claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Introduce a cross-modal vector quantization approach with No cross-modal vector quantization, measuring Improved alignment of textual and speech information.",
+        "basis": "The sources provide a clear basis for the proposed method of using a cross-modal vector quantization approach to align textual and speech information.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Initialize AudioPaLM with text-only large language model weights with No initialization with text-only large language model weights, measuring Improved speech processing performance.",
+        "basis": "The proposal draws on the source text which discusses the improvement in speech processing performance when initializing a neural network (AudioPaLM) with weights from a text-only large language model. The source text provides a recognizable basis, i",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Automatic Speech Recognition and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "voice to text conversion and neural network architectures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Speech Recognition and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multilingual automatic speech recognition and neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Neural Networks and Natural Language Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multilingual automatic speech recognition and neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Neural Networks and Speech Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multilingual automatic speech recognition and neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Neural Speech Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multilingual automatic speech recognition and neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Voice to Text Conversion and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multilingual automatic speech recognition and neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "voice to text conversion using neural network",
+  "index": 19,
+  "family": "Speech Recognition and Synthesis",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "2e2527eadb45157b501aac033a1718429c36505b9036cdda6f2ac9be3c5b677c"
+}

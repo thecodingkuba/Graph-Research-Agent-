@@ -1,0 +1,380 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“It can not only automatically learn effective feature representation encapsulating geometric information through convolutional neural networks, but also implicitly model sequential dynamics and relation for VO using deep recurrent neural networks.”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions learning effective feature representation and implicitly modeling sequential dynamics and relation for visual odometry (VO) using deep recurrent neural networks. However, it does not directly address how visual odometry reduces accumulated",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We compare to the state-of-the-art in visual-inertial odometry in sequences with revisiting, proving the better accuracy of our method due to map reuse and no drift accumulation.”",
+      "refs": [
+        10
+      ],
+      "direct": true,
+      "witness": "We compare to the state-of-the-art in visual-inertial odometry in sequences with revisiting, proving the better accuracy of our method due to map reuse and no drift accumulation.",
+      "reason": "The excerpt directly supports the finding by stating that the method proves better accuracy due to map reuse and no drift accumulation in sequences with revisiting.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "map reuse",
+          "margin": 3.275770425796509,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“SelfVIO learns the joint estimation of 6 degrees-of-freedom (6-DoF) ego-motion and a depth map of the scene from unlabelled monocular RGB image sequences and inertial measurement unit (IMU) readings.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding states that SelfVIO learns the joint estimation of 6 degrees-of-freedom (6-DoF) ego-motion and a depth map of the scene from unlabelled monocular RGB image sequences and inertial measurement unit (IMU) readings. This does not directly address how a",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“An end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for the monocular VO based on deep recurrent convolutional neural networks.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "\"An end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for the monocular VO based on deep recurrent convolutional neural networks.\"",
+      "reason": "The excerpt directly supports the finding by proposing an ESP-VO framework based on deep neural networks, which can help reduce accumulated pose error by recognizing revisited locations.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To overcome this we propose delayed marginalization: The idea is to maintain a second factor graph, where marginalization is delayed.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "To overcome this we propose delayed marginalization: The idea is to maintain a second factor graph, where marginalization is delayed.",
+      "reason": "The excerpt directly supports the finding by explaining how delayed marginalization is proposed to overcome the problem of accumulated pose error by maintaining a second factor graph where marginalization is delayed.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "delayed marginalization",
+          "margin": -0.7555251121520996,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“It can not only automatically learn effective feature representation encapsulating geometric information through convolutional neural networks, but also implicitly model sequential dynamics and relation for VO using deep recurrent neural networks.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses the use of convolutional and recurrent neural networks for learning feature representations and modeling sequential dynamics for visual odometry, but it does not mention how visual odometry reduces accumulated pose error by recognizing revisited locations."
+      },
+      {
+        "text": "“We compare to the state-of-the-art in visual-inertial odometry in sequences with revisiting, proving the better accuracy of our method due to map reuse and no drift accumulation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method proves better accuracy due to map reuse and no drift accumulation in sequences with revisiting."
+      },
+      {
+        "text": "“SelfVIO learns the joint estimation of 6 degrees-of-freedom (6-DoF) ego-motion and a depth map of the scene from unlabelled monocular RGB image sequences and inertial measurement unit (IMU) readings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that SelfVIO learns the joint estimation of 6 degrees-of-freedom (6-DoF) ego-motion, which is a form of visual odometry. This supports the idea that visual odometry can reduce accumulated pose error by recognizing revisited locations, as it estimates the motion of the "
+      },
+      {
+        "text": "“An end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for the monocular VO based on deep recurrent convolutional neural networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that an end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for monocular visual odometry based on deep recurrent convolutional neural networks. This supports the idea that visual odometry can reduce accumulated pose error by a"
+      },
+      {
+        "text": "“To overcome this we propose delayed marginalization: The idea is to maintain a second factor graph, where marginalization is delayed.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by explaining the proposed method (delayed marginalization) to overcome the issue of accumulated pose error in visual odometry."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare End-to-end, sequence-to-sequence probabilistic visual odometry through deep neural networks with state-of-the-art direct, feature-based, and semi-direct methods, measuring better accuracy of visual-inertial odometry in sequences with revisiting locations due to map reuse and no drift accumulation.",
+        "basis": "The proposal suggests comparing visual odometry methods, which aligns with the excerpt's mention of deep neural networks learning feature representation and sequential dynamics.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare PL-VIO: Tightly-Coupled Monocular Visual–Inertial Odometry Using Point and Line Features with state-of-the-art VIO systems which use point features only, measuring outperforms several state-of-the-art VIO systems which use point features only.",
+        "basis": "The proposal does not directly use an excerpt to recognize a basis for the proposed method or connection. It compares PL-VIO with state-of-the-art VIO systems, suggesting a methodological comparison rather than a direct connection from an excerpt.",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Event-Based Stereo Visual Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Robot Navigation and Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Visual Odometry and LiDAR-Inertial Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Monocular Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Direct Sparse Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Visual-Inertial Monocular SLAM With Map Reuse",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Monocular Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "camera revisit recognition in monocular visual odometry",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“We compare to the state-of-the-art in visual-inertial odometry in sequences with revisiting, proving the better accuracy of our method due to map reuse and no drift accumulation.”",
+        "refs": [
+          10
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the end-to-end, sequence-to-sequence probabilistic visual odometry framework improve the accuracy of monocular VO compared to traditional methods?",
+      "What is the impact of delayed marginalization in DM-VIO on the photometric bundle adjustment process?"
+    ]
+  },
+  "query": "How can visual odometry reduce accumulated pose error by recognizing that a camera revisited a location?",
+  "index": 12,
+  "family": "visual-odometry",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

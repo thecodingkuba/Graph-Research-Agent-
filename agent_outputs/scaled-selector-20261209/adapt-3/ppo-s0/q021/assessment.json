@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Based on VAEs, we develop a new scheme for lossy image compression, which we name quantization-aware ResNet VAE (QARV).”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Based on VAEs, we develop a new scheme for lossy image compression, which we name quantization-aware ResNet VAE (QARV).",
+      "reason": "This excerpt directly supports the finding by stating that the authors developed a new scheme for lossy image compression using VAEs and named it QARV.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "quantization-aware ResNet VAE",
+          "margin": -5.244356632232666,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Our method incorporates a hierarchical VAE architecture integrated with test-time quantization and quantization-aware training, without which efficient entropy coding would not be possible.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Our method incorporates a hierarchical VAE architecture integrated with test-time quantization and quantization-aware training, without which efficient entropy coding would not be possible.\"",
+      "reason": "The excerpt directly supports the finding by stating that the hierarchical VAE architecture, combined with test-time quantization and quantization-aware training, is necessary for efficient entropy coding, which is what the finding claims.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Based on VAEs, we develop a new scheme for lossy image compression, which we name quantization-aware ResNet VAE (QARV).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the scheme for lossy image compression, named QARV, is developed based on VAEs."
+      },
+      {
+        "text": "“Our method incorporates a hierarchical VAE architecture integrated with test-time quantization and quantization-aware training, without which efficient entropy coding would not be possible.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the hierarchical VAE architecture, test-time quantization, and quantization-aware training are essential components of the method, which is necessary for efficient entropy coding."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare introducing a coarse-to-fine hyperprior model with no coarse-to-fine hyperprior model, measuring improved rate-distortion performance, especially on high-resolution images.",
+        "basis": "The source text provides a recognizable basis for the proposed method of introducing a coarse-to-fine hyperprior model for entropy estimation and signal reconstruction, which is expected to improve rate-distortion performance, especially on high-res.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare minimal changes to the loss with no minimal changes to the loss, measuring competitive with JPEG 2000 and outperforming recently proposed approaches based on RNNs.",
+        "basis": "The source text provides a recognizable basis for the proposed method of minimal changes to the loss function in training deep autoencoders.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Compression and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lossy image compression",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Learning End-to-End Lossy Image Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lossy image compression and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Compression and Lossy Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lossy image compression and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Lossy Image Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lossy image compression and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Compression and Lossy Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lossy image compression and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "image compression and floating-point data compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lossy image compression and machine learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "learning lossy image compression",
+  "index": 21,
+  "family": "Advanced Data Compression Techniques",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "5ea9806571482b8a0950a239dc604e3f8a7cd274870640cb6999f9154bf83ffb"
+}

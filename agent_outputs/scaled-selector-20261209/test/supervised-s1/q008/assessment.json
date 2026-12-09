@@ -1,0 +1,327 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“This work distills a generic architecture of a neural EL system and discusses its components, such as candidate generation, mention-context encoding, and entity ranking, summarizing prominent methods for each of them.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"This work distills a generic architecture of a neural EL system and discusses its components, such as candidate generation, mention-context encoding, and entity ranking, summarizing prominent methods for each of them.\"",
+      "reason": "\"This work\" refers to the work being surveyed in the excerpt, which discusses the components of a neural entity linking system, including mention-context encoding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To address this issue, we propose a novel neural model for collective entity linking, named as NCEL.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"To address this issue, we propose a novel neural model for collective entity linking, named as NCEL.\"",
+      "reason": "The excerpt directly supports the finding by stating the proposal of a novel neural model for collective entity linking, named NCEL, to address the issue of entities with the same name.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The state-of-the-art for this task balances two disparate sources of similarity: lexical, defined as the pairwise similarity between mentions in the text and names of entities in the KG; and semantic, defined through some graph-theoretic property of a subgraph of the KG induced by the choice of entities for each mention.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"The state-of-the-art for this task balances two disparate sources of similarity: lexical, defined as the pairwise similarity between mentions in the text and names of entities in the KG; and semantic, defined through some graph-theoretic property of a subgraph of the KG induced by the choice of entities for each mention.\"",
+      "reason": "The excerpt directly supports the finding by stating that the state-of-the-art system balances two types of similarity: lexical (similarity between mentions and entity names) and semantic (graph-theoretic property of a subgraph of the KG).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“This work distills a generic architecture of a neural EL system and discusses its components, such as candidate generation, mention-context encoding, and entity ranking, summarizing prominent methods for each of them.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the components of a neural entity linking system, which aligns with the question about how entity linking systems distinguish entities with the same name using context."
+      },
+      {
+        "text": "“To address this issue, we propose a novel neural model for collective entity linking, named as NCEL.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a novel neural model for collective entity linking, named NCEL, is proposed to address the issue of distinguishing entities with the same name."
+      },
+      {
+        "text": "“The state-of-the-art for this task balances two disparate sources of similarity: lexical, defined as the pairwise similarity between mentions in the text and names of entities in the KG; and semantic, defined through some graph-theoretic property of a subgraph of the KG induced by the choice of entities for each mention.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the state-of-the-art for named entity disambiguation balances lexical and semantic similarity. The lexical similarity is defined as the pairwise similarity between mentions in the text and names of entities in the KG, while the semantic similarity is defined by a "
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare NCEL with Joint entity mention detection and disambiguation, measuring Improved entity linking performance through integration of local and global information.",
+        "basis": "The proposal draws on the NCEL model which uses Graph Convolutional Network to integrate both local contextual features and global coherence information for entity linking.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare DSRM with Deep semantic relatedness model, measuring Enhanced entity disambiguation through deep neural networks and semantic knowledge graphs.",
+        "basis": "The proposal suggests comparing DSRM with a Deep semantic relatedness model, which is based on the sources provided. The sources emphasize the importance of context and topical coherence for entity disambiguation, which aligns with the proposed use.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      17,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Neural entity linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in linked data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in linked data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Named Entity Recognition and Entity Linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in linked data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Neural Collective Entity Linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in linked data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Entity Linking and Contextual Matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Named Entity Recognition and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "named entity disambiguation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Entity Linking and Named Entity Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Nested Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Named Entity Recognition (NER) and Entity Linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Entity Disambiguation and Contextual Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Information Extraction and Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Named Entity Recognition (NER) and Contextual Entity Linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Named Entity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Named Entity Recognition and Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Named Entity Recognition (NER) and Entity Linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Named Entity Recognition and Contextual Entity Linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Entity Linking and Named Entity Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Chinese named entity recognition",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Entity Linking and Named Entity Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Named entity recognition for African languages",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Entity Linking and Named Entity Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Multilingual Autoregressive Entity Linking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Entity Linking and Named Entity Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Named Entity Recognition (NER) and Entity Linking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contextual entity recognition for disambiguation in named entity linking systems",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do entity linking systems distinguish entities with the same name using the context of a mention?",
+  "index": 8,
+  "family": "entity-linking",
+  "seed": 1,
+  "arm": "supervised",
+  "checkpoint_sha256": "fcf3b9ce33b319406e3a5d39db6d9ac9fd662c470484f339d238a0e15e1d8466"
+}

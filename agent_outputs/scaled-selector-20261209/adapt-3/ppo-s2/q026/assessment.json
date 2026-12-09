@@ -1,0 +1,172 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“With these simple techniques, our Caffe2-based system trains ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, while matching small minibatch accuracy.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"With these simple techniques, our Caffe2-based system trains ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, while matching small minibatch accuracy.",
+      "reason": "The excerpt directly supports the finding by stating that the system trains ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, matching small minibatch accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We demonstrate that training ResNet-50 on ImageNet for 90 epochs can be achieved in 15 minutes with 1024 Tesla P100 GPUs.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We demonstrate that training ResNet-50 on ImageNet for 90 epochs can be achieved in 15 minutes with 1024 Tesla P100 GPUs.\"",
+      "reason": "The excerpt directly supports the finding by stating that training ResNet-50 on ImageNet for 90 epochs can be completed in 15 minutes using 1024 Tesla P100 GPUs.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This was made possible by using a large minibatch size of 32k.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"This was made possible by using a large minibatch size of 32k.\"",
+      "reason": "The excerpt directly supports the finding by stating that a large minibatch size of 32k was used to achieve the result of training ImageNet in 15 minutes.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“With these simple techniques, our Caffe2-based system trains ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, while matching small minibatch accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about training ResNet-50 with a minibatch size of 8192 on 256 GPUs in one hour, matching small minibatch accuracy."
+      },
+      {
+        "text": "“We demonstrate that training ResNet-50 on ImageNet for 90 epochs can be achieved in 15 minutes with 1024 Tesla P100 GPUs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that training ResNet-50 on ImageNet for 90 epochs can be done in 15 minutes with 1024 Tesla P100 GPUs, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“This was made possible by using a large minibatch size of 32k.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a large minibatch size of 32k was used to achieve the feat of training ImageNet in 15 minutes, which is very similar to the 1 hour mentioned in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Increase minibatch size with Small minibatch, measuring Match small minibatch accuracy.",
+        "basis": "The source text provides a recognizable basis for the proposed method of comparing an increase in minibatch size with a small minibatch, measuring the accuracy of the small minibatch.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Use large minibatch size of 32k with Small minibatch, measuring Achieve 15 minutes training time.",
+        "basis": "The source text provides a basis for the proposed method by suggesting that training on a large minibatch size can significantly reduce training time, as demonstrated in the given source.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Large Minibatch Training for ImageNet",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning training techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Large Batch Training in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Learning and Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Learning and Image Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Learning and Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "ImageNet classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Learning and Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Transformers and Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and image classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "ImageNet classification and neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and image classification",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "Training ImageNet in 1 Hour",
+  "index": 26,
+  "family": "Stochastic Gradient Optimization Techniques",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "cfa75b84a9eabc26432bce85203d0628646ae01857ff0d003ad1dbde81913162"
+}

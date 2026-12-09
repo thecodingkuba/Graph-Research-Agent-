@@ -1,0 +1,220 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In the lossless mode, the DLPR coding system first performs lossy compression and then lossless coding of residuals.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In the lossless mode, the DLPR coding system first performs lossy compression and then lossless coding of residuals.\"",
+      "reason": "The excerpt directly supports the finding by stating the sequence of operations in the lossless mode of DLPR coding system.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In the near-lossless mode, we quantize the original residuals to satisfy a given ℓ∞ error bound, and propose a scalable near-lossless compression scheme that works for variable ℓ∞ bounds instead of training multiple networks.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"In the near-lossless mode, we quantize the original residuals to satisfy a given ℓ∞ error bound, and propose a scalable near-lossless compression scheme that works for variable ℓ∞ bounds instead of training multiple networks.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method involves quantizing residuals to satisfy a given ℓ∞ error bound, which is a key part of the proposed scalable near-lossless compression scheme.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Besides, in the encoding/decoding network design part, we propose a concatenated residual blocks (CRB), where multiple residual blocks are serially connected with additional shortcut connections.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Besides, in the encoding/decoding network design part, we propose a concatenated residual blocks (CRB), where multiple residual blocks are serially connected with additional shortcut connections.",
+      "reason": "The excerpt directly supports the finding by describing the proposed concatenated residual blocks (CRB) in the encoding/decoding network design part.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "concatenated residual blocks (CRB), where multiple residual blocks are serially connected with additional shortcut connections.",
+          "margin": -16.803421020507812,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Based on VAEs, we develop a new scheme for lossy image compression, which we name quantization-aware ResNet VAE (QARV).”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Based on VAEs, we develop a new scheme for lossy image compression, which we name quantization-aware ResNet VAE (QARV).",
+      "reason": "This excerpt directly supports the finding by stating that the authors developed a new scheme for lossy image compression using VAEs, and named it QARV.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "quantization-aware ResNet VAE",
+          "margin": -5.244356632232666,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We propose iWave++ as a new end-to-end optimized image compression scheme, in which iWave, a trained wavelet-like transform, converts images into coefficients without any information loss.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"in which iWave, a trained wavelet-like transform, converts images into coefficients without any information loss.\"",
+      "reason": "The excerpt directly supports the finding by stating that iWave, a trained wavelet-like transform, converts images into coefficients without any information loss.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In the lossless mode, the DLPR coding system first performs lossy compression and then lossless coding of residuals.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source directly supports the claim, stating that in the lossless mode, the DLPR coding system performs lossy compression first and then lossless coding of residuals."
+      },
+      {
+        "text": "“In the near-lossless mode, we quantize the original residuals to satisfy a given ℓ∞ error bound, and propose a scalable near-lossless compression scheme that works for variable ℓ∞ bounds instead of training multiple networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method quantizes residuals to satisfy a given ℓ∞ error bound and proposes a scalable scheme for variable ℓ∞ bounds."
+      },
+      {
+        "text": "“Besides, in the encoding/decoding network design part, we propose a concatenated residual blocks (CRB), where multiple residual blocks are serially connected with additional shortcut connections.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that concatenated residual blocks (CRB) are proposed in the encoding/decoding network design part, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“Based on VAEs, we develop a new scheme for lossy image compression, which we name quantization-aware ResNet VAE (QARV).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the scheme for lossy image compression, named QARV, is developed based on VAEs."
+      },
+      {
+        "text": "“We propose iWave++ as a new end-to-end optimized image compression scheme, in which iWave, a trained wavelet-like transform, converts images into coefficients without any information loss.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that iWave, a trained wavelet-like transform, converts images into coefficients without any information loss, which is exactly what the claim asserts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare introduce a coarse-to-fine hyperprior model with training multiple networks, measuring improved rate-distortion performance, especially on high-resolution images.",
+        "basis": "The sources provide a basis for the proposed method, as they both mention using a coarse-to-fine hyperprior model for improved rate-distortion performance. However, the sources do not explicitly mention training multiple networks or quantizing the 'ℓ",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare quantization-aware ResNet VAE (QARV) with efficient entropy coding, measuring efficient entropy coding.",
+        "basis": "The proposal draws on the basis of the hierarchical VAE architecture and the integration of quantization-aware training, which are elements of the QARV method described in the source text.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "image compression and lossy compression techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "JPEG Compression and Image Processing",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Learning End-to-End Lossy Image Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image compression and lossy compression techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Learning lossy image compression techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image compression and lossy compression techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Compression and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image compression and lossy compression techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image compression and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "image compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image compression and machine learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "learning lossy image compression",
+  "index": 21,
+  "family": "Advanced Data Compression Techniques",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "cfa75b84a9eabc26432bce85203d0628646ae01857ff0d003ad1dbde81913162"
+}

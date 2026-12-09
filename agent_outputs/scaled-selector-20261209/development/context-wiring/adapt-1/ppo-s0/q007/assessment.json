@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Our contributions include: (1) recommendations for how to succesfully scale adversarial training to large models and datasets, (2) the observation that adversarial training confers robustness to single-step attack methods, (3) the finding that multi-step attack methods are somewhat less transferable than single-step attack methods, so single-step attacks are the best for mounting black-box attacks, and (4) resolution of a \"label leaking\" effect that causes adversarially trained models to perform better on adversarial examples than on clean examples, because the adversarial example construction process uses the true label and the model can learn to exploit regularities in the construction process.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"the finding that multi-step attack methods are somewhat less transferable than single-step attack methods, so single-step attacks are the best for mounting black-box attacks, and\".",
+      "reason": "The excerpt directly supports the finding about multi-step attack methods being less transferable than single-step attack methods, which is a key part of the requested answer.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The methodology is demonstrated using the well known Fast Gradient Sign Method to evaluate the vulnerabilities of raw IQ based Automatic Modulation Classification and concludes RFML is vulnerable to adversarial examples, even in OTA attacks.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"The methodology is demonstrated using the well known Fast Gradient Sign Method to evaluate the vulnerabilities of raw IQ based Automatic Modulation Classification and concludes RFML is vulnerable to adversarial examples, even in OTA attacks.\"",
+      "reason": "The excerpt directly supports the finding by describing the methodology used (Fast Gradient Sign Method) and the conclusion drawn (RFML is vulnerable to adversarial examples, even in OTA attacks).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Our contributions include: (1) recommendations for how to succesfully scale adversarial training to large models and datasets, (2) the observation that adversarial training confers robustness to single-step attack methods, (3) the finding that multi-step attack methods are somewhat less transferable than single-step attack methods, so single-step attacks are the best for mounting black-box attacks, and (4) resolution of a \"label leaking\" effect that causes adversarially trained models to perform better on adversarial examples than on clean examples, because the adversarial example construction process uses the true label and the model can learn to exploit regularities in the construction process.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim by providing all four contributions mentioned in the claim."
+      },
+      {
+        "text": "“The methodology is demonstrated using the well known Fast Gradient Sign Method to evaluate the vulnerabilities of raw IQ based Automatic Modulation Classification and concludes RFML is vulnerable to adversarial examples, even in OTA attacks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by demonstrating the use of the Fast Gradient Sign Method to evaluate the vulnerabilities of raw IQ based Automatic Modulation Classification and concludes that RFML is vulnerable to adversarial examples, even in OTA attacks."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RFML domain specific receiver effects with RFML, measuring improvement in adversarial evasion attacks resistance.",
+        "basis": "The source text provides a recognizable basis for the proposed method by mentioning RFML (Receiver Function Machine Learning) domain specific receiver effects and their potential to impair adversarial evasion attacks.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Fast Gradient Sign Method with raw IQ based Automatic Modulation Classification, measuring vulnerability to adversarial evasion attacks.",
+        "basis": "The proposal draws on the methodology demonstrated in the source text, using Fast Gradient Sign Method to evaluate vulnerabilities of Automatic Modulation Classification.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "adversarial machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Adversarial Machine Learning and Label Leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Adversarial Machine Learning and Label Leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Adversarial Machine Learning in Cybersecurity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Adversarial Machine Learning and Label Leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Adversarial Machine Learning and Wireless Communications",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Adversarial Machine Learning and Label Leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Quantum computing and machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Adversarial Machine Learning and Label Leakage",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "en years after therise of adversarial machine learning",
+  "index": 7,
+  "family": "Adversarial Robustness in Machine Learning",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "0fd0aa054ca74c9ba4b35bdf5a411029f1cadc2de735ba04e45e33898b90a7a1"
+}

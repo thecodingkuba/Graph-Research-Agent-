@@ -1,0 +1,142 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 1,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“CellLM achieves new state-of-the-art (SOTA) results in all evaluated downstream tasks: including a 71.8 F_1-score for cell type annotation (a 3.0% absolute improvement over scBERT), an average F_1-score of 88.9 for single-cell drug sensitivity prediction in a few-shot scenario (an 8.3% absolute improvement), and a 93.4 Pearson's correlation for single-omics cell line drug sensitivity prediction (a 6.2% absolute improvement).”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "CellLM achieves new state-of-the-art (SOTA) results in all evaluated downstream tasks: including a 71.8 F_1-score for cell type annotation (a 3.0% absolute improvement over scBERT), an average F_1-score of 88.9 for single-cell drug sensitivity prediction in a few-shot scenario (an 8.3% absolute improvement), and a 93.4 Pearson's correlation for single-omics",
+      "reason": "The excerpt directly supports the finding by providing the exact F_1-score and improvements for cell type annotation, single-cell drug sensitivity prediction, and single-omics cell line drug sensitivity prediction as stated in the finding. The witness phrase,",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "SOTA) results in all evaluated downstream tasks: including a 71.8 F_1-score for cell type annotation",
+          "margin": -15.792470932006836,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“CellLM achieves new state-of-the-art (SOTA) results in all evaluated downstream tasks: including a 71.8 F_1-score for cell type annotation (a 3.0% absolute improvement over scBERT), an average F_1-score of 88.9 for single-cell drug sensitivity prediction in a few-shot scenario (an 8.3% absolute improvement), and a 93.4 Pearson's correlation for single-omics cell line drug sensitivity prediction (a 6.2% absolute improvement).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim by providing the same set of results and improvements mentioned in the claim for CellLM."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare representation learning with scBERT, measuring cell type annotation F_1-score.",
+        "basis": "The proposal suggests comparing representation learning with scBERT, which is a form of contrastive learning. The source text mentions contrastive learning and its ability to distribute embeddings uniformly, which could be relevant to the proposed F_",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare representation learning with few-shot scenario, measuring single-cell drug sensitivity prediction F_1-score.",
+        "basis": "The proposal suggests comparing representation learning with few-shot scenario, which aligns with the source text that mentions contrastive learning. However, the source does not provide a direct basis for the proposed method or connection.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Cell Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "representation learning for rule extraction in complex datasets",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "representation learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "representation learning and its applications in cell type annotation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Rule Mining and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rule extraction and representation learning in biological contexts",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Representation Learning and Rule Mining",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rule extraction and representation learning in biological contexts",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Multimodal Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rule Mining and Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Representation Learning and Data Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rule Mining and Representation Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "rule mining by representation learning",
+  "index": 25,
+  "family": "Advanced Graph Neural Networks",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "73653aa1ced96b04d4b8ea67d0608b387489ec44da69bad3e1fac126db6de569"
+}

@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Afterwards, an adaptive gamma correction (AGC) is proposed to appropriately enhance the contrast of the image where the parameters of AGC are set dynamically based on the image information.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "“Afterwards, an adaptive gamma correction (AGC) is proposed to appropriately enhance the contrast of the image where the parameters of AGC are set dynamically based on the image information.”",
+      "reason": "The excerpt directly supports the finding by stating that adaptive gamma correction (AGC) is proposed to enhance the contrast of the image, and the parameters are set dynamically based on the image information.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The novel modification to the aforesaid technique is done by adding an initial phase of a normalized gamma correction function that helps in adjusting the gamma of the processed image to avoid the common errors of the basic CLAHE of the excess brightness and imperfect contrast it produces.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "The novel modification to the aforesaid technique is done by adding an initial phase of a normalized gamma correction function that helps in adjusting the gamma of the processed image to avoid the common errors of the basic CLAHE of the excess brightness and imperfect contrast it produces.",
+      "reason": "The excerpt directly supports the finding by describing the specific method used for contrast enhancement, which includes adding an initial phase of a normalized gamma correction function.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "excess brightness",
+          "margin": -8.032816886901855,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Afterwards, an adaptive gamma correction (AGC) is proposed to appropriately enhance the contrast of the image where the parameters of AGC are set dynamically based on the image information.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that adaptive gamma correction (AGC) is proposed to enhance the contrast of an image with dynamically set parameters based on the image information."
+      },
+      {
+        "text": "“The novel modification to the aforesaid technique is done by adding an initial phase of a normalized gamma correction function that helps in adjusting the gamma of the processed image to avoid the common errors of the basic CLAHE of the excess brightness and imperfect contrast it produces.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the novel modification involves adding an initial phase of a normalized gamma correction function to adjust the gamma of the processed image and to correct the common errors of excess brightness and imperfect contrast in basic CLAHE."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Dual Gamma Correction with Basic CLAHE, measuring Restoration quality and implementation efficiency.",
+        "basis": "The sources provide a clear basis for the proposed method of Dual Gamma Correction. They suggest that Dual Gamma Correction can be applied to CLAHE to enhance contrast and preserve naturalness.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare Normalized Gamma-corrected Contrast-limited Adaptive Histogram Equalization with Basic CLAHE, measuring Avoiding common errors of excess brightness and imperfect contrast.",
+        "basis": "The proposal mentions a novel modification to the Contrast-limited Adaptive Histogram Equalization (CLAHE) technique, specifically adding an initial phase of a normalized gamma correction function. This suggests that the proposed experiment is based,",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "image processing and enhancement",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gamma correction and image processing",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Dehazing and Gamma Correction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and enhancement",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "image processing and quality assessment",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and enhancement",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Processing and Enhancement",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and enhancement",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Computed Tomography Image Enhancement",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and enhancement",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image Enhancement and Gamma Correction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and enhancement",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "contrast enhancement bright distorted image gamma correction",
+  "index": 25,
+  "family": "Image Enhancement Techniques",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "b97993079ab9c11a1199723dda83a871d67f39f780a84a135006e92db3194e0c"
+}

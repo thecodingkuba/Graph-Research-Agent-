@@ -1,0 +1,312 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We find that these methods break down at lower bit precision, and investigate quantization aware training for LLMs (LLM-QAT) to push quantization levels even further.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We find that these methods break down at lower bit precision, and investigate quantization aware training for LLMs (LLM-QAT) to push quantization levels even further.\"",
+      "reason": "The excerpt directly supports the finding by stating that existing methods break down at lower bit precision and that the authors are investigating a new approach (LLM-QAT) to improve quantization levels.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We target the quantization of both activations and weights and suggest three complementary methods for minimizing quantization error at the tensor level, two of whom obtain a closed-form analytical solution.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"We target the quantization of both activations and weights and suggest three complementary methods for minimizing quantization error at the tensor level, two of whom obtain a closed-form analytical solution.\"",
+      "reason": "The excerpt directly states that two of the suggested methods for minimizing quantization error obtain a closed-form analytical solution, which aligns with the finding about error measurements guiding per-channel quantization.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We find that these methods break down at lower bit precision, and investigate quantization aware training for LLMs (LLM-QAT) to push quantization levels even further.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that methods break down at lower bit precision and that investigating quantization aware training (LLM-QAT) is necessary to push quantization levels further, which is relevant to the question of error measurements for per-channel quantization with limited calibration."
+      },
+      {
+        "text": "“We target the quantization of both activations and weights and suggest three complementary methods for minimizing quantization error at the tensor level, two of whom obtain a closed-form analytical solution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the methods suggested for minimizing quantization error at the tensor level include two methods that obtain a closed-form analytical solution, which aligns with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare quantization aware training with traditional quantization methods, measuring improved quantization levels at lower bit precision.",
+        "basis": "The proposal draws on the source text's discussion of traditional quantization methods breaking down at lower bit precision, and the suggestion to compare quantization aware training with traditional methods.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare complementary quantization methods with no quantization, measuring minimized quantization error at tensor level.",
+        "basis": "The proposal draws on the source text's discussion of complementary quantization methods and tensor-level quantization error minimization.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      6,
+      16,
+      17,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deep Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "error measurements for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Quantization in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trained quantization thresholds for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Quantized Federated Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "trained quantization thresholds for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Error Measurements and Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trained quantization thresholds for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Integer Quantization in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "error measurements and quantization techniques",
+          "plausible": false
+        },
+        "search": {
+          "topic": "error measurements for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Quantization and Error Metrics in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "error measurements for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Convolutional Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Quantized Neural Networks and Error Metrics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "error measurements for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Quantization and Error Metrics in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "error measurements for per-channel quantization with limited calibration data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Quantizing deep convolutional networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Trained Ternary Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Machine Learning and Quantization Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Neural Network Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Quantization and Error Measurements in Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Remote Sensing Change Detection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Quantization and Error Metrics in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Deep Learning Scaling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Multi-View Intact Space Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Error Measurements in Quantization",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which error measurements can guide per-channel quantization when only a small calibration set is available?",
+  "index": 1,
+  "family": "quantization",
+  "seed": 1,
+  "arm": "supervised",
+  "checkpoint_sha256": "fcf3b9ce33b319406e3a5d39db6d9ac9fd662c470484f339d238a0e15e1d8466"
+}

@@ -1,0 +1,214 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“It is, therefore, necessary to equip these systems with a means of estimating uncertainty in the predictions they emit in order to help practitioners make more informed decisions.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"It is, therefore, necessary to equip these systems with a means of estimating uncertainty in the predictions they emit in order to help practitioners make more informed decisions.\"",
+      "reason": "The excerpt directly supports the finding by stating the necessity of equipping deep learning systems with uncertainty estimation capabilities to aid in informed decision-making.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In addition, we show that modelling uncertainty improves segmentation performance by 2-3% across a number of state of the art architectures such as SegNet, FCN and Dilation Network, with no additional parametrisation.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"In addition, we show that modelling uncertainty improves segmentation performance by 2-3% across a number of state of the art architectures such as SegNet, FCN and Dilation Network, with no additional parametrisation.\"",
+      "reason": "The excerpt directly supports the finding by stating that modelling uncertainty improves segmentation performance by 2-3% across various architectures, matching the finding's claim.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“While a perfect prediction accuracy is not always achievable, recent work on Bayesian deep networks shows that it is possible to know when DNNs are more likely to make mistakes.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "While a perfect prediction accuracy is not always achievable, recent work on Bayesian deep networks shows that it is possible to know when DNNs are more likely to make mistakes.",
+      "reason": "The excerpt directly supports the finding by stating that recent work on Bayesian deep networks allows for knowing when DNNs are more likely to make mistakes, which is a concrete outcome of Bayesian deep learning dealing with uncertainty.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "perfect prediction accuracy",
+          "margin": -11.432629585266113,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This method called Monte Carlo DropConnect (MC-DropConnect) gives us a tool to represent the model uncertainty with little change in the overall model structure or computational cost.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"This method called Monte Carlo DropConnect (MC-DropConnect) gives us a tool to represent the model uncertainty with little change in the overall model structure or computational cost.\"",
+      "reason": "The excerpt directly supports the finding by stating that MC-DropConnect is a method that represents model uncertainty effectively with minimal changes to the model structure or computational cost.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Bayesian statistics offer a formalism to understand and quantify the uncertainty associated with deep neural network predictions.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"Bayesian statistics offer a formalism to understand and quantify the uncertainty associated with deep neural network predictions.\"",
+      "reason": "The excerpt directly supports the finding by stating that Bayesian statistics provide a formalism to understand and quantify the uncertainty in deep neural network predictions.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“It is, therefore, necessary to equip these systems with a means of estimating uncertainty in the predictions they emit in order to help practitioners make more informed decisions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that it is necessary to equip deep learning systems with a means of estimating uncertainty to help practitioners make more informed decisions."
+      },
+      {
+        "text": "“In addition, we show that modelling uncertainty improves segmentation performance by 2-3% across a number of state of the art architectures such as SegNet, FCN and Dilation Network, with no additional parametrisation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence that modelling uncertainty improves segmentation performance by 2-3% across state-of-the-art architectures like SegNet, FCN, and Dilation Network, without requiring additional parameters."
+      },
+      {
+        "text": "“While a perfect prediction accuracy is not always achievable, recent work on Bayesian deep networks shows that it is possible to know when DNNs are more likely to make mistakes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that recent work on Bayesian deep networks shows it is possible to know when DNNs are more likely to make mistakes, which is equivalent to the claim made."
+      },
+      {
+        "text": "“This method called Monte Carlo DropConnect (MC-DropConnect) gives us a tool to represent the model uncertainty with little change in the overall model structure or computational cost.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that Monte Carlo DropConnect (MC-DropConnect) is a tool to represent model uncertainty with minimal changes to the model structure or computational cost."
+      },
+      {
+        "text": "“Bayesian statistics offer a formalism to understand and quantify the uncertainty associated with deep neural network predictions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that Bayesian statistics provide a formalism to understand and quantify the uncertainty in deep neural network predictions."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare DropConnect with no DropConnect, measuring improved prediction accuracy and model uncertainty representation.",
+        "basis": "The proposal draws on the recent work on Bayesian deep networks and DropConnect method, suggesting a comparison to explore model uncertainty representation.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Bayesian Deep Convolutional Networks with non-Bayesian networks, measuring improved segmentation performance and model uncertainty.",
+        "basis": "The sources suggest the importance of uncertainty estimation in classification systems and semantic segmentation, which aligns with the proposed experiment's focus on model uncertainty. However, the sources do not explicitly propose a comparison of a",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Bayesian deep learning and uncertainty estimation in deep learning classification systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in Bayesian deep learning models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Bayesian deep learning and model uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in deep learning models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Bayesian Deep Learning and Gaussian Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in deep learning models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Bayesian deep learning and uncertainty modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in deep learning models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Bayesian Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in deep learning models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Bayesian Deep Learning and Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in deep learning models",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "bayesian deep learning,uncertain",
+  "index": 14,
+  "family": "Gaussian Processes and Bayesian Inference",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "4a6d7c9e2132c03cba9b25e00af62ab09ae5c13228b64649687abb2df909a122"
+}

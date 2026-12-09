@@ -1,0 +1,214 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In the last decade of automatic speech recognition (ASR) research, the introduction of deep learning has brought considerable reductions in word error rate of more than 50% relative, compared to modeling without deep learning.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In the last decade of automatic speech recognition (ASR) research, the introduction of deep learning has brought considerable reductions in word error rate of more than 50% relative, compared to modeling without deep learning.\"",
+      "reason": "\"In the last decade of automatic speech recognition (ASR) research, the introduction of deep learning has brought considerable reductions in word error rate of more than 50% relative, compared to modeling without deep learning.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“These so-calledend-to-end(E2E) models provide highly integrated, completely neural ASR models, which rely strongly on general machine learning knowledge, learn more consistently from data, with lower dependence on ASR domain-specific experience.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"These so-calledend-to-end(E2E) models provide highly integrated, completely neural ASR models, which rely strongly on general machine learning knowledge, learn more consistently from data, with lower dependence on ASR domain-specific experience.\"",
+      "reason": "The excerpt directly supports the finding by describing end-to-end models as providing highly integrated, completely neural ASR models that rely on general machine learning knowledge and have lower dependence on ASR domain-specific experience, which is a key,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We introduce an automatic segmentation criterion for training from sequence annotation without alignment that is on par with CTC while being simpler.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"We introduce an automatic segmentation criterion for training from sequence annotation without alignment that is on par with CTC while being simpler.\"",
+      "reason": "The excerpt directly supports the finding by stating that the automatic segmentation criterion introduced is on par with CTC (Connectionist Temporal Classification) while being simpler.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We propose 1) using VGGNet with causal convolution to incorporate positional information and reduce frame rate for efficient inference 2) using truncated self-attention to enable streaming for Transformer and reduce computational complexity.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "We propose 1) using VGGNet with causal convolution to incorporate positional information and reduce frame rate for efficient inference 2) using truncated self-attention to enable streaming for Transformer and reduce computational complexity.",
+      "reason": "The excerpt directly supports the finding by proposing the use of VGGNet with causal convolution and truncated self-attention for specific purposes.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "1) using VGGNet with causal convolution",
+          "margin": -10.492757797241211,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Recently, the speech community is seeing a significant trend of moving from deep neural network based hybrid modeling to end-to-end (E2E) modeling for automatic speech recognition (ASR).”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Recently, the speech community is seeing a significant trend of moving from deep neural network based hybrid modeling to end-to-end (E2E) modeling for automatic speech recognition (ASR).\"",
+      "reason": "The excerpt directly supports the finding by stating that there is a significant trend in the speech community moving from hybrid modeling to end-to-end modeling for ASR.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In the last decade of automatic speech recognition (ASR) research, the introduction of deep learning has brought considerable reductions in word error rate of more than 50% relative, compared to modeling without deep learning.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim, stating that deep learning has brought reductions in word error rate of more than 50% compared to non-deep learning models."
+      },
+      {
+        "text": "“These so-calledend-to-end(E2E) models provide highly integrated, completely neural ASR models, which rely strongly on general machine learning knowledge, learn more consistently from data, with lower dependence on ASR domain-specific experience.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing a definition and explanation of end-to-end (E2E) models in the context of speech recognition, which aligns with the claim about their integration, reliance on general machine learning knowledge, and reduced dependence on domain-specific expertise"
+      },
+      {
+        "text": "“We introduce an automatic segmentation criterion for training from sequence annotation without alignment that is on par with CTC while being simpler.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the automatic segmentation criterion introduced is on par with CTC (Connectionist Temporal Classification) and simpler."
+      },
+      {
+        "text": "“We propose 1) using VGGNet with causal convolution to incorporate positional information and reduce frame rate for efficient inference 2) using truncated self-attention to enable streaming for Transformer and reduce computational complexity.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by proposing the use of VGGNet with causal convolution and truncated self-attention, which are the same elements mentioned in the claim."
+      },
+      {
+        "text": "“Recently, the speech community is seeing a significant trend of moving from deep neural network based hybrid modeling to end-to-end (E2E) modeling for automatic speech recognition (ASR).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the speech community is moving from deep neural network based hybrid modeling to end-to-end (E2E) modeling for automatic speech recognition (ASR)."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare offline neural codec encoder with online neural codec encoder, measuring accuracy of voice to text conversion.",
+        "basis": "The proposal uses an offline neural codec encoder to convert speech to tokens, which is a recognizable method for voice to text conversion.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare causal convolution with non-causal convolution, measuring speed of inference.",
+        "basis": "The proposal does not directly use the voice to text conversion context from the sources. It introduces a comparison between causal and non-causal convolution for neural network inference speed, which is not clearly related to voice to text.",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "End-to-End Speech Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "voice to text conversion and neural network architectures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "speech recognition and neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural network architectures and speech recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Neural Networks and Speech Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "end-to-end speech recognition using neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Neural Networks and Speech Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "transformer-based speech recognition and neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Voice to Text Conversion and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "transformer-based speech recognition and neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "End-to-End Automatic Speech Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "transformer-based speech recognition and neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "voice to text conversion using neural network",
+  "index": 19,
+  "family": "Speech Recognition and Synthesis",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "950ad45141f069dc6b71e656a0948a047913ba36b232b680fe7aeca86847e40d"
+}

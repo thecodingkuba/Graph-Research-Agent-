@@ -40,6 +40,10 @@ def load_corpus(args, method):
 
 def load_selector(path):
     bundle = torch.load(path, map_location="cpu", weights_only=True)
+    from src.research.search_selector import SCHEMA, from_bundle
+
+    if bundle["schema"] == SCHEMA:
+        return from_bundle(bundle)
     if bundle["schema"] != "paper-selector-v1":
         raise ValueError("Unrecognized PPO checkpoint")
     model = Selector().eval()
@@ -89,6 +93,14 @@ def main():
 
         corpus = RerankedCorpus(corpus, load_reranker(args.title_reranker))
     policy = load_selector(args.policy) if args.policy else None
+    if policy is not None:
+        from src.research.search_selector import SearchCorpus, SearchSelector, load_search_encoder
+
+        if isinstance(policy, SearchSelector):
+            if args.method != "gnn" or args.retrieval != "grounded-v7":
+                p.error("The scientific-search selector requires grounded-v7 GraphSAGE retrieval")
+            encoder_path = args.title_reranker or Path.home() / ".cache/graph-research-agent/title-reranker"
+            corpus = SearchCorpus(corpus, load_search_encoder(encoder_path))
     out = args.out or ROOT / "agent_outputs/research_runs" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     out.mkdir(parents=True, exist_ok=False)
     save_json(out / "config.json", {k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()})
@@ -119,13 +131,15 @@ def main():
             seed=args.seed,
             output=first,
         )
-        if args.title_reranker:
+        if args.title_reranker or (policy is not None and isinstance(policy, SearchSelector)):
+            from src.research.title_reranker import load_reranker
+            encoder_path = args.title_reranker or Path.home() / ".cache/graph-research-agent/title-reranker"
             from scripts.review_read_abstracts import passage_queue
             from src.research.answerability import load_answerability
             from src.research.trajectory_assessment import assess
 
             report = assess(
-                state, corpus, llm, load_answerability(args.title_reranker.parent / "answerability")
+                state, corpus, llm, load_answerability(encoder_path.parent / "answerability")
             )
             save_json(out / "assessment.json", report)
             state = {
@@ -136,7 +150,7 @@ def main():
             state["source_review_status"] = "independent review pending"
             save_json(out / "trace.json", state)
             papers = corpus.papers.set_index("openalex_id", verify_integrity=True)
-            queue = passage_queue(state, papers, corpus.reranker)
+            queue = passage_queue(state, papers, load_reranker(encoder_path))
             save_json(out / "passages-for-review.json", queue)
             brief = render(args.query, state["answer"], state["evidence"])
             title, _, body = brief.partition("\n")

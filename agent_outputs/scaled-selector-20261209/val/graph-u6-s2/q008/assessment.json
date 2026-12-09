@@ -1,0 +1,374 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“It deals with data streams having very skewed class distributions, where concept drift may occur.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"It deals with data streams having very skewed class distributions, where concept drift may occur.\"",
+      "reason": "The excerpt directly supports the finding by mentioning data streams with skewed class distributions, which aligns with the concept of concept drift.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In consequence, if an ML model is queried with the same set of data samples at two different points in time, it will provide different results.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"In consequence, if an ML model is queried with the same set of data samples at two different points in time, it will provide different results.\"",
+      "reason": "The excerpt directly supports the finding by stating that an ML model will provide different results when queried with the same data samples at different times, which is a concrete way an online learning system can detect changes in the distribution of a data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“However, IoT data analytics faces concept drift challenges due to the dynamic nature of IoT systems and the ever-changing patterns of IoT data streams.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"However, IoT data analytics faces concept drift challenges due to the dynamic nature of IoT systems and the ever-changing patterns of IoT data streams.\"",
+      "reason": "The excerpt directly supports the finding by stating that IoT data analytics encounters concept drift challenges because of the dynamic nature of IoT systems and the changing patterns of data streams.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.”",
+      "refs": [
+        5
+      ],
+      "direct": true,
+      "witness": "Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.",
+      "reason": "The excerpt directly supports the finding by stating that ensemble algorithms are useful for data stream learning and can be integrated with drift detection algorithms, which is relevant to detecting changes in the distribution of a data stream.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Ensemble algorithms",
+          "margin": 3.700498580932617,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Incremental learning, online learning, and data stream learning are terms commonly associated with learning algorithms that update their models given a continuous influx of data without performing multiple passes over data.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"Incremental learning, online learning, and data stream learning are terms commonly associated with learning algorithms that update their models given a continuous influx of data without performing multiple passes over data.\"",
+      "reason": "\"Incremental learning, online learning, and data stream learning\" are learning algorithms that update their models in real-time without multiple passes over data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“It deals with data streams having very skewed class distributions, where concept drift may occur.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the title 'A Systematic Study of Online Class Imbalance Learning With Concept Drift' directly supports the claim by stating that the system deals with data streams having very skewed class distributions, where concept drift may occur."
+      },
+      {
+        "text": "“In consequence, if an ML model is queried with the same set of data samples at two different points in time, it will provide different results.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that an ML model will provide different results when queried with the same set of data samples at two different points in time."
+      },
+      {
+        "text": "“However, IoT data analytics faces concept drift challenges due to the dynamic nature of IoT systems and the ever-changing patterns of IoT data streams.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning that IoT data analytics faces concept drift challenges due to the dynamic nature of IoT systems and the ever-changing patterns of IoT data streams, which is relevant to the question of how an online learning system can detect changes in the distribution of a data."
+      },
+      {
+        "text": "“Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ensemble algorithms are useful for data stream learning and can be integrated with drift detection algorithms, which aligns with the claim."
+      },
+      {
+        "text": "“Incremental learning, online learning, and data stream learning are terms commonly associated with learning algorithms that update their models given a continuous influx of data without performing multiple passes over data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by defining incremental learning, online learning, and data stream learning as terms for learning algorithms that update their models with continuous data without multiple passes."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Ensemble algorithms with Drift detection algorithms, measuring Improved detection of changes in data stream distribution.",
+        "basis": "The proposal draws on the strengths of Ensemble algorithms and Drift detection algorithms, suggesting a comparison between them for detecting changes in data stream distribution. The sources provide context on the applicability of Ensemble algorithms",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Incremental learning with Multiple passes over data, measuring Efficient model updates without multiple passes.",
+        "basis": "The proposal draws on the concepts of incremental learning and data stream learning, which are indeed associated with learning algorithms that update their models in response to a continuous influx of data without multiple passes. The sources also p[",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Online Learning Systems and Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online anomaly detection in evolving data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Data Stream Analysis and Online Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Data Stream Analysis and Active Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "online learning systems and concept drift detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Online Learning and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "AI-enabled adaptive learning systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Data Streams and Online Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "ensemble learning and data stream classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "online learning systems and data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine learning and data streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Machine Learning and Deep Learning for Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gradually evolved classes in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gradually evolved classes in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gradually evolved classes in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Machine Learning for Streaming Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gradually evolved classes in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gradually evolved classes in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gradually evolved classes in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Learning in Nonstationary Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gradually evolved classes in online learning systems",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.”",
+        "refs": [
+          5
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What specific ensemble algorithms are most effective in detecting changes in data stream distribution?",
+      "How can incremental learning be optimized to better handle concept drift in IoT data streams?"
+    ]
+  },
+  "query": "How can an online learning system detect changes in the distribution of a data stream?",
+  "index": 8,
+  "family": "drift-detection",
+  "seed": 2,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "85bf81fc75f7a2cff7c89bf827d22587566bbaae99738e75d339d58f6b334887"
+}

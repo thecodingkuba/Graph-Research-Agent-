@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Unlike previous models, we do not collapse the query into a single vector, instead we deploy an iterative alternating attention mechanism that allows a fine-grained exploration of both the query and the document.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Unlike previous models, we do not collapse the query into a single vector, instead we deploy an iterative alternating attention mechanism that allows a fine-grained exploration of both the query and the document.\"",
+      "reason": "The excerpt directly supports the finding by stating that the model does not collapse the query into a single vector and instead uses an iterative alternating attention mechanism to explore both the query and the document in detail.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We propose a novel neural attention architecture to tackle machine comprehension tasks, such as answering Cloze-style queries with respect to a document.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We propose a novel neural attention architecture to tackle machine comprehension tasks, such as answering Cloze-style queries with respect to a document.\"",
+      "reason": "The excerpt directly states the proposed neural attention architecture is for tackling machine comprehension tasks, including answering Cloze-style queries.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Unlike previous models, we do not collapse the query into a single vector, instead we deploy an iterative alternating attention mechanism that allows a fine-grained exploration of both the query and the document.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the model does not collapse the query into a single vector and instead uses an iterative alternating attention mechanism."
+      },
+      {
+        "text": "“We propose a novel neural attention architecture to tackle machine comprehension tasks, such as answering Cloze-style queries with respect to a document.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a novel neural attention architecture specifically for tackling machine comprehension tasks, including answering Cloze-style queries with respect to a document."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Iterative Alternating Neural Attention with previous models, measuring improved performance in machine comprehension tasks, such as answering Cloze-style queries with respect to a document.",
+        "basis": "The proposal draws on the source text's suggestion of using an iterative alternating attention mechanism, which is not a direct comparison to previous models but rather a novel approach.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare QANet with previous models, measuring does not require recurrent networks and achieves comparable performance to previous models.",
+        "basis": "The proposal draws inspiration from the QANet architecture described in the source text, which does not use recurrent networks and instead uses convolution and self-attention.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Reading Comprehension",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural machine reading comprehension",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Neural Machine Reading Comprehension",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural machine reading comprehension",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Neural Machine Reading Comprehension",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural machine reading comprehension",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Neural Machine Reading Comprehension",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural machine reading comprehension",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Neural Machine Reading Comprehension",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural machine reading comprehension",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine Comprehension and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural machine reading comprehension",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "neural machine reading comprehension",
+  "index": 22,
+  "family": "Topic Modeling",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "4a6d7c9e2132c03cba9b25e00af62ab09ae5c13228b64649687abb2df909a122"
+}

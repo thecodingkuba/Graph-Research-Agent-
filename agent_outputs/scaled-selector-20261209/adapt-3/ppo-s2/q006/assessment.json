@@ -1,0 +1,184 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Deep learning has been widely used for medical image segmentation and a large number of papers has been presented recording the success of deep learning in the field.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Deep learning has been widely used for medical image segmentation and a large number of papers has been presented recording the success of deep learning in the field.\"",
+      "reason": "The excerpt directly supports the finding by stating that deep learning is widely used for medical image segmentation and that a large number of papers have been published demonstrating the success of deep learning in this field.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Recently, deep learning-based approaches have presented the state-of-the-art performance in image classification, segmentation, object detection and tracking tasks.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "Recently, deep learning-based approaches have presented the state-of-the-art performance in image classification, segmentation, object detection and tracking tasks.",
+      "reason": "The excerpt directly supports the finding by stating that deep learning-based approaches have achieved state-of-the-art performance in image segmentation tasks.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "deep learning",
+          "margin": -5.2230072021484375,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“RESULTS: Running a cross-validation with MIScnn on the Kidney Tumor Segmentation Challenge 2019 data set (multi-class semantic segmentation with 300 CT scans) resulted into a powerful predictor based on the standard 3D U-Net model.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "RESULTS: Running a cross-validation with MIScnn on the Kidney Tumor Segmentation Challenge 2019 data set (multi-class semantic segmentation with 300 CT scans) resulted into a powerful predictor based on the standard 3D U-Net model.",
+      "reason": "The excerpt directly supports the finding by stating that running cross-validation with MIScnn on the Kidney Tumor Segmentation Challenge 2019 data set resulted in a powerful predictor based on the standard 3D U-Net model.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "multi-class semantic segmentation with 300 CT scans",
+          "margin": -13.895997047424316,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Deep learning has been widely used for medical image segmentation and a large number of papers has been presented recording the success of deep learning in the field.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim, as it states that deep learning has been widely used for medical image segmentation and mentions the success of deep learning in the field."
+      },
+      {
+        "text": "“Recently, deep learning-based approaches have presented the state-of-the-art performance in image classification, segmentation, object detection and tracking tasks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that deep learning-based approaches have presented state-of-the-art performance in image classification, segmentation, object detection, and tracking tasks, which includes segmentation."
+      },
+      {
+        "text": "“RESULTS: Running a cross-validation with MIScnn on the Kidney Tumor Segmentation Challenge 2019 data set (multi-class semantic segmentation with 300 CT scans) resulted into a powerful predictor based on the standard 3D U-Net model.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same result and using the same terminology (MIScnn, 3D U-Net model) as the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Unsupervised Learning of Image Segmentation with Supervised Learning, measuring Improved accuracy and robustness in medical image segmentation.",
+        "basis": "The sources suggest a comparison between unsupervised and supervised learning in image segmentation, which aligns with the proposed experiment's aim to compare these methods.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Deep Learning for Medical Image Segmentation with Traditional Segmentation Methods, measuring State-of-the-art performance in image classification, segmentation, object detection, and tracking.",
+        "basis": "The sources provide context for the state-of-the-art performance of deep learning in image classification, segmentation, object detection, and tracking, which is the proposed experiment's focus.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Medical image segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Medical Image Segmentation and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Medical Image Segmentation and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "medical image segmentation and deep learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Medical Image Segmentation and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "medical image segmentation and deep learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Unsupervised Learning and Image Segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "medical image segmentation and deep learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Medical Image Segmentation and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "medical image segmentation and deep learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "“segmentation” and \"deep learning\"",
+  "index": 6,
+  "family": "Medical Image Segmentation Techniques",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "cfa75b84a9eabc26432bce85203d0628646ae01857ff0d003ad1dbde81913162"
+}

@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We then propose and experimentally validate a simple alternative algorithm based on a logical AND, that focuses on invariances and prevents memorization in a set of real-world tasks.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We then propose and experimentally validate a simple alternative algorithm based on a logical AND, that focuses on invariances and prevents memorization in a set of real-world tasks.\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed algorithm focuses on invariances and prevents memorization in real-world tasks.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In particular and unlike previous techniques, it can model local adjustments that depend on image semantics.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"In particular and unlike previous techniques, it can model local adjustments that depend on image semantics.\"",
+      "reason": "The excerpt directly supports the finding by stating that the technique can model local adjustments that depend on image semantics, which is a concrete part of the answer to the question of varying deep learning.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We then propose and experimentally validate a simple alternative algorithm based on a logical AND, that focuses on invariances and prevents memorization in a set of real-world tasks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by proposing an alternative algorithm that focuses on invariances and prevents memorization, which is consistent with the claim."
+      },
+      {
+        "text": "“In particular and unlike previous techniques, it can model local adjustments that depend on image semantics.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the technique can model local adjustments that depend on image semantics, which is consistent with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare minority class incremental rectification with class balanced data or moderately imbalanced data, measuring minimizing the dominant effect of majority classes and discovering sparsely sampled boundaries of minority classes in an iterative batchwise.",
+        "basis": "The source text suggests that averaging gradients across examples can lead to memorization and patchwork solutions, rather than identifying invariances. This implies a need for methods that avoid such pitfalls.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare local adjustments with global adjustments, measuring modeling local adjustments that depend on image semantics.",
+        "basis": "The proposal suggests comparing local and global adjustments in deep learning models, which can be seen as a methodological approach to address the limitations mentioned in the source text.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Explainability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "varying hyperparameters in deep learning architectures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Imbalanced Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning and explanation methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning and explanation methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning and explanation methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Neural Networks and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning and explanation methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Learning in Medical Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning and explanation methods",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "hard to vary deep learning",
+  "index": 30,
+  "family": "Explainable Artificial Intelligence (XAI)",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "950ad45141f069dc6b71e656a0948a047913ba36b232b680fe7aeca86847e40d"
+}

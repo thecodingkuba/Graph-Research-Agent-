@@ -1,0 +1,370 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“This paper proposes a novel quantization scheme for activations during training - that enables neural networks to work well with ultra low precision weights and activations without any significant accuracy degradation.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"This paper proposes a novel quantization scheme for activations during training - that enables neural networks to work well with ultra low precision weights and activations without any significant accuracy degradation.\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed quantization scheme enables neural networks to handle ultra low precision weights and activations without significant accuracy loss during training.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“PACT allows quantizing activations to arbitrary bit precisions, while achieving much better accuracy relative to published state-of-the-art quantization schemes.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"PACT allows quantizing activations to arbitrary bit precisions, while achieving much better accuracy relative to published state-of-the-art quantization schemes.\"",
+      "reason": "The excerpt directly supports the finding by stating that PACT enables quantization to arbitrary bit precisions and improves accuracy compared to existing methods.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We show that the structure is flat and separable for mild quantization, enabling straightforward post-training quantization methods to achieve good results.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"We show that the structure is flat and separable for mild quantization, enabling straightforward post-training quantization methods to achieve good results.\"",
+      "reason": "The excerpt directly supports the finding by stating that the structure being flat and separable for mild quantization enables straightforward post-training quantization methods to achieve good results, which answers the requested setting of handling unusually",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We show that with more aggressive quantization, the loss landscape becomes highly non-separable with steep curvature, making the selection of quantization parameters more challenging.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "\"We show that with more aggressive quantization, the loss landscape becomes highly non-separable with steep curvature, making the selection of quantization parameters more challenging.\"",
+      "reason": "The excerpt directly supports the finding by stating that more aggressive quantization leads to a loss landscape with steep curvature, which makes selecting quantization parameters difficult. This addresses the handling of large activations and the challenge,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“By rearranging the channels and quantizing them in clusters, RPTQ effectively mitigates the impact of range differences between channels.”",
+      "refs": [
+        22
+      ],
+      "direct": false,
+      "witness": "By rearranging the channels and quantizing them in clusters, RPTQ effectively mitigates the impact of range differences between channels.",
+      "reason": "The excerpt directly supports the finding by stating that RPTQ mitigates the impact of range differences between channels by rearranging channels and quantizing them in clusters, which is exactly what the finding claims.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "By rearranging the channels and quantizing them in clusters",
+          "margin": -3.922726631164551,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“This paper proposes a novel quantization scheme for activations during training - that enables neural networks to work well with ultra low precision weights and activations without any significant accuracy degradation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper 'PACT: Parameterized Clipping Activation for Quantized Neural Networks' directly supports the claim by proposing a novel quantization scheme for activations during training that preserves language-model accuracy without significant accuracy degradation."
+      },
+      {
+        "text": "“PACT allows quantizing activations to arbitrary bit precisions, while achieving much better accuracy relative to published state-of-the-art quantization schemes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that PACT allows quantizing activations to arbitrary bit precisions and achieving better accuracy compared to state-of-the-art schemes."
+      },
+      {
+        "text": "“We show that the structure is flat and separable for mild quantization, enabling straightforward post-training quantization methods to achieve good results.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the structure is flat and separable for mild quantization, which enables straightforward post-training quantization methods to achieve good results. This directly addresses how post-training quantization methods handle the issue of unusually large activations."
+      },
+      {
+        "text": "“We show that with more aggressive quantization, the loss landscape becomes highly non-separable with steep curvature, making the selection of quantization parameters more challenging.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that more aggressive quantization leads to a loss landscape with steep curvature, which makes the selection of quantization parameters more challenging."
+      },
+      {
+        "text": "“By rearranging the channels and quantizing them in clusters, RPTQ effectively mitigates the impact of range differences between channels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that rearranging channels and quantizing them in clusters effectively mitigates the impact of range differences between channels, which is relevant to handling unusually large activations while preserving language-model accuracy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RPTQ with traditional quantization methods, measuring reduced impact of range differences between channels, improved quantization accuracy.",
+        "basis": "The proposal draws on the source text's description of RPTQ as rearranging channels and quantizing them in clusters to mitigate range differences.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare AWQ with standard quantization techniques, measuring reduced quantization error by focusing on salient channels, improved compression efficiency.",
+        "basis": "The sources mention neural network quantization benefits and the need for fine tuning after quantization, which provides a recognizable basis for the proposed method of comparing AWQ with standard quantization techniques to measure reduced quantized.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      2,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "N/A",
+          "plausible": false
+        },
+        "search": {
+          "topic": "handling large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Bacterial chemosensory network and post-training quantization methods",
+          "plausible": false
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quantization Techniques in Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Quantization Techniques and Activation Management in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Quantized Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Trained Ternary Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Quantization of Large Language Models (LLMs) and their impact on activation sizes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Open Language Model Post-Training and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Activation Optimization and Compression in Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quantization Techniques in Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Loss aware post-training quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Training with Quantization Noise for Extreme Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Integer Quantization in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Activation quantization and model compression in neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Post-training quantization methods and their impact on neural network activations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Quantization and Optimization in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Convolutional Neural Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Network Quantization and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do post-training quantization methods handle unusually large activations while preserving language-model accuracy?",
+  "index": 0,
+  "family": "quantization",
+  "seed": 0,
+  "arm": "ranked",
+  "checkpoint_sha256": null
+}

@@ -1,0 +1,172 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“A variety of methodshave been applied to solve feature selection problems, whereevolutionary computation techniques have recently gained muchattention and shown some success.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"A variety of methodshave been applied to solve feature selection problems, whereevolutionary computation techniques have recently gained muchattention and shown some success.\"",
+      "reason": "The excerpt directly supports the finding by stating that various methods have been applied to feature selection problems, and specifically mentions that evolutionary computation techniques have gained attention and shown success.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Multiobjective feature selection enables us to gain various insights from complex data in addition to dimensionality reduction and improved accuracy, which has attracted increasing attention from researchers and practitioners.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"Multiobjective feature selection enables us to gain various insights from complex data in addition to dimensionality reduction and improved accuracy, which has attracted increasing attention from researchers and practitioners.\"",
+      "reason": "The excerpt directly supports the finding by stating that multiobjective feature selection not only reduces dimensionality and improves accuracy but also provides additional insights, which are all part of the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Research on feature selection has been extensively conducted for more than 50 years and different types of approaches have been proposed, which include wrapper approaches or filter approaches, and single objective approaches or multi-objective approaches.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Research on feature selection has been extensively conducted for more than 50 years and different types of approaches have been proposed, which include wrapper approaches or filter approaches, and single objective approaches or multi-objective approaches.\"",
+      "reason": "The excerpt directly supports the finding by stating that feature selection research has been conducted for over 50 years and categorizing the approaches into wrapper and filter, as well as single and multi-objective.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“A variety of methodshave been applied to solve feature selection problems, whereevolutionary computation techniques have recently gained muchattention and shown some success.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a variety of methods have been applied to solve feature selection problems, and specifically mentions that evolutionary computation techniques have gained attention and shown success."
+      },
+      {
+        "text": "“Multiobjective feature selection enables us to gain various insights from complex data in addition to dimensionality reduction and improved accuracy, which has attracted increasing attention from researchers and practitioners.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim, stating that multiobjective feature selection not only achieves dimensionality reduction and improved accuracy but also provides various insights from complex data, which aligns with the claim."
+      },
+      {
+        "text": "“Research on feature selection has been extensively conducted for more than 50 years and different types of approaches have been proposed, which include wrapper approaches or filter approaches, and single objective approaches or multi-objective approaches.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that research on feature selection has been conducted for more than 50 years and mentioning different types of approaches including wrapper and filter approaches, as well as single and multi-objective approaches."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare PSO-based multi-objective multi-label feature selection with filter-based feature selection, measuring number of feature subsets with good convergence and distribution.",
+        "basis": "The proposal mentions feature selection in machine learning and compares PSO-based multi-objective multi-label feature selection with filter-based feature selection. The sources indicate there is a need for studies on multi-label data, which provides",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Differential Evolution-based feature selection with classification error rate, measuring lowest classification error rate.",
+        "basis": "The proposal does not directly reference the source text but suggests a method for feature selection using Differential Evolution, which is a form of optimization algorithm. The source text mentions feature selection in machine learning, but it does,",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Evolutionary Computation and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature importance assessment in ensemble learning algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Evolutionary Multiobjective Feature Selection in Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary computation and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Evolutionary Feature Selection in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary multiobjective feature selection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Feature Selection in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary multiobjective feature selection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Feature Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary multiobjective feature selection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Feature selection in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary multiobjective feature selection",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Feature selection in machine learning",
+  "index": 17,
+  "family": "Face and Expression Recognition",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "950ad45141f069dc6b71e656a0948a047913ba36b232b680fe7aeca86847e40d"
+}

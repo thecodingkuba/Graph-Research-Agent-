@@ -1,0 +1,157 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.6666666666666666,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“ATHENA uses domain specific ontologies, which describe the semantic entities, and their relationships in a domain.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"ATHENA uses domain specific ontologies, which describe the semantic entities, and their relationships in a domain.\"",
+      "reason": "The excerpt directly supports the finding by stating that ATHENA uses domain-specific ontologies to describe semantic entities and their relationships in a domain.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“ATHENA achieves 100% precision on the GEO and MAS workloads, and 99% precision on the FIN workload which operates on a complex financial ontology.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"ATHENA achieves 100% precision on the GEO and MAS workloads, and 99% precision on the FIN workload which operates on a complex financial ontology.\"",
+      "reason": "The excerpt directly supports the finding by stating the precision rates for each workload, including the specific precision rate for the FIN workload which operates on a complex financial ontology.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“ATHENA uses domain specific ontologies, which describe the semantic entities, and their relationships in a domain.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ATHENA uses domain specific ontologies to describe semantic entities and their relationships in a domain."
+      },
+      {
+        "text": "“ATHENA achieves 100% precision on the GEO and MAS workloads, and 99% precision on the FIN workload which operates on a complex financial ontology.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same precision percentages for the GEO, MAS, and FIN workloads as stated in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Introduce a new ontology-driven system for natural language querying with Current systems that do not use domain specific ontologies, measuring Improved precision on financial data queries (99%) compared to 100% precision on other workloads.",
+        "basis": "The proposal suggests comparing a new ontology-driven system for natural language querying with current systems that do not use domain-specific ontologies. The excerpt mentions that many approaches focus on credit card fraud and ignore online banking",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Expand the domain of ATHENA to include more financial data with Current domain of ATHENA (GEO and MAS workloads), measuring Achieve higher precision on financial data queries (99%) compared to other workloads.",
+        "basis": "The sources suggest a focus on financial data, which aligns with the proposed experiment's domain expansion to include more financial data.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Natural Language Processing and Fraud Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Natural Language Processing and Ontology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Natural Language Processing and Ontology",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Natural Language Processing and Ontology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Natural Language Processing (NLP)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Natural Language Processing",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Natural Language Processing and Ontology Engineering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Athena Natural Language Processing and Ontology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Natural Language Processing and Ontology",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Athena Natural Language Ontology Evolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Natural Language Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Athena Natural Language Ontology Evolution",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "athena natural language ontology",
+  "index": 18,
+  "family": "Semantic Web and Ontologies",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "efe3a01e2ee189b7f90e64ad5232634e462d205f59d8b50c5337f2809fc39116"
+}

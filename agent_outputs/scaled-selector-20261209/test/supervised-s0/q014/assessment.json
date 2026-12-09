@@ -1,0 +1,380 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Our approach takes two stages: first to adopt an end-to- end stochastic training method that eventually forces the outputs of some channels to be constant, and then to prune those constant channels from the original neural network by adjusting the biases of their impacting layers such that the resulting compact model can be quickly fine-tuned.”",
+      "refs": [
+        2
+      ],
+      "direct": true,
+      "witness": "Our approach takes two stages: first to adopt an end-to- end stochastic training method that eventually forces the outputs of some channels to be constant, and then to prune those constant channels from the original neural network by adjusting the biases of their impacting layers such that the resulting compact model can be quickly fine-tuned.",
+      "reason": "The excerpt directly supports the finding by describing the two stages of the pruning method, including the part about forcing channel outputs to be constant and then pruning those channels.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "adjusting the biases",
+          "margin": 0.33544015884399414,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“weights or filters, are automatically found using their relevance scores obtained from concepts of explainable AI (XAI).”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"weights or filters, are automatically found using their relevance scores obtained from concepts of explainable AI (XAI).\"",
+      "reason": "The excerpt directly supports the finding by stating that weights or filters are automatically identified using relevance scores derived from explainable AI (XAI). This implies a pruning criterion that uses XAI for identifying and removing whole channels, thus",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we propose a simple-yet-effective method called discrimination-aware channel pruning (DCP) to choose the channels that actually contribute to the discriminative power.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "In this paper, we propose a simple-yet-effective method called discrimination-aware channel pruning (DCP) to choose the channels that actually contribute to the discriminative power.",
+      "reason": "The excerpt directly supports the finding by stating that the proposed method, DCP, selects channels that contribute to the discriminative power of the network.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "discrimination-aware channel pruning (DCP) to choose the channels that actually contribute to the discriminative power",
+          "margin": -4.362293243408203,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“To avoid manually determining the pruning rate for each layer, we propose two adaptive stopping conditions to automatically determine the number of selected channels/kernels.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"To avoid manually determining the pruning rate for each layer, we propose two adaptive stopping conditions to automatically determine the number of selected channels/kernels.\"",
+      "reason": "The excerpt directly supports the finding by stating that adaptive stopping conditions are proposed to automatically determine the number of selected channels/kernels, which aligns with the finding about pruning criteria.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We propose a new criterion based on Taylor expansion that approximates the change in the cost function induced by pruning network parameters.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"We propose a new criterion based on Taylor expansion that approximates the change in the cost function induced by pruning network parameters.\"",
+      "reason": "The excerpt directly supports the finding by stating that a new pruning criterion based on Taylor expansion is proposed, which approximates the change in the cost function due to pruning network parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Our approach takes two stages: first to adopt an end-to- end stochastic training method that eventually forces the outputs of some channels to be constant, and then to prune those constant channels from the original neural network by adjusting the biases of their impacting layers such that the resulting compact model can be quickly fine-tuned.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing the two stages of the approach, which aligns with the claim's description of first adopting an end-to-end stochastic training method to make some channels constant, and then pruning those channels by adjusting biases."
+      },
+      {
+        "text": "“weights or filters, are automatically found using their relevance scores obtained from concepts of explainable AI (XAI).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that weights or filters are automatically found using their relevance scores obtained from explainable AI (XAI)."
+      },
+      {
+        "text": "“In this paper, we propose a simple-yet-effective method called discrimination-aware channel pruning (DCP) to choose the channels that actually contribute to the discriminative power.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper proposes a method (DCP) to choose channels that contribute to discriminative power, which is relevant to the question of pruning criteria for removing whole channels while preserving accuracy."
+      },
+      {
+        "text": "“To avoid manually determining the pruning rate for each layer, we propose two adaptive stopping conditions to automatically determine the number of selected channels/kernels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that adaptive stopping conditions are proposed to automatically determine the number of selected channels/kernels, which is relevant to the question of pruning criteria for removing whole channels from a convolutional network."
+      },
+      {
+        "text": "“We propose a new criterion based on Taylor expansion that approximates the change in the cost function induced by pruning network parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a new criterion based on Taylor expansion is proposed for approximating the change in the cost function induced by pruning network parameters, which is relevant to the question of pruning criteria for removing whole channels from a convolutional network."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Discrimination-aware channel pruning (DCP) with Manual pruning, measuring Improvement in discriminative power and automatic channel selection using XAI relevance scores.",
+        "basis": "The proposal draws on the concept of Discrimination-aware channel pruning (DCP) from the source text, suggesting a comparison with manual pruning. However, the sources provided do not explicitly support the comparison of DCP with manual pruning or XA",
+        "motivated": false,
+        "tentative": false
+      },
+      {
+        "text": "Compare Pruning by explaining (PbE) with Random initialization, measuring Preservation of accuracy and automatic identification of relevant units.",
+        "basis": "The proposal draws on concepts from explainable AI (XAI) and Taylor expansion, which are mentioned in the sources. However, the sources do not provide a recognizable basis for the proposed method or connection.",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Channel Pruning in Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Structured Pruning of Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Structured Pruning for Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Discrimination-aware Network Pruning for Deep Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Pruning Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Convolutional Neural Networks (CNNs) and pruning techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Deep Neural Network Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Deep Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing the impact of less informative channels in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Convolutional Neural Networks and Image Transformation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Network Pruning and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sparse Representations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Convolutional Neural Networks (CNNs) and Pruning Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Network Trimming and Pruning in Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Our approach takes two stages: first to adopt an end-to- end stochastic training method that eventually forces the outputs of some channels to be constant, and then to prune those constant channels from the original neural network by adjusting the biases of their impacting layers such that the resulting compact model can be quickly fine-tuned.”",
+        "refs": [
+          2
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the optimal pruning rate for each layer in the DCP method?",
+      "How does the automatic identification of relevant units in PbE compare to manual pruning in terms of computational efficiency?"
+    ]
+  },
+  "query": "Which pruning criteria can remove whole channels from a convolutional network while preserving accuracy?",
+  "index": 14,
+  "family": "model-pruning",
+  "seed": 0,
+  "arm": "supervised",
+  "checkpoint_sha256": "576c721d4227a20575eb8ee3105800121e80a968fe199b94483d4820ff498f33"
+}

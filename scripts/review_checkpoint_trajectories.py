@@ -7,6 +7,7 @@ import json
 import os
 import torch
 from run_research import ROOT, load_selector
+from src.research.search_selector import corpus_for_selector
 from src.research.retrieval import Corpus
 from src.research.quality import audit, navigation, problems, review_and_retry
 from src.research.publication import qualify_brief
@@ -65,6 +66,7 @@ def main():
         Path(cfg["data_dir"]), checkpoint=ROOT / "runs/sage_deg_knn100_s0", cutoff=cfg["cutoff"]
     )
     policy = load_selector(folder / "selector.pt")
+    corpus = corpus_for_selector(corpus, policy)
     training = review_training_signals(folder)
     save_json(out / "training-signal.json", training)
     reviewed = []

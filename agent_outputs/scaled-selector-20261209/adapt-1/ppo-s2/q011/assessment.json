@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this article, we propose a novel denoising method for the HSI restoration task by combining nonlocal low-rank tensor decomposition and total variation regularization, which we refer to as TV-NLRTD.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this article, we propose a novel denoising method for the HSI restoration task by combining nonlocal low-rank tensor decomposition and total variation regularization, which we refer to as TV-NLRTD.\"",
+      "reason": "The excerpt directly states the proposed method and its name, TV-NLRTD, which matches the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To cope with these problems, we propose a spatial–spectral TV regularized LR tensor factorization (SSTV-LRTF) method to remove mixed noise in HSIs.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"To cope with these problems, we propose a spatial–spectral TV regularized LR tensor factorization (SSTV-LRTF) method to remove mixed noise in HSIs.\"",
+      "reason": "The excerpt directly states the proposed method for removing mixed noise in hyperspectral images (HSIs) as SSTV-LRTF, which matches the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this article, we propose a novel denoising method for the HSI restoration task by combining nonlocal low-rank tensor decomposition and total variation regularization, which we refer to as TV-NLRTD.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method proposed in the article is called TV-NLRTD, which matches the description in the claim."
+      },
+      {
+        "text": "“To cope with these problems, we propose a spatial–spectral TV regularized LR tensor factorization (SSTV-LRTF) method to remove mixed noise in HSIs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a SSTV-LRTF method is proposed to remove mixed noise in HSIs, which is exactly what the claim asserts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare SSTV-LRTF with mixed noise, measuring clean HSI part restored.",
+        "basis": "The proposed method, SSTV-LRTF, is based on spatial–spectral TV regularized LR tensor factorization, which is a combination of nonlocal low-rank tensor decomposition and total variation regularization. This aligns with the source text.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare LRTV with mixed noise, measuring HSI restored.",
+        "basis": "The source text provides a recognizable basis for the proposed method of comparing LRTV with mixed noise in HSI restoration.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Hyperspectral Image Denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "total variation regularization in image denoising algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Hyperspectral Image Denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hyperspectral Image Denoising",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Hyperspectral Image Denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hyperspectral Image Denoising",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Hyperspectral image denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hyperspectral Image Denoising",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Hyperspectral Image Restoration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hyperspectral Image Denoising",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Hyperspectral Image Restoration and Denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hyperspectral Image Denoising",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "total variation image denoising",
+  "index": 11,
+  "family": "Image and Signal Denoising Methods",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "73653aa1ced96b04d4b8ea67d0608b387489ec44da69bad3e1fac126db6de569"
+}

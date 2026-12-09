@@ -1,0 +1,148 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Our contributions include: (1) recommendations for how to succesfully scale adversarial training to large models and datasets, (2) the observation that adversarial training confers robustness to single-step attack methods, (3) the finding that multi-step attack methods are somewhat less transferable than single-step attack methods, so single-step attacks are the best for mounting black-box attacks, and (4) resolution of a \"label leaking\" effect that causes adversarially trained models to perform better on adversarial examples than on clean examples, because the adversarial example construction process uses the true label and the model can learn to exploit regularities in the construction process.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"the finding that multi-step attack methods are somewhat less transferable than single-step attack methods, so single-step attacks are the best for mounting black-box attacks, and\".",
+      "reason": "The excerpt directly supports the finding about multi-step attack methods being less transferable than single-step attack methods, which is a key part of the original research question.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“However, machine learning systems are vulnerable to adversarial attacks, and this limits the application of machine learning, especially in non-stationary, adversarial environments, such as the cyber security domain, where actual adversaries (e.g., malware developers) exist.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"However, machine learning systems are vulnerable to adversarial attacks, and this limits the application of machine learning, especially in non-stationary, adversarial environments, such as the cyber security domain, where actual adversaries (e.g., malware developers) exist.\"'}kräfteıntıkayiNERakamı bulamadım, lütfen tekrar deneyin.졋",
+      "reason": "\"Adversarial attacks\" and \"non-stationary, adversarial environments\" are mentioned in the excerpt, which directly supports the finding about the vulnerability of machine learning systems and their limitations in non-stationary, adversarial domains like cyber-​",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Our contributions include: (1) recommendations for how to succesfully scale adversarial training to large models and datasets, (2) the observation that adversarial training confers robustness to single-step attack methods, (3) the finding that multi-step attack methods are somewhat less transferable than single-step attack methods, so single-step attacks are the best for mounting black-box attacks, and (4) resolution of a \"label leaking\" effect that causes adversarially trained models to perform better on adversarial examples than on clean examples, because the adversarial example construction process uses the true label and the model can learn to exploit regularities in the construction process.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim by providing all four contributions mentioned in the claim."
+      },
+      {
+        "text": "“However, machine learning systems are vulnerable to adversarial attacks, and this limits the application of machine learning, especially in non-stationary, adversarial environments, such as the cyber security domain, where actual adversaries (e.g., malware developers) exist.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that machine learning systems are vulnerable to adversarial attacks, which limits their application, especially in non-stationary, adversarial environments like the cyber security domain."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Adversarial training with non-adversarial training, measuring robustness to adversarial attacks.",
+        "basis": "The proposal draws on the provided sources, which discuss adversarial training and its effectiveness in robustness to adversarial attacks. The sources suggest that adversarial training can improve model robustness, which aligns with the proposed idea",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "adversarial machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Adversarial machine learning and cybersecurity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Adversarial Machine Learning and Label Leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Adversarial Machine Learning and Label Leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Adversarial Machine Learning and Label Leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Adversarial Machine Learning and Label Leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Adversarial Machine Learning and Label Leakage",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "en years after therise of adversarial machine learning",
+  "index": 7,
+  "family": "Adversarial Robustness in Machine Learning",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

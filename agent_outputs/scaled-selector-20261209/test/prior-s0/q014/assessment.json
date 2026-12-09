@@ -1,0 +1,360 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Recent efforts to reduce these overheads involve pruning and compressing the weights of various layers while at the same time aiming to not sacrifice performance.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Recent efforts to reduce these overheads involve pruning and compressing the weights of various layers while at the same time aiming to not sacrifice performance.\"",
+      "reason": "The excerpt directly supports the finding by mentioning pruning and compression of weights, and the preservation of performance.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We introduce structured sparsity at various scales for convolutional neural networks: feature map-wise, kernel-wise, and intra-kernel strided sparsity.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"We introduce structured sparsity at various scales for convolutional neural networks: feature map-wise, kernel-wise, and intra-kernel strided sparsity.\"",
+      "reason": "The excerpt directly supports the finding by stating the introduction of structured sparsity at three scales: feature map-wise, kernel-wise, and intra-kernel strided sparsity, which aligns with the pruning criteria mentioned in the question.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“While implementing convolutions as matrix products, we particularly show that intra-kernel strided sparsity with a simple constraint can significantly reduce the size of the kernel and feature map tensors.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"While implementing convolutions as matrix products, we particularly show that intra-kernel strided sparsity with a simple constraint can significantly reduce the size of the kernel and feature map tensors.\"",
+      "reason": "The excerpt directly supports the finding by stating that intra-kernel strided sparsity with a simple constraint can reduce the size of the kernel and feature map tensors, which is a form of pruning that removes whole channels.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We present an acceleration method for CNNs, where we prune filters from CNNs that are identified as having a small effect on the output accuracy.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"We prune filters from CNNs that are identified as having a small effect on the output accuracy.\"",
+      "reason": "The excerpt directly supports the finding by stating that filters (which can be interpreted as channels) are pruned if they have a small effect on the output accuracy, thus removing whole channels while preserving accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“By removing whole filters in the network together with their connecting feature maps, the computation costs are reduced significantly.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"By removing whole filters in the network together with their connecting feature maps, the computation costs are reduced significantly.\"",
+      "reason": "The excerpt directly supports the finding by stating that removing whole filters and their feature maps reduces computation costs, which aligns with the idea of pruning whole channels to remove unnecessary computations while preserving accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Recent efforts to reduce these overheads involve pruning and compressing the weights of various layers while at the same time aiming to not sacrifice performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that recent efforts involve pruning and compressing weights of various layers without sacrificing performance."
+      },
+      {
+        "text": "“We introduce structured sparsity at various scales for convolutional neural networks: feature map-wise, kernel-wise, and intra-kernel strided sparsity.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning structured sparsity at various scales, including feature map-wise, kernel-wise, and intra-kernel strided sparsity, which are criteria for removing whole channels from a convolutional network while preserving accuracy."
+      },
+      {
+        "text": "“While implementing convolutions as matrix products, we particularly show that intra-kernel strided sparsity with a simple constraint can significantly reduce the size of the kernel and feature map tensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that intra-kernel strided sparsity with a simple constraint can reduce the size of the kernel and feature map tensors, which is relevant to removing whole channels from a convolutional network while preserving accuracy."
+      },
+      {
+        "text": "“We present an acceleration method for CNNs, where we prune filters from CNNs that are identified as having a small effect on the output accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that filters (which can be interpreted as channels) are pruned from CNNs if they have a small effect on the output accuracy, thus supporting the idea of removing whole channels while preserving accuracy."
+      },
+      {
+        "text": "“By removing whole filters in the network together with their connecting feature maps, the computation costs are reduced significantly.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that removing whole filters together with their connecting feature maps reduces computation costs significantly."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Dynamic Channel Pruning with Permanent Channel Pruning, measuring Accuracy Preservation and Speedup.",
+        "basis": "The sources provide a basis for the proposed experiment, as they discuss different pruning methods and their effects on accuracy and speed.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Structured Sparsity Regularization with Standard Pruning, measuring Memory Reduction and Speedup.",
+        "basis": "The proposal draws on the paper that introduces structured sparsity regularization (SSR) as a novel filter pruning scheme, which can remove whole channels from a convolutional network while preserving accuracy. This suggests that the proposed method,",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Channel Pruning in Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Structured Pruning of Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Structured Pruning for Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Discrimination-aware Network Pruning for Deep Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Methods for Pruning Deep Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Deep Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Deep Neural Network Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Network Trimming and Pruning in Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Fully Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Network Pruning and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Convolutional Neural Networks (CNNs) and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Sparsity in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "efficient whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which pruning criteria can remove whole channels from a convolutional network while preserving accuracy?",
+  "index": 14,
+  "family": "model-pruning",
+  "seed": 0,
+  "arm": "prior",
+  "checkpoint_sha256": "03db6b0b2bfa790ffa741f743d4de8b103815651dab817d80d17f72568a80f55"
+}

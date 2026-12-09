@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.\"",
+      "reason": "The excerpt directly supports the finding by stating that in real-world scenarios, the data stream is nonstationary, which is a key requirement for detecting changes in the distribution of a data stream in an online learning system.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.\"",
+      "reason": "The excerpt directly supports the finding by explaining the consequences of using a non-adaptive model in nonstationary environments, where data properties change over time.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“It deals with data streams having very skewed class distributions, where concept drift may occur.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"It deals with data streams having very skewed class distributions, where concept drift may occur.\"",
+      "reason": "The excerpt directly supports the finding by mentioning data streams with skewed class distributions, which aligns with the context of detecting changes in the distribution of a data stream for an online learning system.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The resulting evaluation measure, called prequential AUC, is studied in terms of: visualization over time, processing speed, differences compared to AUC calculated on blocks of examples, and consistency with AUC calculated traditionally.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "The resulting evaluation measure, called prequential AUC, is studied in terms of: visualization over time, processing speed, differences compared to AUC calculated on blocks of examples, and consistency with AUC calculated traditionally.",
+      "reason": "The excerpt directly supports the finding by explaining that prequential AUC is studied in terms of several aspects, including differences compared to AUC calculated on blocks of examples, which is a concrete part of the answer to how an online learning system",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "prequential AUC",
+          "margin": 0.3786344528198242,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Concept drift detection techniques can be used to discover substantial changes of the patterns encoded in data streams in real-time.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"Concept drift detection techniques can be used to discover substantial changes of the patterns encoded in data streams in real-time.\"",
+      "reason": "The excerpt directly supports the finding by stating that concept drift detection techniques can be used to detect changes in the patterns encoded in data streams in real-time.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that in many real-world scenarios, the underlying process generating the data stream is nonstationary, which is relevant to the question of detecting changes in the distribution of a data stream in an online learning system."
+      },
+      {
+        "text": "“In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a clear explanation of the consequences of using a non-adaptive model in nonstationary environments, where the probabilistic properties of the data change over time."
+      },
+      {
+        "text": "“It deals with data streams having very skewed class distributions, where concept drift may occur.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the title 'A Systematic Study of Online Class Imbalance Learning With Concept Drift' directly supports the claim by stating that the system deals with data streams having very skewed class distributions, where concept drift may occur."
+      },
+      {
+        "text": "“The resulting evaluation measure, called prequential AUC, is studied in terms of: visualization over time, processing speed, differences compared to AUC calculated on blocks of examples, and consistency with AUC calculated traditionally.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning that prequential AUC is studied in terms of visualization over time, processing speed, differences compared to AUC calculated on blocks of examples, and consistency with AUC calculated traditionally, which are all mentioned in the claim."
+      },
+      {
+        "text": "“Concept drift detection techniques can be used to discover substantial changes of the patterns encoded in data streams in real-time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that concept drift detection techniques can be used to discover substantial changes in the patterns encoded in data streams in real-time, which aligns with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Online Ensemble Learning of Data Streams with Gradually Evolved Classes with Non-adaptive model trained under false stationarity assumption, measuring Performance degradation over time in nonstationary environments.",
+        "basis": "The proposal draws on the scenario described in the source text, where classes emerge or disappear gradually.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare Dynamic Ensemble Selection for Imbalanced Data Streams With Concept Drift with Traditional concept drift detection techniques, measuring Improved detection of concept drift in imbalanced data streams.",
+        "basis": "The proposal draws from the source text, which mentions Dynamic Ensemble Selection for Imbalanced Data Streams With Concept Drift. However, it does not provide a clear comparison or evaluation of this method against traditional techniques.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Learning in Nonstationary Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online anomaly detection in evolving data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Data Streams and Online Learning Systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "ensemble learning for data stream classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Data Stream Analysis and Online Learning Systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Data Stream Analysis and Outlier Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Online Learning Systems and Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Sentiment Analysis of Twitter Data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Online Learning and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "online learning systems and concept drift detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "unsupervised drift detection methods in online learning systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Anomaly Detection in Time Series",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Machine Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Online Learning and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How can an online learning system detect changes in the distribution of a data stream?",
+  "index": 8,
+  "family": "drift-detection",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}
