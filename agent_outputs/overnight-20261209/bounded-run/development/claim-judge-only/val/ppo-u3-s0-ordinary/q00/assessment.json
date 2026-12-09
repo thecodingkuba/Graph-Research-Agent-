@@ -1,0 +1,382 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 4,
+  "finding_grades": [
+    {
+      "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.",
+      "reason": "The excerpt directly supports the finding by stating that knowledge distillation during the pre-training phase can reduce the size of a BERT model by 40% while retaining 97% of its language understanding capabilities and being 60% faster.",
+      "witness_verified": true
+    },
+    {
+      "text": "“Experiments show that FORA can speed up diffusion transformers several times over while only minimally affecting performance metrics such as the IS Score and FID.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Experiments show that FORA can speed up diffusion transformers several times over while only minimally affecting performance metrics such as the IS Score and FID.\"",
+      "reason": "The excerpt directly supports the finding by stating that FORA speeds up diffusion transformers and minimally affects performance metrics like the IS Score and FID, which aligns with the claim of reducing inference cost while retaining prediction quality.",
+      "witness_verified": false
+    },
+    {
+      "text": "“We present three findings across 4 NLP benchmarks: First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.”",
+      "refs": [
+        15
+      ],
+      "direct": true,
+      "witness": "First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.",
+      "reason": "The excerpt directly supports the finding by stating that the mechanism achieves better performance with fewer training examples compared to both finetuning and distillation, which answers the question about reducing inference cost while retaining prediction.",
+      "witness_verified": true
+    },
+    {
+      "text": "“Both training and inference efficiency improve due to dynamically selecting long patches when data is predictable, along with qualitative improvements on reasoning and long tail generalization.”",
+      "refs": [
+        20
+      ],
+      "direct": true,
+      "witness": "Both training and inference efficiency improve due to dynamically selecting long patches when data is predictable, along with qualitative improvements on reasoning and long tail generalization.",
+      "reason": "The excerpt directly supports the finding by stating that both training and inference efficiency improve, along with qualitative improvements on reasoning and long tail generalization, which are concrete outcomes of model distillation reducing inference cost.",
+      "witness_verified": true
+    },
+    {
+      "text": "“Since the LoRA experts are sparsely activated, the training and inference cost are kept roughly constant compared to the original LoRA method.”",
+      "refs": [
+        22
+      ],
+      "direct": true,
+      "witness": "Since the LoRA experts are sparsely activated, the training and inference cost are kept roughly constant compared to the original LoRA method.",
+      "reason": "The excerpt directly supports the finding by stating that the training and inference costs remain constant due to the sparsity of the LoRA experts.",
+      "witness_verified": true
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence of reducing the size of a BERT model by 40%, retaining 97% of its language understanding capabilities, and being 60% faster, which are all aspects of the claim."
+      },
+      {
+        "text": "“Experiments show that FORA can speed up diffusion transformers several times over while only minimally affecting performance metrics such as the IS Score and FID.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing experimental evidence that FORA can significantly speed up diffusion transformers (several times over) without significantly affecting performance metrics like the IS Score and FID, which are relevant to the question of reducing inference cost while retaining a"
+      },
+      {
+        "text": "“We present three findings across 4 NLP benchmarks: First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the mechanism achieves better performance with fewer labeled/unlabeled training examples compared to both finetuning and distillation, which is consistent with the claim."
+      },
+      {
+        "text": "“Both training and inference efficiency improve due to dynamically selecting long patches when data is predictable, along with qualitative improvements on reasoning and long tail generalization.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that both training and inference efficiency improve, along with qualitative improvements on reasoning and long tail generalization, which are all mentioned in the claim."
+      },
+      {
+        "text": "“Since the LoRA experts are sparsely activated, the training and inference cost are kept roughly constant compared to the original LoRA method.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the training and inference cost are kept roughly constant compared to the original LoRA method due to the sparsely activated LoRA experts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Byte Latent Transformer with tokenization-based models, measuring improved inference efficiency and qualitative improvements on reasoning and long tail generalization.",
+        "basis": "The proposal draws on the idea that model distillation can reduce inference cost by dynamically selecting long patches when data is predictable, which is a concept related to the excerpt's mention of 'dynamically selecting long patches'. However, the",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare DistillBERT with finetuning and distillation, measuring better performance with much fewer labeled/unlabeled training examples.",
+        "basis": "The proposal draws on the findings presented in the source text, which compares DistillBERT with finetuning and distillation, measuring better performance with fewer labeled/unlabeled training examples.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      8,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Natural Language Processing (NLP) and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Pre-trained Summarization Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Network Pruning and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Model Compression and Efficient Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Large Language Models and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "The Falcon Series of Open Language Models",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Variational Autoencoders and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Neural Network Compression and Efficiency",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Natural Language Processing and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Transformer Models and Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Artificial Intelligence (AI)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Convolutional Neural Networks (ConvNets) and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Model Distillation and Inference Optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Natural Language Processing and Summarization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“We present three findings across 4 NLP benchmarks: First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.”",
+        "refs": [
+          15
+        ]
+      },
+      {
+        "text": "“Both training and inference efficiency improve due to dynamically selecting long patches when data is predictable, along with qualitative improvements on reasoning and long tail generalization.”",
+        "refs": [
+          20
+        ]
+      },
+      {
+        "text": "“Since the LoRA experts are sparsely activated, the training and inference cost are kept roughly constant compared to the original LoRA method.”",
+        "refs": [
+          22
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of dynamic patch selection in Byte Latent Transformer on inference efficiency?",
+      "How does the use of sparse LoRA experts in LLaVA-MoLE mitigate data conflicts in instruction finetuning MLLMs?"
+    ]
+  },
+  "seed": 0,
+  "family": "model-compression",
+  "query": "How does model distillation reduce inference cost while retaining prediction quality?",
+  "index": 0,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 3,
+  "weight_sha256": "8c060b9b09e311beca79cf190362de53281204b9672dd7425df195efd78f44ac"
+}

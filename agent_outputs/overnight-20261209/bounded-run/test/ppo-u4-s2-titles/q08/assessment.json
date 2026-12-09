@@ -1,0 +1,335 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“A spatial metric for individual cells in scRNA-seq data is first established based on a map connecting it with the spatial measurements.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"A spatial metric for individual cells in scRNA-seq data is first established based on a map connecting it with the spatial measurements.\"",
+      "reason": "The excerpt directly supports the finding by stating that a spatial metric for individual cells in single cell RNA sequencing (scRNA-seq) data is created using a map that connects it to spatial measurements.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Here, we develop a system for robust periodical assessment of lineage outputs of thousands of transient clones and establishment of bona fide cellular trajectories.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "Here, we develop a system for robust periodical assessment of lineage outputs of thousands of transient clones and establishment of bona fide cellular trajectories.",
+      "reason": "The excerpt directly supports the finding by describing a system for assessing lineage outputs and establishing bona fide cellular trajectories, which is relevant to linking individual cells over time, even when objects overlap or divide.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "bona fide cellular trajectories",
+          "margin": -4.873506546020508,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Here, we present moslin, a Gromov-Wasserstein-based model to couple cellular profiles across time points based on lineage and gene expression information.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"Here, we present moslin, a Gromov-Wasserstein-based model to couple cellular profiles across time points based on lineage and gene expression information.\"",
+      "reason": "The excerpt directly supports the finding by introducing moslin, a model that couples cellular profiles across time points using lineage and gene expression information, addressing the microscopy pipelines' need to link individual cells over time, even when it",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“A spatial metric for individual cells in scRNA-seq data is first established based on a map connecting it with the spatial measurements.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a spatial metric for individual cells in scRNA-seq data is established based on a map connecting it with spatial measurements, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“Here, we develop a system for robust periodical assessment of lineage outputs of thousands of transient clones and establishment of bona fide cellular trajectories.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the development of a system for assessing lineage outputs of transient clones, which is relevant to linking individual cells over time, especially when objects overlap or divide."
+      },
+      {
+        "text": "“Here, we present moslin, a Gromov-Wasserstein-based model to couple cellular profiles across time points based on lineage and gene expression information.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by introducing moslin, a model that couples cellular profiles across time points using lineage and gene expression information, which addresses how microscopy pipelines can link individual cells over time, even when objects overlap or divide."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare moslin with simulation, measuring prediction of fate probabilities and putative decision driver genes.",
+        "basis": "The source text suggests a system for assessing lineage outputs and cellular trajectories, which could provide a basis for comparing microscopy pipelines. However, the source does not explicitly mention comparing moslin with simulation or measuring f",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare moslin with C. elegans embryonic development, measuring prediction of fate probabilities and putative decision driver genes.",
+        "basis": "The proposal draws on the moslin model, which is presented in the source text as a Gromov-Wasserstein-based model for coupling cellular profiles across time points.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      7
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Single-cell RNA sequencing and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "cellular dynamics and imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Single-cell transcriptomics and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Single-cell analysis and time-lapse microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell cycle pseudo time-series reconstruction for overlapping cells",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "single-cell RNA-seq and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Microscopy and Single-Cell Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "single-cell RNA-seq and cell-type classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "cellular dynamics and imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Single cell transcriptomics and spatial signaling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Fluorescence microscopy and image processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Single-cell and spatial transcriptomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Single-cell analysis and molecular drug effects",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Single-cell analysis and temporal transcriptomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Single-cell FRET and bacterial signaling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Cell lineage tracing and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Single-cell data analysis and fate mapping",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Single-cell analysis and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for overlapping and dividing cells in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "High-density imaging and single-cell analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "microscopy-tracking",
+  "query": "How do microscopy pipelines link individual cells over time when objects overlap or divide?",
+  "index": 8,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

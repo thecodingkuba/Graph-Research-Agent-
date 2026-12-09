@@ -1,0 +1,359 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We introduce a new transformation estimation algorithm using the L2E estimator and apply it to non-rigid registration for building robust sparse and dense correspondences.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "We introduce a new transformation estimation algorithm using the L2E estimator and apply it to non-rigid registration for building robust sparse and dense correspondences.",
+      "reason": "The excerpt directly supports the finding by introducing a new algorithm for transformation estimation using the L2E estimator, which is applied to non-rigid registration to create robust correspondences, addressing the issue of noisy or incomplete correspond.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "L2E estimator",
+          "margin": -11.9161376953125,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We then estimate the transformation using our robust algorithm.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We then estimate the transformation using our robust algorithm.\"",
+      "reason": "The excerpt directly supports the finding by stating that the transformation is estimated using a robust algorithm, which addresses the noisy or incomplete correspondences in registration.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Although the scale-invariant feature transform (SIFT) algorithm has been successfully applied to both optical image registration and synthetic aperture radar (SAR) image registration, SIFT-like algorithms have failed to register high-resolution (HR) optical and SAR images due to large geometric differences and intensity differences.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "Although the scale-invariant feature transform (SIFT) algorithm has been successfully applied to both optical image registration and synthetic aperture radar (SAR) image registration, SIFT-like algorithms have failed to register high-resolution (HR) optical and SAR images due to large geometric differences and intensity differences.",
+      "reason": "The excerpt directly supports the finding by stating that SIFT-like algorithms fail to register high-resolution optical and SAR images due to geometric and intensity differences, which is relevant to the question of estimating a rigid transformation with noisy",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "scale-invariant feature transform (SIFT) algorithm",
+          "margin": -6.060702323913574,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The experimental results on simulated images and several HR satellite images show that the proposed OS-SIFT algorithm gives a robust registration result for optical-to-SAR images and outperforms other state-of-the-art algorithms in terms of registration accuracy.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "The experimental results on simulated images and several HR satellite images show that the proposed OS-SIFT algorithm gives a robust registration result for optical-to-SAR images and outperforms other state-of-the-art algorithms in terms of registration accuracy.",
+      "reason": "The excerpt directly supports the finding by providing experimental results that demonstrate the robustness and superior performance of the OS-SIFT algorithm in registration accuracy for optical-to-SAR images.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "OS-SIFT algorithm",
+          "margin": -4.221120834350586,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We introduce a new transformation estimation algorithm using the L2E estimator and apply it to non-rigid registration for building robust sparse and dense correspondences.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by introducing a new transformation estimation algorithm using the L2E estimator, which is relevant to estimating a rigid transformation with noisy or incomplete correspondences in non-rigid registration."
+      },
+      {
+        "text": "“We then estimate the transformation using our robust algorithm.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the transformation is estimated using a robust algorithm, which addresses noisy or incomplete correspondences in non-rigid registration."
+      },
+      {
+        "text": "“Although the scale-invariant feature transform (SIFT) algorithm has been successfully applied to both optical image registration and synthetic aperture radar (SAR) image registration, SIFT-like algorithms have failed to register high-resolution (HR) optical and SAR images due to large geometric differences and intensity differences.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that SIFT-like algorithms have failed to register high-resolution optical and SAR images due to large geometric and intensity differences, which aligns with the question about registration of noisy or incomplete correspondences."
+      },
+      {
+        "text": "“The experimental results on simulated images and several HR satellite images show that the proposed OS-SIFT algorithm gives a robust registration result for optical-to-SAR images and outperforms other state-of-the-art algorithms in terms of registration accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing experimental results that demonstrate the robustness and superior accuracy of the OS-SIFT algorithm in registration tasks, including optical-to-SAR image registration."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare OS-SIFT: A Robust SIFT-Like Algorithm for High-Resolution Optical-to-SAR Image Registration in Suburban Areas with other state-of-the-art algorithms, measuring registration accuracy.",
+        "basis": "The proposal draws on the OS-SIFT algorithm's success in robust registration of high-resolution optical and SAR images, which is a recognized basis for the proposed method.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      17
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Remote Sensing Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Non-Rigid Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Rigid Transformation and Feature Matching in Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Diffeomorphic Registration and Probabilistic Modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Rigid Transformation Estimation and Incomplete Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Image Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Image Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "3D Point Correspondences and Calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Feature Correspondence and Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Medical Image Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Computer Vision and Robotics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Rigid Transformation and Correspondence Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Machine Learning and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Image Co-Registration and Robust Estimation of Transformations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust estimation of rigid transformation from noisy correspondences",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "point-cloud-registration",
+  "query": "How can registration estimate a rigid transformation when correspondences are noisy or incomplete?",
+  "index": 3,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

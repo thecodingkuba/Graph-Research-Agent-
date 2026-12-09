@@ -1,0 +1,395 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Because exact searching results are not efficient for a high-dimensional space, a lot of efforts have turned to approximate nearest neighbor search.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Because exact searching results are not efficient for a high-dimensional space, a lot of efforts have turned to approximate nearest neighbor search.\"",
+      "reason": "The excerpt directly supports the finding by explaining why approximate nearest-neighbor indexes are used in high-dimensional spaces.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "(1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.",
+      "reason": "The excerpt directly supports the finding by stating that the method outperforms PQ and its variants in terms of accuracy-efficiency trade-off and that its empirical performance aligns well with theoretical analysis.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "efficiency trade-off",
+          "margin": -2.9620230197906494,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Recently, some graph-based methods have been proposed to reduce indexing complexity by approximating the traditional graphs; these methods have achieved revolutionary performance on million-scale datasets.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Recently, some graph-based methods have been proposed to reduce indexing complexity by approximating the traditional graphs; these methods have achieved revolutionary performance on million-scale datasets.\"",
+      "reason": "The excerpt directly supports the finding by stating that graph-based methods have achieved revolutionary performance on large datasets by reducing indexing complexity through approximation.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).",
+      "reason": "The excerpt directly supports the finding by explaining how the segment graph structure reduces indexing cost by compressing n ANNS indexes, thereby trading search accuracy for query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "losslessly compress the n ANNS indexes",
+          "margin": -1.7059650421142578,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+      "refs": [
+        18
+      ],
+      "direct": true,
+      "witness": "The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).",
+      "reason": "The excerpt directly supports the finding by explaining that graph-based methods improve query performance through greedy expansion in an approximate proximity graph (APG), which is a concrete trade-off for query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "greedy expansion",
+          "margin": 1.004328727722168,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Because exact searching results are not efficient for a high-dimensional space, a lot of efforts have turned to approximate nearest neighbor search.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that exact searching results are not efficient for high-dimensional spaces, which is a key point made in the claim about the necessity of approximate nearest neighbor search."
+      },
+      {
+        "text": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by confirming that the method outperforms PQ and its variants in terms of accuracy-efficiency trade-off and aligns well with theoretical analysis."
+      },
+      {
+        "text": "“Recently, some graph-based methods have been proposed to reduce indexing complexity by approximating the traditional graphs; these methods have achieved revolutionary performance on million-scale datasets.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the title 'Fast approximate nearest neighbor search with the navigating spreading-out graph' directly supports the claim by stating that graph-based methods have achieved revolutionary performance on million-scale datasets, which relates to reducing indexing complexity and improving search accuracy for"
+      },
+      {
+        "text": "“To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing a structure called the segment graph that reduces indexing cost by a factor of Ω(n) when compressing n ANNS indexes."
+      },
+      {
+        "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing information about the cost of achieving high query quality with LSH-based methods and the better query performance of graph-based methods through greedy expansion in an approximate proximity graph (APG)."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Constructing a kNN graph with Exact searching, measuring Query time reduction with accuracy trade-off.",
+        "basis": "The proposal draws on the recent attention to graph-based methods, which are mentioned in the sources.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare ADSampling with DCOs, measuring Speed up DCOs.",
+        "basis": "The proposal mentions ADSampling as a randomized algorithm that runs in logarithmic time for the majority of DCOs, which suggests a connection to the method of comparing ADSampling with DCOs for speed improvement.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      9,
+      11,
+      12,
+      13,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search on High Dimensional Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search Algorithms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Fast approximate nearest neighbor search in high-dimensional embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "High-Dimensional Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Approximate k Nearest Neighbor Queries in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Hyperbolic Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "High-dimensional embeddings and indexing methods",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "High-dimensional embeddings and indexing methods",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph-based Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "High-dimensional embeddings and nearest neighbor search",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+        "refs": [
+          18
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the theoretical guarantee of NSG for nearest neighbor search when the query is not indexed in the database?",
+      "How does the LSH-based pruning condition accelerate index construction and query processing?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "similarity-search",
+  "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+  "index": 6,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

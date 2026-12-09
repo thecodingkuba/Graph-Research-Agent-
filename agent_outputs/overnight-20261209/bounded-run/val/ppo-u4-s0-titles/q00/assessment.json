@@ -1,0 +1,377 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“With 10 distinct participants, the final test accuracy of each model on average receives a 20% gain on top of what's possible without collaboration and is only a few percent lower than the performance each model would have obtained if all private datasets were pooled and made directly available for all participants.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"With 10 distinct participants, the final test accuracy of each model on average receives a 20% gain on top of what's possible without collaboration and is only a few percent lower than the performance each model would have obtained if all private datasets were pooled and made directly available for all participants.\"",
+      "reason": "The excerpt directly supports the finding by providing a specific example of a 20% gain in accuracy with 10 participants, and a comparison to the performance if all datasets were pooled, showing that the model distillation method reduces inference cost while,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Across multiple datasets in paraphrasing, natural language inference, and sentiment classification, we achieve comparable results with ELMo, while using roughly 100 times fewer parameters and 15 times less inference time.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Across multiple datasets in paraphrasing, natural language inference, and sentiment classification, we achieve comparable results with ELMo, while using roughly 100 times fewer parameters and 15 times less inference time.\"'} wearer. Could you also explain how the reduction in inference time is achieved through model distillation? I'm curious if",
+      "reason": "#15 times less inference time",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The distilled model is 5.8 times faster with 51% fewer parameters, while performing to within 1% WER on out-of-distribution test data in a zero-shot transfer setting.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"The distilled model is 5.8 times faster with 51% fewer parameters, while performing to within 1% WER on out-of-distribution test data in a zero-shot transfer setting.\"'}",
+      "reason": "The excerpt directly supports the finding by providing both the speedup (5.8 times faster) and the reduction in parameters (51% fewer) while retaining prediction quality (within 1% WER).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We present three findings across 4 NLP benchmarks: First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.”",
+      "refs": [
+        17
+      ],
+      "direct": false,
+      "witness": "First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.",
+      "reason": "The excerpt directly supports the finding by stating that the mechanism achieves better performance with fewer training examples compared to both finetuning and distillation.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "much fewer labeled/unlabeled training examples",
+          "margin": -0.4045872688293457,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“FedKD is validated on three different scenarios that need privacy protection, showing that it maximally can reduce 94.89% of communication cost and achieve competitive results with centralized model learning.”",
+      "refs": [
+        22
+      ],
+      "direct": false,
+      "witness": "FedKD is validated on three different scenarios that need privacy protection, showing that it maximally can reduce 94.89% of communication cost and achieve competitive results with centralized model learning.",
+      "reason": "The excerpt directly supports the finding by stating that FedKD reduces 94.89% of communication cost while achieving competitive results with centralized model learning.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "centralized model learning",
+          "margin": -3.4367504119873047,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“With 10 distinct participants, the final test accuracy of each model on average receives a 20% gain on top of what's possible without collaboration and is only a few percent lower than the performance each model would have obtained if all private datasets were pooled and made directly available for all participants.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper 'FedMD: Heterogenous Federated Learning via Model Distillation' directly supports the claim by providing evidence of a 20% gain in final test accuracy on average, which is consistent with the statement in the claim."
+      },
+      {
+        "text": "“Across multiple datasets in paraphrasing, natural language inference, and sentiment classification, we achieve comparable results with ELMo, while using roughly 100 times fewer parameters and 15 times less inference time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing comparable results with ELMo while using significantly fewer parameters and inference time."
+      },
+      {
+        "text": "“The distilled model is 5.8 times faster with 51% fewer parameters, while performing to within 1% WER on out-of-distribution test data in a zero-shot transfer setting.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same metrics (5.8 times faster, 51% fewer parameters, and 1% WER on out-of-distribution test data) mentioned in the claim."
+      },
+      {
+        "text": "“We present three findings across 4 NLP benchmarks: First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the mechanism achieves better performance with fewer labeled/unlabeled training examples compared to both finetuning and distillation, which is consistent with the claim."
+      },
+      {
+        "text": "“FedKD is validated on three different scenarios that need privacy protection, showing that it maximally can reduce 94.89% of communication cost and achieve competitive results with centralized model learning.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing evidence of FedKD's effectiveness in reducing communication cost by 94.89% in three different privacy protection scenarios, while also achieving competitive results compared to centralized model learning."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Selective-FD with Selecting accurate and precise knowledge from local and ensemble predictions, measuring Achieving better performance with much fewer labeled/unlabeled training examples and substantially smaller model sizes, enabling privacy and.",
+        "basis": "The proposal draws on the concept of model distillation (FD) and selectively sharing knowledge from local and ensemble predictions.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare FedKD with Centralized model learning, measuring Maximally reducing 94.89% of communication cost and achieving competitive results, showing both communication-efficiency and effectiveness.",
+        "basis": "The proposal draws on the source text which validates FedKD on different scenarios, showing that it can reduce 94.89% of communication cost while achieving competitive results with centralized model learning.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Model Distillation and Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Model distillation and compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Model Compression and Efficient Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Natural Language Processing (NLP) and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Neural Networks and Knowledge Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Federated Learning and Model Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Knowledge Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Medical Image Segmentation and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Knowledge Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Model Distillation and Inference Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Communication-Efficient Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Deep Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Federated Learning and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Large Language Models and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Neural Network Compression and Efficiency",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Knowledge Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "DNA and RNA sequencing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Privacy-preserving Federated Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "model-compression",
+  "query": "How does model distillation reduce inference cost while retaining prediction quality?",
+  "index": 0,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

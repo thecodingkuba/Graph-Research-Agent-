@@ -1,0 +1,355 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses Random Ensemble Mixture (REM) as a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates. However, it does not explicitly mention estimators comparing policies or",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Offline REM trained on the DQN replay dataset surpasses strong RL baselines.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Offline REM trained on the DQN replay dataset surpasses strong RL baselines.\"",
+      "reason": "The excerpt directly supports the finding by stating that Offline REM trained on the DQN replay dataset outperforms strong RL baselines, which implies the use of estimators for comparing policies from observational interaction logs.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“On the one hand, this shows why the curse necessarily plagues standard estimators: they work even in non-Markov models and therefore must be limited by the corresponding bound.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "On the one hand, this shows why the curse necessarily plagues standard estimators: they work even in non-Markov models and therefore must be limited by the corresponding bound.",
+      "reason": "The excerpt directly supports the finding by explaining that standard estimators, which work in non-Markov models, are limited by the corresponding bound, addressing the issue of the",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "standard estimators",
+          "margin": -1.7890100479125977,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“On the other hand, greater efficiency is possible in certain Markovian models, and they give the first estimator achieving these much lower efficiency bounds in infinite-horizon Markov decision processes.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"On the other hand, greater efficiency is possible in certain Markovian models, and they give the first estimator achieving these much lower efficiency bounds in infinite-horizon Markov decision processes.\"",
+      "reason": "The excerpt directly supports the finding by stating that certain Markovian models allow for greater efficiency and provide the first estimator achieving much lower efficiency bounds in infinite-horizon Markov decision processes.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses Random Ensemble Mixture (REM) as a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates. It does not provide information about estimators that compare policies from observational interaction logs or discuss assumptions of"
+      },
+      {
+        "text": "“Offline REM trained on the DQN replay dataset surpasses strong RL baselines.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses Offline REM trained on the DQN replay dataset surpassing strong RL baselines, but it does not provide any information about estimators comparing policies from observational interaction logs or the assumptions that can fail in such settings."
+      },
+      {
+        "text": "“On the one hand, this shows why the curse necessarily plagues standard estimators: they work even in non-Markov models and therefore must be limited by the corresponding bound.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that standard estimators work even in non-Markov models and are therefore limited by the corresponding bound, which aligns with the claim about the curse of non-Markov models."
+      },
+      {
+        "text": "“On the other hand, greater efficiency is possible in certain Markovian models, and they give the first estimator achieving these much lower efficiency bounds in infinite-horizon Markov decision processes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that certain Markovian models can achieve lower efficiency bounds in infinite-horizon Markov decision processes, which is a part of the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Offline REM with strong RL baselines, measuring performance improvement.",
+        "basis": "The proposal draws on the concept of Random Ensemble Mixture (REM) from the source text, which is an estimator that compares policies from observational interaction logs.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Double Reinforcement Learning with standard estimators, measuring efficiency improvement.",
+        "basis": "The proposal suggests comparing Double Reinforcement Learning with standard estimators to measure efficiency improvement. The sources provided discuss the limitations of standard estimators in non-Markov models and the potential for greater accuracy,",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      7,
+      13
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Policy Gradient Methods and Estimators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Safe Exploration in Continuous Action Spaces",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Single-cell RNA-seq analysis and statistical methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Estimation and Observational Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Single-cell RNA sequencing and data normalization",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Policy Search and Counterfactual Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning estimators assumptions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Policy Optimization and Meta-Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning estimators assumptions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "policy gradients and off-policy estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning estimators assumptions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Residual Policy Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Reinforcement Learning (RL) and Policy Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Policy Gradient Methods and Baselines",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Counterfactual Multi-Agent Policy Gradients",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Atari game learning and reinforcement",
+          "plausible": true
+        },
+        "search": {
+          "topic": "off-policy evaluation in reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "off-policy evaluation in reinforcement learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "offline-policy-evaluation",
+  "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+  "index": 11,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

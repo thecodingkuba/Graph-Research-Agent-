@@ -1,0 +1,383 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Inference of an evolutionary tree of bacteria thus relies on accurate identification of the population genetic structure and recombination-derived mosaicism.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Inference of an evolutionary tree of bacteria thus relies on accurate identification of the population genetic structure and recombination-derived mosaicism.\"",
+      "reason": "The excerpt directly supports the finding by stating that accurate identification of population genetic structure and recombination-derived mosaicism is crucial for inferring an evolutionary tree of bacteria.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The algorithm detects both recent recombinations (affecting a few isolates) and ancestral recombinations between detected lineages (affecting entire lineages), thus providing insight into recombinations affecting deep branches of the phylogenetic tree.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The algorithm detects both recent recombinations (affecting a few isolates) and ancestral recombinations between detected lineages (affecting entire lineages), thus providing insight into recombinations affecting deep branches of the phylogenetic tree.\"",
+      "reason": "The excerpt directly supports the finding by stating that the algorithm detects both recent and ancestral recombinations, which provide insight into recombinations affecting deep branches of the phylogenetic tree.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Simulations show that using the GHOST model, IQ-TREE can accurately recover the tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"Simulations show that using the GHOST model, IQ-TREE can accurately recover the tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences.\"",
+      "reason": "The excerpt directly supports the finding by stating that simulations demonstrate IQ-TREE's ability to accurately recover tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences using the GHOST model.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Finally, we apply the model to a data set composed of a sodium channel gene of 11 fish taxa, finding that the GHOST model is able to elucidate a subtle component of the historical signal, linked to the previously established convergent evolution of the electric organ in two geographically distinct lineages of electric fish.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "Finally, we apply the model to a data set composed of a sodium channel gene of 11 fish taxa, finding that the GHOST model is able to elucidate a subtle component of the historical signal, linked to the previously established convergent evolution of the electric organ in two geographically distinct lineages of electric fish.",
+      "reason": "The excerpt directly supports the finding by applying the GHOST model to a data set of fish taxa and demonstrating that the model can elucidate a subtle historical signal related to convergent evolution of the electric organ in electric fish.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "the GHOST model is able to elucidate a subtle component of the historical signal",
+          "margin": -2.237473487854004,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.”",
+      "refs": [
+        7
+      ],
+      "direct": true,
+      "witness": "Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.",
+      "reason": "The excerpt directly supports the finding by stating that simulated data was generated from a defined true tree using a realistic evolutionary model, which is a key method in inferring evolutionary tree topology from sequence observations.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "realistic evolutionary model",
+          "margin": 0.8697093725204468,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Inference of an evolutionary tree of bacteria thus relies on accurate identification of the population genetic structure and recombination-derived mosaicism.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that inference of an evolutionary tree of bacteria relies on accurate identification of population genetic structure and recombination-derived mosaicism."
+      },
+      {
+        "text": "“The algorithm detects both recent recombinations (affecting a few isolates) and ancestral recombinations between detected lineages (affecting entire lineages), thus providing insight into recombinations affecting deep branches of the phylogenetic tree.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source directly supports the claim by stating that the algorithm detects both recent and ancestral recombinations, which provides insight into recombinations affecting deep branches of the phylogenetic tree."
+      },
+      {
+        "text": "“Simulations show that using the GHOST model, IQ-TREE can accurately recover the tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that simulations show the GHOST model, when used with IQ-TREE, can accurately recover tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences."
+      },
+      {
+        "text": "“Finally, we apply the model to a data set composed of a sodium channel gene of 11 fish taxa, finding that the GHOST model is able to elucidate a subtle component of the historical signal, linked to the previously established convergent evolution of the electric organ in two geographically distinct lineages of electric fish.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing an example of applying the GHOST model to a data set of fish taxa, specifically mentioning the elucidation of a subtle historical signal related to convergent evolution of the electric organ in electric fish."
+      },
+      {
+        "text": "“Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that methods simulate data from a defined 'true tree' using a realistic evolutionary model, which is exactly what the claim asserts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare GHOST model with traditional maximum likelihood methods, measuring accurate recovery of tree topology and branch lengths from heterotachously evolved sequences.",
+        "basis": "The proposal draws on the GHOST model's ability to accurately recover tree topology and branch lengths from heterotachously evolved sequences, as demonstrated in simulations and applied to a real data set.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare ClonalFrameML with traditional maximum likelihood methods, measuring efficient and accurate inference of recombination in bacterial genomes.",
+        "basis": "The proposal compares ClonalFrameML with traditional maximum likelihood methods, which aligns with the source text that introduces ClonalFrameML as using maximum likelihood inference.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Evolutionary Biology and Recombination",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Evolutionary Biology and Recombination",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "phylogenetic reconstruction methods and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "phylogenetic tree inference and evolutionary relationships",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Mammalian Phylogenomics and Evolutionary Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "genomic data analysis and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "evolutionary biology and phylogenomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Phylogenomics and Tree Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.”",
+        "refs": [
+          7
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the GHOST model handle heterotachously evolved sequences compared to traditional methods?",
+      "What is the computational complexity of ClonalFrameML compared to traditional maximum likelihood methods?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "phylogenetic-inference",
+  "query": "How do reconstruction methods infer evolutionary tree topology from aligned sequence observations?",
+  "index": 16,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

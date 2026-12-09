@@ -1,0 +1,33 @@
+{
+  "start_local": "2026-12-09T12:43:00-08:00",
+  "cloud_cutoff_local": "2026-12-09T16:29:00-08:00",
+  "wall_cutoff_local": "2026-12-09T17:38:00-08:00",
+  "total_budget_usd_including_prior_pilot": 70,
+  "max_simultaneous_l40s": 8,
+  "starting_checkpoint": 3,
+  "maximum_checkpoint": 50,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "episodes_per_update": 32,
+  "maximum_reads": 20,
+  "split": "Use the frozen family-disjoint manifest. Tune on validation only. Evaluate final choices once on all 20 held-out questions.",
+  "validation_gate": "A raw trajectory passes if its source spans are exact, a cited finding addresses the query directly, and at least 75% of titles are judged plausible. Compare policy checkpoints on all ten fixed validation questions. Below 50% passing on two consecutive tested checkpoints triggers a focused test of retrieval and evidence handling before allocating further training. Stop at three assessed checkpoints without a gain of at least one question per seed on average, or sooner if the time/cost reserve requires it.",
+  "comparison": "At the quality gate compare the ordinary ranked controller and three PPO seeds. Test a title-only cross-encoder reranking and evidence-qualified reporting intervention on the same validation questions. Retain negative cases, withhold unsupported claims, and use a separate held-out comparison. Reserve at least 20 minutes of GPU time for evaluation.",
+  "billing": "Use at most one eight-GPU app at a time. Eight L40S workers with two CPU cores and 8 GiB each cost at most $17.20 per wall-hour at the posted rates. The 226-minute global allocation window bounds fleet compute to $64.79, with room for CPU setup, network and the earlier $1.59.",
+  "heldout_arms": [
+    "ranked, ordinary titles",
+    "ranked, cross-encoder titles",
+    "PPO all three seeds, ordinary titles",
+    "PPO all three seeds, cross-encoder titles"
+  ],
+  "checkpoint_choice": "Most validation trajectories with a direct, source-verified finding and at least 75% plausible reads, then mean plausible-read fraction, then earlier update. Both title methods use the same PPO weights on test. Validation endpoints are diagnostic when fewer than five of ten questions pass on average.",
+  "pretest_rubric_revision": {
+    "date": "2026-12-09T12:57:00-08:00",
+    "reason": "The initial claim judge accepted a drift background statement as a detection method. Preserve its development assessments separately. An independent extractive QA model must now identify a span in the cited sentence that fills the question. A high QA margin or a second question/answer check is required. The question and the paper title alone cannot supply a witness.",
+    "calibration": "Require zero false positives on the five negative controls and at least two true positives on the three positive controls. The extractive screen can miss a valid answer, including the block-index control. Record missed controls. Report the fixed family-balanced manual audit separately. No held-out output had been generated when this change was made.",
+    "final_null_rule": "CPU and GPU generative grading differed on a validation excerpt whose extracted answer was merely \"concept drift\". Apply the extractive model\u2019s native no-answer decision before generation: a nonpositive answer-minus-null margin always abstains. Use the same rule for every topic. Retain both calibration attempts, and regression-test the generative backend disagreement before test."
+  }
+}

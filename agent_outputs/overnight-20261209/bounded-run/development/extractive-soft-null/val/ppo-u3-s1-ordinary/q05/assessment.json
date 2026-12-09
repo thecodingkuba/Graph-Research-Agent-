@@ -1,0 +1,327 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“In this work, we introduce Graph-Mamba, the first attempt to enhance long-range context modeling in graph networks by integrating a Mamba block with the input-dependent node selection mechanism.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"In this work, we introduce Graph-Mamba, the first attempt to enhance long-range context modeling in graph networks by integrating a Mamba block with the input-dependent node selection mechanism.\"",
+      "reason": "The excerpt directly supports the finding by stating that Graph-Mamba introduces an input-dependent node selection mechanism to enhance long-range context modeling in graph networks, which aligns with the claim about selecting or coarsening nodes before a task",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Specifically, we formulate graph-centric node prioritization and permutation strategies to enhance context-aware reasoning, leading to a substantial improvement in predictive performance.”",
+      "refs": [
+        6
+      ],
+      "direct": true,
+      "witness": "Specifically, we formulate graph-centric node prioritization and permutation strategies to enhance context-aware reasoning, leading to a substantial improvement in predictive performance.",
+      "reason": "The excerpt directly supports the finding by stating that the mechanisms of graph-centric node prioritization and permutation strategies enhance context-aware reasoning, which in turn leads to a substantial improvement in predictive performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "permutation strategies",
+          "margin": 1.2476110458374023,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this work, we introduce Graph-Mamba, the first attempt to enhance long-range context modeling in graph networks by integrating a Mamba block with the input-dependent node selection mechanism.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by introducing Graph-Mamba and explaining how it enhances long-range context modeling in graph networks through the integration of a Mamba block with an input-dependent node selection mechanism, which is relevant to the question of mechanisms selecting or coarsening nodes before "
+      },
+      {
+        "text": "“Specifically, we formulate graph-centric node prioritization and permutation strategies to enhance context-aware reasoning, leading to a substantial improvement in predictive performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that graph-centric node prioritization and permutation strategies enhance context-aware reasoning, which is a mechanism that selects or coarsens nodes before predicting a whole-graph property."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare node selection mechanism with fixed node selection, measuring improved predictive performance.",
+        "basis": "The proposal draws on the concept of node selection mechanisms from the sources provided, but it is not clearly stated whether the sources directly support the specific comparison of node selection with fixed node selection or the improvement in the ",
+        "motivated": false,
+        "tentative": false
+      },
+      {
+        "text": "Compare hierarchical node selection algorithm with random node selection, measuring higher attack priority.",
+        "basis": "The proposed experiment draws on the basis of the hierarchical node selection algorithm described in the source text, which uses random walk with restart (RWR) to select nodes with high attack priority based on their structural features and overall, ",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      6,
+      7,
+      8,
+      14
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph representation learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening in graph property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Convolutional Networks (GCNs) and their applications in predicting whole-graph properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Embedding and Node Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening mechanisms in graph property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Theory and Molecular Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening mechanisms in graph property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine Learning and Graph Theory",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Heart Failure Detection and Electronic Health Records",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Neural Networks and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "neural networks and bioactivity/physical-chemical properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and node selection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and node selection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "graph neural networks and node selection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Neural Networks and Intrusion Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and node selection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and node selection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Property Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Neural Networks and Node Selection Mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Molecular Graphs and Drug Property Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Deep Learning and Graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Neural Networks and Transformers",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Specifically, we formulate graph-centric node prioritization and permutation strategies to enhance context-aware reasoning, leading to a substantial improvement in predictive performance.”",
+        "refs": [
+          6
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of selective state spaces on long-range context modeling in graph networks?",
+      "How does the hierarchical node selection algorithm affect the overall loss changes within the targeted IoT network?"
+    ]
+  },
+  "seed": 1,
+  "family": "graph-pooling",
+  "query": "Which mechanisms select or coarsen nodes before predicting a whole-graph property?",
+  "index": 5,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 3,
+  "weight_sha256": "b2ca8109dbe5eabf173f1dbab11b394828d60adbdd09488c279931925f293eb5"
+}

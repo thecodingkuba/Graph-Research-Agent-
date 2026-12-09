@@ -1,0 +1,389 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.65,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The gPool layer adaptively selects some nodes to form a smaller graph based on their scalar projection values.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "The gPool layer adaptively selects some nodes to form a smaller graph based on their scalar projection values.",
+      "reason": "The excerpt directly supports the finding by stating how the gPool layer operates, selecting nodes based on scalar projection values to form a smaller graph.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "adaptively selects some nodes to form a smaller graph based on their scalar projection values",
+          "margin": 2.568397045135498,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Graph clustering has the same overall goal as node pooling in GNNs - does this mean that GNN pooling methods do a good job at clustering graphs?”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Graph clustering has the same overall goal as node pooling in GNNs - does this mean that GNN pooling methods do a good job at clustering graphs?\"",
+      "reason": "The excerpt directly addresses the finding by comparing graph clustering to node pooling in GNNs, which is relevant to understanding how graph pooling operators produce a graph-level representation.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To close this gap, we propose a graph pooling layer relying on the notion of edge contraction: EdgePool learns a localized and sparse hard pooling transform.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "To close this gap, we propose a graph pooling layer relying on the notion of edge contraction: EdgePool learns a localized and sparse hard pooling transform.",
+      "reason": "The excerpt directly supports the finding by stating that EdgePool, the proposed graph pooling layer, learns a localized and sparse hard pooling transform using the concept of edge contraction.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "edge contraction",
+          "margin": -3.8207051753997803,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We show that EdgePool outperforms alternative pooling methods, can be easily integrated into most GNN models, and improves performance on both node and graph classification.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "We show that EdgePool outperforms alternative pooling methods, can be easily integrated into most GNN models, and improves performance on both node and graph classification.",
+      "reason": "The excerpt directly supports the finding by stating that EdgePool outperforms alternative pooling methods and improves performance on both node and graph classification, which answers how graph pooling operators produce a graph-level representation from a set",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classification",
+          "margin": -5.7406840324401855,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“A multinode version of aggregation GNNs is further introduced for operation in large-scale graphs.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"A multinode version of aggregation GNNs is further introduced for operation in large-scale graphs.\"",
+      "reason": "The excerpt directly supports the finding by introducing a multinode version of aggregation GNNs for large-scale graphs, which answers how graph pooling operators produce a graph-level representation from a variable number of nodes.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The gPool layer adaptively selects some nodes to form a smaller graph based on their scalar projection values.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the gPool layer selects nodes based on their scalar projection values, which is consistent with the claim."
+      },
+      {
+        "text": "“Graph clustering has the same overall goal as node pooling in GNNs - does this mean that GNN pooling methods do a good job at clustering graphs?”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by asking whether GNN pooling methods do a good job at clustering graphs, which is relevant to understanding how graph pooling operators produce graph-level representations."
+      },
+      {
+        "text": "“To close this gap, we propose a graph pooling layer relying on the notion of edge contraction: EdgePool learns a localized and sparse hard pooling transform.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed graph pooling layer, EdgePool, learns a localized and sparse hard pooling transform, which is consistent with the claim."
+      },
+      {
+        "text": "“We show that EdgePool outperforms alternative pooling methods, can be easily integrated into most GNN models, and improves performance on both node and graph classification.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that EdgePool outperforms alternative pooling methods and improves performance on both node and graph classification."
+      },
+      {
+        "text": "“A multinode version of aggregation GNNs is further introduced for operation in large-scale graphs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a multinode version of aggregation GNNs is introduced for large-scale graphs, which is relevant to how graph pooling operators produce a graph-level representation from a variable number of nodes."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare EdgePool with alternative pooling methods, measuring improves performance on both node and graph classification tasks.",
+        "basis": "The proposal draws on the concept of edge contraction from the source text, suggesting EdgePool as a graph pooling layer.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Multinode version of aggregation GNNs with linear time invariant filters, measuring reinterprets pooling as a possibly nonlinear subsampling stage.",
+        "basis": "The sources provide a basis for the proposed method by introducing the concept of graph neural networks (GNNs) and their relation to linear time invariant filters. They also mention the reinterpreting of pooling as a subsampling stage, which aligns, ",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      3,
+      7,
+      8,
+      10,
+      18,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph U-Nets",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph U-Nets",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Neural Networks and Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Pooling and CNNs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph pooling and graph-level representation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Clustering",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Deep Graph Contrastive Representation Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Auto-Encoders and Pooling",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Pooling and Protein Function Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Representations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Representations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Pooling and Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Genetics and Molecular Biology",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Neural Networks and Node Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling Operators and Variable Node Count",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "graph-pooling",
+  "query": "How do graph pooling operators produce a graph-level representation from a variable number of nodes?",
+  "index": 4,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

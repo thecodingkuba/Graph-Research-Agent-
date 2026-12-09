@@ -1,0 +1,51 @@
+{
+  "data_dir": "data/processed_50k",
+  "splits_dir": null,
+  "name": "sage_deg_knn100_s0",
+  "encoder": "sage",
+  "decoder": "mlp",
+  "direction": "undirected",
+  "no_age": false,
+  "degree": true,
+  "aggr": "mean",
+  "query_knn": 100,
+  "hidden": 256,
+  "layers": 2,
+  "heads": 4,
+  "dropout": 0.2,
+  "epochs": 50,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "batch_size": 1024,
+  "num_neg": 5,
+  "neg_cross_frac": 0.5,
+  "patience": 5,
+  "seed": 0,
+  "device": "cuda",
+  "no_baselines": true,
+  "split_meta": {
+    "years": {
+      "train": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "val": [
+        2022
+      ],
+      "test": [
+        2023,
+        2024
+      ]
+    },
+    "num_neg": 100,
+    "neg_cross_frac": 0.5,
+    "cross_label": "group",
+    "seed": 0,
+    "num_nodes": 50000
+  },
+  "parameters": 657409
+}

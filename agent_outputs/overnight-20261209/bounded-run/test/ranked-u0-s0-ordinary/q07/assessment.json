@@ -1,0 +1,378 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.\"",
+      "reason": "The excerpt mentions ANN search as a crucial component in computer vision and deep learning, but it does not specify which index structures speed up similarity search or what happens to recall and memory.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Since PQT (Wiescholleket al., 2016), FAISS (Johnsonet al., 2021), and SONG (Zhaoet al., 2020) started to leverage the massive parallelism offered by GPUs, GPU-based implementations are a crucial resource for today’s state-of-the-art ANN methods.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "Since PQT (Wiescholleket al., 2016), FAISS (Johnsonet al., 2021), and SONG (Zhaoet al., 2020) started to leverage the massive parallelism offered by GPUs, GPU-based implementations are a crucial resource for today’s state-of-the-art ANN methods.",
+      "reason": "The finding mentions PQT, FAISS, and SONG as examples of ANN methods that have started to use GPUs. This indicates that these index structures speed up similarity search by leveraging the parallelism of GPUs.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "GPU-based implementations",
+          "margin": -8.89111328125,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Similarity search finds application in database systems handling complex data such as images or videos, which are typically represented by high-dimensional features and require specific indexing structures.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"Similarity search finds application in database systems handling complex data such as images or videos, which are typically represented by high-dimensional features and require specific indexing structures.\"",
+      "reason": "The excerpt mentions that similarity search is applied in systems handling complex data like images or videos, which are represented by high-dimensional features. It also states that specific indexing structures are required for these systems. However, the key",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.",
+      "reason": "The finding states that NSG performs superior in the E-commercial scenario of Taobao, which is an E-commerce platform. The excerpt from the source directly supports this finding by mentioning that NSG has been integrated into Taobao's search engine, indicating",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "NSG",
+          "margin": -5.382332801818848,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The NSG takes the four aspects into account simultaneously.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions that the NSG considers four aspects simultaneously, but it does not specify which index structures speed up similarity search or what happens to recall and memory. The excerpt only provides information about the NSG and does not address NS",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that approximate nearest neighbor (ANN) search is integral to several computer vision systems and deep learning with explicit memory representations, which aligns with the claim."
+      },
+      {
+        "text": "“Since PQT (Wiescholleket al., 2016), FAISS (Johnsonet al., 2021), and SONG (Zhaoet al., 2020) started to leverage the massive parallelism offered by GPUs, GPU-based implementations are a crucial resource for today’s state-of-the-art ANN methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that since PQT, FAISS, and SONG started to leverage the massive parallelism offered by GPUs, GPU-based implementations are crucial for state-of-the-art ANN methods."
+      },
+      {
+        "text": "“Similarity search finds application in database systems handling complex data such as images or videos, which are typically represented by high-dimensional features and require specific indexing structures.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that similarity search is applicable in database systems handling complex data like images or videos, which are represented by high-dimensional features and necessitate specific indexing structures."
+      },
+      {
+        "text": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine."
+      },
+      {
+        "text": "“The NSG takes the four aspects into account simultaneously.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim that the NSG considers four aspects simultaneously, which is relevant to understanding the NSG's approach to similarity search."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare GGNN with PQT, FAISS, SONG, measuring improved search speed and efficiency in high-dimensional space.",
+        "basis": "The sources provided discuss graph-based index structures and their properties, but do not specifically mention GGNN, PQT, or SONG. The sources focus on graph indexing and data layout optimization, which are related to the proposed experiment but do,",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare NSG with existing methods, measuring superior performance in E-commerce scenario.",
+        "basis": "The sources suggest that low-dimensionality positional embeddings can be used in speed-optimized local search algorithms, which could potentially apply to NSG for similarity search.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      16,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "High-dimensional vector similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "protein annotation and homology detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "RNA-seq experiments and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "protein language models and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Heterogeneous Information Networks and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Topological Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "High-resolution strain-level microbiome composition analysis from short reads",
+          "plausible": false
+        },
+        "search": {
+          "topic": "index structures for high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "QSAR-derived affinity fingerprints and similarity searching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Semantic SPARQL similarity search over RDF knowledge graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Protein Data Bank and Index Structures",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "similarity-search",
+  "query": "Which index structures speed up similarity search, and what happens to recall and memory?",
+  "index": 7,
+  "arm": "ranked",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": null
+}

@@ -1,0 +1,380 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.\"",
+      "reason": "The excerpt directly supports the finding by stating that RaBitQ achieves both a sharp theoretical error bound and good empirical accuracy simultaneously.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "(1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.",
+      "reason": "The excerpt directly supports the finding by stating that the method outperforms PQ and its variants in terms of accuracy-efficiency trade-off and that its empirical performance aligns well with theoretical analysis.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "efficiency trade-off",
+          "margin": -2.962001323699951,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).",
+      "reason": "The excerpt directly supports the finding by stating that in high-dimensional space, the time consumption of AKNN algorithms is primarily due to distance comparison operations.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "distance comparison operations",
+          "margin": -4.908129692077637,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.\"",
+      "reason": "The excerpt directly supports the finding by stating that the ADSampling algorithm runs in logarithmic time relative to the dimensionality of the data, which trades search accuracy for query time.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "\"The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed solution is fully graph-based and does not require additional search structures, which trades off search accuracy for query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy."
+      },
+      {
+        "text": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by confirming that the method outperforms PQ and its variants in terms of accuracy-efficiency trade-off and aligns well with theoretical analysis."
+      },
+      {
+        "text": "“We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by distance comparison operations (DCOs)."
+      },
+      {
+        "text": "“To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the randomized algorithm ADSampling runs in logarithmic time with high probability for the majority of DCOs, which addresses the trade-off between search accuracy and query time in high-dimensional embeddings."
+      },
+      {
+        "text": "“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed solution is fully graph-based and does not require additional search structures, which aligns with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare ADSampling with traditional AKNN algorithms, measuring reducing time consumption of DCOs by logarithmic time wrt the dimensionality while maintaining high probability of success.",
+        "basis": "The proposal suggests comparing ADSampling with traditional AKNN algorithms, which aligns with the excerpt mentioning the time-consuming nature of constructing a $k$NN graph and the proposed ADSampling algorithm for speeding up this process.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare segment graph with single ANNS index, measuring reducing indexing cost by a factor of Ω(n) for query range containing all attribute values smaller than a user-provided threshold.",
+        "basis": "The proposal draws inspiration from the concept of segment graph and ANNS index, but it is not a direct comparison or application of these concepts. The proposal suggests a method to reduce indexing cost by a factor of Ω(n) for a specific query range",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      11,
+      13,
+      17,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search on High Dimensional Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search Algorithms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in approximate nearest-neighbor indexes for high-dimensional embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "High-Dimensional Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in approximate nearest-neighbor indexes for high-dimensional embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in approximate nearest-neighbor indexes for high-dimensional embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph-based Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "High-dimensional embeddings and indexing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Fast approximate nearest neighbor search in high-dimensional embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Nearest Neighbor Methods in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and Indexing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Gecko: Versatile Text Embeddings Distilled from Large Language Models",
+          "plausible": false
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "High-dimensional embeddings and indexing methods in image search engines",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Representation Learning on Graphs",
+          "plausible": false
+        },
+        "search": {
+          "topic": "trade-off between search accuracy and query time in high-dimensional embeddings",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "similarity-search",
+  "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+  "index": 6,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

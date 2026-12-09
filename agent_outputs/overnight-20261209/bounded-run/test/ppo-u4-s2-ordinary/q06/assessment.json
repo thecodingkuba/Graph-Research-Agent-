@@ -1,0 +1,362 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The approximate nearest neighbor (ANN) search in high-dimensional spaces is a fundamental but computationally very expensive problem.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The approximate nearest neighbor (ANN) search in high-dimensional spaces is a fundamental but computationally very expensive problem.\"",
+      "reason": "The excerpt directly supports the finding by stating that ANN search in high-dimensional spaces is a fundamental problem that is computationally expensive.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).",
+      "reason": "The excerpt directly supports the finding by stating that in high-dimensional space, the time consumption of AKNN algorithms is primarily due to distance comparison operations.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "distance comparison operations",
+          "margin": -4.908129692077637,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.\"",
+      "reason": "The excerpt directly supports the finding by stating that the ADSampling algorithm runs in logarithmic time relative to the dimensionality of the data, which is a key aspect of trade-offs between search accuracy and query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.\"",
+      "reason": "The excerpt directly supports the finding by stating that ANN search is integral to computer vision systems and deep learning, which aligns with the idea of trade-offs between search accuracy and query time in high-dimensional embeddings.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our method is designed to take advantage of GPU architectures to accelerate the hierarchical construction of the index structure and for performing the query.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"Our method is designed to take advantage of GPU architectures to accelerate the hierarchical construction of the index structure and for performing the query.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method accelerates both the construction of the index structure and the query process, which trades search accuracy for query time.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The approximate nearest neighbor (ANN) search in high-dimensional spaces is a fundamental but computationally very expensive problem.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that approximate nearest neighbor search in high-dimensional spaces is a fundamental but computationally very expensive problem."
+      },
+      {
+        "text": "“We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by distance comparison operations (DCOs)."
+      },
+      {
+        "text": "“To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the randomized algorithm ADSampling runs in logarithmic time with high probability for the majority of DCOs, which addresses the trade-off between search accuracy and query time in high-dimensional embeddings."
+      },
+      {
+        "text": "“Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that approximate nearest neighbor (ANN) search is integral to several computer vision systems and important in deep learning with explicit memory representations."
+      },
+      {
+        "text": "“Our method is designed to take advantage of GPU architectures to accelerate the hierarchical construction of the index structure and for performing the query.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method accelerates both the construction of the index structure and the query process, which are relevant aspects of trade-offs between search accuracy and query time in high-dimensional embeddings."
+      }
+    ],
+    "proposals": [],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      8,
+      11,
+      15,
+      17
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "High-Dimensional Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Neighborhood Discriminant Hashing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": false
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "High-dimensional vector similarity search and indexing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Locality-Sensitive Hashing (LSH) and Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "High-dimensional embeddings and indexing methods",
+          "plausible": false
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "High-dimensional embeddings and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Nearest neighbor search on embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "similarity-search",
+  "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+  "index": 6,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

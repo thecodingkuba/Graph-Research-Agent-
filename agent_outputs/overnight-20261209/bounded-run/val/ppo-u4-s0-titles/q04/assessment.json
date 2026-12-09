@@ -1,0 +1,380 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we introduce a dummy super node that is connected with all nodes in the graph by a directed edge as the representation of the graph and modify the graph operation to help the dummy super node learn graph-level feature.”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we introduce a dummy super node that is connected with all nodes in the graph by a directed edge as the representation of the graph and modify the graph operation to help the dummy super node learn graph-level feature.\"",
+      "reason": "The excerpt directly states how a dummy super node is used as the graph-level representation and how the graph operation is modified to learn from this node.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We explore a few in our experiments, which demonstrate improved performance over current state-of-the-art methods.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"We explore a few in our experiments, which demonstrate improved performance over current state-of-the-art methods.\"",
+      "reason": "The excerpt directly supports the finding by stating that exploring graph pooling operators in experiments results in improved performance compared to current methods.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our approach, which we call Janossy pooling, expresses a permutation-invariant function as the average of a permutation-sensitive function applied to all reorderings of the input sequence.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "Our approach, which we call Janossy pooling, expresses a permutation-invariant function as the average of a permutation-sensitive function applied to all reorderings of the input sequence.",
+      "reason": "The excerpt directly supports the finding by explaining how Janossy pooling works, stating that it averages a permutation-sensitive function applied to all reorderings of the input sequence to produce a permutation-invariant function.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "permutation-invariant function as the average of a permutation-sensitive function applied to all reorderings of the input sequence",
+          "margin": -3.953809976577759,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Many recent works in the field of graph machine learning have introduced pooling operators to reduce the size of graphs.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"Many recent works in the field of graph machine learning have introduced pooling operators to reduce the size of graphs.\"",
+      "reason": "The excerpt directly supports the finding by stating that recent works in graph machine learning have introduced pooling operators to reduce the size of graphs, which is a concrete part of answering how graph pooling operators produce a graph-level from a set,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).",
+      "reason": "The excerpt directly supports the finding by stating that the authors present an operational framework to unify the literature on pooling operators, describing them as the combination of three functions: selection, reduction, and connection (SRC).",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "combination of three functions",
+          "margin": -1.9888815879821777,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we introduce a dummy super node that is connected with all nodes in the graph by a directed edge as the representation of the graph and modify the graph operation to help the dummy super node learn graph-level feature.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by describing the use of a dummy super node connected to all nodes in the graph as the graph-level representation and how the graph operation is modified to help this node learn graph-level features."
+      },
+      {
+        "text": "“We explore a few in our experiments, which demonstrate improved performance over current state-of-the-art methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that exploring graph pooling operators in experiments has demonstrated improved performance over current state-of-the-art methods, which directly answers the question about how graph pooling operators produce a graph-level representation from a set"
+      },
+      {
+        "text": "“Our approach, which we call Janossy pooling, expresses a permutation-invariant function as the average of a permutation-sensitive function applied to all reorderings of the input sequence.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that Janossy pooling expresses a permutation-invariant function as the average of a permutation-sensitive function applied to all reorderings of the input sequence, which matches the claim."
+      },
+      {
+        "text": "“Many recent works in the field of graph machine learning have introduced pooling operators to reduce the size of graphs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that many recent works in graph machine learning have introduced pooling operators to reduce the size of graphs, which is relevant to understanding how graph pooling operators produce a graph-level representation from a variable number of nodes."
+      },
+      {
+        "text": "“In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the article presents an operational framework to unify the literature on pooling operators, which includes the three functions: selection, reduction, and connection (SRC)."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Janossy Pooling with current state-of-the-art methods, measuring improved performance over current state-of-the-art methods.",
+        "basis": "The proposal suggests comparing Janossy Pooling with current state-of-the-art methods, which aligns with the source text that mentions exploring a few methods and demonstrating improved performance.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Hierarchical Multi-View Graph Pooling with current state-of-the-art methods, measuring preserve the underlying graph topological information.",
+        "basis": "The proposal draws on the established benchmark data sets used in the source text to compare Hierarchical Multi-View Graph Pooling with state-of-the-art methods.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      6,
+      8,
+      14,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Pooling and Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Neural Networks and Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Representations and Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Deep Graph Contrastive Representation Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Representations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Pooling and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph-Level Representation and Drug Discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Theory and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "protein structures and graph pooling",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Representation Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Graph Auto-Encoders",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Representations and Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "graph-pooling",
+  "query": "How do graph pooling operators produce a graph-level representation from a variable number of nodes?",
+  "index": 4,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

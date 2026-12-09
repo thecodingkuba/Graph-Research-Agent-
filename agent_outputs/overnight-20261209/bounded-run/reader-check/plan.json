@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-12-09T21:09:12.211166+00:00",
+  "purpose": "Follow-up to low validation scores. Check whether the final answer misses concrete evidence in abstracts the agent has already read. Keep the original 160-trajectory comparison frozen. No tuning on that test or on the four follow-up outcomes.",
+  "questions": [
+    [
+      "agent-memory",
+      "Discover novel approaches to improving persistent memory in LLM agents. Focus on learning which information to retain or forget based on downstream usefulness. Explore reinforcement learning, cognitive science, and database systems. Prioritize methods that do not require retraining the base LLM."
+    ],
+    [
+      "low-rank-adaptation",
+      "Which parameters does low-rank adaptation train when the pretrained language model is kept frozen?"
+    ],
+    [
+      "sparse-experts",
+      "How does a sparse mixture-of-experts layer select which experts process each token?"
+    ],
+    [
+      "image-generation",
+      "How do diffusion models generate an image from noise at sampling time?"
+    ]
+  ],
+  "design": "Ranked GraphSAGE with reranked titles, seed zero, same fixed 20 reads. Compare its original source-qualified findings to a diagnostic that can revisit only those opened abstracts. Record exact source offsets, corpus hashes and independent close readings. Each question counts once. The submitted example is already familiar to the project. The three new narrow questions were chosen without checking corpus coverage. This is a four-query diagnostic, not a substitute for the formal held-out set.",
+  "gate": "If the source fails to establish a requested operation in the correct setting, withhold the candidate. A missing answer or out-of-scope quote counts as a failure. Show the claim and source, not just a score.",
+  "passage_method": "The follow-up returns the three most relevant two-sentence passages from different papers the agent actually read. The pinned MiniLM cross-encoder scores query versus title plus passage. Preserve exact source characters and hashes. Treat the queue as exploratory until a separate reviewer verifies whether a passage answers the question. For all four follow-ups judge each of the three passages and the first originally published finding separately, including abstentions and partial answers. Do not introduce new papers or use these questions to tune the method.",
+  "source_sha256": {
+    "scripts/run_reader_check.py": "453194f9c802e1bebff895d6c18db6bf16251663ae54a7d54768e3292373ac76",
+    "scripts/review_read_abstracts.py": "9a36179e99efef1ca35243e5b6eacf18ef4aab4e867bcc7038b94bbb344d378c"
+  }
+}

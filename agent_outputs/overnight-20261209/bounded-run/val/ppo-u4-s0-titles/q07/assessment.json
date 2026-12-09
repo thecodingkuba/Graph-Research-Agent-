@@ -1,0 +1,372 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“By combining the variational graph autoencoder with multi-head attention blocks (MHA blocks), AVGN captures spatial relationships in tissue gene expression, adaptively focusing on key features and alleviating the need for prior knowledge of cluster numbers, thereby achieving superior clustering performance.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"By combining the variational graph autoencoder with multi-head attention blocks (MHA blocks), AVGN captures spatial relationships in tissue gene expression, adaptively focusing on key features and alleviating the need for prior knowledge of cluster numbers, thereby achieving superior clustering performance.\"",
+      "reason": "The excerpt directly states that AVGN, which uses variational graph autoencoders with multi-head attention blocks, captures spatial relationships and achieves superior clustering performance by focusing on key features and reducing the need for prior knowledge",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“By employing a graph embedding variational autoencoder and incorporating a deep contrastive strategy, SpaCAE achieves a balance between spatial local information and global information of expression, enabling effective learning of representations with spatial constraints.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"By employing a graph embedding variational autoencoder and incorporating a deep contrastive strategy, SpaCAE achieves a balance between spatial local information and global information of expression, enabling effective learning of representations with spatial constraints.\"",
+      "reason": "The excerpt directly states that SpaCAE uses a graph embedding variational autoencoder to detect variation linked to tissue coordinates, matching the requested statistical or graph-based approaches.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Statistical methods are developed and implemented for detecting tissue-specific genes and for enrichment test of different forms of query data.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Statistical methods are developed and implemented for detecting tissue-specific genes and for enrichment test of different forms of query data.\"",
+      "reason": "The excerpt directly supports the finding by mentioning statistical methods for detecting tissue-specific genes and enrichment tests, which are related to detecting variation linked to tissue coordinates.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Here we introduce BSP (big-small patch), a non-parametric model by comparing gene expression pattens at two spatial granularities to identify SVGs from two or three-dimensional spatial transcriptomics data in a fast and robust manner.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"Here we introduce BSP (big-small patch), a non-parametric model by comparing gene expression patterns at two spatial granularities to identify SVGs from two or three-dimensional spatial transcriptomics data in a fast and robust manner.\"",
+      "reason": "\"BSP\" is a statistical or graph-based approach that detects variation linked to tissue coordinates by comparing gene expression patterns at two spatial granularities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To elucidate spatial gene expression variation, we present SpaGCN, a graph convolutional network approach that integrates gene expression, spatial location and histology in spatial transcriptomics data analysis.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "\"To elucidate spatial gene expression variation, we present SpaGCN, a graph convolutional network approach that integrates gene expression, spatial location and histology in spatial transcriptomics data analysis.\"",
+      "reason": "The excerpt directly states that SpaGCN is a graph convolutional network approach used to detect spatial gene expression variation.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“By combining the variational graph autoencoder with multi-head attention blocks (MHA blocks), AVGN captures spatial relationships in tissue gene expression, adaptively focusing on key features and alleviating the need for prior knowledge of cluster numbers, thereby achieving superior clustering performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing how the variational graph autoencoder (AVGN) with multi-head attention blocks (MHA blocks) captures spatial relationships in tissue gene expression, which is relevant to detecting variation linked to tissue coordinates."
+      },
+      {
+        "text": "“By employing a graph embedding variational autoencoder and incorporating a deep contrastive strategy, SpaCAE achieves a balance between spatial local information and global information of expression, enabling effective learning of representations with spatial constraints.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing how SpaCAE, a graph embedding variational autoencoder, achieves a balance between spatial local and global information of expression, which is relevant to detecting variation linked to tissue coordinates."
+      },
+      {
+        "text": "“Statistical methods are developed and implemented for detecting tissue-specific genes and for enrichment test of different forms of query data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning statistical methods for detecting tissue-specific genes and enrichment tests of different forms of query data, which aligns with the statement in the claim."
+      },
+      {
+        "text": "“Here we introduce BSP (big-small patch), a non-parametric model by comparing gene expression pattens at two spatial granularities to identify SVGs from two or three-dimensional spatial transcriptomics data in a fast and robust manner.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by introducing BSP (big-small patch) as a non-parametric model used for identifying spatially variable genes (SVGs) from spatial transcriptomics data at two or three spatial granularities, which is consistent with the claim."
+      },
+      {
+        "text": "“To elucidate spatial gene expression variation, we present SpaGCN, a graph convolutional network approach that integrates gene expression, spatial location and histology in spatial transcriptomics data analysis.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by presenting SpaGCN, a graph convolutional network approach, which integrates gene expression, spatial location, and histology for analyzing spatial transcriptomics data, thus detecting variation linked to tissue coordinates."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare SpaCAE with current graph neural networks, measuring effective learning of representations with spatial constraints.",
+        "basis": "The excerpt provides a basis for the proposed method by describing SpaCAE as a graph embedding variational autoencoder that incorporates spatial constraints.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare BSP with non-parametric models, measuring fast and robust identification of spatially variable genes.",
+        "basis": "The proposal suggests comparing BSP (big-small patch) with non-parametric models to detect spatially variable genes (SVGs). The source text introduces BSP as a non-parametric model for identifying SVGs from spatial transcriptomics data.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      6,
+      8,
+      12,
+      13,
+      15,
+      17
+    ],
+    "drifting_searches": [
+      2
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph-based Variational Autoencoders and Molecular Graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for tissue coordinate variation detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "spatial transcriptomics and graph autoencoders",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph-based variational autoencoders for molecular graph generation",
+          "plausible": false
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "spatial transcriptomics and graph-based analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "multi-omics and single-cell data analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Spatially contrastive variational autoencoder and tissue heterogeneity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical and Graphical Analysis in Tissue Research",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Biomedical networks and graph neural networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "spatial-temporal graph learning and anomaly detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Convolutional Networks and Statistical Approaches in Tissue Coordinates",
+          "plausible": false
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Hyperspectral anomaly detection and graph-based methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Imputation of spatially-resolved transcriptomes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical and Graphical Analysis in Tissue Research",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "tissue-specific enrichment analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph-based Data Analysis and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Machine Learning and Graph Theory",
+          "plausible": false
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph Fourier transform and spatial omics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical and Graphical Analysis in Tissue Research",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Brain Tumors and Statistical/Graph-Based Approaches",
+          "plausible": false
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Spatial Genomics and Statistical Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph-based and statistical methods in bioinformatics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "cell biology and tissue analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Associations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph-based approaches and spatial biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for graph-based variational autoencoders",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "spatial-expression",
+  "query": "Which statistical or graph-based approaches detect variation linked to tissue coordinates?",
+  "index": 7,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

@@ -1,0 +1,377 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.",
+      "reason": "The excerpt directly supports the finding by providing the specific details about Starling's performance, including the number of vectors it can accommodate, the precision and recall rates, and the latency.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "top-10",
+          "margin": -0.16580843925476074,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This makes 3-D similarity search algorithms time-consuming, and in general requires high performance computing (HPC) resources.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "This makes 3-D similarity search algorithms time-consuming, and in general requires high performance computing (HPC) resources.",
+      "reason": "The excerpt directly supports the finding by stating that 3-D similarity search algorithms are time-consuming and require high performance computing resources.",
+      "source_judge_direct": false,
+      "witness_verified": true,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We apply it in different similarity search scenarios, by optimizing brute-force, approximate and compressed-domain search based on product quantization.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"We apply it in different similarity search scenarios, by optimizing brute-force, approximate and compressed-domain search based on product quantization.\"",
+      "reason": "The excerpt mentions applying the method in different similarity search scenarios, including brute-force, approximate, and compressed-domain searches. However, it does not specify which index structures are used or what happens to recall and memory.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In all these setups, we outperform the state of the art by large margins.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"In all these setups, we outperform the state of the art by large margins.\"",
+      "reason": "The excerpt directly supports the finding by stating that the research outperforms the state of the art in all setups by a significant margin.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.",
+      "reason": "The excerpt directly supports the finding by stating that navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance, which answers the question about which index structures speed up similarity search.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "navigating spreading-out graph",
+          "margin": -2.3843817710876465,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about Starling's performance on a 2GB memory and 10GB disk capacity data segment, including the number of vectors, precision, recall rate, and latency."
+      },
+      {
+        "text": "“This makes 3-D similarity search algorithms time-consuming, and in general requires high performance computing (HPC) resources.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that 3-D similarity search algorithms are time-consuming and require high performance computing (HPC) resources."
+      },
+      {
+        "text": "“We apply it in different similarity search scenarios, by optimizing brute-force, approximate and compressed-domain search based on product quantization.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that product quantization is used to optimize different similarity search scenarios, including brute-force, approximate, and compressed-domain search."
+      },
+      {
+        "text": "“In all these setups, we outperform the state of the art by large margins.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim in the context of similarity search setups, stating that the method outperforms the state of the art by large margins."
+      },
+      {
+        "text": "“Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare GGNN with state-of-the-art CPU- and GPU-based systems, measuring significantly surpass in terms of build-time, accuracy and search speed.",
+        "basis": "The sources suggest that most methods focus on accelerating queries rather than index construction.",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare NSG with complete graph, measuring state-of-the-art performance.",
+        "basis": "The excerpt mentions NSG and provides a basis for comparing it with other methods, specifically stating that NSG achieves state-of-the-art performance.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "High-dimensional vector similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Chemical Structure Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Topological Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Index structures and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Computational Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Heterogeneous Information Networks and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Pharmacophore development and structure-based similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "QSAR-derived affinity fingerprints and similarity searching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Text Categorization and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Protein Data Bank and Index Structures",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "similarity-search",
+  "query": "Which index structures speed up similarity search, and what happens to recall and memory?",
+  "index": 7,
+  "arm": "ranked",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": null
+}

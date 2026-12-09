@@ -1,0 +1,316 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions Starling as an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment. However, it does not specifically address which index structures speed up similarity search or what happens",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“It has two primary components: (1) a data layout incorporating an in-memory navigation graph and a reordered disk-based graph with enhanced locality, reducing the search path length and minimizing disk bandwidth wastage; and (2) a block search strategy designed to minimize costly disk I/O operations during vector query execution.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"It has two primary components: (1) a data layout incorporating an in-memory navigation graph and a reordered disk-based graph with enhanced locality, reducing the search path length and minimizing disk bandwidth wastage; and (2) a block search strategy designed to minimize costly disk I/O operations during vector query execution.\"",
+      "reason": "The excerpt directly supports the finding by describing the two primary components of the index structure, which include a data layout with an in-memory navigation graph and a reordered disk-based graph with enhanced locality, as well as a block search to minm",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment, which aligns with the claim about optimizing data layout and search strategy."
+      },
+      {
+        "text": "“It has two primary components: (1) a data layout incorporating an in-memory navigation graph and a reordered disk-based graph with enhanced locality, reducing the search path length and minimizing disk bandwidth wastage; and (2) a block search strategy designed to minimize costly disk I/O operations during vector query execution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing two primary components of an index structure: an in-memory navigation graph and a reordered disk-based graph with enhanced locality, which are consistent with the components mentioned in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Starling with brute-force, approximate and compressed-domain search, measuring improves search performance and reduces disk bandwidth wastage.",
+        "basis": "The proposal does not directly supply a recognizable basis for the proposed method or connection. It mentions Starling but does not explain how it relates to the comparison with brute-force, approximate, and compressed-domain search.",
+        "motivated": false,
+        "tentative": false
+      },
+      {
+        "text": "Compare SpaceLight with existing methods, measuring maintains high correlation of molecular similarity description to well-known fingerprints.",
+        "basis": "The sources provided discuss SpaceLight, which is an I/O-efficient graph index framework. SpaceLight optimizes data layout and search strategy, which suggests a potential basis for comparing SpaceLight with existing methods for similarity search. The",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      7,
+      10,
+      11,
+      15,
+      16,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "High-dimensional vector similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "3CLpro and RdRp proteins of SARS-CoV-2",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Privacy-Preserving Patient Similarity Learning and Index Structures",
+          "plausible": false
+        },
+        "search": {
+          "topic": "index structures for high-dimensional vector similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Neural-Guided Deductive Search for Real-Time Program Synthesis from Examples",
+          "plausible": false
+        },
+        "search": {
+          "topic": "index structures for high-dimensional vector similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Topological Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Computational Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high-dimensional vector similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high-dimensional vector similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": false
+        },
+        "search": {
+          "topic": "index structures for high-dimensional vector similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph theory and data structures",
+          "plausible": false
+        },
+        "search": {
+          "topic": "index structures for high-dimensional vector similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Semantic SPARQL similarity search over RDF knowledge graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high-dimensional vector similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": false
+        },
+        "search": {
+          "topic": "index structures for high-dimensional vector similarity search",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "similarity-search",
+  "query": "Which index structures speed up similarity search, and what happens to recall and memory?",
+  "index": 7,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

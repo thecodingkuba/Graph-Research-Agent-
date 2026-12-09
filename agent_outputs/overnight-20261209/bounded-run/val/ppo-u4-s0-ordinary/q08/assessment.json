@@ -1,0 +1,381 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“It deals with data streams having very skewed class distributions, where concept drift may occur.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"It deals with data streams having very skewed class distributions, where concept drift may occur.\"",
+      "reason": "The excerpt directly supports the finding by mentioning data streams with skewed class distributions, which aligns with the concept of concept drift.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“It has recently received increased research attention; however, very little work addresses the combined problem where both class imbalance and concept drift coexist.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"It has recently received increased research attention; however, very little work addresses the combined problem where both class imbalance and concept drift coexist.\"",
+      "reason": "The excerpt directly supports the finding by stating that there is increased research attention but very little work addressing the combined problem of class imbalance and concept drift.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Ensemble learning, as a popular method to tackle concept drift in data stream, forms a combination of base classifiers according to their global performances.”",
+      "refs": [
+        7
+      ],
+      "direct": true,
+      "witness": "Ensemble learning, as a popular method to tackle concept drift in data stream, forms a combination of base classifiers according to their global performances.",
+      "reason": "The excerpt directly supports the finding by stating that ensemble learning combines base classifiers based on their global performances to handle concept drift in data streams.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "base classifiers according to their global performances",
+          "margin": 0.6372842788696289,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Thus, employing global performance as a criterion to select base classifier is inappropriate.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Thus, employing global performance as a criterion to select base classifier is inappropriate.\"",
+      "reason": "The excerpt directly supports the finding by stating that using global performance as a criterion to select base classifiers is inappropriate.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Most algorithms proposed in the literature depend on the immediate availability of ground truth class labels.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"Most algorithms proposed in the literature depend on the immediate availability of ground truth class labels.\"",
+      "reason": "The excerpt directly supports the finding by stating that most algorithms require immediate ground truth class labels, which contradicts the need for an online learning system to detect changes in the distribution of a data stream without such labels.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“It deals with data streams having very skewed class distributions, where concept drift may occur.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the title 'A Systematic Study of Online Class Imbalance Learning With Concept Drift' directly supports the claim by stating that the system deals with data streams having very skewed class distributions, where concept drift may occur."
+      },
+      {
+        "text": "“It has recently received increased research attention; however, very little work addresses the combined problem where both class imbalance and concept drift coexist.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that there is increased research attention but very little work addresses the combined problem of class imbalance and concept drift."
+      },
+      {
+        "text": "“Ensemble learning, as a popular method to tackle concept drift in data stream, forms a combination of base classifiers according to their global performances.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ensemble learning forms a combination of base classifiers based on their global performances, which is relevant to detecting changes in the distribution of a data stream."
+      },
+      {
+        "text": "“Thus, employing global performance as a criterion to select base classifier is inappropriate.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that using global performance as a criterion to select base classifiers is inappropriate, which aligns with the claim provided."
+      },
+      {
+        "text": "“Most algorithms proposed in the literature depend on the immediate availability of ground truth class labels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that most algorithms proposed in the literature depend on the immediate availability of ground truth class labels, which is relevant to the question of detecting changes in the distribution of a data stream in an online learning system."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Class-Based ensemble for Class Evolution (CBCE) with Global performance selection, measuring Improved detection of concept drift in data streams with class evolution scenarios.",
+        "basis": "The proposal draws on the idea that ensemble algorithms can be integrated with drift detection algorithms and incorporate dynamic updates, which is supported by the source text.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Dynamic Ensemble Selection for Imbalanced Data Streams With Concept Drift with Global performance selection, measuring More effective in selecting base classifiers for dynamic and evolving data streams.",
+        "basis": "The proposal draws on the context of IoT data analytics and concept drift challenges, which are mentioned in the sources. However, the sources do not provide a direct basis for the proposed method of comparing Dynamic Ensemble Selection for Imbalance",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      10,
+      15,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Online Learning Systems and Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online anomaly detection in evolving data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "ensemble learning for data stream classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Data Streams and Online Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Online Learning and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "online learning systems and concept drift detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "online learning systems and concept drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Federated Learning and Data Stream Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "online learning systems and data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "concept drift in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online learning systems and concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Data Stream Analysis and Online Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online learning systems and concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Adversarial Attacks Against Medical Deep Learning Systems",
+          "plausible": false
+        },
+        "search": {
+          "topic": "online learning systems and concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Machine Learning and Deep Learning for Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Data Stream Analysis and Online Learning Systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Adaptive machine learning models",
+          "plausible": false
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Online Learning and Concept Drift Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Unsupervised real-time anomaly detection for streaming data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Ensemble learning, as a popular method to tackle concept drift in data stream, forms a combination of base classifiers according to their global performances.”",
+        "refs": [
+          7
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific conditions under which the Class-Based ensemble for Class Evolution (CBCE) performs better than other ensemble methods?",
+      "How does the dynamic ensemble selection for imbalanced data streams with concept drift adapt to the changing nature of data streams?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "drift-detection",
+  "query": "How can an online learning system detect changes in the distribution of a data stream?",
+  "index": 8,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

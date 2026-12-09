@@ -1,0 +1,315 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.",
+      "reason": "The excerpt mentions DECI, a model that can perform causal discovery and inference, including CATE estimation. However, it does not explicitly mention estimators that compare policies from observational interaction logs or the assumptions that can fail in such",
+      "source_judge_direct": false,
+      "witness_verified": true,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses Random Ensemble Mixture (REM) as a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates. However, it does not explicitly mention estimators comparing policies or",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning that the developed model, DECI, can perform conditional average treatment effect (CATE) estimation, which is relevant to the question of estimators comparing policies from observational interaction logs."
+      },
+      {
+        "text": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses Random Ensemble Mixture (REM) as a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates. It does not provide information about estimators that compare policies from observational interaction logs or discuss assumptions of"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Deep End-to-end Causal Inference (DECI) with standard off-policy algorithms, measuring generalization in the offline setting.",
+        "basis": "The proposal draws on the DECI method from the provided source, which is a single flow-based non-linear additive noise model for causal inference and estimation. The sources suggest that DECI can perform causal discovery and CATE estimation from data",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Random Ensemble Mixture (REM) with strong RL baselines, measuring generalization in the offline setting.",
+        "basis": "The proposal draws on the concept of Random Ensemble Mixture (REM) from the provided source, which is a Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates. This suggests a method",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      4,
+      15,
+      16,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Policy Search and Counterfactual Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Causal Inference and Observational Studies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Markov Decision Processes and Estimation Methods",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Approximate policy iteration and its applications",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Deep Reinforcement Learning and Policy Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Policy Gradient Methods and Baselines",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Counterfactual Multi-Agent Policy Gradients",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Multi-Agent Deep Reinforcement Learning for UAVs Navigation in Unknown Complex Environment",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Observational Studies and Policy Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Reinforcement Learning (RL) and Policy Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "offline-policy-evaluation",
+  "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+  "index": 11,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

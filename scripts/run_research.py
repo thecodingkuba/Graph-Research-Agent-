@@ -64,6 +64,9 @@ def main():
     )
     p.add_argument("--method", choices=CONTROLLERS + RANKERS, default="gnn")
     p.add_argument("--policy", type=Path, help="trained PPO checkpoint")
+    p.add_argument(
+        "--title-reranker", type=Path, help="experimental title reranking and source-qualified findings"
+    )
     p.add_argument("--reads", type=int, default=10)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--fixed-budget", action="store_true")
@@ -79,6 +82,12 @@ def main():
     args.retrieval = os.environ["RESEARCH_RETRIEVAL"]
     torch.set_num_threads(4)
     corpus = load_corpus(args, args.method)
+    if args.title_reranker:
+        if args.method not in ("gnn", "text", "citation", "walk") or args.retrieval != "grounded-v7":
+            p.error("Title reranking requires a grounded-v7 adaptive controller")
+        from src.research.title_reranker import RerankedCorpus, load_reranker
+
+        corpus = RerankedCorpus(corpus, load_reranker(args.title_reranker))
     policy = load_selector(args.policy) if args.policy else None
     out = args.out or ROOT / "agent_outputs/research_runs" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     out.mkdir(parents=True, exist_ok=False)
@@ -110,7 +119,33 @@ def main():
             seed=args.seed,
             output=first,
         )
-        if checked:
+        if args.title_reranker:
+            from scripts.review_read_abstracts import passage_queue
+            from src.research.answerability import load_answerability
+            from src.research.trajectory_assessment import assess
+
+            report = assess(
+                state, corpus, llm, load_answerability(args.title_reranker.parent / "answerability")
+            )
+            save_json(out / "assessment.json", report)
+            state = {
+                **state,
+                "answer": report["released_answer"],
+                "quality_status": "passed" if report["passed"] else "review required",
+            }
+            state["source_review_status"] = "independent review pending"
+            save_json(out / "trace.json", state)
+            papers = corpus.papers.set_index("openalex_id", verify_integrity=True)
+            queue = passage_queue(state, papers, corpus.reranker)
+            save_json(out / "passages-for-review.json", queue)
+            brief = render(args.query, state["answer"], state["evidence"])
+            title, _, body = brief.partition("\n")
+            status = (
+                "Automated research draft. Check the cited passage against the question before using a finding. "
+                "[Review passages from the papers this agent opened](passages-for-review.json)."
+            )
+            (out / "brief.md").write_text(f"{title}\n\n{status}\n{body}")
+        elif checked:
             result = review_and_retry(state, corpus, llm, out / "review", policy)
             selected = result["selected"]
             if selected:

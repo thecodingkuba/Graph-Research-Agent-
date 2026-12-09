@@ -1,0 +1,321 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“These models also provide statistical confidence scores that can estimate uncertainties in the predicted structures, but it remains unclear to what extent these scores are related to the intrinsic conformational dynamics of proteins.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"These models also provide statistical confidence scores that can estimate uncertainties in the predicted structures, but it remains unclear to what extent these scores are related to the intrinsic conformational dynamics of proteins.\"",
+      "reason": "The excerpt directly addresses the finding by mentioning that the statistical confidence scores provide uncertainty estimates for predicted structures, but it also highlights the ambiguity in understanding how these scores relate to the intrinsic dynamics of a",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We demonstrate a strong correlation between the statistical prediction scores and the explicit motion derived from extensive atomistic molecular dynamics simulations and further derive an elastic network model based on the statistical scores of AlphFold2 (AF-ENM), which we benchmark in combination with coarse-grained molecular dynamics simulations.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "We demonstrate a strong correlation between the statistical prediction scores and the explicit motion derived from extensive atomistic molecular dynamics simulations and further derive an elastic network model based on the statistical scores of AlphFold2 (AF-ENM), which we benchmark in combination with coarse-grained molecular dynamics simulations.",
+      "reason": "The excerpt directly supports the finding by demonstrating a strong correlation between statistical prediction scores and explicit motion derived from molecular dynamics simulations, which is a key step in distinguishing uncertainty due to noisy observations (",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "strong correlation",
+          "margin": -0.9011746644973755,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“These models also provide statistical confidence scores that can estimate uncertainties in the predicted structures, but it remains unclear to what extent these scores are related to the intrinsic conformational dynamics of proteins.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that statistical confidence scores from these models can estimate uncertainties in predicted structures, which is relevant to distinguishing uncertainties due to noisy observations from uncertainties about parameters."
+      },
+      {
+        "text": "“We demonstrate a strong correlation between the statistical prediction scores and the explicit motion derived from extensive atomistic molecular dynamics simulations and further derive an elastic network model based on the statistical scores of AlphFold2 (AF-ENM), which we benchmark in combination with coarse-grained molecular dynamics simulations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt supports the claim by demonstrating a strong correlation between statistical prediction scores and explicit motion derived from molecular dynamics simulations, which is relevant to distinguishing uncertainty due to noisy observations from uncertainty about parameters in a predictive model."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare AF-ENM with coarse-grained molecular dynamics simulations, measuring benchmarking the statistical prediction scores and elastic network model derived from AF-ENM in combination with molecular dynamics.",
+        "basis": "The proposal draws on the source text's demonstration of a strong correlation between statistical prediction scores and explicit motion derived from extensive atomistic molecular dynamics simulations, which is used to derive an elastic network model.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare traditional state-estimation techniques with approximate Bayesian perspective, measuring learning the missing terms in the mathematical model and a state estimate simultaneously.",
+        "basis": "The proposal draws on the source text's comparison between traditional state-estimation techniques and approximate Bayesian perspective, suggesting a methodological shift.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      3,
+      15,
+      16,
+      17
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Drug Response Prediction Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Molecular Dynamics and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Predictive Models and Uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Estimation and Forecasting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "State estimation of a physical system with unknown governing equations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Regression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Prediction models and uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Predictive modeling and uncertainty in noisy observations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Species Tree Inference",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Artificial Intelligence",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Quantum-Mechanical Approach to Predicting the Carcinogenic Potency of N -Nitroso Impurities in Pharmaceuticals",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Quantitative Structure-Activity Relationship (QSAR) Models and Experimental Error",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Model Validation and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Biologically informed variational autoencoders and predictive modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "uncertainty-decomposition",
+  "query": "How can a predictive model distinguish uncertainty due to noisy observations from uncertainty about its parameters?",
+  "index": 4,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

@@ -1,0 +1,372 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“By employing a graph embedding variational autoencoder and incorporating a deep contrastive strategy, SpaCAE achieves a balance between spatial local information and global information of expression, enabling effective learning of representations with spatial constraints.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"By employing a graph embedding variational autoencoder and incorporating a deep contrastive strategy, SpaCAE achieves a balance between spatial local information and global information of expression, enabling effective learning of representations with spatial constraints.\"",
+      "reason": "The excerpt directly states that SpaCAE uses a graph embedding variational autoencoder to achieve spatially balanced learning of representations.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Particularly, SpaCAE provides a graph deconvolutional decoder to address the smoothing effect of local spatial structure on expression's self-supervised learning, an aspect often overlooked by current graph neural networks.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Particularly, SpaCAE provides a graph deconvolutional decoder to address the smoothing effect of local spatial structure on expression's self-supervised learning, an aspect often overlooked by current graph neural networks.\"",
+      "reason": "The excerpt directly states that SpaCAE uses a graph deconvolutional decoder to address the smoothing effect of local spatial structure, which is a statistical or graph-based approach to detect variation linked to tissue coordinates.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Comparisons against 19 state-of-the-art methods using both simulated and real ST datasets from various tissues and ST technologies demonstrate that SPACEL outperforms the others for cell type deconvolution, for spatial domain identification, and for 3D alignment, thus showcasing SPACEL as a valuable integrated toolkit for ST data processing and analysis.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Comparisons against 19 state-of-the-art methods using both simulated and real ST datasets from various tissues and ST technologies demonstrate that SPACEL outperforms the others for cell type deconvolution, for spatial domain identification, and for 3D alignment, thus showcasing SPACEL as a valuable integrated toolkit for ST data processing and analysis.",
+      "reason": "The excerpt directly states that SPACEL outperforms other methods for detecting variation linked to tissue coordinates, specifically for cell type deconvolution, spatial domain identification, and 3D alignment.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "ST",
+          "margin": 0.8126477003097534,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“To elucidate spatial gene expression variation, we present SpaGCN, a graph convolutional network approach that integrates gene expression, spatial location and histology in spatial transcriptomics data analysis.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"To elucidate spatial gene expression variation, we present SpaGCN, a graph convolutional network approach that integrates gene expression, spatial location and histology in spatial transcriptomics data analysis.\"",
+      "reason": "The excerpt directly states that SpaGCN is a graph convolutional network approach used to detect spatial gene expression variation.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Through graph convolution, SpaGCN aggregates gene expression of each spot from its neighboring spots, which enables the identification of spatial domains with coherent expression and histology.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"Through graph convolution, SpaGCN aggregates gene expression of each spot from its neighboring spots, which enables the identification of spatial domains with coherent expression and histology.\"",
+      "reason": "The excerpt directly states that SpaGCN uses graph convolution to aggregate gene expression from neighboring spots, which is a statistical or graph-based approach for detecting variation linked to tissue coordinates.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“By employing a graph embedding variational autoencoder and incorporating a deep contrastive strategy, SpaCAE achieves a balance between spatial local information and global information of expression, enabling effective learning of representations with spatial constraints.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing how SpaCAE, a graph embedding variational autoencoder, achieves a balance between spatial local and global information of expression, which is relevant to detecting variation linked to tissue coordinates."
+      },
+      {
+        "text": "“Particularly, SpaCAE provides a graph deconvolutional decoder to address the smoothing effect of local spatial structure on expression's self-supervised learning, an aspect often overlooked by current graph neural networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing information about SpaCAE's graph deconvolutional decoder addressing the smoothing effect of local spatial structure on expression's self-supervised learning, which is relevant to detecting variation linked to tissue coordinates."
+      },
+      {
+        "text": "“Comparisons against 19 state-of-the-art methods using both simulated and real ST datasets from various tissues and ST technologies demonstrate that SPACEL outperforms the others for cell type deconvolution, for spatial domain identification, and for 3D alignment, thus showcasing SPACEL as a valuable integrated toolkit for ST data processing and analysis.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing evidence that SPACEL outperforms other methods in cell type deconvolution, spatial domain identification, and 3D alignment, which are all related to detecting variation linked to tissue coordinates."
+      },
+      {
+        "text": "“To elucidate spatial gene expression variation, we present SpaGCN, a graph convolutional network approach that integrates gene expression, spatial location and histology in spatial transcriptomics data analysis.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by presenting SpaGCN, a graph convolutional network approach, which integrates gene expression, spatial location, and histology for analyzing spatial transcriptomics data, thus detecting variation linked to tissue coordinates."
+      },
+      {
+        "text": "“Through graph convolution, SpaGCN aggregates gene expression of each spot from its neighboring spots, which enables the identification of spatial domains with coherent expression and histology.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by explaining how SpaGCN, through graph convolution, identifies spatial domains with coherent expression and histology using gene expression data from neighboring spots."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare SpaCAE with current graph neural networks, measuring enhanced learning of spatially constrained representations.",
+        "basis": "The excerpt provides a basis for the proposed method by describing SpaCAE's approach to balancing spatial local information and global information through a graph embedding variational autoencoder and a deep contrastive strategy.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare AVGN with current graph neural networks, measuring adaptive focus on local and global structures.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method by describing how AVGN combines variational graph autoencoders with multi-head attention blocks to capture spatial relationships in tissue gene expression, adaptively focusing on key (",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      4,
+      10,
+      15
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Spatially contrastive variational autoencoder and tissue heterogeneity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for tissue coordinate variation detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "spatial transcriptomics and graph-based analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatially contrastive variational autoencoder for tissue heterogeneity",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "spatial transcriptomics and graph autoencoders",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatially contrastive variational autoencoder for tissue heterogeneity",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Tissue Coordinates and Statistical Approaches",
+          "plausible": false
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "multi-omics integration and graph-based data analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "spatial transcriptomics and statistical methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical and Graphical Analysis in Tissue Research",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "spatial transcriptomics and graph-based analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "spatial transcriptomics and statistical methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Alzheimer's disease and spatial transcriptomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical and Graphical Analysis in Tissue Research",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Enzymatic Flexibility and Reaction Rate",
+          "plausible": false
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Imputation of spatially-resolved transcriptomes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Genomics and Variant Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph-based approaches and spatial data analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical and Graphical Analysis in Tissue Research",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Targeted spatial transcriptomics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Spatially coordinated dynamic gene transcription",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Single-cell transcriptomics and spatial analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Fourier transform and spatial omics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "genome size variation and statistical approaches",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and graph-based autoencoders",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "seed": 2,
+  "family": "spatial-expression",
+  "query": "Which statistical or graph-based approaches detect variation linked to tissue coordinates?",
+  "index": 7,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

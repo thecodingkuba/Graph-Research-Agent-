@@ -1,0 +1,377 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“However, IoT data analytics faces concept drift challenges due to the dynamic nature of IoT systems and the ever-changing patterns of IoT data streams.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"However, IoT data analytics faces concept drift challenges due to the dynamic nature of IoT systems and the ever-changing patterns of IoT data streams.\"",
+      "reason": "The excerpt directly supports the finding by stating that IoT data analytics encounters concept drift challenges because of the dynamic nature of IoT systems and the changing patterns of data streams.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.”",
+      "refs": [
+        14
+      ],
+      "direct": true,
+      "witness": "Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.",
+      "reason": "The excerpt directly supports the finding by stating that ensemble algorithms are useful for data stream learning and can be integrated with drift detection algorithms, which is relevant to detecting changes in the distribution of a data stream.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Ensemble algorithms",
+          "margin": 3.7005133628845215,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Streaming data inherently exhibits concept drift, favoring algorithms that learn continuously.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"Streaming data inherently exhibits concept drift, favoring algorithms that learn continuously.\"",
+      "reason": "The excerpt directly supports the finding by stating that streaming data changes over time (concept drift) and that algorithms which can learn continuously are favored to detect these changes.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The presence of anomalies can indicate novel or unexpected events, such as production faults, system defects, and heart palpitations, and is therefore of particular interest.”",
+      "refs": [
+        17
+      ],
+      "direct": false,
+      "witness": "\"The presence of anomalies can indicate novel or unexpected events, such as production faults, system defects, and heart palpitations, and is therefore of particular interest.\"",
+      "reason": "The excerpt directly supports the finding by identifying anomalies as indicators of novel or unexpected events, which aligns with the need for an online learning system to detect changes in the distribution of a data stream.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This allows for all models to be adapted as necessary, with new models instantiated for task changes and old models recalled when previously seen tasks are encountered again.”",
+      "refs": [
+        20
+      ],
+      "direct": false,
+      "witness": "\"This allows for all models to be adapted as necessary, with new models instantiated for task changes and old models recalled when previously seen tasks are encountered again.\"",
+      "reason": "The excerpt directly supports the finding by stating that new models are instantiated for task changes and old models are recalled when previously seen tasks are encountered again, which is a method for detecting changes in the distribution of a data stream in",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“However, IoT data analytics faces concept drift challenges due to the dynamic nature of IoT systems and the ever-changing patterns of IoT data streams.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning that IoT data analytics faces concept drift challenges due to the dynamic nature of IoT systems and the ever-changing patterns of IoT data streams, which is relevant to the question of how an online learning system can detect changes in the distribution of a data."
+      },
+      {
+        "text": "“Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ensemble algorithms are useful for data stream learning and can be integrated with drift detection algorithms, which aligns with the claim about selective removal or addition of classifiers."
+      },
+      {
+        "text": "“Streaming data inherently exhibits concept drift, favoring algorithms that learn continuously.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that streaming data inherently exhibits concept drift, which is favored by algorithms that learn continuously."
+      },
+      {
+        "text": "“The presence of anomalies can indicate novel or unexpected events, such as production faults, system defects, and heart palpitations, and is therefore of particular interest.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning that the presence of anomalies can indicate novel or unexpected events, such as production faults, system defects, and heart palpitations, which aligns with the claim about detecting changes in the distribution of a data stream."
+      },
+      {
+        "text": "“This allows for all models to be adapted as necessary, with new models instantiated for task changes and old models recalled when previously seen tasks are encountered again.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a mechanism for adapting models in an online learning system, which aligns with the claim about detecting changes in data stream distribution."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Deep Online Learning via Meta-Learning: Continual Adaptation for Model-Based RL with Non-adaptive model trained under the false stationarity assumption, measuring Improved performance in nonstationary environments due to dynamic updates and selective removal/addition of classifiers or model parameters.",
+        "basis": "The proposal draws on the idea of using Deep Online Learning via Meta-Learning to adapt to non-stationary environments, which is suggested by the source text.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare A Review of Local Outlier Factor Algorithms for Outlier Detection in Big Data Streams with Global outlier detection methods, measuring Detection of local outliers within the normal range for the entire dataset but outside the normal range for the surrounding data points.",
+        "basis": "The proposal draws on the concept of local outlier detection from the sources provided.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "online learning systems and data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online anomaly detection in evolving data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online anomaly detection in non-stationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Learning in Nonstationary Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online anomaly detection in non-stationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "learning in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Data Stream Analysis and Outlier Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "learning in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "online learning systems and concept drift detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "learning in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "learning in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "concept drift in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "learning in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Deep Learning and Data Poisoning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Deep Learning for Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Data Stream Analysis and Active Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "ensemble learning and data stream classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Unsupervised real-time anomaly detection for streaming data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Hyperspectral Image Analysis and Change Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Deep Learning for Time Series Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Online Learning and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in nonstationary data streams",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.”",
+        "refs": [
+          14
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How can we effectively incorporate concept drift detection into ensemble learning algorithms for data streams?",
+      "What are the most effective deep learning models for detecting anomalous patterns in time series data?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "drift-detection",
+  "query": "How can an online learning system detect changes in the distribution of a data stream?",
+  "index": 8,
+  "arm": "ranked",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": null
+}

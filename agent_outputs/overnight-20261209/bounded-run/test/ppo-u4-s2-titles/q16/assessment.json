@@ -1,0 +1,377 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we develop novel formulations and algorithms for sequence-to-graph alignment and chaining problems.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we develop novel formulations and algorithms for sequence-to-graph alignment and chaining problems.\"",
+      "reason": "The excerpt directly supports the finding by stating that the paper develops novel formulations and algorithms for sequence-to-graph alignment and chaining problems, which are relevant to how reconstruction methods infer evolutionary tree topology from aligned",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We also demonstrate that the confidence scores produced by our CNN can more accurately assess support for the chosen topology than bootstrap and posterior probability scores from traditional methods.”",
+      "refs": [
+        4
+      ],
+      "direct": true,
+      "witness": "We also demonstrate that the confidence scores produced by our CNN can more accurately assess support for the chosen topology than bootstrap and posterior probability scores from traditional methods.",
+      "reason": "The excerpt directly supports the finding by stating that the CNN's confidence scores are more accurate in assessing the chosen topology compared to traditional methods like bootstrap and posterior probabilities.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "confidence scores",
+          "margin": 0.7486444711685181,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Using simulations, we demonstrate that this approach results, on average, in more accurate trees compared to 1) using an unfiltered MSA and 2) using a single MSA with weights assigned to columns according to their reliability.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Using simulations, we demonstrate that this approach results, on average, in more accurate trees compared to 1) using an unfiltered MSA and 2) using a single MSA with weights assigned to columns according to their reliability.\"",
+      "reason": "The excerpt directly supports the finding by stating that the approach results in more accurate trees compared to two alternative methods, providing a concrete comparison and a direction for the result.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Simulations show that using the GHOST model, IQ-TREE can accurately recover the tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "\"Simulations show that using the GHOST model, IQ-TREE can accurately recover the tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences.\"",
+      "reason": "The excerpt directly supports the finding by stating that simulations demonstrate IQ-TREE's ability to accurately recover tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences using the GHOST model.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We present a metric-based method for comparing trees which extracts distinct alternative evolutionary relationships embedded in data.”",
+      "refs": [
+        22
+      ],
+      "direct": false,
+      "witness": "\"We present a metric-based method for comparing trees which extracts distinct alternative evolutionary relationships embedded in data.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method extracts distinct alternative evolutionary relationships from the data, which is the core of the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we develop novel formulations and algorithms for sequence-to-graph alignment and chaining problems.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the paper develops novel formulations and algorithms for sequence-to-graph alignment and chaining problems, which is relevant to how reconstruction methods infer evolutionary tree topology from aligned sequence observations."
+      },
+      {
+        "text": "“We also demonstrate that the confidence scores produced by our CNN can more accurately assess support for the chosen topology than bootstrap and posterior probability scores from traditional methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing evidence that the confidence scores from the CNN method are more accurate in assessing the support for the chosen topology compared to traditional methods like bootstrap and posterior probability scores."
+      },
+      {
+        "text": "“Using simulations, we demonstrate that this approach results, on average, in more accurate trees compared to 1) using an unfiltered MSA and 2) using a single MSA with weights assigned to columns according to their reliability.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a similar context and result of using simulations to show that the approach results in more accurate trees compared to alternative methods."
+      },
+      {
+        "text": "“Simulations show that using the GHOST model, IQ-TREE can accurately recover the tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that simulations show the GHOST model, when used with IQ-TREE, can accurately recover tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences."
+      },
+      {
+        "text": "“We present a metric-based method for comparing trees which extracts distinct alternative evolutionary relationships embedded in data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a metric-based method for comparing trees is presented, which extracts distinct alternative evolutionary relationships embedded in data, matching the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare GHOST model with traditional methods, measuring more accurate tree topology, branch lengths, and substitution model parameters.",
+        "basis": "The sources suggest that traditional methods like Bayesian inference using MCMC are used for phylogenetic tree inference, but they do not provide a specific basis for comparing the GHOST model. The sources do not clearly outline the proposed method's",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare UPP (Ultra-large alignments using phylogeny-aware profiles) with UPP not specified, measuring highly accurate alignments for both nucleotide and amino acid sequences.",
+        "basis": "The source text provides information about UPP's effectiveness in producing highly accurate alignments for both nucleotide and amino acid sequences, even on large datasets or datasets with fragmentary sequences. This information can serve as a basis,",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Evolutionary Biology and Sequence Alignment",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Multiple Sequence Alignment and Phylogeny Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "genomics and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "phylogeny reconstruction and next-generation sequencing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "phylogenetics and sequence alignment",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "phylogenetic reconstruction methods and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Phylogenetic reconstruction and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "phylogenetic tree inference and evolutionary relationships",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Species Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sequence evolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "phylogenetic tree inference and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sequence evolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sequence evolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "evolutionary genomics and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sequence evolution",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“We also demonstrate that the confidence scores produced by our CNN can more accurately assess support for the chosen topology than bootstrap and posterior probability scores from traditional methods.”",
+        "refs": [
+          4
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific advantages of the GHOST model over traditional methods in phylogenetic reconstruction?",
+      "How does the UPP method compare to other alignment-free approaches in terms of accuracy and efficiency for ultra-large datasets?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "phylogenetic-inference",
+  "query": "How do reconstruction methods infer evolutionary tree topology from aligned sequence observations?",
+  "index": 16,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

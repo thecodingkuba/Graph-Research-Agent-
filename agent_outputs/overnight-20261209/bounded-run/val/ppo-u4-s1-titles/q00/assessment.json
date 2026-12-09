@@ -1,0 +1,326 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.",
+      "reason": "The excerpt directly supports the finding by stating that knowledge distillation during the pre-training phase can reduce the size of a BERT model by 40% while retaining 97% of its language understanding capabilities and being 60% faster.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "reduce the size of a BERT model by 40%,",
+          "margin": -2.5304083824157715,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The first method we propose is called quantized distillation and leverages distillation during the training process, by incorporating distillation loss, expressed with respect to the teacher, into the training of a student network whose weights are quantized to a limited set of levels.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "The first method we propose is called quantized distillation and leverages distillation during the training process, by incorporating distillation loss, expressed with respect to the teacher, into the training of a student network whose weights are quantized to a limited set of levels.",
+      "reason": "The excerpt directly supports the finding by describing quantized distillation as a method that incorporates distillation loss into the training of a student network with quantized weights, which directly answers how model distillation reduces inference cost (",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "incorporating distillation loss",
+          "margin": -5.953926086425781,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence of reducing the size of a BERT model by 40%, retaining 97% of its language understanding capabilities, and being 60% faster, which are all aspects of the claim."
+      },
+      {
+        "text": "“The first method we propose is called quantized distillation and leverages distillation during the training process, by incorporating distillation loss, expressed with respect to the teacher, into the training of a student network whose weights are quantized to a limited set of levels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing quantized distillation as a method that incorporates distillation loss into the training of a student network with quantized weights, which is consistent with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare quantized distillation with full-precision teacher models, measuring similar accuracy levels with less inference cost.",
+        "basis": "The proposal mentions quantized distillation, which is a method that involves distillation during training with quantized weights. This aligns with the source text which describes quantized distillation as a method that incorporates distillation loss",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare sliding window attention (SWA) with grouped-query attention (GQA), measuring reduced inference cost.",
+        "basis": "The source text provides a basis for the proposed method by demonstrating that model distillation (reducing inference cost while retaining prediction quality) can be achieved with fewer parameters and less inference time.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      7,
+      10,
+      13
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Natural Language Processing (NLP) and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Model distillation and compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Model Optimization",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine Learning and Deep Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Open Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Natural Language Processing (NLP) and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Data Management",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Model Compression and Efficient Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Biotechnology and Microbiology",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Knowledge Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Knowledge Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Knowledge Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Large Language Models and Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Model Distillation and Inference Optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Pre-trained Summarization Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "model-compression",
+  "query": "How does model distillation reduce inference cost while retaining prediction quality?",
+  "index": 0,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

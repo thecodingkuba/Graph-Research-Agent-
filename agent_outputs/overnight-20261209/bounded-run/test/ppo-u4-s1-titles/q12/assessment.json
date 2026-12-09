@@ -1,0 +1,384 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Because of the internal malfunction of satellite sensors and poor atmospheric conditions such as thick cloud, the acquired remote sensing data often suffer from missing information, i.e., the data usability is greatly reduced.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Because of the internal malfunction of satellite sensors and poor atmospheric conditions such as thick cloud, the acquired remote sensing data often suffer from missing information, i.e., the data usability is greatly reduced.",
+      "reason": "The excerpt directly addresses the issue of missing information in remote sensing data due to sensor malfunctions and atmospheric conditions, which is relevant to the question of how multimodal models combine measurements when one sensor is unreliable or the 2",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "data usability is greatly reduced",
+          "margin": -14.493515014648438,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“BACKGROUND: Estimation of species trees from multiple genes is complicated by processes such as incomplete lineage sorting, gene duplication and loss, and horizontal gene transfer, that result in gene trees that differ from each other and from the species phylogeny.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses complications in estimating species trees from multiple genes due to processes like incomplete lineage sorting, gene duplication and loss, and horizontal gene transfer. It does not provide information on how multimodal models combine data",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Specifically, we present evidence that some of these reported zeros are driven by technical variation by demonstrating that scRNA-seq produces more zeros than expected and that this bias is greater for lower expressed genes.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "Specifically, we present evidence that some of these reported zeros are driven by technical variation by demonstrating that scRNA-seq produces more zeros than expected and that this bias is greater for lower expressed genes.",
+      "reason": "The excerpt directly supports the finding by providing evidence that technical variation causes more zeros in scRNA-seq data, particularly for lower expressed genes.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "technical variation",
+          "margin": -9.47270393371582,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In addition, this missing data problem is exacerbated by the fact that this technical variation varies cell-to-cell.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"In addition, this missing data problem is exacerbated by the fact that this technical variation varies cell-to-cell.\"",
+      "reason": "The excerpt directly supports the finding by explaining that technical variation among cells makes missing data a more significant issue.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In order to improve the performance of the fusion of GNSS (Global Navigation Satellite System)/IMU (Inertial Measurement Unit)/DMI (Distance-Measuring Instruments), a multi-constraint fault detection approach is proposed to smooth the vehicle locations in spite of GNSS jumps.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "In order to improve the performance of the fusion of GNSS (Global Navigation Satellite System)/IMU (Inertial Measurement Unit)/DMI (Distance-Measuring Instruments), a multi-constraint fault detection approach is proposed to smooth the vehicle locations in spite of GNSS jumps.",
+      "reason": "The excerpt directly addresses the question by proposing a method to improve the performance of sensor fusion, specifically mentioning GNSS, IMU, and DMI, and how a multi-constraint fault detection approach is used to handle GNSS jumps and maintain vehicle loc",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "multi-constraint fault detection",
+          "margin": -1.452333688735962,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Because of the internal malfunction of satellite sensors and poor atmospheric conditions such as thick cloud, the acquired remote sensing data often suffer from missing information, i.e., the data usability is greatly reduced.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a context where satellite sensors malfunction and poor atmospheric conditions lead to missing information in remote sensing data, thus reducing data usability."
+      },
+      {
+        "text": "“BACKGROUND: Estimation of species trees from multiple genes is complicated by processes such as incomplete lineage sorting, gene duplication and loss, and horizontal gene transfer, that result in gene trees that differ from each other and from the species phylogeny.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt provided in the sources discusses the complications in estimating species trees from multiple genes due to incomplete lineage sorting, gene duplication and loss, and horizontal gene transfer. It does not provide any information on how multimodal models combine measurements when one sensor is unreliable or a"
+      },
+      {
+        "text": "“Specifically, we present evidence that some of these reported zeros are driven by technical variation by demonstrating that scRNA-seq produces more zeros than expected and that this bias is greater for lower expressed genes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by demonstrating that single-cell RNA-sequencing (scRNA-seq) produces more zeros than expected, and that this bias is greater for lower expressed genes, which is relevant to understanding how multimodal models might handle unreliable or missing sensor data."
+      },
+      {
+        "text": "“In addition, this missing data problem is exacerbated by the fact that this technical variation varies cell-to-cell.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that technical variation varies cell-to-cell, which is relevant to the question of how multimodal models handle missing or unreliable data."
+      },
+      {
+        "text": "“In order to improve the performance of the fusion of GNSS (Global Navigation Satellite System)/IMU (Inertial Measurement Unit)/DMI (Distance-Measuring Instruments), a multi-constraint fault detection approach is proposed to smooth the vehicle locations in spite of GNSS jumps.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a multi-constraint fault detection approach to improve the performance of GNSS/IMU/DMI fusion, which addresses the issue of unreliable or missing measurements."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare improve the performance of GNSS/IMU/DMI/LiDAR sensor fusion with current GNSS/IMU/DMI/LiDAR sensor fusion, measuring reduce lateral localization error and improve vehicle localization accuracy.",
+        "basis": "The proposed experiment draws on the idea of using GNSS/IMU/DMI/LiDAR sensor fusion to improve vehicle localization accuracy, which is supported by the source text. However, the source text does not explicitly compare GNSS/IMU/DMI/LiDAR sensor fusion",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare use multisource data (spatial, spectral, and temporal) in the unified framework with use single-source data, measuring enhance the model's ability to reconstruct missing information.",
+        "basis": "The proposed experiment draws on the excerpt that mentions the use of multisource data (spatial, spectral, and temporal) in the unified framework, which aligns with the idea of comparing multisource data with single-source data to enhance model's re-",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Missing Data Reconstruction in Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Multimodal Models and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Multimodal Data and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Species tree estimation and missing data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration and Sensor Reliability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Learning and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Multimodal data integration and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Single-cell RNA-sequencing experiments and data handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration and Sensor Reliability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Multimodal Deep Learning and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Multimodal Sensor Fusion and Data Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Missing Information Reconstruction in Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "missing data reconstruction in multimodal sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Multimodal Data and Missing Sensor Data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "missing data reconstruction in multimodal sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Anomaly Detection and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "missing data reconstruction in multimodal sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "sensor fusion and reliability in multimodal models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "missing data reconstruction in multimodal sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "multi-sensor fusion and SLAM systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration and Sensor Reliability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Multimodal Data and Missing Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "missing data reconstruction in multimodal sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "multi-sensor fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "missing data reconstruction in multimodal sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Phylogenomics and Missing Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "missing data reconstruction in multimodal sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Multitask prediction methods and missing data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal sensor fusion and localization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "multi-omic studies and sensor reliability",
+          "plausible": false
+        },
+        "search": {
+          "topic": "multimodal sensor fusion and localization",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "sensor-fusion",
+  "query": "How do multimodal models combine measurements when one sensor is unreliable or missing?",
+  "index": 12,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

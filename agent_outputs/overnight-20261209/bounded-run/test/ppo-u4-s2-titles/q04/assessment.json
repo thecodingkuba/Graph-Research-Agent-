@@ -1,0 +1,397 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.\"",
+      "reason": "The excerpt directly supports the finding by stating that PNs can distinguish between data and distributional uncertainty, which answers how a predictive model can distinguish uncertainty due to noisy observations from uncertainty about its parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Remarkably, because these individual classifiers yield different Bayesian error distributions, their combination and selection of minimal-variance predictions can increase the accuracy of distinguishing drug-like from non-drug-like molecules to 93%.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "Remarkably, because these individual classifiers yield different Bayesian error distributions, their combination and selection of minimal-variance predictions can increase the accuracy of distinguishing drug-like from non-drug-like molecules to 93%.",
+      "reason": "The excerpt directly supports the finding by explaining how the combination and selection of minimal-variance predictions from different classifiers can increase the accuracy of distinguishing drug-like from non-drug-like molecules, attributing this increase (",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "combination and selection of minimal-variance predictions can increase the accuracy of distinguishing drug-like from non-drug-like molecules to 93%.",
+          "margin": -6.320037841796875,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This method can capture aleatoric and epistemic uncertainties separately and attribute the uncertainties to atoms present in the molecule.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "This method can capture aleatoric and epistemic uncertainties separately and attribute the uncertainties to atoms present in the molecule.",
+      "reason": "The excerpt directly supports the finding by stating that the method can attribute uncertainties to specific atoms in the molecule, which addresses distinguishing uncertainty due to noisy observations (aleatoric) from uncertainty about parameters (epistemic).",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "attribute the uncertainties to atoms present in the molecule",
+          "margin": 2.996302366256714,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.”",
+      "refs": [
+        11
+      ],
+      "direct": true,
+      "witness": "For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.",
+      "reason": "The excerpt directly supports the finding by stating that a comprehensive introduction to sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "reducible model uncertainty",
+          "margin": 2.6694517135620117,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Furthermore, Bayesian optimization was employed to fine-tune hyperparameters, further enhancing the performance and robustness of these predictive models.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "Furthermore, Bayesian optimization was employed to fine-tune hyperparameters, further enhancing the performance and robustness of these predictive models.",
+      "reason": "The excerpt directly supports the finding by mentioning Bayesian optimization, which is used to fine-tune hyperparameters, thereby enhancing the performance and robustness of predictive models.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Bayesian optimization was employed to fine-tune hyperparameters",
+          "margin": -5.083715438842773,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing experimental evidence that Prior Networks (PNs) can distinguish between data and distributional uncertainty, which is relevant to the question of how predictive models can distinguish uncertainty due to noisy observations from uncertainty about their parameters"
+      },
+      {
+        "text": "“Remarkably, because these individual classifiers yield different Bayesian error distributions, their combination and selection of minimal-variance predictions can increase the accuracy of distinguishing drug-like from non-drug-like molecules to 93%.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing an example of how combining different classifiers (minimal-variance predictions) can increase the accuracy of distinguishing drug-like from non-drug-like molecules to 93%."
+      },
+      {
+        "text": "“This method can capture aleatoric and epistemic uncertainties separately and attribute the uncertainties to atoms present in the molecule.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method can capture and attribute uncertainties to atoms in the molecule, which aligns with distinguishing uncertainties due to noisy observations (aleatoric) and uncertainties about parameters (epistemic)."
+      },
+      {
+        "text": "“For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that a comprehensive introduction to the sources of uncertainty, including reducible model uncertainty and irreducible data uncertainty, is given."
+      },
+      {
+        "text": "“Furthermore, Bayesian optimization was employed to fine-tune hyperparameters, further enhancing the performance and robustness of these predictive models.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt supports the claim by mentioning Bayesian optimization, which is used to fine-tune hyperparameters, thereby enhancing the performance and robustness of predictive models. This directly addresses how predictive models can distinguish uncertainty due to noisy observations from uncertainty about their own (the"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Bayesian optimization with random hyperparameter tuning, measuring improved performance and robustness of predictive models for drug discovery.",
+        "basis": "The proposal draws on the use of Bayesian optimization in improving predictive model performance and robustness, which is mentioned in the source text.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Bayesian emulators with non-Bayesian emulators, measuring improved speed and accuracy in evaluating gene functions.",
+        "basis": "The proposal suggests comparing Bayesian emulators with non-Bayesian emulators to measure improved speed and accuracy in evaluating gene functions. The sources provided support the use of Bayesian uncertainty analysis for complex models using emulat-",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Regression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Bayesian inference and probabilistic modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Bayesian neural networks and uncertainty quantification in drug discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Molecular Property Prediction and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Explainable uncertainty quantifications for deep learning-based molecular property prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Uncertainty Quantification in Regression Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "uncertainty quantification in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Prediction models and uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Prediction Uncertainty Quantification Methods in Systems Biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Model Uncertainty and Predictive Distinguishability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Biological modeling and uncertainty quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Predictive modeling and uncertainty in noisy observations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Machine Learning and Computational Biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Bayesian uncertainty analysis and predictive modeling in complex systems biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "uncertainty quantification in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in noisy observations",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.”",
+        "refs": [
+          11
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the combination of different classifiers in the 'Minimal-uncertainty prediction of general drug-likeness' paper contribute to distinguishing drug-like from non-drug-like molecules?",
+      "What are the specific sources of uncertainty that are distinguished and quantified in the 'Explainable uncertainty quantifications for deep learning-based molecular property prediction' paper?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "uncertainty-decomposition",
+  "query": "How can a predictive model distinguish uncertainty due to noisy observations from uncertainty about its parameters?",
+  "index": 4,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

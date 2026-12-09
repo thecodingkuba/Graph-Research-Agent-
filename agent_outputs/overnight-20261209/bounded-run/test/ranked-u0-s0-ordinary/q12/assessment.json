@@ -1,0 +1,399 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 2,
+  "finding_grades": [
+    {
+      "text": "“This paper presents a human action recognition system that runs in real time and simultaneously uses a depth camera and an inertial sensor based on a previously developed sensor fusion method.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"This paper presents a human action recognition system that runs in real time and simultaneously uses a depth camera and an inertial sensor based on a previously developed sensor fusion method.\"",
+      "reason": "The excerpt directly supports the finding by describing a real-time human action recognition system that uses both a depth camera and an inertial sensor, which is a form of multimodal model combining measurements from different sensors.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.\"",
+      "reason": "The excerpt directly supports the finding by stating that a two-level ensemble model is used to combine class-probabilities from multiple sensor modalities, and it shows that this technique improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        9
+      ],
+      "direct": true,
+      "witness": "The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.",
+      "reason": "The excerpt directly supports the finding by describing how the bi-LSTM combines measurements from wearable sensors and radar data, including both soft and hard fusion methods.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "soft feature fusion",
+          "margin": 1.4250750541687012,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Taking advantage of measurements from all individual sensors, our algorithm is robust enough to various visual failure, LiDAR-degenerated scenarios, and is able to run in real time on an on-board computation platform, as shown by extensive experiments conducted in indoor, outdoor, and mixed environments of different scale (see attached video).”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "Taking advantage of measurements from all individual sensors, our algorithm is robust enough to various visual failure, LiDAR-degenerated scenarios, and is able to run in real time on an on-board computation platform, as shown by extensive experiments conducted in indoor, outdoor, and mixed environments of different scale (see attached video).",
+      "reason": "The excerpt directly supports the finding by stating that the multimodal model's robustness is due to combining measurements from all individual sensors, even when one sensor is unreliable or missing.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Taking advantage of measurements from all individual sensors, our algorithm",
+          "margin": -7.455718040466309,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The proposed system fuses a global positioning system (GPS), an inertial measurement unit (IMU), a wheel speed sensor, a single front camera, and a digital map via the particle filter.”",
+      "refs": [
+        15
+      ],
+      "direct": true,
+      "witness": "The proposed system fuses a global positioning system (GPS), an inertial measurement unit (IMU), a wheel speed sensor, a single front camera, and a digital map via the particle filter.",
+      "reason": "The excerpt directly supports the finding by listing all the sensors used in the multimodal model and how they are fused.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "via the particle filter",
+          "margin": 0.9276013374328613,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“This paper presents a human action recognition system that runs in real time and simultaneously uses a depth camera and an inertial sensor based on a previously developed sensor fusion method.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of a depth camera and an inertial sensor for real-time human action recognition, which is similar to the claim's mention of using a depth camera and an inertial sensor for a system."
+      },
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model is used to combine class-probabilities from multiple sensor modalities, which improves classification performance. This directly addresses how multimodal models can handle unreliable or missing sensor data."
+      },
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is consistent with the claim about combining measurements from different sensors."
+      },
+      {
+        "text": "“Taking advantage of measurements from all individual sensors, our algorithm is robust enough to various visual failure, LiDAR-degenerated scenarios, and is able to run in real time on an on-board computation platform, as shown by extensive experiments conducted in indoor, outdoor, and mixed environments of different scale (see attached video).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence of a robust algorithm that combines measurements from multiple sensors (visual and LiDAR) to handle failures and run in real-time, as demonstrated in various environments."
+      },
+      {
+        "text": "“The proposed system fuses a global positioning system (GPS), an inertial measurement unit (IMU), a wheel speed sensor, a single front camera, and a digital map via the particle filter.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by listing the same sensors (GPS, IMU, wheel speed sensor, front camera, digital map) used in the proposed system for vehicle localization, which is relevant to the question of how multimodal models combine measurements when one sensor is unreliable or missing."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Introduce custom weights for multimodal sensor fusion based on the accuracy of each sensor on different types of activity with No custom weights or fixed weights, measuring Improved classification performance of multimodal sensor fusion for human activity recognition.",
+        "basis": "The sources provide a basis for the proposed method, as they suggest using custom weights for multimodal sensor fusion based on the accuracy of each sensor on different types of activity.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Combine soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices with No fusion or hard-fusion methods, measuring Enhanced recognition accuracy of human actions using soft and hard fusion techniques.",
+        "basis": "The sources suggest that combining data from multiple sensors, such as RGB and inertial sensors, can improve recognition accuracy for human actions. The sources also indicate that LIDAR-based multi-sensor fusion is used for robustness and stability. ",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      9,
+      17
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Human Action Recognition and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Multimodal Data and Sensor Reliability",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Robust Human Activity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "multi-sensor fusion and SLAM systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Multimodal Sensor Fusion and Data Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "LiDAR, Inertial Measurement, and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "multi-sensor fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Simultaneous State Initialization and Gyroscope Bias Calibration in Visual Inertial Aided Navigation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Robust Vision-Based Relative-Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "underwater robotics and sensor fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Human Skeleton Tracking and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Multimodal Learning and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Robust Multimodal Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing or unreliable data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Multimodal Sentiment Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Multimodal sensor data and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Multimodal Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Human Activity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion for multimodal systems with missing modalities",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "refs": [
+          9
+        ]
+      },
+      {
+        "text": "“The proposed system fuses a global positioning system (GPS), an inertial measurement unit (IMU), a wheel speed sensor, a single front camera, and a digital map via the particle filter.”",
+        "refs": [
+          15
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How can the proposed method of introducing custom weights for multimodal sensor fusion be further optimized based on the specific characteristics of different types of activities?",
+      "What are the potential limitations of the proposed fusion methods when dealing with large-scale human activity recognition tasks?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "sensor-fusion",
+  "query": "How do multimodal models combine measurements when one sensor is unreliable or missing?",
+  "index": 12,
+  "arm": "ranked",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": null
+}

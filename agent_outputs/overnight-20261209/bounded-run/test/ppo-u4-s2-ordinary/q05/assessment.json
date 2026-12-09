@@ -1,0 +1,378 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We additionally propose a test-time augmentation-based aleatoric uncertainty to analyze the effect of different transformations of the input image on the segmentation output.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We additionally propose a test-time augmentation-based aleatoric uncertainty to analyze the effect of different transformations of the input image on the segmentation output.\"",
+      "reason": "The excerpt directly supports the finding by proposing a method to estimate aleatoric uncertainty using test-time augmentation, which is relevant to separating aleatoric and epistemic uncertainty in predictions.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Hence, we also propose a theoretical formulation of test-time augmentation, where a distribution of the prediction is estimated by Monte Carlo simulation with prior distributions of parameters in an image acquisition model that involves image transformations and noise.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Hence, we also propose a theoretical formulation of test-time augmentation, where a distribution of the prediction is estimated by Monte Carlo simulation with prior distributions of parameters in an image acquisition model that involves image transformations and noise.",
+      "reason": "The excerpt directly supports the finding by proposing a theoretical formulation of test-time augmentation, which involves estimating a distribution of predictions using Monte Carlo simulation with prior distributions of parameters in an image acquisition that",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "test-time augmentation",
+          "margin": -8.905355453491211,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.\"",
+      "reason": "The excerpt directly supports the finding by stating the importance of distinguishing between aleatoric and epistemic uncertainty.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We first differentiate *uncertainty* vs *confidence*: the former refers to the ``dispersion'' of the potential predictions for a fixed input, and the latter refers to the confidence on a particular prediction/generation.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "We first differentiate *uncertainty* vs *confidence*: the former refers to the ``dispersion'' of the potential predictions for a fixed input, and the latter refers to the confidence on a particular prediction/generation.",
+      "reason": "The excerpt directly supports the finding by defining uncertainty and confidence in the context of predictions for a fixed input.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "confidence",
+          "margin": -3.648078441619873,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In this paper, we quantitatively compare scalable techniques for uncertainty estimation in GCNNs.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions quantitatively comparing scalable techniques for uncertainty estimation in GCNNs, but the excerpt does not specify which assumptions and experiments separate aleatoric and epistemic uncertainty. The excerpt only discusses uncertainty in GC",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We additionally propose a test-time augmentation-based aleatoric uncertainty to analyze the effect of different transformations of the input image on the segmentation output.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a method (test-time augmentation-based aleatoric uncertainty) to analyze the effect of different transformations on segmentation outputs, which is relevant to separating aleatoric and epistemic uncertainties in predictions."
+      },
+      {
+        "text": "“Hence, we also propose a theoretical formulation of test-time augmentation, where a distribution of the prediction is estimated by Monte Carlo simulation with prior distributions of parameters in an image acquisition model that involves image transformations and noise.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a theoretical formulation of test-time augmentation that estimates a distribution of predictions using Monte Carlo simulation with prior distributions of parameters in an image acquisition model involving image transformations and noise, which separates aleatoric and"
+      },
+      {
+        "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by emphasizing the importance of distinguishing between aleatoric and epistemic uncertainty, which is precisely what the claim asserts."
+      },
+      {
+        "text": "“We first differentiate *uncertainty* vs *confidence*: the former refers to the ``dispersion'' of the potential predictions for a fixed input, and the latter refers to the confidence on a particular prediction/generation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by defining uncertainty as the dispersion of potential predictions for a fixed input, which aligns with the claim's description of uncertainty."
+      },
+      {
+        "text": "“In this paper, we quantitatively compare scalable techniques for uncertainty estimation in GCNNs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the comparison of scalable techniques for uncertainty estimation in GCNNs, which is relevant to the question of comparing aleatoric and epistemic uncertainty in predictions."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Prior Networks (PNs) with Non-Bayesian methods, measuring PNs are able to distinguish between data and distributional uncertainty, unlike previous non-Bayesian methods PNs are able to distinguish.",
+        "basis": "The proposal suggests comparing Prior Networks (PNs) with non-Bayesian methods to distinguish between aleatoric and epistemic uncertainty. The sources provide evidence that PNs can distinguish between data and distributional uncertainty, unlike non-B",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare MC-dropout, Deep Ensembles, and bootstrapping with Other scalable techniques, measuring We introduce a set of quantitative criteria to capture different uncertainty aspects and then use these criteria to compare MC-dropout, Deep.",
+        "basis": "The proposal does not directly supply a recognizable basis for the proposed method or connection from the provided excerpt. The excerpt mentions comparing MC-dropout, Deep Ensembles, and bootstrapping, but does not clearly outline the basis for the '",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      11
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Aleatoric and Epistemic Uncertainty in Predictions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Aleatoric and Epistemic Uncertainty in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Bayesian statistics and uncertainty quantification in molecular predictions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Aleatoric and Epistemic Uncertainty in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Aleatoric and Epistemic Uncertainty in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Aleatoric and Epistemic Uncertainty in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Evidential Deep Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Molecular Property Prediction and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Uncertainty Quantification in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Explainable uncertainty quantifications in deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Uncertainty Quantification in Machine Learning Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Bayesian inference and uncertainty quantification in protein ensembles",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Uncertainty Quantification in Molecular Predictions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Deep Learning and Molecular Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Uncertainty Quantification in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification in Predictions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Bayesian statistics and machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Bayesian-Deep-Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Uncertainty Quantification in Predictions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictions",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "uncertainty-decomposition",
+  "query": "Which assumptions and experiments separate aleatoric and epistemic uncertainty in predictions?",
+  "index": 5,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

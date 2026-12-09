@@ -1,0 +1,339 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We propose Modality-DTA, a novel deep learning method for DTA prediction that leverages the multimodality of drugs and targets.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We propose Modality-DTA, a novel deep learning method for DTA prediction that leverages the multimodality of drugs and targets.\"",
+      "reason": "The excerpt mentions a novel deep learning method that leverages the multimodality of drugs and targets, but it does not specifically address fusion strategies or how they preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this study, we proposed a multimodal deep model named MMDTA, which integrated the heterogeneous information from various modalities of drugs and targets using a hybrid fusion strategy to enhance DTA prediction.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "In this study, we proposed a multimodal deep model named MMDTA, which integrated the heterogeneous information from various modalities of drugs and targets using a hybrid fusion strategy to enhance DTA prediction.",
+      "reason": "The excerpt directly supports the finding by stating that the hybrid fusion strategy was used to enhance DTA prediction, which aligns with the stated finding about MMDTA.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "hybrid fusion strategy",
+          "margin": -9.50777816772461,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Experimental results demonstrated that MMDTA outperformed the competitive state-of-the-art deep learning models on the widely used benchmark data sets, particularly with a significantly improved key evaluation metric, Root Mean Square Error (RMSE).”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Experimental results demonstrated that MMDTA outperformed the competitive state-of-the-art deep learning models on the widely used benchmark data sets, particularly with a significantly improved key evaluation metric, Root Mean Square Error (RMSE).",
+      "reason": "The excerpt directly supports the finding by stating that MMDTA outperformed other models on benchmark data sets, specifically mentioning the Root Mean Square Error (RMSE) as the improved key evaluation metric.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "MMDTA",
+          "margin": -8.848011016845703,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We propose Modality-DTA, a novel deep learning method for DTA prediction that leverages the multimodality of drugs and targets.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by introducing Modality-DTA, a method that leverages the multimodality of drugs and targets for DTA prediction."
+      },
+      {
+        "text": "“In this study, we proposed a multimodal deep model named MMDTA, which integrated the heterogeneous information from various modalities of drugs and targets using a hybrid fusion strategy to enhance DTA prediction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed multimodal deep model MMDTA uses a hybrid fusion strategy to enhance DTA prediction, which aligns with the empirical claim."
+      },
+      {
+        "text": "“Experimental results demonstrated that MMDTA outperformed the competitive state-of-the-art deep learning models on the widely used benchmark data sets, particularly with a significantly improved key evaluation metric, Root Mean Square Error (RMSE).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that MMDTA outperformed competitive models on benchmark data sets with a significantly improved RMSE, which is a key evaluation metric for prediction quality."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare MMDTA with competitive state-of-the-art deep learning models, measuring significantly improved key evaluation metric, Root Mean Square Error (RMSE).",
+        "basis": "The sources suggest that simple fusion strategies like concatenation or addition do not fully utilize multiscale fusion advantages, implying a need for more sophisticated methods. The proposed experiment compares MMDTA with deep learning models, but ",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Modality-DTA with one-hot-encoding, measuring the drug modality Morgan fingerprint and the target modality generated by one-hot-encoding play the most significant roles.",
+        "basis": "The sources provide evidence that the drug modality Morgan fingerprint and the target modality generated by one-hot-encoding play significant roles in fusion strategies.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Drug-Target Affinity Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Data Sampling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal fusion strategies for drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Processing and Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal fusion strategies for drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Drug-Target Affinity Prediction and Fusion Strategies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal fusion strategies for drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Fusion strategies and incomplete sensor modalities in drug-target affinity prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM (Simultaneous Localization and Mapping)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "AI and Protein-Ligand Interaction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "mRNA subcellular localization and fusion strategies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Drug–target interaction predictions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Deep Learning and Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "sensor fusion and incomplete data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Molecular Dynamics and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Image Quality Estimation and Sensor Modalities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Fusion Strategies and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "sensor fusion and incomplete data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Machine Learning and Survival Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "object detection and sensor fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Machine Learning and Classification Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hybrid fusion strategies for multimodal drug-target affinity prediction",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "sensor-fusion",
+  "query": "What fusion strategies preserve prediction quality under incomplete sensor modalities?",
+  "index": 13,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

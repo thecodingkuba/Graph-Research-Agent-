@@ -1,0 +1,377 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“A trainable gating network determines a sparse combination of these experts to use for each example.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"A trainable gating network determines a sparse combination of these experts to use for each example.\"",
+      "reason": "The excerpt directly supports the finding by stating that a trainable gating network decides which experts are used for each example, indicating a sparse combination.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To address this issue, we propose to apply an efficient Mixture of Experts (MoE) design, which is a sparse Mixture of LoRA Experts (MoLE) for instruction finetuning MLLMs.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"To address this issue, we propose to apply an efficient Mixture of Experts (MoE) design, which is a sparse Mixture of LoRA Experts (MoLE) for instruction finetuning MLLMs.\"",
+      "reason": "The excerpt directly states that the proposed solution is a sparse Mixture of LoRA Experts (MoLE), which addresses the issue of data conflicts in instruction finetuning MLLMs.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Within the Transformer layers, we extend the popular Low-Rank Adaption (LoRA) method by creating a set of LoRA experts specifically for the MLP layer, and route each token to the top-1 expert based on a routing function, allowing adaptive choices for tokens from different domains.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "Within the Transformer layers, we extend the popular Low-Rank Adaption (LoRA) method by creating a set of LoRA experts specifically for the MLP layer, and route each token to the top-1 expert based on a routing function, allowing adaptive choices for tokens from different domains.",
+      "reason": "The excerpt directly states that each token is routed to the top-1 expert based on a routing function, which answers how the sparse mixture-of-experts layer selects which experts process each token.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "based on a routing function",
+          "margin": -4.092652797698975,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We find that allocating more LoRA experts to higher layers further enhances the effectiveness of models with a certain number of experts in total.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "We find that allocating more LoRA experts to higher layers further enhances the effectiveness of models with a certain number of experts in total.",
+      "reason": "The excerpt directly supports the finding by stating that increasing the number of LoRA experts in higher layers improves the effectiveness of models with a fixed total number of experts.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "allocating more LoRA experts",
+          "margin": -9.132423400878906,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“However, current PEFT approaches that employ a limited set of global parameters (such as LoRA, which adds low-rank approximation matrices to all weights) face challenges in flexibly combining different computational modules in downstream tasks.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "However, current PEFT approaches that employ a limited set of global parameters (such as LoRA, which adds low-rank approximation matrices to all weights) face challenges in flexibly combining different computational modules in downstream tasks.",
+      "reason": "The excerpt discusses challenges faced by PEFT approaches, specifically those using LoRA, in combining different computational modules. This does not directly address how a sparse mixture-of-experts layer selects which experts process each token, which is the诘",
+      "source_judge_direct": false,
+      "witness_verified": true,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“A trainable gating network determines a sparse combination of these experts to use for each example.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a trainable gating network decides which experts are used for each example, aligning with the claim that a gating network determines a sparse combination of experts."
+      },
+      {
+        "text": "“To address this issue, we propose to apply an efficient Mixture of Experts (MoE) design, which is a sparse Mixture of LoRA Experts (MoLE) for instruction finetuning MLLMs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed solution is a sparse Mixture of LoRA Experts (MoLE), which is consistent with the claim that it is a sparse Mixture of LoRA Experts (MoLE) for instruction finetuning MLLMs."
+      },
+      {
+        "text": "“Within the Transformer layers, we extend the popular Low-Rank Adaption (LoRA) method by creating a set of LoRA experts specifically for the MLP layer, and route each token to the top-1 expert based on a routing function, allowing adaptive choices for tokens from different domains.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that each token is routed to the top-1 expert based on a routing function, which is consistent with the claim about selecting experts for each token."
+      },
+      {
+        "text": "“We find that allocating more LoRA experts to higher layers further enhances the effectiveness of models with a certain number of experts in total.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that allocating more LoRA experts to higher layers enhances the effectiveness of models with a certain number of experts in total, which is relevant to understanding how a sparse mixture-of-experts layer selects which experts process each token."
+      },
+      {
+        "text": "“However, current PEFT approaches that employ a limited set of global parameters (such as LoRA, which adds low-rank approximation matrices to all weights) face challenges in flexibly combining different computational modules in downstream tasks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning that current PEFT approaches, including LoRA, face challenges in flexibly combining different computational modules in downstream tasks. This aligns with the question about how a sparse mixture-of-experts layer selects which experts process each token, as it implies"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Dynamic routing based on gating network with Static routing, measuring Improved efficiency and adaptability of model performance.",
+        "basis": "The sources provide a basis for the proposed method, mentioning gating networks and LoRA experts.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Contrastive learning to encourage distinct features with Random routing, measuring Reduced random routing phenomenon and enhanced model effectiveness.",
+        "basis": "The proposal draws on the concept of LoRA as a mixture of experts (MoE), which aligns with the excerpt's mention of LoRA being considered as a MoE. However, the excerpt does not explicitly compare contrastive learning to random routing or measure the",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      8
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Neural Networks and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts in natural language processing",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Sparse Mixture-of-Experts and LoRA (Low-Rank Adaptation) in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Sparse Mixture-of-Experts and Expert Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Mixture-of-Experts",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Mixture-of-Experts and Load Balancing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Mixture-of-Experts in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts in natural language processing",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Mixture-of-Experts and Sparse Architectures in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Neural Network Architectures and Design",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Mixture of Experts (MoE) and Sparse Architectures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Sparse Mixture-of-Experts (ST-MoE) design and stability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "sparse mixture-of-experts and low-rank adapters",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Neural Networks and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Sparse Expert Models in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Sparse Mixture-of-Experts and Transformer Architectures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Sparse Mixture-of-Experts and Efficient Inference Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Transformer-based Language Models and Expert Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Machine Learning and Artificial Intelligence",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Mixture of Experts (MoE) and its applications in neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Sparse Mixture-of-Experts and Adaptive Routing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Sparse mixture-of-experts",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sparse mixture-of-experts neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "sparse-experts",
+  "query": "How does a sparse mixture-of-experts layer select which experts process each token?",
+  "index": 2,
+  "arm": "ranked",
+  "rerank": true,
+  "update": 0,
+  "weight_sha256": null
+}

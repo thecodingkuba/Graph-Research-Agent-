@@ -1,0 +1,1729 @@
+{
+  "query": "What distinguishes useful batch correction from loss of biological variation in single-cell data?",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "gnn",
+  "selector": "ppo",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 20,
+  "seed": 0,
+  "initial_anchors": [
+    "W2892875286",
+    "W2977083349",
+    "W3213918788",
+    "W3119507732",
+    "W4392242857"
+  ],
+  "training": true,
+  "focus_terms": [
+    "batchEffect",
+    "scDataVariability",
+    "singleCellAnalysis"
+  ],
+  "focused_retry": false,
+  "required_concepts": [],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "batch correction methods for single-cell RNA-seq",
+      "picked": "W3002417351",
+      "title": "A benchmark of batch-effect correction methods for single-cell RNA sequencing data",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857"
+      ],
+      "shortlist": [
+        {
+          "id": "W3126492421",
+          "score": 0.07024144647095468,
+          "ranks": {
+            "question": 6,
+            "gap": 1,
+            "citation": 10,
+            "embedding": 48
+          }
+        },
+        {
+          "id": "W3002417351",
+          "score": 0.05424092036995263,
+          "ranks": {
+            "question": 28,
+            "gap": 5,
+            "citation": 2
+          }
+        },
+        {
+          "id": "W4297986620",
+          "score": 0.04256965944272446,
+          "ranks": {
+            "question": 8,
+            "gap": 16
+          }
+        },
+        {
+          "id": "W3038310877",
+          "score": 0.03413207021454444,
+          "ranks": {
+            "question": 37,
+            "gap": 14
+          }
+        }
+      ],
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "reward": 1,
+      "reward_reason": "new excerpts provide context on methods and scenarios for batch correction in single-cell data"
+    },
+    {
+      "step": 2,
+      "gap": "identifying batch correction methods that preserve biological variation in single-cell RNA-seq",
+      "picked": "W2968352143",
+      "title": "BERMUDA: a novel deep transfer learning method for single-cell RNA sequencing batch correction reveals hidden high-resolution cellular subtypes",
+      "bank_size_before": 2,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351"
+      ],
+      "shortlist": [
+        {
+          "id": "W3126492421",
+          "score": 0.06132756132756133,
+          "ranks": {
+            "question": 6,
+            "gap": 6,
+            "citation": 3
+          }
+        },
+        {
+          "id": "W2968352143",
+          "score": 0.05029817534490432,
+          "ranks": {
+            "question": 15,
+            "gap": 10,
+            "embedding": 47
+          }
+        },
+        {
+          "id": "W2952158800",
+          "score": 0.03851540616246499,
+          "ranks": {
+            "question": 24,
+            "gap": 8
+          }
+        },
+        {
+          "id": "W4386709519",
+          "score": 0.03538550057537399,
+          "ranks": {
+            "question": 28,
+            "gap": 19
+          }
+        }
+      ],
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: BERMUDA effectively combines different batches of scRNA-seq data with vastly different cell population compositions and amplifies biological signals by transferring information among batches."
+    },
+    {
+      "step": 3,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W4391311741",
+      "title": "Semi-supervised integration of single-cell transcriptomics data",
+      "bank_size_before": 4,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143"
+      ],
+      "shortlist": [
+        {
+          "id": "W4403378209",
+          "score": 0.05222111992945326,
+          "ranks": {
+            "question": 21,
+            "gap": 24,
+            "citation": 4
+          }
+        },
+        {
+          "id": "W3153110198",
+          "score": 0.05153956516940735,
+          "ranks": {
+            "question": 22,
+            "gap": 25,
+            "embedding": 5
+          }
+        },
+        {
+          "id": "W3117398140",
+          "score": 0.05027890848786372,
+          "ranks": {
+            "question": 39,
+            "gap": 6,
+            "embedding": 7
+          }
+        },
+        {
+          "id": "W4391311741",
+          "score": 0.04891230123890352,
+          "ranks": {
+            "question": 30,
+            "gap": 7,
+            "citation": 25
+          }
+        }
+      ],
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: In this work we present STACAS, a batch correction method for scRNA-seq that leverages prior knowledge on cell types to preserve biological variability upon integration."
+    },
+    {
+      "step": 4,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W3126492421",
+      "title": "Flexible comparison of batch correction methods for single-cell RNA-seq using BatchBench",
+      "bank_size_before": 6,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741"
+      ],
+      "shortlist": [
+        {
+          "id": "W3126492421",
+          "score": 0.06015377657168702,
+          "ranks": {
+            "question": 6,
+            "gap": 7,
+            "citation": 7
+          }
+        },
+        {
+          "id": "W3021272327",
+          "score": 0.04631207400194742,
+          "ranks": {
+            "question": 36,
+            "gap": 19,
+            "citation": 18
+          }
+        },
+        {
+          "id": "W2338174673",
+          "score": 0.03489304812834225,
+          "ranks": {
+            "question": 25,
+            "gap": 28
+          }
+        },
+        {
+          "id": "W2538509698",
+          "score": 0.03263888888888889,
+          "ranks": {
+            "question": 30,
+            "gap": 36
+          }
+        }
+      ],
+      "evidence_ids": [
+        7
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: Combining newly generated and publicly accessible datasets is challenging due to non-biological signals, commonly known as batch effects."
+    },
+    {
+      "step": 5,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W3021272327",
+      "title": "Deep learning enables accurate clustering with batch effect removal in single-cell RNA-seq analysis",
+      "bank_size_before": 7,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421"
+      ],
+      "shortlist": [
+        {
+          "id": "W4281958589",
+          "score": 0.05012555578593314,
+          "ranks": {
+            "question": 46,
+            "gap": 3,
+            "citation": 5
+          }
+        },
+        {
+          "id": "W3021272327",
+          "score": 0.046218823411805866,
+          "ranks": {
+            "question": 35,
+            "gap": 18,
+            "citation": 21
+          }
+        },
+        {
+          "id": "W3119507732",
+          "score": 0.04617537313432836,
+          "ranks": {
+            "question": 4,
+            "gap": 7
+          }
+        },
+        {
+          "id": "W2338174673",
+          "score": 0.035303776683087026,
+          "ranks": {
+            "question": 24,
+            "gap": 27
+          }
+        }
+      ],
+      "evidence_ids": [
+        8
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: Through iterative self-learning, DESC gradually removes batch effects, as long as technical differences across batches are smaller than true biological variations."
+    },
+    {
+      "step": 6,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W4393306818",
+      "title": "DELVE: feature selection for preserving biological trajectories in single-cell data",
+      "bank_size_before": 8,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327"
+      ],
+      "shortlist": [
+        {
+          "id": "W3163661434",
+          "score": 0.032504337767495665,
+          "ranks": {
+            "question": 31,
+            "embedding": 35
+          }
+        },
+        {
+          "id": "W4389058627",
+          "score": 0.06887961392982914,
+          "ranks": {
+            "question": 8,
+            "gap": 10,
+            "citation": 17,
+            "embedding": 22
+          }
+        },
+        {
+          "id": "W4393306818",
+          "score": 0.03412335808109651,
+          "ranks": {
+            "question": 43,
+            "gap": 8
+          }
+        },
+        {
+          "id": "W2338174673",
+          "score": 0.035437430786267994,
+          "ranks": {
+            "question": 24,
+            "gap": 26
+          }
+        }
+      ],
+      "evidence_ids": [
+        9,
+        10
+      ],
+      "reward": 0,
+      "reward_reason": "new excerpts do not provide specific information about distinguishing useful batch correction from loss of biological variation"
+    },
+    {
+      "step": 7,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W4386709519",
+      "title": "Inferring single-cell transcriptomic dynamics with structured latent gene expression dynamics",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818"
+      ],
+      "shortlist": [
+        {
+          "id": "W3153110198",
+          "score": 0.050024050024050026,
+          "ranks": {
+            "question": 21,
+            "gap": 21,
+            "embedding": 17
+          }
+        },
+        {
+          "id": "W4386709519",
+          "score": 0.04689842563733717,
+          "ranks": {
+            "question": 26,
+            "gap": 15,
+            "embedding": 37
+          }
+        },
+        {
+          "id": "W3119507732",
+          "score": 0.04617537313432836,
+          "ranks": {
+            "question": 4,
+            "gap": 7
+          }
+        },
+        {
+          "id": "W2338174673",
+          "score": 0.03557422969187675,
+          "ranks": {
+            "question": 24,
+            "gap": 25
+          }
+        }
+      ],
+      "evidence_ids": [
+        11
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: The dynamics-based embedding batch corrects cell states and velocities, outperforming comparable autoencoder batch correction methods that do not consider gene expression dynamics."
+    },
+    {
+      "step": 8,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W3049216986",
+      "title": "An approach for normalization and quality control for NanoString RNA expression data",
+      "bank_size_before": 11,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519"
+      ],
+      "shortlist": [
+        {
+          "id": "W3117398140",
+          "score": 0.04810890863522442,
+          "ranks": {
+            "question": 35,
+            "gap": 6,
+            "embedding": 24
+          }
+        },
+        {
+          "id": "W3038310877",
+          "score": 0.03297508549096238,
+          "ranks": {
+            "question": 32,
+            "gap": 29
+          }
+        },
+        {
+          "id": "W2803968356",
+          "score": 0.02857142857142857,
+          "ranks": {
+            "question": 10
+          }
+        },
+        {
+          "id": "W3049216986",
+          "score": 0.030840318074360627,
+          "ranks": {
+            "question": 39,
+            "gap": 34
+          }
+        }
+      ],
+      "evidence_ids": [
+        12
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: from different study phases or sites) more reliably than the three other methods, including NanoString's commercial package, without diminishing biological variation, especially in long-term longitudinal multiphase or multisite cohorts."
+    },
+    {
+      "step": 9,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W3117398140",
+      "title": "scLM: Automatic Detection of Consensus Gene Clusters Across Multiple Single-Cell Datasets",
+      "bank_size_before": 12,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986"
+      ],
+      "shortlist": [
+        {
+          "id": "W3117398140",
+          "score": 0.04810890863522442,
+          "ranks": {
+            "question": 35,
+            "gap": 6,
+            "embedding": 24
+          }
+        },
+        {
+          "id": "W2977083349",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W2520140228",
+          "score": 0.03225021297310454,
+          "ranks": {
+            "question": 39,
+            "gap": 23
+          }
+        },
+        {
+          "id": "W3163661434",
+          "score": 0.03212321232123212,
+          "ranks": {
+            "question": 30,
+            "embedding": 41
+          }
+        }
+      ],
+      "evidence_ids": [
+        13,
+        14
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: scLM takes raw count data as input and preserves biological variation without being influenced by batch effects from multiple datasets."
+    },
+    {
+      "step": 10,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W4281958589",
+      "title": "Adversarial domain translation networks for integrating large-scale atlas-level single-cell datasets",
+      "bank_size_before": 14,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140"
+      ],
+      "shortlist": [
+        {
+          "id": "W4389058627",
+          "score": 0.06804927099044746,
+          "ranks": {
+            "question": 8,
+            "gap": 8,
+            "citation": 18,
+            "embedding": 30
+          }
+        },
+        {
+          "id": "W4281958589",
+          "score": 0.05105961145565106,
+          "ranks": {
+            "question": 41,
+            "gap": 3,
+            "citation": 5
+          }
+        },
+        {
+          "id": "W3119507732",
+          "score": 0.04640151515151515,
+          "ranks": {
+            "question": 4,
+            "gap": 6
+          }
+        },
+        {
+          "id": "W3038310877",
+          "score": 0.033102766798418976,
+          "ranks": {
+            "question": 32,
+            "gap": 28
+          }
+        }
+      ],
+      "evidence_ids": [
+        15
+      ],
+      "reward": 1,
+      "reward_reason": "new excerpt corroborates the importance of preserving biological variation in batch correction methods"
+    },
+    {
+      "step": 11,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W2338174673",
+      "title": "Immuno-Navigator, a batch-corrected coexpression database, reveals cell type-specific gene networks in the immune system",
+      "bank_size_before": 15,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140",
+        "W4281958589"
+      ],
+      "shortlist": [
+        {
+          "id": "W3119507732",
+          "score": 0.046634615384615385,
+          "ranks": {
+            "question": 4,
+            "gap": 5
+          }
+        },
+        {
+          "id": "W2338174673",
+          "score": 0.03600464576074332,
+          "ranks": {
+            "question": 24,
+            "gap": 22
+          }
+        },
+        {
+          "id": "W2953026996",
+          "score": 0.04091249817171274,
+          "ranks": {
+            "question": 46,
+            "gap": 26,
+            "citation": 36
+          }
+        },
+        {
+          "id": "W3163661434",
+          "score": 0.031746031746031744,
+          "ranks": {
+            "question": 30,
+            "embedding": 45
+          }
+        }
+      ],
+      "evidence_ids": [
+        16,
+        17
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: We systematically removed batch effects from the underlying gene expression data and showed that this removal considerably improved the consistency between inferred correlations and prior knowledge."
+    },
+    {
+      "step": 12,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W3213918788",
+      "title": "Single‐Cell, Single‐Nucleus, and Spatial RNA Sequencing of the Human Liver Identifies Cholangiocyte and Mesenchymal Heterogeneity",
+      "bank_size_before": 17,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140",
+        "W4281958589",
+        "W2338174673"
+      ],
+      "shortlist": [
+        {
+          "id": "W3213918788",
+          "score": 0.031746031746031744,
+          "ranks": {
+            "question": 3
+          }
+        },
+        {
+          "id": "W4405430206",
+          "score": 0.03136792452830189,
+          "ranks": {
+            "question": 46,
+            "gap": 20
+          }
+        },
+        {
+          "id": "W3164852867",
+          "score": 0.030202020202020202,
+          "ranks": {
+            "gap": 30,
+            "citation": 50,
+            "embedding": 40
+          }
+        },
+        {
+          "id": "W4391168615",
+          "score": 0.02931846582716524,
+          "ranks": {
+            "question": 43,
+            "gap": 41
+          }
+        }
+      ],
+      "evidence_ids": [
+        18
+      ],
+      "reward": 1,
+      "reward_reason": "new excerpt provides additional context on single-cell and single-nucleus RNA sequencing, supporting the query about distinguishing batch correction from loss of biological variation."
+    },
+    {
+      "step": 13,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W3119507732",
+      "title": "scMC learns biological variation through the alignment of multiple single-cell genomics datasets",
+      "bank_size_before": 18,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140",
+        "W4281958589",
+        "W2338174673"
+      ],
+      "shortlist": [
+        {
+          "id": "W3119507732",
+          "score": 0.04713064713064713,
+          "ranks": {
+            "question": 3,
+            "gap": 5
+          }
+        },
+        {
+          "id": "W2953026996",
+          "score": 0.04141214177978884,
+          "ranks": {
+            "question": 44,
+            "gap": 25,
+            "citation": 36
+          }
+        },
+        {
+          "id": "W2990871782",
+          "score": 0.03198219306466729,
+          "ranks": {
+            "question": 37,
+            "gap": 28
+          }
+        },
+        {
+          "id": "W3136036731",
+          "score": 0.029513888888888888,
+          "ranks": {
+            "citation": 4,
+            "embedding": 12
+          }
+        }
+      ],
+      "evidence_ids": [
+        19
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: Here, we present an integration method scMC to remove the technical variation while preserving the intrinsic biological variation."
+    },
+    {
+      "step": 14,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W4297986620",
+      "title": "reComBat: batch-effect removal in large-scale multi-source gene-expression data integration",
+      "bank_size_before": 19,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140",
+        "W4281958589",
+        "W2338174673"
+      ],
+      "shortlist": [
+        {
+          "id": "W4321452463",
+          "score": 0.02832415420928403,
+          "ranks": {
+            "citation": 2,
+            "embedding": 22
+          }
+        },
+        {
+          "id": "W4297986620",
+          "score": 0.059027937236892467,
+          "ranks": {
+            "question": 5,
+            "gap": 7,
+            "citation": 15
+          }
+        },
+        {
+          "id": "W4391349656",
+          "score": 0.04296354381696818,
+          "ranks": {
+            "question": 49,
+            "gap": 26,
+            "citation": 17
+          }
+        },
+        {
+          "id": "W4405430206",
+          "score": 0.031888997078870496,
+          "ranks": {
+            "question": 44,
+            "gap": 19
+          }
+        }
+      ],
+      "evidence_ids": [
+        20,
+        21
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: reComBat fills the gap in batch-correction approaches applicable to large-scale, public omics databases and opens up new avenues for data-driven analysis of complex biological processes beyond the scope of a single study."
+    },
+    {
+      "step": 15,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W2162667876",
+      "title": "Error filtering, pair assembly and error correction for next-generation sequencing reads",
+      "bank_size_before": 21,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140",
+        "W4281958589",
+        "W2338174673",
+        "W4297986620"
+      ],
+      "shortlist": [
+        {
+          "id": "W2977083349",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W4405430206",
+          "score": 0.03223798854866816,
+          "ranks": {
+            "question": 43,
+            "gap": 18
+          }
+        },
+        {
+          "id": "W2162667876",
+          "score": 0.03182234432234432,
+          "ranks": {
+            "question": 36,
+            "gap": 31
+          }
+        },
+        {
+          "id": "W4392242857",
+          "score": 0.031746031746031744,
+          "ranks": {
+            "question": 3
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "reward": 0,
+      "reward_reason": "No supported excerpt."
+    },
+    {
+      "step": 16,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W4392242857",
+      "title": "Principled and interpretable alignability testing and integration of single-cell data",
+      "bank_size_before": 21,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140",
+        "W4281958589",
+        "W2338174673",
+        "W4297986620"
+      ],
+      "shortlist": [
+        {
+          "id": "W2977083349",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W4392242857",
+          "score": 0.031746031746031744,
+          "ranks": {
+            "question": 3
+          }
+        },
+        {
+          "id": "W4205559708",
+          "score": 0.03125763125763126,
+          "ranks": {
+            "gap": 3,
+            "embedding": 5
+          }
+        },
+        {
+          "id": "W2903697572",
+          "score": 0.03125,
+          "ranks": {
+            "question": 4
+          }
+        }
+      ],
+      "evidence_ids": [
+        22,
+        23
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: SMAI's interpretability also enables quantification and a deeper understanding of the sources of technical confounders in single-cell data."
+    },
+    {
+      "step": 17,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W2903697572",
+      "title": "An Empirical Model of Large-Batch Training",
+      "bank_size_before": 23,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140",
+        "W4281958589",
+        "W2338174673",
+        "W4297986620"
+      ],
+      "shortlist": [
+        {
+          "id": "W2520140228",
+          "score": 0.03416360419218729,
+          "ranks": {
+            "question": 33,
+            "gap": 19
+          }
+        },
+        {
+          "id": "W2977083349",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W2903697572",
+          "score": 0.031746031746031744,
+          "ranks": {
+            "question": 3
+          }
+        },
+        {
+          "id": "W4321452463",
+          "score": 0.02832415420928403,
+          "ranks": {
+            "citation": 2,
+            "embedding": 22
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "reward": 0,
+      "reward_reason": "No supported excerpt."
+    },
+    {
+      "step": 18,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W4399608272",
+      "title": "CellRank 2: unified fate mapping in multiview single-cell data",
+      "bank_size_before": 23,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140",
+        "W4281958589",
+        "W2338174673",
+        "W4297986620"
+      ],
+      "shortlist": [
+        {
+          "id": "W4399608272",
+          "score": 0.033315276273022755,
+          "ranks": {
+            "question": 44,
+            "embedding": 11
+          }
+        },
+        {
+          "id": "W4405430206",
+          "score": 0.03282051282051282,
+          "ranks": {
+            "question": 40,
+            "gap": 18
+          }
+        },
+        {
+          "id": "W2977083349",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W4205559708",
+          "score": 0.03125763125763126,
+          "ranks": {
+            "gap": 3,
+            "embedding": 5
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "reward": 0,
+      "reward_reason": "No supported excerpt."
+    },
+    {
+      "step": 19,
+      "gap": "What distinguishes useful batch correction from loss of biological variation in single-cell data?",
+      "picked": "W3153110198",
+      "title": "RA3 is a reference-guided approach for epigenetic characterization of single cells",
+      "bank_size_before": 23,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140",
+        "W4281958589",
+        "W2338174673",
+        "W4297986620"
+      ],
+      "shortlist": [
+        {
+          "id": "W4205921232",
+          "score": 0.05178811823236758,
+          "ranks": {
+            "question": 25,
+            "citation": 15,
+            "embedding": 7
+          }
+        },
+        {
+          "id": "W3153110198",
+          "score": 0.042444821731748725,
+          "ranks": {
+            "question": 16,
+            "embedding": 2
+          }
+        }
+      ],
+      "evidence_ids": [
+        24,
+        25
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: RA3 simultaneously models (1) the shared biological variation among scCAS data and the reference data, and (2) the unique biological variation in scCAS data that identifies distinct subpopulations."
+    },
+    {
+      "step": 20,
+      "gap": "preserving biological variation in single-cell RNA-seq batch correction",
+      "picked": "W4225731526",
+      "title": "Normalizing and denoising protein expression data from droplet-based single cell profiling",
+      "bank_size_before": 25,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2892875286",
+        "W2977083349",
+        "W3213918788",
+        "W3119507732",
+        "W4392242857",
+        "W3002417351",
+        "W2968352143",
+        "W4391311741",
+        "W3126492421",
+        "W3021272327",
+        "W4393306818",
+        "W4386709519",
+        "W3049216986",
+        "W3117398140",
+        "W4281958589",
+        "W2338174673",
+        "W4297986620",
+        "W3153110198"
+      ],
+      "shortlist": [
+        {
+          "id": "W4321452463",
+          "score": 0.03128054740957967,
+          "ranks": {
+            "citation": 2,
+            "embedding": 6
+          }
+        },
+        {
+          "id": "W4225731526",
+          "score": 0.031862137366724524,
+          "ranks": {
+            "question": 49,
+            "embedding": 14
+          }
+        },
+        {
+          "id": "W2977083349",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W4405430206",
+          "score": 0.03318903318903319,
+          "ranks": {
+            "question": 39,
+            "gap": 17
+          }
+        }
+      ],
+      "evidence_ids": [
+        26,
+        27
+      ],
+      "reward": 0,
+      "reward_reason": "new excerpts do not provide specific information about distinguishing useful batch correction from loss of biological variation"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W3002417351",
+      "title": "A benchmark of batch-effect correction methods for single-cell RNA sequencing data",
+      "abstract_sha256": "8ff91b3f2041c3fae463fcf4bb62e001da7adc95e916bce8daf6daa092cb67dc",
+      "start": 501,
+      "end": 676,
+      "excerpt": "RESULTS: We compare 14 methods in terms of computational runtime, the ability to handle large datasets, and batch-effect correction efficacy while preserving cell type purity.",
+      "facet": "short topic",
+      "claim": "We compare 14 methods in terms of computational runtime, the ability to handle large datasets, and batch-effect correction efficacy while preserving cell type purity.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W3002417351",
+      "title": "A benchmark of batch-effect correction methods for single-cell RNA sequencing data",
+      "abstract_sha256": "8ff91b3f2041c3fae463fcf4bb62e001da7adc95e916bce8daf6daa092cb67dc",
+      "start": 677,
+      "end": 843,
+      "excerpt": "Five scenarios are designed for the study: identical cell types with different technologies, non-identical cell types, multiple batches, big data, and simulated data.",
+      "facet": "short topic",
+      "claim": "Five scenarios are designed for the study: identical cell types with different technologies, non-identical cell types, multiple batches, big data, and simulated data.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W2968352143",
+      "title": "BERMUDA: a novel deep transfer learning method for single-cell RNA sequencing batch correction reveals hidden high-resolution cellular subtypes",
+      "abstract_sha256": "08626ff085a627d94aab994b6d57d8de3ff2600fffc7de121629ad78ff78f1f8",
+      "start": 363,
+      "end": 554,
+      "excerpt": "BERMUDA effectively combines different batches of scRNA-seq data with vastly different cell population compositions and amplifies biological signals by transferring information among batches.",
+      "facet": "short topic",
+      "claim": "BERMUDA effectively combines different batches of scRNA-seq data with vastly different cell population compositions and amplifies biological signals by transferring information among batches",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 4,
+      "paper_id": "W2968352143",
+      "title": "BERMUDA: a novel deep transfer learning method for single-cell RNA sequencing batch correction reveals hidden high-resolution cellular subtypes",
+      "abstract_sha256": "08626ff085a627d94aab994b6d57d8de3ff2600fffc7de121629ad78ff78f1f8",
+      "start": 555,
+      "end": 719,
+      "excerpt": "We demonstrate that BERMUDA outperforms existing methods for removing batch effects and distinguishing cell types in multiple simulated and real scRNA-seq datasets.",
+      "facet": "short topic",
+      "claim": "BERMUDA outperforms existing methods for removing batch effects and distinguishing cell types in multiple simulated and real scRNA-seq datasets",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 5,
+      "paper_id": "W4391311741",
+      "title": "Semi-supervised integration of single-cell transcriptomics data",
+      "abstract_sha256": "4b9de0f96f24968d29402a3e9c71cd509f58687eef1487b00eabd53eb1aded97",
+      "start": 141,
+      "end": 305,
+      "excerpt": "Although batch effect correction methods are routinely applied, data integration often leads to overcorrection and can result in the loss of biological variability.",
+      "facet": "short topic",
+      "claim": "preserving biological variation in single-cell RNA-seq batch correction",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 6,
+      "paper_id": "W4391311741",
+      "title": "Semi-supervised integration of single-cell transcriptomics data",
+      "abstract_sha256": "4b9de0f96f24968d29402a3e9c71cd509f58687eef1487b00eabd53eb1aded97",
+      "start": 306,
+      "end": 475,
+      "excerpt": "In this work we present STACAS, a batch correction method for scRNA-seq that leverages prior knowledge on cell types to preserve biological variability upon integration.",
+      "facet": "short topic",
+      "claim": "preserving biological variation in single-cell RNA-seq batch correction",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 7,
+      "paper_id": "W3126492421",
+      "title": "Flexible comparison of batch correction methods for single-cell RNA-seq using BatchBench",
+      "abstract_sha256": "9ba7943e692de8582df22fcfc17ad904429fe3dfe8a13460b0edb0306941b4ff",
+      "start": 114,
+      "end": 251,
+      "excerpt": "Combining newly generated and publicly accessible datasets is challenging due to non-biological signals, commonly known as batch effects.",
+      "facet": "short topic",
+      "claim": "Combining newly generated and publicly accessible datasets is challenging due to non-biological signals, commonly known as batch effects.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 8,
+      "paper_id": "W3021272327",
+      "title": "Deep learning enables accurate clustering with batch effect removal in single-cell RNA-seq analysis",
+      "abstract_sha256": "bd27a2b07b53b7998d3191a7a04a2228daefc1a542ac23e1f960891bae8a9dd7",
+      "start": 347,
+      "end": 510,
+      "excerpt": "Through iterative self-learning, DESC gradually removes batch effects, as long as technical differences across batches are smaller than true biological variations.",
+      "facet": "short topic",
+      "claim": "through iterative self-learning, DESC gradually removes batch effects",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 9,
+      "paper_id": "W4393306818",
+      "title": "DELVE: feature selection for preserving biological trajectories in single-cell data",
+      "abstract_sha256": "e49e7eeb657fd5cf2a7445b69d8cea0ffe9364ade3706a428adce59f8e258594",
+      "start": 569,
+      "end": 795,
+      "excerpt": "In contrast to previous work, DELVE uses a bottom-up approach to mitigate the effects of confounding sources of variation, and instead models cell states from dynamic gene or protein modules based on core regulatory complexes.",
+      "facet": "short topic",
+      "claim": "DELVE's approach to mitigating confounding sources of variation",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 10,
+      "paper_id": "W4393306818",
+      "title": "DELVE: feature selection for preserving biological trajectories in single-cell data",
+      "abstract_sha256": "e49e7eeb657fd5cf2a7445b69d8cea0ffe9364ade3706a428adce59f8e258594",
+      "start": 1047,
+      "end": 1133,
+      "excerpt": "DELVE is available as an open-source python package: https://github.com/jranek/delve .",
+      "facet": "short topic",
+      "claim": "DELVE models cell states from dynamic gene or protein modules based on core regulatory complexes",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 11,
+      "paper_id": "W4386709519",
+      "title": "Inferring single-cell transcriptomic dynamics with structured latent gene expression dynamics",
+      "abstract_sha256": "d51d2ae5f32e3e5173076ba914cc2649c664b0392b1e5bf77776d8239a1aed4e",
+      "start": 969,
+      "end": 1149,
+      "excerpt": "The dynamics-based embedding batch corrects cell states and velocities, outperforming comparable autoencoder batch correction methods that do not consider gene expression dynamics.",
+      "facet": "short topic",
+      "claim": "The dynamics-based embedding batch corrects cell states and velocities, outperforming comparable autoencoder batch correction methods that do not consider gene expression dynamics.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 12,
+      "paper_id": "W3049216986",
+      "title": "An approach for normalization and quality control for NanoString RNA expression data",
+      "abstract_sha256": "3d4227188bcb9d6370b75e94d0f169d21c0b34cc4f962059942a92a12c831b8c",
+      "start": 965,
+      "end": 1201,
+      "excerpt": "from different study phases or sites) more reliably than the three other methods, including NanoString's commercial package, without diminishing biological variation, especially in long-term longitudinal multiphase or multisite cohorts.",
+      "facet": "short topic",
+      "claim": "iterative process developed here eliminates technical variation (e.g.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 13,
+      "paper_id": "W3117398140",
+      "title": "scLM: Automatic Detection of Consensus Gene Clusters Across Multiple Single-Cell Datasets",
+      "abstract_sha256": "f20e8eaa4ce86a6563300980615f51fe478d20befabf2e22d83bc47fec77c532",
+      "start": 910,
+      "end": 1045,
+      "excerpt": "scLM takes raw count data as input and preserves biological variation without being influenced by batch effects from multiple datasets.",
+      "facet": "short topic",
+      "claim": "scLM preserves biological variation without being influenced by batch effects from multiple datasets",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 14,
+      "paper_id": "W3117398140",
+      "title": "scLM: Automatic Detection of Consensus Gene Clusters Across Multiple Single-Cell Datasets",
+      "abstract_sha256": "f20e8eaa4ce86a6563300980615f51fe478d20befabf2e22d83bc47fec77c532",
+      "start": 1046,
+      "end": 1193,
+      "excerpt": "Results from both simulation data and experimental data demonstrate that scLM outperforms the existing methods with considerably improved accuracy.",
+      "facet": "short topic",
+      "claim": "scLM outperforms the existing methods with considerably improved accuracy",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 15,
+      "paper_id": "W4281958589",
+      "title": "Adversarial domain translation networks for integrating large-scale atlas-level single-cell datasets",
+      "abstract_sha256": "14058611f6398ce03d1484230ff26668c7e27adcf7fb439c0233a0c08f325499",
+      "start": 498,
+      "end": 732,
+      "excerpt": "When compared to other state-of-the-art methods, Portal achieves better performance for preserving biological variation during integration, while achieving the integration of millions of cells, in minutes, with low memory consumption.",
+      "facet": "short topic",
+      "claim": "preserving biological variation in single-cell RNA-seq batch correction",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 16,
+      "paper_id": "W2338174673",
+      "title": "Immuno-Navigator, a batch-corrected coexpression database, reveals cell type-specific gene networks in the immune system",
+      "abstract_sha256": "a2418931a6dc6d595ac977dce7e22c12236da999b9723643069b556e804fce84",
+      "start": 517,
+      "end": 715,
+      "excerpt": "We systematically removed batch effects from the underlying gene expression data and showed that this removal considerably improved the consistency between inferred correlations and prior knowledge.",
+      "facet": "short topic",
+      "claim": "removing batch effects from the underlying gene expression data",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 17,
+      "paper_id": "W2338174673",
+      "title": "Immuno-Navigator, a batch-corrected coexpression database, reveals cell type-specific gene networks in the immune system",
+      "abstract_sha256": "a2418931a6dc6d595ac977dce7e22c12236da999b9723643069b556e804fce84",
+      "start": 716,
+      "end": 790,
+      "excerpt": "The data revealed widespread cell type-specific correlation of expression.",
+      "facet": "short topic",
+      "claim": "cell type-specific correlation of expression",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 18,
+      "paper_id": "W3213918788",
+      "title": "Single‐Cell, Single‐Nucleus, and Spatial RNA Sequencing of the Human Liver Identifies Cholangiocyte and Mesenchymal Heterogeneity",
+      "abstract_sha256": "c94b34ac9fb9737c4b97f9c4e766488ae09383bf1425febd2ed93706501582d3",
+      "start": 648,
+      "end": 956,
+      "excerpt": "The addition of snRNA-seq enabled the characterization of interzonal hepatocytes at a single-cell resolution, revealed the presence of rare subtypes of liver mesenchymal cells, and facilitated the detection of cholangiocyte progenitors that had only been observed during in vitro differentiation experiments.",
+      "facet": "short topic",
+      "claim": "the addition of snRNA-seq enabled the characterization of interzonal hepatocytes at a single-cell resolution",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 19,
+      "paper_id": "W3119507732",
+      "title": "scMC learns biological variation through the alignment of multiple single-cell genomics datasets",
+      "abstract_sha256": "4fb3d7ba3a18b6bb3208a84373cdd0b6520b343c131c610497bb2d1501ac1439",
+      "start": 290,
+      "end": 420,
+      "excerpt": "Here, we present an integration method scMC to remove the technical variation while preserving the intrinsic biological variation.",
+      "facet": "short topic",
+      "claim": "preserving biological variation in single-cell RNA-seq batch correction",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 20,
+      "paper_id": "W4297986620",
+      "title": "reComBat: batch-effect removal in large-scale multi-source gene-expression data integration",
+      "abstract_sha256": "45f38d0a4c9ff3c0f985d25f7a0db60352e4139da3ef96aa56f207e0302a632c",
+      "start": 937,
+      "end": 1158,
+      "excerpt": "reComBat fills the gap in batch-correction approaches applicable to large-scale, public omics databases and opens up new avenues for data-driven analysis of complex biological processes beyond the scope of a single study.",
+      "facet": "short topic",
+      "claim": "reComBat fills the gap in batch-correction approaches applicable to large-scale, public omics databases",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 21,
+      "paper_id": "W4297986620",
+      "title": "reComBat: batch-effect removal in large-scale multi-source gene-expression data integration",
+      "abstract_sha256": "45f38d0a4c9ff3c0f985d25f7a0db60352e4139da3ef96aa56f207e0302a632c",
+      "start": 827,
+      "end": 936,
+      "excerpt": "Batch-effects are successfully mitigated while biologically meaningful gene-expression variation is retained.",
+      "facet": "short topic",
+      "claim": "Batch-effects are successfully mitigated while biologically meaningful gene-expression variation is retained",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 22,
+      "paper_id": "W4392242857",
+      "title": "Principled and interpretable alignability testing and integration of single-cell data",
+      "abstract_sha256": "7bf24de3a1b51fc8ed44900f2f7004af67484c6aec905a0276b221e8a983dead",
+      "start": 1379,
+      "end": 1518,
+      "excerpt": "SMAI's interpretability also enables quantification and a deeper understanding of the sources of technical confounders in single-cell data.",
+      "facet": "short topic",
+      "claim": "SMAI's interpretability enables quantification and a deeper understanding of the sources of technical confounders in single-cell data",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 23,
+      "paper_id": "W4392242857",
+      "title": "Principled and interpretable alignability testing and integration of single-cell data",
+      "abstract_sha256": "7bf24de3a1b51fc8ed44900f2f7004af67484c6aec905a0276b221e8a983dead",
+      "start": 881,
+      "end": 1053,
+      "excerpt": "SMAI provides a statistical test to robustly assess the alignability between datasets to avoid misleading inference and is justified by high-dimensional statistical theory.",
+      "facet": "short topic",
+      "claim": "SMAI provides a statistical test to robustly assess the alignability between datasets",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 24,
+      "paper_id": "W3153110198",
+      "title": "RA3 is a reference-guided approach for epigenetic characterization of single cells",
+      "abstract_sha256": "ecb7bf0db57ad9ac22f6a432caa610bc3637343eed54719117847284f445270a",
+      "start": 718,
+      "end": 915,
+      "excerpt": "RA3 simultaneously models (1) the shared biological variation among scCAS data and the reference data, and (2) the unique biological variation in scCAS data that identifies distinct subpopulations.",
+      "facet": "short topic",
+      "claim": "RA3 simultaneously models the shared biological variation among scCAS data and the reference data, and the unique biological variation in scCAS data that identifies distinct subpopulations.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 25,
+      "paper_id": "W3153110198",
+      "title": "RA3 is a reference-guided approach for epigenetic characterization of single cells",
+      "abstract_sha256": "ecb7bf0db57ad9ac22f6a432caa610bc3637343eed54719117847284f445270a",
+      "start": 916,
+      "end": 1055,
+      "excerpt": "We show that RA3 achieves superior performance when used on several scCAS datasets, and on references constructed using various approaches.",
+      "facet": "short topic",
+      "claim": "RA3 achieves superior performance when used on several scCAS datasets, and on references constructed using various approaches.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 26,
+      "paper_id": "W4225731526",
+      "title": "Normalizing and denoising protein expression data from droplet-based single cell profiling",
+      "abstract_sha256": "3746c7688d1b97f04532e320672741803671948bc90d5bb134df5eeb2729224a",
+      "start": 278,
+      "end": 502,
+      "excerpt": "Here we integrate experiments and computational analyses to reveal two major noise sources and develop a method called \"dsb\" (denoised and scaled by background) to normalize and denoise droplet-based protein expression data.",
+      "facet": "short topic",
+      "claim": "the method dsb (denoised and scaled by background) is developed to normalize and denoise droplet-based protein expression data",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 27,
+      "paper_id": "W4225731526",
+      "title": "Normalizing and denoising protein expression data from droplet-based single cell profiling",
+      "abstract_sha256": "3746c7688d1b97f04532e320672741803671948bc90d5bb134df5eeb2729224a",
+      "start": 503,
+      "end": 722,
+      "excerpt": "We discover that protein-specific noise originates from unbound antibodies encapsulated during droplet generation; this noise can thus be accurately estimated and corrected by utilizing protein levels in empty droplets.",
+      "facet": "short topic",
+      "claim": "the technical noise in protein counts can be accurately estimated and corrected by utilizing protein levels in empty droplets",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {},
+  "tokens": 118241,
+  "stop_reason": "read budget"
+}

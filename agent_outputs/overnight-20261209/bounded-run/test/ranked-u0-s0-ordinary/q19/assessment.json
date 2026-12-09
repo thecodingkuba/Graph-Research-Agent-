@@ -1,0 +1,345 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.45,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.\"",
+      "reason": "The excerpt directly supports the finding by stating that the inverse problem is ambiguous, meaning that one measurement can correspond to multiple different sets of parameters, addressing the ambiguity between surface reflectance and lighting.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we propose the robust Retinex model, which additionally considers a noise map compared with the conventional Retinex model, to improve the performance of enhancing low-light images accompanied by intensive noise.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we propose the robust Retinex model, which additionally considers a noise map compared with the conventional Retinex model, to improve the performance of enhancing low-light images accompanied by intensive noise.\"",
+      "reason": "The excerpt directly addresses the proposed robust Retinex model and its improvement in enhancing low-light images with noise, which is relevant to the question of how inverse rendering addresses ambiguity between surface reflectance and lighting. Enhancing a",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Specifically, we use norm to constrain the piece-wise smoothness of the illumination, adopt a fidelity term for gradients of the reflectance to reveal the structure details in low-light images, and make the first attempt to estimate a noise map out of the robust Retinex model.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Specifically, we use norm to constrain the piece-wise smoothness of the illumination, adopt a fidelity term for gradients of the reflectance to reveal the structure details in low-light images, and make the first attempt to estimate a noise map out of the robust Retinex model.",
+      "reason": "The excerpt directly supports the finding by describing how the norm is used to constrain the piece-wise smoothness of the illumination and how the fidelity term is used to reveal structure details in low-light images, addressing the ambiguity between surface,",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "norm",
+          "margin": -9.192743301391602,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the inverse problem is ambiguous, where one measurement can map to multiple different sets of parameters."
+      },
+      {
+        "text": "“In this paper, we propose the robust Retinex model, which additionally considers a noise map compared with the conventional Retinex model, to improve the performance of enhancing low-light images accompanied by intensive noise.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses a robust Retinex model for enhancing low-light images with noise, but it does not address ambiguity between surface reflectance and lighting. The claim and the excerpt are not directly related."
+      },
+      {
+        "text": "“Specifically, we use norm to constrain the piece-wise smoothness of the illumination, adopt a fidelity term for gradients of the reflectance to reveal the structure details in low-light images, and make the first attempt to estimate a noise map out of the robust Retinex model.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing details on how norm is used to constrain the piece-wise smoothness of the illumination, and how a fidelity term is used for gradients of the reflectance to reveal structure details in low-light images. It also mentions the first attempt to create"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Neumann Networks with traditional inverse problem solution methods, measuring improved performance on standard datasets.",
+        "basis": "The sources provide a basis for understanding the linear relationship between saturation and brightness in hazy images, which is a key aspect of inverse rendering. However, they do not directly propose a method to compare Neumann Networks with other,",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Robust Retinex model with conventional Retinex model, measuring improved performance in enhancing low-light images accompanied by intensive noise.",
+        "basis": "The proposal compares Robust Retinex model with conventional Retinex model, focusing on enhancing low-light images with noise. This is a specific application of inverse rendering, which aims to infer the surface reflectance from observed images. The ",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10,
+      14,
+      15,
+      17,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Facial Imaging and Rendering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Inverse Rendering and Surface Reflectance",
+          "plausible": false
+        },
+        "search": {
+          "topic": "surface reflectance estimation and lighting modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Inverse Rendering and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "surface reflectance estimation and lighting modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Inverse Rendering and Low-Light Image Enhancement",
+          "plausible": false
+        },
+        "search": {
+          "topic": "surface reflectance estimation and lighting modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "surface reflectance estimation and lighting modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Inverse Rendering and Surface Reflectance",
+          "plausible": false
+        },
+        "search": {
+          "topic": "surface reflectance estimation and lighting modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Inverse Rendering and Ambiguity in Lighting and Surface Reflectance",
+          "plausible": true
+        },
+        "search": {
+          "topic": "surface reflectance estimation and lighting modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Inverse Rendering and Face Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Light Field Reconstruction and Inverse Rendering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Image Enhancement and Lighting",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Inverse Rendering and Gendered Pronouns",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Inverse Rendering and Surface Reflectance",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Inverse Rendering and Image Enhancement",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Inverse Rendering and Land Cover Classification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Inverse rendering and deep learning in imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Neumann Networks and Inverse Rendering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "inverse rendering and surface reflectance estimation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "inverse-rendering",
+  "query": "How does inverse rendering address ambiguity between surface reflectance and lighting?",
+  "index": 19,
+  "arm": "ranked",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": null
+}

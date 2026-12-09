@@ -1,0 +1,372 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Based on the recent success of recurrent neural networks for time series domains, we propose a generic deep framework for activity recognition based on convolutional and LSTM recurrent units, which: (i) is suitable for multimodal wearable sensors; (ii) can perform sensor fusion naturally; (iii) does not require expert knowledge in designing features; and (iv) explicitly models the temporal dynamics of feature activations.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"can perform sensor fusion naturally;\"'}",
+      "reason": "The excerpt mentions that the framework can perform sensor fusion naturally, but it does not specify which fusion strategies are used or how they preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our results show that the framework can be applied to homogeneous sensor modalities, but can also fuse multimodal sensors to improve performance.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"Our results show that the framework can be applied to homogeneous sensor modalities, but can also fuse multimodal sensors to improve performance.\"",
+      "reason": "The excerpt directly supports the finding by stating that the framework can be applied to homogeneous sensor modalities and also fused with multimodal sensors to improve performance.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.\"",
+      "reason": "The excerpt directly supports the finding by stating that the bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is a fusion strategy that preserves prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classifier-level sensor fusion technique",
+          "margin": -9.510004043579102,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“By analyzing the accuracy of each sensor on different types of activity, we elaborate custom weights for multimodal sensor fusion that reflect the characteristic of individual activities.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"By analyzing the accuracy of each sensor on different types of activity, we elaborate custom weights for multimodal sensor fusion that reflect the characteristic of individual activities.\"",
+      "reason": "The excerpt directly supports the finding by stating that custom weights are elaborated based on the accuracy of each sensor for different types of activities, which preserves prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Based on the recent success of recurrent neural networks for time series domains, we propose a generic deep framework for activity recognition based on convolutional and LSTM recurrent units, which: (i) is suitable for multimodal wearable sensors; (ii) can perform sensor fusion naturally; (iii) does not require expert knowledge in designing features; and (iv) explicitly models the temporal dynamics of feature activations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing a generic deep framework for activity recognition that is suitable for multimodal wearable sensors, can perform sensor fusion naturally, does not require expert knowledge in designing features, and explicitly models the temporal dynamics of the f"
+      },
+      {
+        "text": "“Our results show that the framework can be applied to homogeneous sensor modalities, but can also fuse multimodal sensors to improve performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the framework can be applied to homogeneous sensor modalities and also fused with multimodal sensors to improve performance."
+      },
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is one of the fusion strategies mentioned in the claim."
+      },
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model combining class-probabilities from multiple sensor modalities can improve classification performance, which is equivalent to preserving prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“By analyzing the accuracy of each sensor on different types of activity, we elaborate custom weights for multimodal sensor fusion that reflect the characteristic of individual activities.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that custom weights for multimodal sensor fusion are developed based on the accuracy of each sensor on different types of activity, which is consistent with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare soft feature fusion with hard-fusion methods, measuring improved recognition performance.",
+        "basis": "The sources provide a basis for the proposed method, but the suggestion is not clearly tentative in its stated setting.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare custom weights for multimodal sensor fusion with standard weights, measuring enhanced accuracy for different types of activity.",
+        "basis": "The source text provides a basis for the proposed method by suggesting the use of custom weights for multimodal sensor fusion based on the accuracy of each sensor on different types of activity.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      15,
+      16
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Neural Networks and Multimodal Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Cross-modality learning and sensor data fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Learning and Data Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Federated Learning and Data Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Unified Multi-Modal Image Synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "multi-modality data integration and prediction quality preservation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Human Activity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Computer Vision and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Skeleton-Based Action Recognition",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Drug-Target Affinity Prediction and Fusion Strategies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques for multimodal sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Human Skeleton Tracking and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques for multimodal sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "sensor fusion and incomplete data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques for multimodal sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Deep learning and sensor data analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor modality-specific fusion techniques for multimodal sensor data",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "sensor-fusion",
+  "query": "What fusion strategies preserve prediction quality under incomplete sensor modalities?",
+  "index": 13,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

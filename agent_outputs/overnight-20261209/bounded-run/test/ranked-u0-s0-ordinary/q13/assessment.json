@@ -1,0 +1,371 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity between irrelevant instances.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity",
+      "reason": "The excerpt directly supports the finding by stating that COCOA is a self-supervised model designed to learn quality representations from multisensor data by computing cross-correlation and minimizing similarity between irrelevant instances. This aligns with a",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Cross mOdality COntrastive leArning",
+          "margin": -8.722023010253906,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We show that COCOA achieves superior classification performance to all other approaches.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We show that COCOA achieves superior classification performance to all other approaches.\"",
+      "reason": "The excerpt directly supports the finding by stating that COCOA achieves superior classification performance, which is a form of preserving prediction quality.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.\"",
+      "reason": "The excerpt directly supports the finding by stating that the bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is a fusion strategy that preserves prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.\"",
+      "reason": "The excerpt directly supports the finding by stating the proposed hybrid fusion scheme and the resulting accuracy of 96%.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In order to achieve an effective and responsive classification, a decision tree based on multisensor data-stream is applied fusing data coming from embedded sensors on the smartphone and environmental sensors before processing the RSS stream.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"In order to achieve an effective and responsive classification, a decision tree based on multisensor data-stream is applied fusing data coming from embedded sensors on the smartphone and environmental sensors before processing the RSS stream.\"",
+      "reason": "The excerpt directly states that a decision tree is used to fuse data from embedded smartphone sensors and environmental sensors, which is a fusion strategy that preserves prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity between irrelevant instances.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing COCOA as a self-supervised model that learns quality representations from multisensor data using a novel objective function based on cross-correlation and minimizing similarity between irrelevant instances."
+      },
+      {
+        "text": "“We show that COCOA achieves superior classification performance to all other approaches.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that COCOA achieves superior classification performance to all other approaches, which is relevant to the question about fusion strategies preserving prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is one of the fusion strategies mentioned in the claim."
+      },
+      {
+        "text": "“A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a novel hybrid fusion scheme that achieves approximately 96% accuracy in identifying continuous activities and fall events."
+      },
+      {
+        "text": "“In order to achieve an effective and responsive classification, a decision tree based on multisensor data-stream is applied fusing data coming from embedded sensors on the smartphone and environmental sensors before processing the RSS stream.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a decision tree based on multisensor data fusion is applied to smartphone and environmental sensor data before processing RSS stream, which aligns with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Bi-LSTM Network with Reservoir Computing, measuring classification performance.",
+        "basis": "The sources suggest a comparison between Bi-LSTM and Reservoir Computing for fusion strategies, which aligns with the proposed experiment.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Channel Equalization with Original HOG and modified HOG, measuring false positive rates.",
+        "basis": "The sources suggest comparing fusion strategies, but do not explicitly mention Channel Equalization, Original HOG, or modified HOG. The sources focus on multi-modal fusion strategies and their effectiveness, not on specific fusion methods like those,",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      17
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Cross-modality learning and sensor data fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Human Activity Recognition using Wearable Sensors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Learning and Data Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Cross-Modality Fusion and Interaction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Data Fusion and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Semantic scene understanding and sensor modalities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Cross-Modal Fusion and Sensor Modality Impact on Prediction Quality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Wearable Sensors and Stress Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Image Synthesis and Modality Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "multi-modality data integration and prediction quality preservation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Human activity recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion techniques for incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Robot Navigation and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Unified Multi-Modal Landmark Tracking for Tightly Coupled Lidar-Visual-Inertial Odometry",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion and incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Deep learning and sensor data analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Fall Detection and Sensor Modalities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Medical image fusion and synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and incomplete data",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "sensor-fusion",
+  "query": "What fusion strategies preserve prediction quality under incomplete sensor modalities?",
+  "index": 13,
+  "arm": "ranked",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": null
+}

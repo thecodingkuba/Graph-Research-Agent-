@@ -1,0 +1,372 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Hence, many algorithms, such as knowledge distillation, focus on how to preserving their versatility and generalization after compression.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Hence, many algorithms, such as knowledge distillation, focus on how to preserving their versatility and generalization after compression.",
+      "reason": "The excerpt directly supports the finding by stating that algorithms like knowledge distillation aim to preserve versatility and generalization after compression, which aligns with the idea of retaining prediction quality while reducing inference cost.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "compression",
+          "margin": -3.6223385334014893,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Our first claim is that online distillation enables us to use extra parallelism to fit very large datasets about twice as fast.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"Our first claim is that online distillation enables us to use extra parallelism to fit very large datasets about twice as fast.\"",
+      "reason": "The excerpt directly supports the finding by stating that online distillation allows fitting large datasets twice as fast by using extra parallelism.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“With 10 distinct participants, the final test accuracy of each model on average receives a 20% gain on top of what's possible without collaboration and is only a few percent lower than the performance each model would have obtained if all private datasets were pooled and made directly available for all participants.”",
+      "refs": [
+        18
+      ],
+      "direct": false,
+      "witness": "\"With 10 distinct participants, the final test accuracy of each model on average receives a 20% gain on top of what's possible without collaboration and is only a few percent lower than the performance each model would have obtained if all private datasets were pooled and made directly available for all participants.\"",
+      "reason": "The excerpt directly supports the finding by providing a specific example of a 20% gain in accuracy with 10 participants, while also noting that the performance is only a few percent lower than if all datasets were pooled.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Extensive experiments, on Federated image classification and language modeling problems, at different levels of data heterogeneity, demonstrate that our method can reduce the amount of communication necessary to achieve fixed performance targets by more than two orders of magnitude when compared to FD, and by more than four orders of magnitude when compared to parameter averaging based techniques like Federated Averaging.”",
+      "refs": [
+        23
+      ],
+      "direct": false,
+      "witness": "\"Extensive experiments, on Federated image classification and language modeling problems, at different levels of data heterogeneity, demonstrate that our method can reduce the amount of communication necessary to achieve fixed performance targets by more than two orders of magnitude when compared to FD, and by more than four orders of magnitude when compared",
+      "reason": "The excerpt directly supports the finding by providing specific experimental results showing a reduction in communication necessary for achieving fixed performance targets, both compared to FD and parameter averaging techniques.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“GPT-4) with up to 98% cost reduction or improve the accuracy over GPT-4 by 4% with the same cost.”",
+      "refs": [
+        26
+      ],
+      "direct": false,
+      "witness": "\"GPT-4) with up to 98% cost reduction or improve the accuracy over GPT-4 by 4% with the same cost.\"",
+      "reason": "The excerpt directly supports the finding by stating that GPT-4 can have up to 98% cost reduction or an improvement of 4% in accuracy with the same cost.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Hence, many algorithms, such as knowledge distillation, focus on how to preserving their versatility and generalization after compression.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that algorithms like knowledge distillation focus on preserving versatility and generalization after compression, which is relevant to the question of how model distillation reduces inference cost while retaining prediction quality."
+      },
+      {
+        "text": "“Our first claim is that online distillation enables us to use extra parallelism to fit very large datasets about twice as fast.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that online distillation enables fitting very large datasets about twice as fast, which is relevant to reducing inference cost while retaining prediction quality."
+      },
+      {
+        "text": "“With 10 distinct participants, the final test accuracy of each model on average receives a 20% gain on top of what's possible without collaboration and is only a few percent lower than the performance each model would have obtained if all private datasets were pooled and made directly available for all participants.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing empirical evidence that with 10 distinct participants, the final test accuracy of each model increases by 20% compared to non-collaborative scenarios, and is only a few percent lower than if all private datasets were pooled and made available to all participants."
+      },
+      {
+        "text": "“Extensive experiments, on Federated image classification and language modeling problems, at different levels of data heterogeneity, demonstrate that our method can reduce the amount of communication necessary to achieve fixed performance targets by more than two orders of magnitude when compared to FD, and by more than four orders of magnitude when compared to parameter averaging based techniques like Federated Averaging.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing experimental evidence that the method reduces communication necessary to achieve fixed performance targets by more than two orders of magnitude compared to Federated Distillation (FD) and by more than four orders of magnitude compared to Federated Averaging."
+      },
+      {
+        "text": "“GPT-4) with up to 98% cost reduction or improve the accuracy over GPT-4 by 4% with the same cost.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that GPT-4 can have up to 98% cost reduction or a 4% improvement in accuracy with the same cost."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Selective-FD with FL without selective knowledge sharing, measuring reduced privacy risks and improved performance with fewer labeled/unlabeled training examples.",
+        "basis": "The proposal draws on the concept of model distillation (FD) and selective knowledge sharing from the source text.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare CFD with traditional FD and parameter averaging, measuring reduced communication overhead by more than two orders of magnitude.",
+        "basis": "The proposal draws on extensive experiments in federated learning, which are mentioned in the sources. However, the sources do not explicitly compare CFD with traditional FD and parameter averaging. The proposal is tentative as it suggests a method (",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      11,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Model Compression and Efficient Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Convolutional Neural Networks (ConvNets) and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "model distillation and federated learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Distillation-Based Semi-Supervised Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Model Distillation and Fine-tuning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Federated Learning and Model Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Semisupervised Federated-Learning-Based Intrusion Detection Method for Internet of Things",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Neural Network Training and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Model Distillation and Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Model distillation and compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Federated Learning and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Machine Learning and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Large Language Models and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Machine Learning and Model Optimization",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Natural Language Processing and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Model Distillation and Inference Optimization",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "model-compression",
+  "query": "How does model distillation reduce inference cost while retaining prediction quality?",
+  "index": 0,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

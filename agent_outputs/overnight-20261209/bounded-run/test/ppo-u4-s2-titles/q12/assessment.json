@@ -1,0 +1,393 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“To enable robustness to missing modalities, we propose a simple and parameter-efficient adaptation procedure for pretrained multimodal networks.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "To enable robustness to missing modalities, we propose a simple and parameter-efficient adaptation procedure for pretrained multimodal networks.",
+      "reason": "The excerpt directly supports the finding by stating that a simple and parameter-efficient adaptation procedure is proposed to enable robustness to missing modalities in pretrained multimodal networks.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "adaptation procedure",
+          "margin": -3.7358193397521973,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In particular, we exploit modulation of intermediate features to compensate for the missing modalities.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"In particular, we exploit modulation of intermediate features to compensate for the missing modalities.\"",
+      "reason": "The excerpt directly supports the finding by stating that modulation of intermediate features is used to compensate for missing modalities, which answers how multimodal models handle unreliable or missing sensors.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.”",
+      "refs": [
+        8
+      ],
+      "direct": true,
+      "witness": "MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.",
+      "reason": "The excerpt directly supports the finding by stating that MultiVI creates a joint representation that can handle missing or unreliable data from different modalities.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "joint representation",
+          "margin": 2.644653797149658,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“To deal with missing modalities, researchers focused on meaningful joint multimodal representation learning during cross-modal missing modality imagination.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "To deal with missing modalities, researchers focused on meaningful joint multimodal representation learning during cross-modal missing modality imagination.",
+      "reason": "The excerpt directly supports the finding by explaining how multimodal models handle missing or unreliable data through joint multimodal representation learning.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "joint multimodal representation learning",
+          "margin": -1.974428415298462,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“To this end, we introduce the concept of a modality-invariant feature into the missing modality imagination network, which contains two key modules: 1) a novel contrastive learning-based module to extract modality-invariant features under full modalities; 2) a robust imagination module based on imagined invariant features to reconstruct missing information under missing conditions.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "To this end, we introduce the concept of a modality-invariant feature into the missing modality imagination network, which contains two key modules: 1) a novel contrastive learning-based module to extract modality-invariant features under full modalities; 2) a robust imagination module based on imagined invariant features to reconstruct missing information.",
+      "reason": "The excerpt directly supports the finding by explaining the concept of modality-invariant features and the two key modules involved in the multimodal model, which address the issue of unreliable or missing sensors.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“To enable robustness to missing modalities, we propose a simple and parameter-efficient adaptation procedure for pretrained multimodal networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a simple and parameter-efficient adaptation procedure is proposed for pretrained multimodal networks to enable robustness to missing modalities."
+      },
+      {
+        "text": "“In particular, we exploit modulation of intermediate features to compensate for the missing modalities.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that modulation of intermediate features is used to compensate for missing modalities, which is exactly what the claim suggests."
+      },
+      {
+        "text": "“MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that MultiVI creates a joint representation that allows analysis of all modalities, including for cells with missing data."
+      },
+      {
+        "text": "“To deal with missing modalities, researchers focused on meaningful joint multimodal representation learning during cross-modal missing modality imagination.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that researchers focus on meaningful joint multimodal representation learning when dealing with missing modalities, which is equivalent to saying that multimodal models combine measurements when one sensor is unreliable or missing."
+      },
+      {
+        "text": "“To this end, we introduce the concept of a modality-invariant feature into the missing modality imagination network, which contains two key modules: 1) a novel contrastive learning-based module to extract modality-invariant features under full modalities; 2) a robust imagination module based on imagined invariant features to reconstruct missing information under missing conditions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by introducing a modality-invariant feature and describing two key modules: a contrastive learning-based module and a robust imagination module, which are consistent with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Contrastive Learning Based Modality-Invariant Feature Acquisition for Robust Multimodal Emotion Recognition With Missing Modalities with traditional imputation techniques, measuring improved robustness and accuracy in emotion recognition with missing modalities.",
+        "basis": "The proposal draws on the concept of contrastive learning and modality-invariant feature acquisition from the provided sources, suggesting a method to improve robustness and accuracy in emotion recognition when modalities are missing.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare Unified Multi-Modal Image Synthesis for Missing Modality Imputation with generative adversarial networks, measuring synthesis of missing modalities from available ones.",
+        "basis": "The proposal draws on the sources' mention of using modulation of intermediate features and a generative adversarial architecture to synthesize missing modalities.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      10,
+      18,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Robust Multimodal Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Multimodal Data and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal models and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal models and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Modeling Missing Data in Clinical Time Series",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal models and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Multitask prediction methods and missing data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration and Sensor Reliability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "single-cell multiomics integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration and Sensor Reliability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Multimodal Deep Learning and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal models and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Multimodal Models and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal models and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "multimodal models and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration and Sensor Reliability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Multi-Objective Feature Selection With Missing Data in Classification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "multimodal models and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "multi-modal data integration and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal models and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Multimodal sensor data and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal models and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Multimodal Data and Missing Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal models and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Multimodal Sensor Fusion and Data Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration and Sensor Reliability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Anomaly Detection and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration and Sensor Reliability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Microarray Data Imputation and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration and Sensor Reliability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Multimodal Emotion Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal models and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "multi-omic studies and sensor reliability",
+          "plausible": false
+        },
+        "search": {
+          "topic": "multimodal emotion recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Multimodal Person Reidentification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "multimodal emotion recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Multimodal data fusion and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration and Sensor Reliability",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.”",
+        "refs": [
+          8
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the contrastive learning-based module in the MMFDL model contribute to the robustness of multimodal emotion recognition with missing modalities?",
+      "What is the role of the modality-invariant feature in the MMFDL model for drug property prediction?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "sensor-fusion",
+  "query": "How do multimodal models combine measurements when one sensor is unreliable or missing?",
+  "index": 12,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

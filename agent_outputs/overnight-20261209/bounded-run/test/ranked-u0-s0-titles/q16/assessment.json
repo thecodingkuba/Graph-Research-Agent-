@@ -1,0 +1,375 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We show that our approach is highly accurate on simulated data, often outperforming traditional methods, and is remarkably robust to bias-inducing regions of parameter space such as the Felsenstein zone and the Farris zone.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "We show that our approach is highly accurate on simulated data, often outperforming traditional methods, and is remarkably robust to bias-inducing regions of parameter space such as the Felsenstein zone and the Farris zone.",
+      "reason": "The excerpt directly supports the finding by stating that the approach is highly accurate and robust to specific regions of parameter space, which is relevant to how reconstruction methods infer evolutionary tree topology from aligned sequence observations.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "simulated data",
+          "margin": -3.834860324859619,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Thus, we show MSA methodological differences can affect the quality of reconstructions and propose MSA methods should be selected with care to accurately determine ancestral states with confidence.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "Thus, we show MSA methodological differences can affect the quality of reconstructions and propose MSA methods should be selected with care to accurately determine ancestral states with confidence.",
+      "reason": "The excerpt directly supports the finding by stating that differences in Multiple Sequence Alignment (MSA) methods can impact the quality of ancestral sequence reconstructions, and it recommends careful selection of MSA methods to ensure accurate ancestral inf",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "accurately determine ancestral states with confidence",
+          "margin": -2.2371461391448975,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“It has also been shown to outperform common filtering schemes like Gblocks or trimAl when doing MSA post-processing prior to phylogenetic tree reconstruction.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"It has also been shown to outperform common filtering schemes like Gblocks or trimAl when doing MSA post-processing prior to phylogenetic tree reconstruction.\"",
+      "reason": "The excerpt directly supports the finding by stating that TCS outperforms Gblocks and trimAl in the context of multiple sequence alignment (MSA) post-processing before phylogenetic tree reconstruction.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In real data we found that highly conserved core genes, such as those involved in translation, gave an inaccurate tree topology, whereas genes involved in recombination events gave inaccurate branch lengths.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"In real data we found that highly conserved core genes, such as those involved in translation, gave an inaccurate tree topology, whereas genes involved in recombination events gave inaccurate branch lengths.\"",
+      "reason": "The excerpt directly supports the finding by providing specific examples of genes (translation and recombination) and their effects on tree topology and branch lengths in real data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We prove that maximum likelihood phylogenetic inference is consistent on gapped multiple sequence alignments (MSAs) as long as substitution rates across each edge are greater than zero, under mild assumptions on the structure of the alignment.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"We prove that maximum likelihood phylogenetic inference is consistent on gapped multiple sequence alignments (MSAs) as long as substitution rates across each edge are greater than zero, under mild assumptions on the structure of the alignment.\"",
+      "reason": "The excerpt directly supports the finding by stating that maximum likelihood phylogenetic inference is consistent on gapped multiple sequence alignments as long as substitution rates across each edge are greater than zero, under mild assumptions on the structr",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We show that our approach is highly accurate on simulated data, often outperforming traditional methods, and is remarkably robust to bias-inducing regions of parameter space such as the Felsenstein zone and the Farris zone.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the approach is highly accurate on simulated data and robust to bias-inducing regions like the Felsenstein zone and the Farris zone, which are relevant to the question of reconstruction methods inferring evolutionary tree topology from aligned"
+      },
+      {
+        "text": "“Thus, we show MSA methodological differences can affect the quality of reconstructions and propose MSA methods should be selected with care to accurately determine ancestral states with confidence.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that differences in MSA (Multiple Sequence Alignment) methods can affect the quality of ancestral sequence reconstructions and that MSA methods should be carefully selected to accurately determine ancestral states."
+      },
+      {
+        "text": "“It has also been shown to outperform common filtering schemes like Gblocks or trimAl when doing MSA post-processing prior to phylogenetic tree reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that TCS (presumably a multiple sequence alignment method) outperforms common filtering schemes like Gblocks or trimAl when used for post-processing in phylogenetic tree reconstruction."
+      },
+      {
+        "text": "“In real data we found that highly conserved core genes, such as those involved in translation, gave an inaccurate tree topology, whereas genes involved in recombination events gave inaccurate branch lengths.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that highly conserved core genes, such as those involved in translation, give an inaccurate tree topology, which matches the claim."
+      },
+      {
+        "text": "“We prove that maximum likelihood phylogenetic inference is consistent on gapped multiple sequence alignments (MSAs) as long as substitution rates across each edge are greater than zero, under mild assumptions on the structure of the alignment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proving that maximum likelihood phylogenetic inference is consistent on gapped multiple sequence alignments (MSAs) as long as substitution rates across each edge are greater than zero, under mild assumptions on the structure of the alignment."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Muscle5 with traditional methods, measuring highly accurate on simulated data, often outperforming traditional methods, and is remarkably robust to bias-inducing regions of parameter.",
+        "basis": "The excerpt provides a basis for the proposed method by describing Muscle5 and its construction of an ensemble of alignments with diverse biases.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare GHOST model with traditional methods, measuring accurately recover the tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method by showing that the GHOST model can accurately recover tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences. It also demonstrates the",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Sequence Alignment and Phylogenetic Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "phylogeny reconstruction and next-generation sequencing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "ancestral sequence reconstruction and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Multiple Sequence Alignment and Phylogeny Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "ancestral sequence reconstruction and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "phylogenetic reconstruction methods and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "ancestral sequence reconstruction and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "genomics and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "ancestral sequence reconstruction and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "ancestral sequence reconstruction and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "phylogenetics and ancestral sequence reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Maximum Likelihood Phylogenetic Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Phylogenomics and evolutionary inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "evolutionary genomics and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Species Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "phylogenetic tree topology and reconstruction methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "phylogenetic-inference",
+  "query": "How do reconstruction methods infer evolutionary tree topology from aligned sequence observations?",
+  "index": 16,
+  "arm": "ranked",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": null
+}

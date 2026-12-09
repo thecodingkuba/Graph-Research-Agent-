@@ -1,0 +1,341 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.65,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Unlike analytical methods for which the problem is explicitly defined and domain-knowledge carefully engineered into the solution, deep neural networks (DNNs) do not benefit from such prior knowledge and instead make use of large data sets to learn the unknown solution to the inverse problem.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Unlike analytical methods for which the problem is explicitly defined and domain-knowledge carefully engineered into the solution, deep neural networks (DNNs) do not benefit from such prior knowledge and instead make use of large data sets to learn the unknown solution to the inverse problem.\"",
+      "reason": "The excerpt directly supports the finding by explaining how deep neural networks (DNNs) address ambiguity in inverse rendering problems by learning the unknown solution from large data sets, rather than relying on prior domain knowledge.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We describe how this highly underconstrained problem is made tractable by dividing the full inference into smaller tasks, which are addressed by dedicated neural networks.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "We describe how this highly underconstrained problem is made tractable by dividing the full inference into smaller tasks, which are addressed by dedicated neural networks.",
+      "reason": "The excerpt directly supports the finding by explaining how inverse rendering tackles the ambiguity between surface reflectance and lighting by breaking the problem into smaller, manageable tasks solved by neural networks.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "dedicated neural networks",
+          "margin": -9.042896270751953,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“With the inferred reflectance and geometry data, we demonstrate the rendering of high-fidelity 3D avatars from a variety of subjects captured under different lighting conditions.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"With the inferred reflectance and geometry data, we demonstrate the rendering of high-fidelity 3D avatars from a variety of subjects captured under different lighting conditions.\"",
+      "reason": "The excerpt directly supports the finding by showing how inferred reflectance and geometry data can be used to render high-fidelity 3D avatars under various lighting conditions, addressing the ambiguity between surface reflectance and lighting.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Unlike analytical methods for which the problem is explicitly defined and domain-knowledge carefully engineered into the solution, deep neural networks (DNNs) do not benefit from such prior knowledge and instead make use of large data sets to learn the unknown solution to the inverse problem.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that deep neural networks (DNNs) do not benefit from prior knowledge and instead learn the unknown solution to inverse problems using large data sets, which is relevant to how inverse rendering addresses ambiguity between surface reflectance and lighting."
+      },
+      {
+        "text": "“We describe how this highly underconstrained problem is made tractable by dividing the full inference into smaller tasks, which are addressed by dedicated neural networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the highly underconstrained problem is made tractable by dividing the full inference into smaller tasks, which are addressed by dedicated neural networks."
+      },
+      {
+        "text": "“With the inferred reflectance and geometry data, we demonstrate the rendering of high-fidelity 3D avatars from a variety of subjects captured under different lighting conditions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that inferred reflectance and geometry data can be used to render high-fidelity 3D avatars under different lighting conditions, which is relevant to addressing the ambiguity between surface reflectance and lighting."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Inverse rendering with Analytical methods, measuring High-fidelity 3D avatars from unconstrained images.",
+        "basis": "The proposal draws inspiration from the Neumann series and Neumann network architecture mentioned in the sources, suggesting a methodological connection.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Neumann Networks with Traditional methods, measuring Improved performance on standard datasets.",
+        "basis": "The source text suggests an inverse rendering method but does not provide a specific basis for the proposed Neumann Networks or their comparison with traditional methods.",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      9,
+      10,
+      11,
+      14,
+      15,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Inverse Rendering and Molecular Design",
+          "plausible": true
+        },
+        "search": {
+          "topic": "surface reflectance estimation in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "image processing and computer vision",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Inverse Rendering and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Inverse Rendering and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Inverse rendering and deep learning in imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Inverse Rendering and Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "inverse rendering and deep learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Inverse Rendering and Low-Light Image Enhancement",
+          "plausible": false
+        },
+        "search": {
+          "topic": "inverse rendering and surface reflectance",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "protein structural domains",
+          "plausible": false
+        },
+        "search": {
+          "topic": "inverse rendering and surface reflectance",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Inverse Rendering and Ambiguity in Surface Reflectance and Lighting",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Facial Imaging and Rendering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "inverse rendering and surface reflectance",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Low-Light Image Enhancement",
+          "plausible": false
+        },
+        "search": {
+          "topic": "inverse rendering and surface reflectance",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "inverse rendering and surface reflectance",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Neumann Networks and Inverse Rendering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Inverse Rendering and Imaging Inverse Problems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "inverse rendering and surface reflectance",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Inverse Rendering and Ambiguity in Lighting and Surface Reflectance",
+          "plausible": true
+        },
+        "search": {
+          "topic": "inverse rendering and surface reflectance",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Inverse Rendering and Protein Representation Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "inverse rendering and ambiguity resolution",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "inverse-rendering",
+  "query": "How does inverse rendering address ambiguity between surface reflectance and lighting?",
+  "index": 19,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}
