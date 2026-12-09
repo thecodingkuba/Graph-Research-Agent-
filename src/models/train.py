@@ -16,9 +16,11 @@ paper is used. A 2-layer encoder then sees query -> similar papers -> their refe
 from __future__ import annotations
 
 import copy
+import json
 import logging
 import time
 from dataclasses import dataclass
+from pathlib import Path
 
 import torch
 import torch.nn.functional as F
@@ -116,7 +118,8 @@ def make_score_fn_factory(model: LinkModel, data: Data, graphs: dict[int, YearGr
 def train(model: LinkModel, data: Data, splits: dict, labels: Tensor, *, epochs: int = 50,
           lr: float = 1e-3, weight_decay: float = 1e-5, batch_size: int = 1024, num_neg: int = 5,
           neg_cross_frac: float = 0.5, direction: str = "undirected", eval_every: int = 1,
-          patience: int = 5, seed: int = 0, device: str = "cpu", query_knn: int = 0) -> dict:
+          patience: int = 5, seed: int = 0, device: str = "cpu", query_knn: int = 0,
+          checkpoint_dir: Path | None = None) -> dict:
     """Train on splits['tasks']['train'], select on val full-ranking MRR. Returns history + best state."""
     torch.manual_seed(seed)
     gen = torch.Generator().manual_seed(seed)
@@ -130,7 +133,20 @@ def train(model: LinkModel, data: Data, splits: dict, labels: Tensor, *, epochs:
     make_score = make_score_fn_factory(model, data, graphs, device)
 
     history, best, best_state, bad = [], -1.0, None, 0
-    for epoch in range(1, epochs + 1):
+    if checkpoint_dir is not None:
+        if str(device) != "cpu":
+            raise ValueError("Epoch recovery currently supports CPU fits")
+        path = checkpoint_dir / "fit-state.pt"
+        if path.exists():
+            saved = torch.load(path, map_location="cpu", weights_only=True)
+            model.load_state_dict(saved["model"])
+            opt.load_state_dict(saved["optimizer"])
+            gen.set_state(saved["sampler_rng"])
+            torch.set_rng_state(saved["torch_rng"])
+            history, best, best_state, bad = (saved[k] for k in ("history","best","best_state","bad"))
+    for epoch in range(len(history) + 1, epochs + 1):
+        if patience and bad >= patience:
+            break
         t0 = time.time()
         model.train()
         # One epoch = every training positive once, in minibatches drawn from a single year.
@@ -165,6 +181,15 @@ def train(model: LinkModel, data: Data, splits: dict, labels: Tensor, *, epochs:
             else:
                 bad += 1
         history.append(rec)
+        if checkpoint_dir is not None:
+            tmp = checkpoint_dir / "fit-state.tmp"
+            torch.save(dict(model=model.state_dict(), optimizer=opt.state_dict(), sampler_rng=gen.get_state(),
+                            torch_rng=torch.get_rng_state(), history=history, best=best,
+                            best_state=best_state, bad=bad), tmp)
+            tmp.replace(path)
+            tmp = checkpoint_dir / "fit-history.tmp"
+            tmp.write_text(json.dumps(history, indent=2))
+            tmp.replace(checkpoint_dir / "fit-history.json")
         log.info("epoch %d  " + "  ".join(f"{k} {v:.4f}" for k, v in rec.items() if k != "epoch"
                                           and v is not None), epoch)
         if patience and bad >= patience:

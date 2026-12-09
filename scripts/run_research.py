@@ -1,0 +1,144 @@
+"""Run the research agent using a single query; optional flags support reproducible experiments."""
+
+import argparse
+import sys
+import shutil
+import os
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+import torch
+from src.research.language import LanguageModel, local_endpoint
+from src.research.policy import Selector
+from src.research.retrieval import Corpus, CONTROLLERS, RANKERS
+from src.research.session import run_session, save_json, render
+from src.research.quality import review_and_retry
+from src.research.publication import qualify_brief, render_scope
+
+
+def corpus_args(parser):
+    parser.add_argument("--data-dir", type=Path, default=ROOT / "data/processed_50k")
+    parser.add_argument("--checkpoint", type=Path)
+    parser.add_argument("--walk-index", type=Path)
+    parser.add_argument("--cutoff", type=int)
+
+
+def load_corpus(args, method):
+    path = args.checkpoint
+    if path is None and (method.startswith("gnn") or method.startswith(("sage-", "gat-", "mlp-"))):
+        run = "mlp_deg_s0" if method.startswith("mlp-") else "sage_deg_knn100_s0"
+        if method.startswith("gat-"):
+            run = "s8k_gat_deg"
+        path = ROOT / "runs" / run
+    corpus = Corpus(args.data_dir, checkpoint=path, walk_file=args.walk_index, cutoff=args.cutoff)
+    if method.startswith("gnn") and corpus.kind != "sage":
+        raise ValueError("The GNN controller requires a GraphSAGE checkpoint")
+    return corpus
+
+
+def load_selector(path):
+    bundle = torch.load(path, map_location="cpu", weights_only=True)
+    if bundle["schema"] != "paper-selector-v1":
+        raise ValueError("Unrecognized PPO checkpoint")
+    model = Selector().eval()
+    model.load_state_dict(bundle["model"])
+    return model
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("query")
+    p.add_argument(
+        "--retrieval",
+        choices=(
+            "dense-v1",
+            "hybrid-v2",
+            "screened-v3",
+            "focused-v4",
+            "concept-v5",
+            "topic-v6",
+            "grounded-v7",
+        ),
+    )
+    p.add_argument("--method", choices=CONTROLLERS + RANKERS, default="gnn")
+    p.add_argument("--policy", type=Path, help="trained PPO checkpoint")
+    p.add_argument("--reads", type=int, default=10)
+    p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--fixed-budget", action="store_true")
+    p.add_argument("--out", type=Path)
+    corpus_args(p)
+    args = p.parse_args()
+    if args.retrieval:
+        os.environ["RESEARCH_RETRIEVAL"] = args.retrieval
+    elif args.policy and "RESEARCH_RETRIEVAL" not in os.environ:
+        meta = torch.load(args.policy, map_location="cpu", weights_only=True)
+        os.environ["RESEARCH_RETRIEVAL"] = meta.get("retrieval_protocol", "dense-v1")
+    os.environ.setdefault("RESEARCH_RETRIEVAL", "grounded-v7")
+    args.retrieval = os.environ["RESEARCH_RETRIEVAL"]
+    torch.set_num_threads(4)
+    corpus = load_corpus(args, args.method)
+    policy = load_selector(args.policy) if args.policy else None
+    out = args.out or ROOT / "agent_outputs/research_runs" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+    out.mkdir(parents=True, exist_ok=False)
+    save_json(out / "config.json", {k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()})
+    checked = corpus.protocol in (
+        "screened-v3",
+        "focused-v4",
+        "concept-v5",
+        "topic-v6",
+        "grounded-v7",
+    ) and args.method in (
+        "gnn",
+        "text",
+        "citation",
+        "walk",
+    )
+    first = out / "original" if checked else out
+    first.mkdir(exist_ok=True)
+    with local_endpoint() as endpoint:
+        llm = LanguageModel(endpoint, cache_dir=out / "llm-cache" if checked else None)
+        state, _ = run_session(
+            corpus,
+            llm,
+            args.query,
+            args.method,
+            args.reads,
+            policy=policy,
+            fixed_budget=args.fixed_budget,
+            seed=args.seed,
+            output=first,
+        )
+        if checked:
+            result = review_and_retry(state, corpus, llm, out / "review", policy)
+            selected = result["selected"]
+            if selected:
+                source = first if selected == "original" else out / "review" / selected
+                if corpus.protocol == "grounded-v7":
+                    import json
+
+                    reviewed = qualify_brief(json.loads((source / "trace.json").read_text()), llm)
+                    reviewed["quality_status"] = "passed"
+                    save_json(out / "trace.json", reviewed)
+                    brief = render(args.query, reviewed["answer"], reviewed["evidence"])
+                    (out / "brief.md").write_text(brief + render_scope(reviewed["question_coverage"]))
+                else:
+                    for filename in ("trace.json", "brief.md"):
+                        shutil.copyfile(source / filename, out / filename)
+            else:
+                state["answer"] = {
+                    "findings": [],
+                    "hypotheses": [],
+                    "limitations": [
+                        "The reviewed reading attempts did not establish a sufficiently supported answer. See review/review.json for the issues and original/ for the first attempt."
+                    ],
+                }
+                state["quality_status"] = "needs diagnosis"
+                save_json(out / "trace.json", state)
+                (out / "brief.md").write_text(render(args.query, state["answer"], []))
+    print(out / "brief.md")
+
+
+if __name__ == "__main__":
+    main()

@@ -169,3 +169,22 @@ def test_query_knn_edges_do_not_leak(toy):
     out = tr.train(make_model(data, "sage", use_degree=True), data, splits, labels, epochs=2, batch_size=2,
                    num_neg=1, patience=0, query_knn=2)
     assert out["graphs"][2019].num_knn_edges > 0
+
+
+def test_graph_epoch_recovery_matches_uninterrupted_fit(toy, tmp_path):
+    data, papers = toy
+    splits = sp.make_splits(data, papers, {"train":[2019], "val":[2020]}, num_neg=1)
+    def fit(epochs, folder):
+        torch.manual_seed(4)
+        model = make_model(data, "gat", "mlp")
+        return tr.train(model, data, splits, splits["labels"], epochs=epochs, batch_size=2, num_neg=2,
+                        patience=0, checkpoint_dir=folder)
+    a, b = tmp_path/"a", tmp_path/"b"
+    a.mkdir()
+    b.mkdir()
+    fit(2, a)
+    fit(1, b)
+    fit(2, b)
+    direct, resumed = [torch.load(folder/"fit-state.pt", weights_only=True) for folder in (a,b)]
+    assert [h["loss"] for h in direct["history"]] == [h["loss"] for h in resumed["history"]]
+    assert all(torch.equal(v, resumed["model"][k]) for k,v in direct["model"].items())

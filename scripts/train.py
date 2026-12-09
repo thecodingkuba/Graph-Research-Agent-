@@ -58,6 +58,8 @@ def parse_args():
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--device", default=None)
     p.add_argument("--no-baselines", action="store_true", help="don't print the sanity baselines")
+    p.add_argument("--resume-fit", action="store_true", help="checkpoint each CPU epoch and resume an identical fit")
+    p.add_argument("--encoder-only", action="store_true", help="export validation-selected weights for research retrieval")
     return p.parse_args()
 
 
@@ -75,20 +77,32 @@ def main():
     labels = splits["labels"]
     last_train = max(t.year for t in splits["tasks"]["train"])
     mean, std = tr.feature_stats(data, last_train)  # training-era papers only
+    if args.resume_fit:
+        torch.manual_seed(args.seed)
     model = gnn.LinkModel(mean, std, args.encoder, args.decoder, args.hidden, args.layers, args.heads,
                           args.dropout, use_age=not args.no_age, use_degree=args.degree, aggr=args.aggr)
     config = {**{k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()},
               "device": device, "split_meta": splits["meta"],
               "parameters": sum(p.numel() for p in model.parameters())}
-    (run_dir / "config.json").write_text(json.dumps(config, indent=2))
+    cfg_path = run_dir / "config.json"
+    if args.resume_fit and cfg_path.exists() and json.loads(cfg_path.read_text()) != config:
+        raise ValueError("Saved graph training configuration differs")
+    cfg_path.write_text(json.dumps(config, indent=2))
     log.info("Run %s on %s, %d parameters", name, device, config["parameters"])
 
     out = tr.train(model, data, splits, labels, epochs=args.epochs, lr=args.lr, weight_decay=args.weight_decay,
                    batch_size=args.batch_size, num_neg=args.num_neg, neg_cross_frac=args.neg_cross_frac,
                    direction=args.direction, patience=args.patience, seed=args.seed, device=device,
-                   query_knn=args.query_knn)
-    torch.save(model.state_dict(), run_dir / "model.pt")
+                   query_knn=args.query_knn, checkpoint_dir=run_dir if args.resume_fit else None)
+    tmp = run_dir / "model.pt.tmp"
+    torch.save(model.state_dict(), tmp)
+    tmp.replace(run_dir / "model.pt")
     (run_dir / "history.json").write_text(json.dumps(out["history"], indent=2))
+    if args.encoder_only:
+        marker = run_dir / "fit-complete.tmp"
+        marker.write_text(json.dumps({"epochs": len(out["history"]), "best_val_mrr": out["best_val_mrr"]}))
+        marker.replace(run_dir / "fit-complete.json")
+        return
 
     tr.add_eval_graphs(out["graphs"], data, splits["tasks"]["test"], labels, args.direction, device,
                        args.query_knn)
