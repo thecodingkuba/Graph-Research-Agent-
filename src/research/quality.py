@@ -22,7 +22,7 @@ def protocol_digest():
 def reviewer_digest():
     base = Path(__file__).resolve().parent
     return sha256(
-        (base / "quality.py").read_bytes() + (base / "review_navigation.py").read_bytes()
+        b"".join((base / f).read_bytes() for f in ("quality.py", "review_navigation.py", "recovery.py"))
     ).hexdigest()
 
 
@@ -177,10 +177,10 @@ def review_and_retry(state, corpus, llm, directory, policy=None):
     """Keep the original result and re-run the same question under explicit recovery policies."""
     import json
     from .session import render, run_session, save_json
+    from .recovery import RecoveryReader
 
     directory.mkdir(parents=True, exist_ok=True)
     record = []
-    inspected = []
     attempts = [("original", policy, False), ("focused", policy, True)]
     if policy is not None:
         attempts.append(("ranked-recovery", None, True))
@@ -193,7 +193,7 @@ def review_and_retry(state, corpus, llm, directory, policy=None):
             if "answer" not in recovered:
                 recovered, _ = run_session(
                     corpus,
-                    llm,
+                    RecoveryReader(llm) if state.get("retrieval_protocol") == "grounded-v7" else llm,
                     state["query"],
                     state["method"],
                     state["read_budget"],
@@ -229,55 +229,53 @@ def review_and_retry(state, corpus, llm, directory, policy=None):
                 "issues": assessment["issues"],
             }
         )
-        inspected.append((name, recovered, assessment))
         if not assessment["issues"]:
             break
-    if record[-1]["issues"]:
-        # A failed proposed experiment must not erase sound findings. Keep every raw
-        # attempt, and offer a narrower brief only when its original reading path passes.
-        for name, source, assessment in reversed(inspected):
-            checks = assessment["source_audit"]
-            valid = {c["text"] for c in checks["claims"] if c["supported"] and c["relevant"]}
-            findings = [c for c in source["answer"]["findings"] if c["text"] in valid]
-            if not findings or not source["answer"].get("hypotheses"):
-                continue
-            answer = {**source["answer"], "findings": findings, "hypotheses": []}
-            revised = {**source, "answer": answer, "revised_from": name}
-            checked = {
-                **checks,
-                "claims": [c for c in checks["claims"] if c["text"] in valid],
-                "proposals": [],
+        # Re-reading cannot fix a weak proposal when the route and the underlying
+        # findings already pass. Revise the brief first; a failed route still needs new reads.
+        source = recovered
+        checks = assessment["source_audit"]
+        valid = {c["text"] for c in checks["claims"] if c["supported"] and c["relevant"]}
+        findings = [c for c in source["answer"]["findings"] if c["text"] in valid]
+        if not findings or not source["answer"].get("hypotheses"):
+            continue
+        answer = {**source["answer"], "findings": findings, "hypotheses": []}
+        revised = {**source, "answer": answer, "revised_from": name}
+        checked = {
+            **checks,
+            "claims": [c for c in checks["claims"] if c["text"] in valid],
+            "proposals": [],
+        }
+        issues = problems(revised, checked, assessment["navigation"])
+        if issues:
+            continue
+        saved = name + "-evidence-only"
+        dst = directory / saved
+        dst.mkdir(exist_ok=True)
+        revised["quality_status"] = "reviewed evidence only"
+        save_json(dst / "trace.json", revised)
+        (dst / "brief.md").write_text(render(source["query"], answer, source["evidence"]))
+        save_json(
+            dst / "assessment.json",
+            {
+                "reviewer_sha256": reviewer_digest(),
+                "source_audit": checked,
+                "navigation": assessment["navigation"],
+                "issues": [],
+                "source_attempt": name,
+                "withheld": source["answer"]["hypotheses"],
+            },
+        )
+        record.append(
+            {
+                "attempt": saved,
+                "reads": len(revised["steps"]),
+                "additional_reads": 0,
+                "findings": len(findings),
+                "issues": [],
             }
-            issues = problems(revised, checked, assessment["navigation"])
-            if issues:
-                continue
-            saved = name + "-evidence-only"
-            dst = directory / saved
-            dst.mkdir(exist_ok=True)
-            revised["quality_status"] = "reviewed evidence only"
-            save_json(dst / "trace.json", revised)
-            (dst / "brief.md").write_text(render(source["query"], answer, source["evidence"]))
-            save_json(
-                dst / "assessment.json",
-                {
-                    "reviewer_sha256": reviewer_digest(),
-                    "source_audit": checked,
-                    "navigation": assessment["navigation"],
-                    "issues": [],
-                    "source_attempt": name,
-                    "withheld": source["answer"]["hypotheses"],
-                },
-            )
-            record.append(
-                {
-                    "attempt": saved,
-                    "reads": len(revised["steps"]),
-                    "additional_reads": 0,
-                    "findings": len(findings),
-                    "issues": [],
-                }
-            )
-            break
+        )
+        break
     result = {
         "status": "passed" if not record[-1]["issues"] else "needs diagnosis",
         "attempts": record,

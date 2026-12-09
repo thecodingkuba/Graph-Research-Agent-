@@ -14,6 +14,7 @@ import torch
 from src.research.language import LanguageModel, local_endpoint, object_schema
 from src.research.policy import Decision, Selector, ppo_update
 from src.research.quality import protocol_digest
+from src.research.reward import ScopedRewardModel
 from src.research.session import run_session, save_json
 
 
@@ -56,8 +57,14 @@ def validation_coverage(llm, state, facets):
         "Return the field supported as an ordered array of integer grades.",
         {"facets": facets, "brief": state["answer"], "evidence": llm.bank(state["evidence"])},
         check,
-        schema=object_schema(supported={"type": "array", "minItems": len(facets), "maxItems": len(facets),
-                                        "items": {"type": "integer", "enum": [0, 1]}}),
+        schema=object_schema(
+            supported={
+                "type": "array",
+                "minItems": len(facets),
+                "maxItems": len(facets),
+                "items": {"type": "integer", "enum": [0, 1]},
+            }
+        ),
     )
 
 
@@ -81,6 +88,11 @@ def main():
     p.add_argument("--episodes", type=int, default=32)
     p.add_argument("--reads", type=int, default=20)
     p.add_argument("--seed", type=int, default=0)
+    p.add_argument(
+        "--reward-protocol",
+        choices=("gain-v1", "scoped-v2"),
+        default=os.getenv("RESEARCH_REWARD_PROTOCOL", "gain-v1"),
+    )
     p.add_argument("--resume", action="store_true", help="continue an identical run from its saved state")
     p.add_argument("--through-update", type=int, help="yield after this update for round-robin scheduling")
     p.add_argument("--collect-first", type=int, help="save this many first-update episodes before yielding")
@@ -103,8 +115,16 @@ def main():
     if not 1 <= cap <= args.updates:
         p.error("--through-update must fall within the configured update budget")
     args.out.mkdir(parents=True, exist_ok=args.resume)
-    config = {k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()
-              if k not in ("resume", "through_update", "collect_first")}
+    config = {
+        k: str(v) if isinstance(v, Path) else v
+        for k, v in vars(args).items()
+        if k not in ("resume", "through_update", "collect_first")
+    }
+    if args.reward_protocol == "gain-v1":
+        config.pop("reward_protocol")
+    else:
+        reward_source = Path(__file__).resolve().parents[1] / "src/research/reward.py"
+        config["reward_sha256"] = hashlib.sha256(reward_source.read_bytes()).hexdigest()
     protocol = os.getenv("RESEARCH_RETRIEVAL", "dense-v1")
     if protocol != "dense-v1":
         config["retrieval_protocol"] = protocol
@@ -127,7 +147,8 @@ def main():
     if len(history) >= cap:
         return
     with local_endpoint() as base:
-        llm = LanguageModel(base, cache_dir=args.out / "llm-cache")
+        model_class = ScopedRewardModel if args.reward_protocol == "scoped-v2" else LanguageModel
+        llm = model_class(base, cache_dir=args.out / "llm-cache")
         for update in range(len(history) + 1, cap + 1):
             episodes = []
             for i in range(args.episodes):
@@ -155,8 +176,14 @@ def main():
                     seed=args.seed,
                     output=dst,
                 )
-                save_pt(experience, {"query": query, "torch_rng": torch.get_rng_state(),
-                                     "decisions": [asdict(d) for d in trajectory]})
+                save_pt(
+                    experience,
+                    {
+                        "query": query,
+                        "torch_rng": torch.get_rng_state(),
+                        "decisions": [asdict(d) for d in trajectory],
+                    },
+                )
                 episodes.append(trajectory)
             stats = ppo_update(selector, optimizer, episodes)
             rewards = [d.reward for episode in episodes for d in episode]
@@ -198,13 +225,20 @@ def main():
                 "families": sorted({i["family"] for i in train + val}),
                 "training_queries": [i["query"] for i in train + val],
             }
+            if args.reward_protocol != "gain-v1":
+                bundle.update(reward_protocol=args.reward_protocol, reward_sha256=config["reward_sha256"])
             if best_bundle is None or score > best_bundle["validation_coverage"]:
                 best_bundle = copy.deepcopy(bundle)
-            saved = {"last": bundle, "best": best_bundle, "history": history,
-                     "optimizer": optimizer.state_dict(), "torch_rng": torch.get_rng_state(),
-                     "question_rng": rng.getstate()}
+            saved = {
+                "last": bundle,
+                "best": best_bundle,
+                "history": history,
+                "optimizer": optimizer.state_dict(),
+                "torch_rng": torch.get_rng_state(),
+                "question_rng": rng.getstate(),
+            }
             if protocol != "dense-v1":
-                save_pt(args.out/f"update-{update}"/"selector.pt",bundle)
+                save_pt(args.out / f"update-{update}" / "selector.pt", bundle)
             save_pt(state_path, saved)
             publish(args.out, saved)
             for experience in (args.out / f"update-{update}").glob("train-*/experience.pt"):

@@ -383,7 +383,7 @@ def test_evaluation_audit_preserves_first_attempt_and_reuses_receipt(tmp_path, m
     assert summary[0]["issues"] == ["No paper inspected"]
 
 
-def test_review_can_keep_supported_findings_after_exhausting_read_retries(tmp_path, monkeypatch):
+def test_review_repairs_a_failed_proposal_without_spending_more_reads(tmp_path, monkeypatch):
     from src.research import quality, session
     evidence = [{"evidence_id":1, "paper_id":"W1", "title":"Paper", "excerpt":"A result."}]
     state = {"query":"q","method":"gnn","seed":0,"read_budget":1,"steps":[{}],"evidence":evidence,
@@ -394,7 +394,7 @@ def test_review_can_keep_supported_findings_after_exhausting_read_retries(tmp_pa
     monkeypatch.setattr(quality,"navigation",lambda *a:{"unjustified_reads":[],"drifting_searches":[]})
     monkeypatch.setattr(session,"run_session",lambda *a,**kw:(state,[]))
     report=quality.review_and_retry(state,None,None,tmp_path)
-    assert report["selected"]=="focused-evidence-only"
+    assert report["selected"]=="original-evidence-only"
     retained=json.loads((tmp_path/report["selected"]/"trace.json").read_text())
     assert retained["answer"]["findings"]==state["answer"]["findings"] and retained["answer"]["hypotheses"]==[]
     assert report["attempts"][-1]["additional_reads"]==0 and state["answer"]["hypotheses"]
@@ -407,3 +407,22 @@ def test_publication_marks_unanswered_query_clauses():
     checked = qualify_brief(state,None)
     assert len(checked["question_coverage"]) == 2
     assert render_scope(checked["question_coverage"]).count("No retained excerpt directly establishes this.")==2
+
+
+def test_scoped_max_reward_tracks_a_verified_in_scope_mechanism():
+    from src.research.reward import scoped_gain
+    class Judge:
+        bank = staticmethod(LanguageModel.bank)
+        def call(self,instruction,payload,validate,*a,**kw):
+            if "words" in payload:
+                return validate({"ids":[1]})
+            return validate({"quote":payload["new_source"][0]["text"],"material":True,
+                             "same_setting":False,"transferable":False})
+    def paper(title,excerpt):
+        return {"paper_id":"W","evidence_id":1,"title":title,"excerpt":excerpt}
+    m=Judge()
+    e=paper("Prioritized Experience Replay","We replay important experience transitions more frequently.")
+    assert scoped_gain(m,"How does experience replay prioritize transitions?",[],[e],2,"candidate")[0] == 2
+    e=paper("Robust Distances for Cancer Data","The distance between biomedical samples affects classification.")
+    assert scoped_gain(m,"Which features and distance measures separate movement behaviors across recordings?",
+                       [],[e],2,"candidate")[0] == 0
