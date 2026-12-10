@@ -4,7 +4,13 @@ Ranked GraphSAGE had the highest observed end-to-end pass rate, **4/20 (20%)**. 
 
 ## Research answers on fresh questions
 
-![End-to-end pass rates for the five paper selectors](final-agent-results.png)
+![Paper choices and answer quality by selector](final-agent-results.png)
+
+Across the same test questions, graph training increased plausible reads from 80.8% to 82.8% and runs with a direct finding from 8/60 to 10/60. Both PPO checkpoints still passed 7/60. Their question-level outcomes moved in both directions. On bidirectional imputation, passes rose from 2/3 to 3/3. On graph-explanation faithfulness, they fell from 1/3 to 0/3. The automated judge scored these outcomes. The masked first-finding review below provides a separate check on directness.
+
+[All 20 questions by selector, evidence yield and pass counts](agent-results-by-question.png) · [All 220 runs by seed, with per-read excerpt counts and original assessments](agent-results-detail.json)
+
+The separate graph-method experiment has an interim comparison covering its first four questions. The snapshot compares evidence yield across 20 methods on those same four questions. Its answer-quality grades are pending. [Graph methods on the first four questions](../current/graph-surfaces-first-four.png) · [Per-read data for those 80 runs](../current/graph-surfaces-first-four.json)
 
 | Paper selector | Passed | Runs with a direct finding | Plausible reads¹ | Passes by seed |
 |---|---:|---:|---:|---|
