@@ -4,6 +4,8 @@ Ranked GraphSAGE had the highest observed end-to-end pass rate, **4/20 (20%)**. 
 
 ## Research answers on fresh questions
 
+![End-to-end pass rates for the five paper selectors](final-agent-results.png)
+
 | Paper selector | Passed | Runs with a direct finding | Plausible reads¹ | Passes by seed |
 |---|---:|---:|---:|---|
 | Ranked GraphSAGE | 4/20 (20.0%) | 6/20 | 80.2% | 4 |
