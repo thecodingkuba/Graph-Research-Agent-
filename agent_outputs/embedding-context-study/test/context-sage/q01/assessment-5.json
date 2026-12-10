@@ -1,0 +1,148 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“However, a key contribution of this work is that we consider the face anatomy and introduce subspace skin thickness constraints into our model, which constrain the face to only valid expressions and helps counteract depth ambiguities in monocular tracking.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "However, a key contribution of this work is that we consider the face anatomy and introduce subspace skin thickness constraints into our model, which constrain the face to only valid expressions and helps counteract depth ambiguities in monocular tracking.",
+      "reason": "The excerpt directly supports the finding by explaining how the work considers face anatomy and introduces subspace skin thickness constraints to constrain the face to valid expressions and counteract depth ambiguities in monocular tracking.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "introduce subspace skin thickness constraints",
+          "margin": -3.353325843811035,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Furthermore, by incorporating anatomical constraints we can automatically estimate the rigid motion of the skull, obtaining a rigid stabilization of the performance for free.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Furthermore, by incorporating anatomical constraints we can automatically estimate the rigid motion of the skull, obtaining a rigid stabilization of the performance for free.",
+      "reason": "The excerpt directly supports the finding by explaining how anatomical constraints can be used to automatically estimate rigid motion of the skull, which is a form of balancing image matching and anatomical regularity.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "by incorporating anatomical constraints",
+          "margin": -7.075010299682617,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“However, a key contribution of this work is that we consider the face anatomy and introduce subspace skin thickness constraints into our model, which constrain the face to only valid expressions and helps counteract depth ambiguities in monocular tracking.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the introduction of subspace skin thickness constraints into the model, which is stated in the claim to help counteract depth ambiguities in monocular tracking."
+      },
+      {
+        "text": "“Furthermore, by incorporating anatomical constraints we can automatically estimate the rigid motion of the skull, obtaining a rigid stabilization of the performance for free.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that incorporating anatomical constraints can automatically estimate the rigid motion of the skull, which is relevant to balancing image matching and anatomical regularity in deformable registration."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare SAM with local anatomical constraints, measuring improved anatomical accuracy and depth stability in monocular face capture.",
+        "basis": "The proposal draws on the source text's description of SAM generating semantic embeddings for each image pixel, which aligns with the idea of comparing SAM with local anatomical constraints for improved anatomical accuracy.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration and anatomical constraints",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deformable registration and image matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "image registration and anatomical embedding",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

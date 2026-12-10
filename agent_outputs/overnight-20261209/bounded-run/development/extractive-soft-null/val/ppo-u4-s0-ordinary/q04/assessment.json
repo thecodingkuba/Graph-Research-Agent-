@@ -1,0 +1,419 @@
+{
+  "passed": false,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 5,
+  "released_findings": 4,
+  "finding_grades": [
+    {
+      "text": "“The graph pooling (or downsampling) operations, that play an important role in learning hierarchical representations, are usually overlooked.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The graph pooling (or downsampling) operations, that play an important role in learning hierarchical representations, are usually overlooked.\"",
+      "reason": "The excerpt directly supports the finding by stating that graph pooling operations are important for learning hierarchical representations, which is relevant to understanding how they produce a graph-level representation from a variable number of nodes.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Second, we enable a multi-scale protein analysis by introducing hierarchical pooling operators, exploiting the fact that proteins are a recombination of a finite set of amino acids, which can be pooled using shared pooling matrices.”",
+      "refs": [
+        4
+      ],
+      "direct": true,
+      "witness": "Second, we enable a multi-scale protein analysis by introducing hierarchical pooling operators, exploiting the fact that proteins are a recombination of a finite set of amino acids, which can be pooled using shared pooling matrices.",
+      "reason": "The excerpt directly supports the finding by explaining how hierarchical pooling operators are introduced to enable multi-scale protein analysis, and how these operators can pool amino acids using shared matrices.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "shared pooling matrices",
+          "margin": -8.924072265625,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).”",
+      "refs": [
+        6
+      ],
+      "direct": true,
+      "witness": "In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).",
+      "reason": "The excerpt directly supports the finding by stating that the authors present an operational framework to unify the literature on pooling operators, describing them as the combination of three functions: selection, reduction, and connection (SRC).",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "combination of three functions",
+          "margin": -1.9888815879821777,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“To close this gap, we propose a graph pooling layer relying on the notion of edge contraction: EdgePool learns a localized and sparse hard pooling transform.”",
+      "refs": [
+        11
+      ],
+      "direct": true,
+      "witness": "To close this gap, we propose a graph pooling layer relying on the notion of edge contraction: EdgePool learns a localized and sparse hard pooling transform.",
+      "reason": "The excerpt directly supports the finding by stating that EdgePool, the proposed graph pooling layer, learns a localized and sparse hard pooling transform using the concept of edge contraction.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "edge contraction",
+          "margin": -3.8207051753997803,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“RESULTS: We obtain amino acid residue embeddings in protein structure through graph representation learning, utilize the graph pooling algorithm based on a self-attention mechanism to obtain the whole graph structure features, and fuse them with sequence features obtained from the protein language model.”",
+      "refs": [
+        15
+      ],
+      "direct": true,
+      "witness": "RESULTS: We obtain amino acid residue embeddings in protein structure through graph representation learning, utilize the graph pooling algorithm based on a self-attention mechanism to obtain the whole graph structure features, and fuse them with sequence features obtained from the protein language model.",
+      "reason": "The excerpt directly supports the finding by describing how graph pooling operators are used to obtain whole graph structure features from protein structures, which aligns with the question about producing a graph-level representation from variable nodes.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "self-attention mechanism",
+          "margin": -3.820174217224121,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The graph pooling (or downsampling) operations, that play an important role in learning hierarchical representations, are usually overlooked.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim by stating that graph pooling operations, which are important for learning hierarchical representations, are often overlooked."
+      },
+      {
+        "text": "“Second, we enable a multi-scale protein analysis by introducing hierarchical pooling operators, exploiting the fact that proteins are a recombination of a finite set of amino acids, which can be pooled using shared pooling matrices.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by explaining how hierarchical pooling operators can be used to pool amino acids, which are a finite set of components in proteins, to produce a graph-level representation."
+      },
+      {
+        "text": "“In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the article presents an operational framework to unify the literature on pooling operators, which includes the three functions: selection, reduction, and connection (SRC)."
+      },
+      {
+        "text": "“To close this gap, we propose a graph pooling layer relying on the notion of edge contraction: EdgePool learns a localized and sparse hard pooling transform.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed graph pooling layer, EdgePool, learns a localized and sparse hard pooling transform, which is consistent with the claim."
+      },
+      {
+        "text": "“RESULTS: We obtain amino acid residue embeddings in protein structure through graph representation learning, utilize the graph pooling algorithm based on a self-attention mechanism to obtain the whole graph structure features, and fuse them with sequence features obtained from the protein language model.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing how graph pooling operators (based on a self-attention mechanism) are used to obtain whole graph structure features from protein structures, which is consistent with the question about how graph pooling operators produce graph-level representations."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Introducing hierarchical pooling operators with Local pooling, measuring Improved multi-scale protein analysis and performance on relevant benchmarks.",
+        "basis": "The proposal draws on the sources' discussion of graph pooling and local pooling, suggesting a comparison to introduce hierarchical pooling operators. The sources provide context for graph pooling's importance and local pooling's limitations, which, ",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Introducing edge contraction pooling with Alternative pooling methods, measuring Improved performance on both node and graph classification tasks.",
+        "basis": "The sources provide a foundational understanding of graph pooling operators and introduce LaPool, a specific method. However, the proposed experiment does not directly use LaPool or its performance metrics. It compares a new method (Introducing edge-",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      9,
+      11,
+      14,
+      15,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Pooling and Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "drug-target interactions and network embedding",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Neural Networks and Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "protein structures and graph pooling",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph-Level Representation and Drug Discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Theory and Neural Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Pooling and Protein Function Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph-level representation and graph pooling operators in network analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Second, we enable a multi-scale protein analysis by introducing hierarchical pooling operators, exploiting the fact that proteins are a recombination of a finite set of amino acids, which can be pooled using shared pooling matrices.”",
+        "refs": [
+          4
+        ]
+      },
+      {
+        "text": "“In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).”",
+        "refs": [
+          6
+        ]
+      },
+      {
+        "text": "“To close this gap, we propose a graph pooling layer relying on the notion of edge contraction: EdgePool learns a localized and sparse hard pooling transform.”",
+        "refs": [
+          11
+        ]
+      },
+      {
+        "text": "“RESULTS: We obtain amino acid residue embeddings in protein structure through graph representation learning, utilize the graph pooling algorithm based on a self-attention mechanism to obtain the whole graph structure features, and fuse them with sequence features obtained from the protein language model.”",
+        "refs": [
+          15
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the effect of differentiable graph coarsening on the performance of graph neural networks?",
+      "How does the use of line graphs in ncRPI-LGAT improve the prediction of ncRNA-protein interactions?"
+    ]
+  },
+  "seed": 0,
+  "family": "graph-pooling",
+  "query": "How do graph pooling operators produce a graph-level representation from a variable number of nodes?",
+  "index": 4,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

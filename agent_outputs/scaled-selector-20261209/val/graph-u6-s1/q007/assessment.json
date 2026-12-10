@@ -1,0 +1,362 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“By employing a graph embedding variational autoencoder and incorporating a deep contrastive strategy, SpaCAE achieves a balance between spatial local information and global information of expression, enabling effective learning of representations with spatial constraints.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"By employing a graph embedding variational autoencoder and incorporating a deep contrastive strategy, SpaCAE achieves a balance between spatial local information and global information of expression, enabling effective learning of representations with spatial constraints.\"",
+      "reason": "The excerpt directly states that SpaCAE uses a graph embedding variational autoencoder to detect variation linked to tissue coordinates, matching the requested statistical or graph-based approaches.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Particularly, SpaCAE provides a graph deconvolutional decoder to address the smoothing effect of local spatial structure on expression's self-supervised learning, an aspect often overlooked by current graph neural networks.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Particularly, SpaCAE provides a graph deconvolutional decoder to address the smoothing effect of local spatial structure on expression's self-supervised learning, an aspect often overlooked by current graph neural networks.\"",
+      "reason": "The excerpt directly states that SpaCAE uses a graph deconvolutional decoder to handle the smoothing effect of local spatial structure, which is related to detecting variation linked to tissue coordinates.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To address these challenges, we introduce spVC, a statistical method based on a generalized Poisson model.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"To address these challenges, we introduce spVC, a statistical method based on a generalized Poisson model.\"",
+      "reason": "The excerpt directly states that spVC is a statistical method based on a generalized Poisson model, which addresses the detection of variation linked to tissue coordinates.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“spVC seamlessly integrates constant and spatially varying effects of covariates, facilitating comprehensive exploration of gene expression variability and enhancing interpretability.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"spVC seamlessly integrates constant and spatially varying effects of covariates, facilitating comprehensive exploration of gene expression variability and enhancing interpretability.\"",
+      "reason": "The excerpt directly states that spVC integrates both constant and spatially varying effects, which is a statistical or graph-based approach for detecting variation linked to tissue coordinates.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This representation supports spatially variable gene identification and improves gene expression imputation, outperforming existing tools in analyzing human and mouse spatial transcriptomics data.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"This representation supports spatially variable gene identification and improves gene expression imputation, outperforming existing tools in analyzing human and mouse spatial transcriptomics data.\"",
+      "reason": "The excerpt directly supports the finding by mentioning graph Fourier transform, which is a statistical or graph-based approach, and states that it improves gene expression imputation and outperforms existing tools in analyzing spatial transcriptomics data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“By employing a graph embedding variational autoencoder and incorporating a deep contrastive strategy, SpaCAE achieves a balance between spatial local information and global information of expression, enabling effective learning of representations with spatial constraints.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing how SpaCAE, a graph embedding variational autoencoder, achieves a balance between spatial local and global information of expression, which is relevant to detecting variation linked to tissue coordinates."
+      },
+      {
+        "text": "“Particularly, SpaCAE provides a graph deconvolutional decoder to address the smoothing effect of local spatial structure on expression's self-supervised learning, an aspect often overlooked by current graph neural networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing information about SpaCAE's graph deconvolutional decoder addressing the smoothing effect of local spatial structure on expression's self-supervised learning, which is relevant to detecting variation linked to tissue coordinates."
+      },
+      {
+        "text": "“To address these challenges, we introduce spVC, a statistical method based on a generalized Poisson model.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by introducing spVC as a statistical method based on a generalized Poisson model, which addresses the challenges related to detecting spatial gene expression variation."
+      },
+      {
+        "text": "“spVC seamlessly integrates constant and spatially varying effects of covariates, facilitating comprehensive exploration of gene expression variability and enhancing interpretability.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that spVC integrates constant and spatially varying effects of covariates, which is relevant to detecting variation linked to tissue coordinates."
+      },
+      {
+        "text": "“This representation supports spatially variable gene identification and improves gene expression imputation, outperforming existing tools in analyzing human and mouse spatial transcriptomics data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the title 'Graph Fourier transform for spatial omics representation and analyses of complex organs' directly supports the claim by stating that the representation supports spatially variable gene identification and improves gene expression imputation, outperforming existing tools in analyzing spatially"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare spVC with current graph neural networks, measuring enhanced interpretability of gene expression variability.",
+        "basis": "The excerpt from the sources provides a recognizable basis for the proposed method (spVC) by describing it as a statistical method based on a generalized Poisson model, which suggests a statistical approach to detect variation linked to tissue. It is",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare SpaGCN with existing methods, measuring identification of spatially variable genes and domain detection.",
+        "basis": "The proposal draws on SpaGCN's approach to integrate gene expression, spatial location, and histology, which is evident in the source text.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "spatially contrastive variational autoencoders and tissue heterogeneity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for tissue coordinate variation detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "spatial gene expression variation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatially contrastive variational autoencoder for tissue heterogeneity",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph-based approaches and spatial biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatially contrastive variational autoencoder for tissue heterogeneity",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Fourier transform and spatial omics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Genome Visualization and Structural Variation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "spatial transcriptomics and graph-based analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "spatial transcriptomics and graph autoencoders",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical and Graphical Analysis in Tissue Research",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Spatial Genomics and Statistical Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Alzheimer's disease and spatial transcriptomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph-based statistical methods in genomic research",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "genetics and molecular biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical and Graphical Analysis in Tissue Research",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Spatial Genomics and Gene Expression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "single-cell RNA sequencing and statistical methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Machine Learning and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "multi-tissue gene expression analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Targeted spatial transcriptomics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Statistical and Graphical Analysis in Tissue Research",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "cell biology and tissue analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "ancient DNA analysis and graph-based methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistical methods for detecting spatially variable gene expression in tissue coordinates",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which statistical or graph-based approaches detect variation linked to tissue coordinates?",
+  "index": 7,
+  "family": "spatial-expression",
+  "seed": 1,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "b97f2bc39aa47aae407558fb9b3368af0767ada840ded291f2c6f50a005008b6"
+}

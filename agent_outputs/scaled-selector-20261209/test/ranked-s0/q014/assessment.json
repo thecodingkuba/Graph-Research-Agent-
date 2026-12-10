@@ -1,0 +1,374 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“We propose a new criterion based on Taylor expansion that approximates the change in the cost function induced by pruning network parameters.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We propose a new criterion based on Taylor expansion that approximates the change in the cost function induced by pruning network parameters.\"",
+      "reason": "The excerpt directly supports the finding by stating that a new pruning criterion based on Taylor expansion is proposed, which approximates the change in the cost function due to pruning network parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“the norm of kernel weights or feature map activation, for pruning large CNNs after adaptation to fine-grained classification tasks (Birds-200 and Flowers-102) relaying only on the first order gradient information.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"the norm of kernel weights or feature map activation, for pruning large CNNs after adaptation to fine-grained classification tasks (Birds-200 and Flowers-102) relaying only on the first order gradient information.\"",
+      "reason": "The excerpt directly supports the finding by stating that pruning criteria based on the norm of kernel weights or feature map activation can be used for large CNNs adapted to fine-grained classification tasks, specifically Birds-200 and Flowers-102, using only",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We show that even simple filter pruning techniques can reduce inference costs for VGG-16 by up to 34% and ResNet-110 by up to 38% on CIFAR10 while regaining close to the original accuracy by retraining the networks.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"We show that even simple filter pruning techniques can reduce inference costs for VGG-16 by up to 34% and ResNet-110 by up to 38% on CIFAR10 while regaining close to the original accuracy by retraining the networks.\"",
+      "reason": "The excerpt directly supports the finding by stating that simple filter pruning techniques can reduce inference costs and regain close to the original accuracy by retraining the networks.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our approach takes two stages: first to adopt an end-to- end stochastic training method that eventually forces the outputs of some channels to be constant, and then to prune those constant channels from the original neural network by adjusting the biases of their impacting layers such that the resulting compact model can be quickly fine-tuned.”",
+      "refs": [
+        11
+      ],
+      "direct": true,
+      "witness": "Our approach takes two stages: first to adopt an end-to- end stochastic training method that eventually forces the outputs of some channels to be constant, and then to prune those constant channels from the original neural network by adjusting the biases of their impacting layers such that the resulting compact model can be quickly fine-tuned.",
+      "reason": "The excerpt directly supports the finding by describing the two stages of the pruning method, including the use of an end-to-end stochastic training method to make some channels constant, and then pruning those channels by adjusting biases.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "adjusting the biases",
+          "margin": 0.33544015884399414,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Across a broad range of neural network architectures (deep CNNs, stacked LSTM, and seq2seq LSTM models), we find large-sparse models to consistently outperform small-dense models and achieve up to 10x reduction in number of non-zero parameters with minimal loss in accuracy.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"Across a broad range of neural network architectures (deep CNNs, stacked LSTM, and seq2seq LSTM models), we find large-sparse models to consistently outperform small-dense models and achieve up to 10x reduction in number of non-zero parameters with minimal loss in accuracy.\"",
+      "reason": "The excerpt directly supports the finding by stating that large-sparse models consistently outperform small-dense models and achieve up to 10x reduction in non-zero parameters with minimal loss in accuracy across various neural network architectures.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We propose a new criterion based on Taylor expansion that approximates the change in the cost function induced by pruning network parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a new criterion based on Taylor expansion is proposed for approximating the change in the cost function induced by pruning network parameters, which is relevant to the question of pruning criteria for removing whole channels."
+      },
+      {
+        "text": "“the norm of kernel weights or feature map activation, for pruning large CNNs after adaptation to fine-grained classification tasks (Birds-200 and Flowers-102) relaying only on the first order gradient information.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by mentioning the norm of kernel weights or feature map activation as a pruning criterion for removing whole channels from a convolutional network while preserving accuracy, specifically in the context of fine-grained classification tasks like Birds-200 and Flowers-102."
+      },
+      {
+        "text": "“We show that even simple filter pruning techniques can reduce inference costs for VGG-16 by up to 34% and ResNet-110 by up to 38% on CIFAR10 while regaining close to the original accuracy by retraining the networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence of filter pruning techniques reducing inference costs for VGG-16 and ResNet-110 on CIFAR10 while maintaining close to the original accuracy through retraining."
+      },
+      {
+        "text": "“Our approach takes two stages: first to adopt an end-to- end stochastic training method that eventually forces the outputs of some channels to be constant, and then to prune those constant channels from the original neural network by adjusting the biases of their impacting layers such that the resulting compact model can be quickly fine-tuned.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing the two stages of the approach, which aligns with the claim's description of first adopting an end-to-end stochastic training method to make some channels constant, and then pruning those channels by adjusting biases."
+      },
+      {
+        "text": "“Across a broad range of neural network architectures (deep CNNs, stacked LSTM, and seq2seq LSTM models), we find large-sparse models to consistently outperform small-dense models and achieve up to 10x reduction in number of non-zero parameters with minimal loss in accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that large-sparse models consistently outperform small-dense models and achieve up to 10x reduction in non-zero parameters with minimal loss in accuracy across various neural network architectures."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Discrimination-aware channel pruning (DCP) with Manual pruning, measuring Preservation of discriminative power and accuracy.",
+        "basis": "The sources provide information about pruning methods and their effectiveness, but do not specifically detail Discrimination-aware channel pruning (DCP).",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare End-to-end stochastic training method with Manual pruning, measuring Preservation of compact model and quick fine-tuning.",
+        "basis": "The source text provides a recognizable basis for the proposed method of comparing End-to-end stochastic training with Manual pruning. However, it does not directly supply a recognizable basis for the pruning criteria mentioned in the proposal.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Pruning Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Structured Pruning of Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Discrimination-aware Network Pruning for Deep Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Structured Pruning for Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Channel Pruning in Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Deep Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Sparsity in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Methods for Pruning Deep Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Network Pruning and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "genomics and epigenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature map-wise pruning criteria for convolutional neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Our approach takes two stages: first to adopt an end-to- end stochastic training method that eventually forces the outputs of some channels to be constant, and then to prune those constant channels from the original neural network by adjusting the biases of their impacting layers such that the resulting compact model can be quickly fine-tuned.”",
+        "refs": [
+          11
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the optimal pruning rate for each layer in a CNN?",
+      "How does the dynamic pruning method compare to traditional channel pruning methods in terms of computational efficiency and accuracy?"
+    ]
+  },
+  "query": "Which pruning criteria can remove whole channels from a convolutional network while preserving accuracy?",
+  "index": 14,
+  "family": "model-pruning",
+  "seed": 0,
+  "arm": "ranked",
+  "checkpoint_sha256": null
+}

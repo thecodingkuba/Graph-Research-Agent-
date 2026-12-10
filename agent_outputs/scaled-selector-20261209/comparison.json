@@ -1,0 +1,578 @@
+{
+  "scientific_search": {
+    "test_queries": 283,
+    "means": {
+      "prior": {
+        "ndcg3": 0.5403221319084033,
+        "hit1": 0.6501766784452296
+      },
+      "supervised": {
+        "ndcg3": 0.5555301197355852,
+        "hit1": 0.6407538280329799
+      },
+      "ppo": {
+        "ndcg3": 0.5524797670902998,
+        "hit1": 0.6419316843345113
+      }
+    },
+    "by_domain": {
+      "prior": {
+        "computing": {
+          "n": 55,
+          "ndcg3": 0.5623837712136182,
+          "hit1": 0.6363636363636364
+        },
+        "engineering": {
+          "n": 41,
+          "ndcg3": 0.49925661014347544,
+          "hit1": 0.6829268292682927
+        },
+        "environment": {
+          "n": 33,
+          "ndcg3": 0.5838873287041982,
+          "hit1": 0.6666666666666666
+        },
+        "human-sciences": {
+          "n": 129,
+          "ndcg3": 0.5454657879448677,
+          "hit1": 0.6666666666666666
+        },
+        "mathematics": {
+          "n": 8,
+          "ndcg3": 0.47067008167505264,
+          "hit1": 0.625
+        },
+        "physical-sciences": {
+          "n": 17,
+          "ndcg3": 0.4771650442305733,
+          "hit1": 0.47058823529411764
+        }
+      },
+      "supervised": {
+        "computing": {
+          "n": 55,
+          "ndcg3": 0.5724637177857487,
+          "hit1": 0.6121212121212121
+        },
+        "engineering": {
+          "n": 41,
+          "ndcg3": 0.5140888528610632,
+          "hit1": 0.6666666666666667
+        },
+        "environment": {
+          "n": 33,
+          "ndcg3": 0.5965071605010466,
+          "hit1": 0.6363636363636364
+        },
+        "human-sciences": {
+          "n": 129,
+          "ndcg3": 0.5681763475024423,
+          "hit1": 0.6614987080103358
+        },
+        "mathematics": {
+          "n": 8,
+          "ndcg3": 0.5190894963840644,
+          "hit1": 0.75
+        },
+        "physical-sciences": {
+          "n": 17,
+          "ndcg3": 0.44233384377816143,
+          "hit1": 0.47058823529411764
+        }
+      },
+      "ppo": {
+        "computing": {
+          "n": 55,
+          "ndcg3": 0.5687866094437513,
+          "hit1": 0.6181818181818182
+        },
+        "engineering": {
+          "n": 41,
+          "ndcg3": 0.505823249375917,
+          "hit1": 0.6585365853658537
+        },
+        "environment": {
+          "n": 33,
+          "ndcg3": 0.5963947286810538,
+          "hit1": 0.6565656565656565
+        },
+        "human-sciences": {
+          "n": 129,
+          "ndcg3": 0.5666031357314851,
+          "hit1": 0.6589147286821705
+        },
+        "mathematics": {
+          "n": 8,
+          "ndcg3": 0.5216496028006077,
+          "hit1": 0.75
+        },
+        "physical-sciences": {
+          "n": 17,
+          "ndcg3": 0.4343370567349827,
+          "hit1": 0.47058823529411764
+        }
+      }
+    },
+    "paired_query_bootstrap": {
+      "supervised_minus_prior": {
+        "ndcg3": {
+          "difference": 0.015207987827181954,
+          "interval95": [
+            -0.0032528260582344974,
+            0.0331741923025345
+          ]
+        },
+        "hit1": {
+          "difference": -0.009422850412249707,
+          "interval95": [
+            -0.04593639575971732,
+            0.0270906949352179
+          ]
+        }
+      },
+      "ppo_minus_prior": {
+        "ndcg3": {
+          "difference": 0.01215763518189654,
+          "interval95": [
+            -0.005873243651573313,
+            0.02942387523509132
+          ]
+        },
+        "hit1": {
+          "difference": -0.008244994110718494,
+          "interval95": [
+            -0.04475853945818611,
+            0.0270906949352179
+          ]
+        }
+      },
+      "ppo_minus_supervised": {
+        "ndcg3": {
+          "difference": -0.0030503526452854185,
+          "interval95": [
+            -0.0072521552926168575,
+            0.0009243938080238074
+          ]
+        },
+        "hit1": {
+          "difference": 0.0011778563015312133,
+          "interval95": [
+            -0.004711425206124852,
+            0.008244994110718492
+          ]
+        }
+      }
+    }
+  },
+  "agent": {
+    "validation_selected": "graph-u6",
+    "heldout": {
+      "ranked": {
+        "n": 20,
+        "passes": 4,
+        "direct": 6,
+        "navigation": 0.8025,
+        "source_errors": 0
+      },
+      "prior": {
+        "n": 20,
+        "passes": 1,
+        "direct": 3,
+        "navigation": 0.8474999999999999,
+        "source_errors": 0
+      },
+      "supervised": {
+        "n": 60,
+        "passes": 8,
+        "direct": 10,
+        "navigation": 0.8293434343434343,
+        "source_errors": 0
+      },
+      "graph-u6": {
+        "n": 60,
+        "passes": 7,
+        "direct": 10,
+        "navigation": 0.8275,
+        "source_errors": 0
+      }
+    },
+    "per_query_pass": {
+      "ranked": [
+        {
+          "family": "quantization",
+          "passed": 0.0
+        },
+        {
+          "family": "quantization",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-correspondence",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-correspondence",
+          "passed": 0.0
+        },
+        {
+          "family": "graph-explanations",
+          "passed": 0.0
+        },
+        {
+          "family": "graph-explanations",
+          "passed": 1.0
+        },
+        {
+          "family": "probabilistic-calibration",
+          "passed": 0.0
+        },
+        {
+          "family": "probabilistic-calibration",
+          "passed": 0.0
+        },
+        {
+          "family": "entity-linking",
+          "passed": 1.0
+        },
+        {
+          "family": "entity-linking",
+          "passed": 0.0
+        },
+        {
+          "family": "learning-to-rank",
+          "passed": 0.0
+        },
+        {
+          "family": "learning-to-rank",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-odometry",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-odometry",
+          "passed": 0.0
+        },
+        {
+          "family": "model-pruning",
+          "passed": 1.0
+        },
+        {
+          "family": "model-pruning",
+          "passed": 0.0
+        },
+        {
+          "family": "recommendation",
+          "passed": 0.0
+        },
+        {
+          "family": "recommendation",
+          "passed": 0.0
+        },
+        {
+          "family": "time-series-imputation",
+          "passed": 1.0
+        },
+        {
+          "family": "time-series-imputation",
+          "passed": 0.0
+        }
+      ],
+      "prior": [
+        {
+          "family": "quantization",
+          "passed": 0.0
+        },
+        {
+          "family": "quantization",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-correspondence",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-correspondence",
+          "passed": 0.0
+        },
+        {
+          "family": "graph-explanations",
+          "passed": 0.0
+        },
+        {
+          "family": "graph-explanations",
+          "passed": 0.0
+        },
+        {
+          "family": "probabilistic-calibration",
+          "passed": 0.0
+        },
+        {
+          "family": "probabilistic-calibration",
+          "passed": 0.0
+        },
+        {
+          "family": "entity-linking",
+          "passed": 0.0
+        },
+        {
+          "family": "entity-linking",
+          "passed": 0.0
+        },
+        {
+          "family": "learning-to-rank",
+          "passed": 0.0
+        },
+        {
+          "family": "learning-to-rank",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-odometry",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-odometry",
+          "passed": 0.0
+        },
+        {
+          "family": "model-pruning",
+          "passed": 0.0
+        },
+        {
+          "family": "model-pruning",
+          "passed": 0.0
+        },
+        {
+          "family": "recommendation",
+          "passed": 0.0
+        },
+        {
+          "family": "recommendation",
+          "passed": 0.0
+        },
+        {
+          "family": "time-series-imputation",
+          "passed": 1.0
+        },
+        {
+          "family": "time-series-imputation",
+          "passed": 0.0
+        }
+      ],
+      "supervised": [
+        {
+          "family": "quantization",
+          "passed": 0.0
+        },
+        {
+          "family": "quantization",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-correspondence",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-correspondence",
+          "passed": 0.0
+        },
+        {
+          "family": "graph-explanations",
+          "passed": 0.0
+        },
+        {
+          "family": "graph-explanations",
+          "passed": 0.3333333333333333
+        },
+        {
+          "family": "probabilistic-calibration",
+          "passed": 0.0
+        },
+        {
+          "family": "probabilistic-calibration",
+          "passed": 0.6666666666666666
+        },
+        {
+          "family": "entity-linking",
+          "passed": 0.0
+        },
+        {
+          "family": "entity-linking",
+          "passed": 0.0
+        },
+        {
+          "family": "learning-to-rank",
+          "passed": 0.0
+        },
+        {
+          "family": "learning-to-rank",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-odometry",
+          "passed": 0.3333333333333333
+        },
+        {
+          "family": "visual-odometry",
+          "passed": 0.0
+        },
+        {
+          "family": "model-pruning",
+          "passed": 0.3333333333333333
+        },
+        {
+          "family": "model-pruning",
+          "passed": 0.0
+        },
+        {
+          "family": "recommendation",
+          "passed": 0.0
+        },
+        {
+          "family": "recommendation",
+          "passed": 0.0
+        },
+        {
+          "family": "time-series-imputation",
+          "passed": 0.6666666666666666
+        },
+        {
+          "family": "time-series-imputation",
+          "passed": 0.3333333333333333
+        }
+      ],
+      "graph-u6": [
+        {
+          "family": "quantization",
+          "passed": 0.0
+        },
+        {
+          "family": "quantization",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-correspondence",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-correspondence",
+          "passed": 0.0
+        },
+        {
+          "family": "graph-explanations",
+          "passed": 0.0
+        },
+        {
+          "family": "graph-explanations",
+          "passed": 0.0
+        },
+        {
+          "family": "probabilistic-calibration",
+          "passed": 0.0
+        },
+        {
+          "family": "probabilistic-calibration",
+          "passed": 0.3333333333333333
+        },
+        {
+          "family": "entity-linking",
+          "passed": 0.0
+        },
+        {
+          "family": "entity-linking",
+          "passed": 0.0
+        },
+        {
+          "family": "learning-to-rank",
+          "passed": 0.0
+        },
+        {
+          "family": "learning-to-rank",
+          "passed": 0.0
+        },
+        {
+          "family": "visual-odometry",
+          "passed": 0.3333333333333333
+        },
+        {
+          "family": "visual-odometry",
+          "passed": 0.0
+        },
+        {
+          "family": "model-pruning",
+          "passed": 0.3333333333333333
+        },
+        {
+          "family": "model-pruning",
+          "passed": 0.0
+        },
+        {
+          "family": "recommendation",
+          "passed": 0.0
+        },
+        {
+          "family": "recommendation",
+          "passed": 0.0
+        },
+        {
+          "family": "time-series-imputation",
+          "passed": 1.0
+        },
+        {
+          "family": "time-series-imputation",
+          "passed": 0.3333333333333333
+        }
+      ]
+    },
+    "paired_family_bootstrap": {
+      "graph-u6_minus_ranked": {
+        "difference": -0.08333333333333336,
+        "interval95": [
+          -0.25,
+          0.06666666666666665
+        ]
+      },
+      "graph-u6_minus_prior": {
+        "difference": 0.06666666666666665,
+        "interval95": [
+          0.016666666666666666,
+          0.11666666666666665
+        ]
+      },
+      "graph-u6_minus_supervised": {
+        "difference": -0.01666666666666667,
+        "interval95": [
+          -0.06666666666666667,
+          0.033333333333333326
+        ]
+      }
+    }
+  },
+  "additional_ppo_stage_comparison": {
+    "heldout": {
+      "graph-u6": {
+        "n": 60,
+        "passes": 7,
+        "direct": 10,
+        "navigation": 0.8275,
+        "source_errors": 0
+      },
+      "ppo": {
+        "n": 60,
+        "passes": 7,
+        "direct": 8,
+        "navigation": 0.8075,
+        "source_errors": 0
+      }
+    },
+    "graph_adapted_minus_search_ppo": {
+      "difference": -2.7755575615628915e-18,
+      "interval95": [
+        -0.06666666666666667,
+        0.06666666666666665
+      ]
+    }
+  }
+}

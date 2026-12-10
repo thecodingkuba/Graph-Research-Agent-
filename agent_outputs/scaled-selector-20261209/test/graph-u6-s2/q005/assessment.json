@@ -1,0 +1,352 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“SME provides interpretation that is consistent with the understanding of chemists, alerts them to unreliable performance, and guides them in structural optimization for target properties.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"SME provides interpretation that is consistent with the understanding of chemists, alerts them to unreliable performance, and guides them in structural optimization for target properties.\"",
+      "reason": "The excerpt directly supports the finding by stating that SME (Subgraph Explanation) provides interpretation that aligns with chemists' understanding and guides them in structural optimization for target properties, which is a concrete way to check whether a S",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We also developed a novel visual explanation method, gradient-weighted affinity activation mapping (Grad-AAM), to analyze a deep learning model from the chemical perspective.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "We also developed a novel visual explanation method, gradient-weighted affinity activation mapping (Grad-AAM), to analyze a deep learning model from the chemical perspective.",
+      "reason": "The excerpt directly supports the finding by stating the development of a novel visual explanation method, named Grad-AAM, which is used to analyze a deep learning model from a chemical perspective.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "gradient-weighted affinity activation mapping (Grad-AAM), to analyze a deep learning model from the chemical perspective",
+          "margin": -3.9772050380706787,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In this paper, we propose GraphLIME, a local interpretable model explanation for graphs using the Hilbert-Schmidt Independence Criterion (HSIC) Lasso, which is a nonlinear feature selection method.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions GraphLIME as a method for local interpretable model explanations for graphs, but it does not specify how to check whether a subgraph explanation captures what actually drove a graph model's prediction. The excerpt provides information on a",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“GraphLIME is a generic GNN-model explanation framework that learns a nonlinear interpretable model locally in the subgraph of the node being explained.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"GraphLIME is a generic GNN-model explanation framework that learns a nonlinear interpretable model locally in the subgraph of the node being explained.\"",
+      "reason": "The excerpt directly supports the finding by stating that GraphLIME learns a nonlinear interpretable model locally in the subgraph of the node being explained, which is a method for checking whether a subgraph explanation captures what actually drove a graph's",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“SME provides interpretation that is consistent with the understanding of chemists, alerts them to unreliable performance, and guides them in structural optimization for target properties.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that SME (Subgraph Explanation) provides interpretation consistent with chemists' understanding, which can guide them in structural optimization for target properties."
+      },
+      {
+        "text": "“We also developed a novel visual explanation method, gradient-weighted affinity activation mapping (Grad-AAM), to analyze a deep learning model from the chemical perspective.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt supports the claim by providing a novel visual explanation method (Grad-AAM) developed for analyzing a deep learning model from a chemical perspective, which directly addresses the question of how to check subgraph explanations in the context of deep learning models."
+      },
+      {
+        "text": "“In this paper, we propose GraphLIME, a local interpretable model explanation for graphs using the Hilbert-Schmidt Independence Criterion (HSIC) Lasso, which is a nonlinear feature selection method.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses GraphLIME, a method for explaining graph neural networks, but does not provide information on how to check whether a subgraph explanation captures what actually drove a graph model's prediction."
+      },
+      {
+        "text": "“GraphLIME is a generic GNN-model explanation framework that learns a nonlinear interpretable model locally in the subgraph of the node being explained.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that GraphLIME learns a nonlinear interpretable model locally in the subgraph of the node being explained, which is relevant to checking whether a subgraph explanation captures what drove a graph model's prediction."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Subgraph masking with No subgraph masking, measuring Model performance improvement.",
+        "basis": "The proposal suggests comparing subgraph masking with no subgraph masking to measure model performance improvement, which aligns with the idea of validating explanations by comparing different conditions. However, the sources provided do not directly",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Deep multiscale graph neural network with Standard GNN, measuring Enhanced interpretability.",
+        "basis": "The proposal suggests comparing a Deep multiscale graph neural network with a Standard GNN to measure enhanced interpretability. This aligns with the idea that GraphLIME, a generic GNN-model explanation framework, learns a nonlinear interpretable sub",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      6,
+      10
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Theory and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Knowledge Graphs and Subgraph Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph models and molecular toxicity prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Causal Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Convolutional Networks and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "ArXiv dataset and its use in machine learning research",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine learning and drug discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Deep learning in pharmacokinetics and toxicity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Multiscale weighted colored graphs",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Neural Networks in Chemistry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph Neural Networks and Explainability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Neural Networks and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph Neural Networks and Explainable AI",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Interpretability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Neural Networks and Subgraph Isomorphism",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for graph neural network subgraph explanations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Convolutional Networks (GCNs) and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for graph neural network subgraph explanations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Meta-analytic methods and cross-study validation in omics prediction analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for graph neural network subgraph explanations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Counterfactual Explanations in Graph Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for graph neural network subgraph explanations",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How can researchers check whether a subgraph explanation captures what actually drove a graph model's prediction?",
+  "index": 5,
+  "family": "graph-explanations",
+  "seed": 2,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "85bf81fc75f7a2cff7c89bf827d22587566bbaae99738e75d339d58f6b334887"
+}

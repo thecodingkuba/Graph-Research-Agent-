@@ -1,0 +1,239 @@
+{
+  "query": "How does model distillation reduce inference cost while retaining prediction quality?",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "gnn",
+  "selector": "rank",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 2,
+  "seed": 0,
+  "initial_anchors": [
+    "W4387561528",
+    "W2515385951",
+    "W4376122773",
+    "W2980216952",
+    "W4290075791"
+  ],
+  "training": false,
+  "focus_terms": [
+    "model distillation",
+    "inference cost reduction",
+    "prediction quality retention"
+  ],
+  "focused_retry": false,
+  "required_concepts": [],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "model distillation inference overhead reduction mechanisms",
+      "picked": "W2980216952",
+      "title": "FedMD: Heterogenous Federated Learning via Model Distillation",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "ranked",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4387561528",
+        "W2515385951",
+        "W4376122773",
+        "W2980216952",
+        "W4290075791"
+      ],
+      "shortlist": [
+        {
+          "id": "W2980216952",
+          "score": 0.09492537313432836,
+          "ranks": {
+            "question": 4,
+            "gap": 2
+          }
+        },
+        {
+          "id": "W2902287157",
+          "score": 0.08571428571428572,
+          "ranks": {
+            "question": 7,
+            "gap": 3
+          }
+        },
+        {
+          "id": "W4368755730",
+          "score": 0.07550514002126905,
+          "ranks": {
+            "gap": 22,
+            "embedding": 4
+          }
+        },
+        {
+          "id": "W2978017171",
+          "score": 0.047162673392181595,
+          "ranks": {
+            "question": 6,
+            "gap": 6,
+            "citation": 2,
+            "embedding": 5
+          }
+        }
+      ],
+      "evidence_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "step": 2,
+      "gap": "model distillation inference overhead reduction mechanisms",
+      "picked": "W2787752464",
+      "title": "Model compression via distillation and quantization",
+      "bank_size_before": 2,
+      "selection": {
+        "mode": "ranked",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4387561528",
+        "W2515385951",
+        "W4376122773",
+        "W2980216952",
+        "W4290075791"
+      ],
+      "shortlist": [
+        {
+          "id": "W2787752464",
+          "score": 0.10202020202020202,
+          "ranks": {
+            "gap": 11,
+            "embedding": 12
+          }
+        },
+        {
+          "id": "W4368755730",
+          "score": 0.07765567765567766,
+          "ranks": {
+            "gap": 21,
+            "embedding": 4
+          }
+        },
+        {
+          "id": "W3086152015",
+          "score": 0.053608864929619644,
+          "ranks": {
+            "question": 48,
+            "gap": 45,
+            "citation": 7,
+            "embedding": 9
+          }
+        },
+        {
+          "id": "W3185556852",
+          "score": 0.05128205128205128,
+          "ranks": {
+            "question": 138,
+            "gap": 31
+          }
+        }
+      ],
+      "evidence_ids": [
+        3,
+        4
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W2980216952",
+      "title": "FedMD: Heterogenous Federated Learning via Model Distillation",
+      "abstract_sha256": "40ed8c95f02b0b3efa71094b2f9e283d406d4622f2381e07efcc68342e12e8dd",
+      "start": 808,
+      "end": 1125,
+      "excerpt": "With 10 distinct participants, the final test accuracy of each model on average receives a 20% gain on top of what's possible without collaboration and is only a few percent lower than the performance each model would have obtained if all private datasets were pooled and made directly available for all participants.",
+      "facet": "short topic",
+      "claim": "model distillation inference overhead reduction mechanisms",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W2980216952",
+      "title": "FedMD: Heterogenous Federated Learning via Model Distillation",
+      "abstract_sha256": "40ed8c95f02b0b3efa71094b2f9e283d406d4622f2381e07efcc68342e12e8dd",
+      "start": 446,
+      "end": 661,
+      "excerpt": "In this work, we use transfer learning and knowledge distillation to develop a universal framework that enables federated learning when each agent owns not only their private data, but also uniquely designed models.",
+      "facet": "short topic",
+      "claim": "model distillation inference overhead reduction mechanisms",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W2787752464",
+      "title": "Model compression via distillation and quantization",
+      "abstract_sha256": "cb8869f22e282090f2052ebcceae099e1c9679a4cd75c510d33e2f9256e7c47d",
+      "start": 1071,
+      "end": 1287,
+      "excerpt": "We show that quantized shallow students can reach similar accuracy levels to full-precision teacher models, while providing order of magnitude compression, and inference speedup that is linear in the depth reduction.",
+      "facet": "short topic",
+      "claim": "Model distillation reduces inference cost while retaining prediction quality",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 4,
+      "paper_id": "W2787752464",
+      "title": "Model compression via distillation and quantization",
+      "abstract_sha256": "cb8869f22e282090f2052ebcceae099e1c9679a4cd75c510d33e2f9256e7c47d",
+      "start": 513,
+      "end": 799,
+      "excerpt": "The first method we propose is called quantized distillation and leverages distillation during the training process, by incorporating distillation loss, expressed with respect to the teacher, into the training of a student network whose weights are quantized to a limited set of levels.",
+      "facet": "short topic",
+      "claim": "Quantized distillation leverages distillation during the training process",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {},
+  "tokens": 5014,
+  "stop_reason": "read budget",
+  "answer": {
+    "findings": [
+      {
+        "text": "“With 10 distinct participants, the final test accuracy of each model on average receives a 20% gain on top of what's possible without collaboration and is only a few percent lower than the performance each model would have obtained if all private datasets were pooled and made directly available for all participants.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“We show that quantized shallow students can reach similar accuracy levels to full-precision teacher models, while providing order of magnitude compression, and inference speedup that is linear in the depth reduction.”",
+        "refs": [
+          3
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "text": "Compare quantized distillation with full-precision teacher models, measuring compression and inference speedup.",
+        "refs": [
+          2
+        ]
+      },
+      {
+        "text": "Compare knowledge distillation with models obtained without collaboration, measuring test accuracy.",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "limitations": [
+      "How does quantization affect the accuracy of the quantized shallow students?",
+      "What is the relationship between the depth reduction and the inference speedup in quantized distillation?"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“This means that anatomical geometry can be shifted in the synthetic CT images, clearly a highly undesirable outcome in the given application.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"This means that anatomical geometry can be shifted in the synthetic CT images, clearly a highly undesirable outcome in the given application.\"",
+      "reason": "The excerpt directly supports the finding by stating that shifting anatomical geometry in synthetic CT images is undesirable, which is relevant to balancing image matching and anatomical regularity in deformable registration objectives.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“However, due to the overall low DSC values, and substantial portion of low-performing outliers, great care must be taken when image registration is used for local interpretation of abdominal CT.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "However, due to the overall low DSC values, and substantial portion of low-performing outliers, great care must be taken when image registration is used for local interpretation of abdominal CT.",
+      "reason": "The excerpt directly supports the finding by explaining the necessity of caution when using image registration for local interpretation of abdominal CT due to low DSC values and low-performing outliers.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "low DSC values",
+          "margin": -6.32678747177124,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“This means that anatomical geometry can be shifted in the synthetic CT images, clearly a highly undesirable outcome in the given application.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that shifting anatomical geometry in synthetic CT images is a highly undesirable outcome in the given application, which aligns with the claim."
+      },
+      {
+        "text": "“However, due to the overall low DSC values, and substantial portion of low-performing outliers, great care must be taken when image registration is used for local interpretation of abdominal CT.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the same issues (low DSC values and low-performing outliers) and the need for careful interpretation when using image registration for local analysis of abdominal CT."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Unsupervised MR-to-CT Synthesis Using Structure-Constrained CycleGAN with Evaluation of Six Registration Methods for the Human Abdomen on Clinically Acquired CT, measuring improve synthesis results vs. yield the best registration performance.",
+        "basis": "The excerpt from ASHS provides a recognizable basis for the proposed method of deformable registration, specifically mentioning the use of deformable registration and atlases to match images.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Unsupervised MR-to-CT Synthesis Using Structure-Constrained CycleGAN with Evaluation of Six Registration Methods for the Human Abdomen on Clinically Acquired CT, measuring clearly a highly undesirable outcome vs. overall low DSC values.",
+        "basis": "The proposal does not directly use the ASHS method or structure-constrained cycleGAN as a basis for the experiment. The ASHS method is described as using deformable registration and intelligent label fusion, but the proposal focuses on comparing a C-",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deformable registration and image matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration and anatomical constraints",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Hippocampal subfields and medial temporal lobe subregions segmentation in MRI",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Registration and Synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "fetal brain development and MRI imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

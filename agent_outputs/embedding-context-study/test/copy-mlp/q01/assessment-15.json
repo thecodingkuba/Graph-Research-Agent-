@@ -1,0 +1,282 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we propose a novel end-to-end dual-stream unsupervised framework, named TransMatch, where each image is fed into a separate stream branch, and each branch performs feature extraction independently.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "In this paper, we propose a novel end-to-end dual-stream unsupervised framework, named TransMatch, where each image is fed into a separate stream branch, and each branch performs feature extraction independently.",
+      "reason": "The excerpt directly supports the finding by describing TransMatch as a dual-stream unsupervised framework where each image is processed in a separate branch for independent feature extraction, addressing the balance between image matching and anatomical invar",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "feature extraction independently",
+          "margin": -6.447603225708008,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This means that anatomical geometry can be shifted in the synthetic CT images, clearly a highly undesirable outcome in the given application.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"This means that anatomical geometry can be shifted in the synthetic CT images, clearly a highly undesirable outcome in the given application.\"",
+      "reason": "The excerpt directly supports the finding by stating that shifting anatomical geometry in synthetic CT images is undesirable, which is relevant to balancing image matching and anatomical regularity in deformable registration objectives.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“RESULTS: The results suggest that DEEDS yielded the best registration performance.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "RESULTS: The results suggest that DEEDS yielded the best registration performance.",
+      "reason": "The finding is directly supported by the excerpt, which states that DEEDS yielded the best registration performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "DEEDS yielded the best registration performance",
+          "margin": -6.198653221130371,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we propose a novel end-to-end dual-stream unsupervised framework, named TransMatch, where each image is fed into a separate stream branch, and each branch performs feature extraction independently.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing the TransMatch framework, which involves feeding each image into a separate stream branch for independent feature extraction, aligning with the proposed method in the claim."
+      },
+      {
+        "text": "“This means that anatomical geometry can be shifted in the synthetic CT images, clearly a highly undesirable outcome in the given application.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that shifting anatomical geometry in synthetic CT images is a highly undesirable outcome in the given application, which aligns with the claim."
+      },
+      {
+        "text": "“RESULTS: The results suggest that DEEDS yielded the best registration performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim in the stated setting, as it confirms that DEEDS yielded the best registration performance, which aligns with the claim provided in the question."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Use approximate affine pre-registration to shift anatomical geometry in synthetic CT images with No pre-registration or use of approximate affine pre-registration, measuring Anatomical geometry shift in synthetic CT images, improving synthesis results and avoiding undesirable outcomes in the given application of.",
+        "basis": "The proposal draws on the concept of using approximate affine pre-registration to shift anatomical geometry in synthetic CT images, which is mentioned in the source text. However, the source text does not provide a direct comparison or explanation of",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Use isotropic Total Variation (TV) regularization to enable accurate registration near interfaces with Tikhonov regularization (squared l2 -norm), measuring Accurate registration near interfaces, enabling correct representation of non-smooth displacement fields.",
+        "basis": "The proposal draws on the sources to suggest a comparison between isotropic Total Variation (TV) regularization and Tikhonov regularization (squared l2 -norm) for deformable registration. The sources provide a basis for the proposed method by stating",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deformable registration and image matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration and anatomical constraints",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Hippocampal subfields and medial temporal lobe subregions segmentation in MRI",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Registration and Synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "fetal brain development and MRI imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Cerebral Tumors and Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Medical image registration and deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Atlas-based segmentation and nonlinear deformations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "image registration and machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

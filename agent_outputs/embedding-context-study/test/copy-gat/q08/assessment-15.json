@@ -1,0 +1,280 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.",
+      "reason": "The excerpt directly supports the finding by stating that the researchers developed an image analysis pipeline to address the challenge of linking individual cells over time, even when objects overlap or divide.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "robust lineage reconstruction",
+          "margin": -3.2833526134490967,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We present TrajectoryNet, which controls the continuous paths taken between distributions to produce dynamic optimal transport.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"We present TrajectoryNet, which controls the continuous paths taken between distributions to produce dynamic optimal transport.\"",
+      "reason": "The excerpt directly supports the finding by stating that TrajectoryNet controls the continuous paths between distributions, which is a key part of linking individual cells over time, especially when objects overlap or divide.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Finally, we benchmarked computational methods of dynamic inference from single-cell snapshots, showing that fate choice occurs earlier than is detected by state-of the-art algorithms and that cells progress steadily through pseudotime with precise and consistent dynamics.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Finally, we benchmarked computational methods of dynamic inference from single-cell snapshots, showing that fate choice occurs earlier than is detected by state-of the art algorithms and that cells progress steadily through pseudotime with precise and consistent dynamics.\"'}解释：该摘录直接支持了原研究问题中的发现，表明命运选择比当前最先进的算法更早发生，并且细胞在伪时间中稳步进展，具有精确且一致的动力学。摘录中的信息直接回答了如何在细胞重",
+      "reason": "摘录中的信息直接回答了如何在细胞重",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the development of an image analysis pipeline for robust lineage reconstruction, which addresses the challenge of linking individual cells over time when objects overlap or divide."
+      },
+      {
+        "text": "“We present TrajectoryNet, which controls the continuous paths taken between distributions to produce dynamic optimal transport.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by introducing TrajectoryNet, which is designed to control the continuous paths between distributions, aligning with the concept of dynamic optimal transport mentioned in the claim."
+      },
+      {
+        "text": "“Finally, we benchmarked computational methods of dynamic inference from single-cell snapshots, showing that fate choice occurs earlier than is detected by state-of the-art algorithms and that cells progress steadily through pseudotime with precise and consistent dynamics.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that fate choice occurs earlier than is detected by state-of-the-art algorithms and that cells progress steadily through pseudotime with precise and consistent dynamics, which are relevant to how microscopy pipelines link individual cells over time."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare TrajectoryNet with state-of-the-art algorithms, measuring precise and consistent dynamics of cell progression.",
+        "basis": "The proposal draws on TrajectoryNet, which is presented in the source text as a method for controlling continuous paths between distributions to produce dynamic optimal transport. This suggests a potential connection between TrajectoryNet and methods",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare TiDeTree with limited samples of the temporal marginals, measuring time-scaled single-cell trees and cell population dynamics.",
+        "basis": "The proposal compares TiDeTree with limited samples of the temporal marginals, suggesting a methodological approach that aligns with the provided source text.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      7,
+      14
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Microscopy and Cell Division",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "microscopy and cell tracking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cell tracking and lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Microscopy and Cell Trajectories",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Single-cell transcriptomics and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Single-cell phylogenetics and lineage tracing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Intrinsic and extrinsic noise of gene expression in lineage trees",
+          "plausible": false
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Cellular dynamics and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Cellular Dynamics and Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Cell lineage tracing and differentiation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Cell lineage and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Single-cell analysis and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Organoid cell fate dynamics in space and time",
+          "plausible": false
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Embryonic Development and Cell Dynamics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

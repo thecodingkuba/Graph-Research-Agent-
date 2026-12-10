@@ -1,0 +1,374 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this work, we analyze to what extent state-of-the-art chit-chat models are linguistically calibrated in the sense that their verbalized expression of doubt (or confidence) matches the likelihood that the model’s responses are factually incorrect (or correct).”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "\"In this work, we analyze to what extent state-of-the-art chit-chat models are linguistically calibrated in the sense that their verbalized expression of doubt (or confidence) matches the likelihood that the model’s responses are factually incorrect (or correct).\"",
+      "reason": "The excerpt directly supports the finding by stating that the research aims to evaluate the linguistic calibration of chit-chat models, specifically focusing on how their expressions of doubt or confidence align with the likelihood of their responses beingfact",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We find that these models are poorly calibrated, yet we show that likelihood of correctness can accurately be predicted.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"We find that these models are poorly calibrated, yet we show that likelihood of correctness can accurately be predicted.\"",
+      "reason": "The excerpt directly supports the finding by stating that the models are poorly calibrated, and also that the likelihood of correctness can be accurately predicted, which is a concrete evaluation of the models' probability calibration.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we ask the question, “How can we know when language models know, with confidence, the answer to a particular query?” We examine this question from the point of view of calibration, the property of a probabilistic model’s predicted probabilities actually being well correlated with the probabilities of correctness.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "We examine this question from the point of view of calibration, the property of a probabilistic model’s predicted probabilities actually being well correlated with the probabilities of correctness.",
+      "reason": "The excerpt directly supports the finding by connecting the question of knowing when language models know with the concept of calibration, which is the property of a probabilistic model's predicted probabilities being well correlated with the probabilities of",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "calibration",
+          "margin": -3.916285991668701,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We examine three strong generative models—T5, BART, and GPT-2—and study whether their probabilities on QA tasks are well calibrated, finding the answer is a relatively emphatic no.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "We examine three strong generative models—T5, BART, and GPT-2—and study whether their probabilities on QA tasks are well calibrated, finding the answer is a relatively emphatic no.",
+      "reason": "The excerpt directly supports the finding by evaluating the calibration of three generative models (T5, BART, and GPT-2) on QA tasks and concluding that their probabilities are not well calibrated.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "relatively emphatic no",
+          "margin": -0.2909128665924072,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“they tend to produce overconfident predictions for both correct and erroneous classifications, making them unreliable and hard to interpret.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"they tend to produce overconfident predictions for both correct and erroneous classifications, making them unreliable and hard to interpret.\"",
+      "reason": "The excerpt directly supports the finding by stating that models producing overconfident predictions for both correct and erroneous classifications are unreliable and hard to interpret, which is relevant to evaluating a model's probability calibration when it,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this work, we analyze to what extent state-of-the-art chit-chat models are linguistically calibrated in the sense that their verbalized expression of doubt (or confidence) matches the likelihood that the model’s responses are factually incorrect (or correct).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the work analyzes the linguistic calibration of state-of-the-art chit-chat models, which is relevant to evaluating probability calibration in models with confidence bins containing few examples."
+      },
+      {
+        "text": "“We find that these models are poorly calibrated, yet we show that likelihood of correctness can accurately be predicted.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the models are poorly calibrated and that the likelihood of correctness can be accurately predicted, addressing the question of evaluating probability calibration in models with few examples in confidence bins."
+      },
+      {
+        "text": "“In this paper, we ask the question, “How can we know when language models know, with confidence, the answer to a particular query?” We examine this question from the point of view of calibration, the property of a probabilistic model’s predicted probabilities actually being well correlated with the probabilities of correctness.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the examination of the question from the point of view of calibration, which is relevant to evaluating probability calibration in language models."
+      },
+      {
+        "text": "“We examine three strong generative models—T5, BART, and GPT-2—and study whether their probabilities on QA tasks are well calibrated, finding the answer is a relatively emphatic no.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim by examining three strong generative models (T5, BART, and GPT-2) and finding that their probabilities on QA tasks are not well calibrated, which aligns with the claim."
+      },
+      {
+        "text": "“they tend to produce overconfident predictions for both correct and erroneous classifications, making them unreliable and hard to interpret.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that models tend to produce overconfident predictions, which makes them unreliable and hard to interpret."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare reducing conversational agents' overconfidence with state-of-the-art chit-chat models, measuring accurately predict likelihood of correctness.",
+        "basis": "The sources provide a basis for the proposed method by discussing the calibration of chit-chat models and the ability to predict the likelihood of correctness.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare evaluating and calibrating uncertainty prediction with existing definition for calibration, measuring distinguish informative from non-informative uncertainty.",
+        "basis": "The proposal draws on the source text's assessment of the limitations of the existing definition for calibration, suggesting a comparison to evaluate and calibrate uncertainty prediction.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Classifier calibration and evaluation methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Measuring Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Metagenomics and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Probability Calibration and Calibration Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Model Calibration and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Deep Neural Networks and Class Imbalanced Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Confidence Calibration and Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "class imbalance and calibration evaluation in deep learning models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Evaluating and Calibrating Uncertainty Prediction in Regression Tasks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Evaluation of Model Probability Calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Few-shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Few-Shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Model Calibration and Few-Shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "model calibration and evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning Evaluation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How can a model's probability calibration be evaluated when some confidence bins contain few examples?",
+  "index": 7,
+  "family": "probabilistic-calibration",
+  "seed": 0,
+  "arm": "supervised",
+  "checkpoint_sha256": "576c721d4227a20575eb8ee3105800121e80a968fe199b94483d4820ff498f33"
+}

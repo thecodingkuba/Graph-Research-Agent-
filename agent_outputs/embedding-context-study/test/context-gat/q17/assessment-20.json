@@ -1,0 +1,379 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Current paradigms for phylogenetic tree reconstruction rely on performing costly likelihood optimizations.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding states that likelihood optimizations are costly, but the excerpt mentions only that current paradigms rely on likelihood optimizations. It does not specify the assumptions that distinguish likelihood and distance methods.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“I find that phylogenetic similarities between cladograms are most accurately depicted in tree spaces derived from information-theoretic tree distances or the quartet distance.”",
+      "refs": [
+        4
+      ],
+      "direct": true,
+      "witness": "I find that phylogenetic similarities between cladograms are most accurately depicted in tree spaces derived from information-theoretic tree distances or the quartet distance.",
+      "reason": "The excerpt directly supports the finding by stating that information-theoretic tree distances or the quartet distance are the most accurate methods for depicting phylogenetic similarities in tree spaces.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "information-theoretic tree distances or the quartet distance",
+          "margin": 2.9706528186798096,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Robinson-Foulds tree spaces exhibit prominent distortions and often fail to group trees according to phylogenetic similarity, whereas the strong influence of tree shape on the Kendall-Colijn distance makes its tree space unsuitable for many purposes.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Robinson-Foulds tree spaces exhibit prominent distortions and often fail to group trees according to phylogenetic similarity, whereas the strong influence of tree shape on the Kendall-Colijn distance makes its tree space unsuitable for many purposes.\"",
+      "reason": "The excerpt directly supports the finding by contrasting the properties of Robinson-Foulds tree spaces and the Kendall-Colijn distance, identifying the assumptions that distinguish them.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“ASTRAL-III limits the bipartition constraint set (X) to grow at most linearly with n and k.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"ASTRAL-III limits the bipartition constraint set (X) to grow at most linearly with n and k.\"",
+      "reason": "This excerpt directly supports the finding by stating that ASTRAL-III restricts the bipartition constraint set (X) to grow at most linearly with n and k, which is a key assumption distinguishing likelihood and distance methods for phylogenetic tree reconstruc",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Moreover, it handles polytomies more efficiently than ASTRAL-II, exploits similarities between gene trees better, and uses several techniques to avoid searching parts of the search space that are mathematically guaranteed not to include the optimal tree.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Moreover, it handles polytomies more efficiently than ASTRAL-II, exploits similarities between gene trees better, and uses several techniques to avoid searching parts of the search space that are mathematically guaranteed not to include the optimal tree.\"",
+      "reason": "This excerpt directly supports the finding by explaining how ASTRAL-III outperforms ASTRAL-II in handling polytomies, exploiting gene tree similarities, and avoiding unproductive search space parts.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Current paradigms for phylogenetic tree reconstruction rely on performing costly likelihood optimizations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that current paradigms for phylogenetic tree reconstruction rely on performing costly likelihood optimizations."
+      },
+      {
+        "text": "“I find that phylogenetic similarities between cladograms are most accurately depicted in tree spaces derived from information-theoretic tree distances or the quartet distance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that phylogenetic similarities between cladograms are most accurately depicted in tree spaces derived from information-theoretic tree distances or the quartet distance, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“Robinson-Foulds tree spaces exhibit prominent distortions and often fail to group trees according to phylogenetic similarity, whereas the strong influence of tree shape on the Kendall-Colijn distance makes its tree space unsuitable for many purposes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source directly supports the claim by providing information about the distortions in Robinson-Foulds tree spaces and the suitability issues of the Kendall-Colijn distance tree space."
+      },
+      {
+        "text": "“ASTRAL-III limits the bipartition constraint set (X) to grow at most linearly with n and k.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim that ASTRAL-III limits the bipartition constraint set (X) to grow at most linearly with n and k."
+      },
+      {
+        "text": "“Moreover, it handles polytomies more efficiently than ASTRAL-II, exploits similarities between gene trees better, and uses several techniques to avoid searching parts of the search space that are mathematically guaranteed not to include the optimal tree.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source directly supports the claim by providing information about how ASTRAL-III handles polytomies, exploits similarities between gene trees, and avoids searching parts of the search space that are mathematically guaranteed not to include the optimal tree."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare quartet distance with Robinson-Foulds tree spaces, measuring accurately depict phylogenetic similarities between cladograms in tree spaces derived from information-theoretic tree distances or the quart.",
+        "basis": "The proposal draws on the sources to suggest comparing quartet distance with Robinson-Foulds tree spaces, aiming to measure phylogenetic similarities accurately in tree spaces derived from information-theoretic distances.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare ASTRAL-III with ASTRAL-II, measuring polynomial time species tree reconstruction from partially resolved gene trees.",
+        "basis": "The proposal compares ASTRAL-III and ASTRAL-II, which are methods for phylogenetic tree reconstruction. The sources provide details about ASTRAL-III, including its constraints and improvements over ASTRAL-II.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      9,
+      18,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Phylogenetic tree reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Phylogenetic Tree Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Phylogenetic tree reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "genomics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "phylogenetic tree reconstruction methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Phylogenetic tree reconstruction methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Phylogenetic tree reconstruction methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Phylogenetic tree reconstruction methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Phylogenetic tree reconstruction methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Mammalian Phylogenomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "phylogenetic tree reconstruction and evolutionary inference methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Genomic Characterization and Curation of UCEs",
+          "plausible": false
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "phylogenetic tree reconstruction and model assumptions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Phylogenetic tree reconstruction and sequence alignment methods",
+          "plausible": false
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“I find that phylogenetic similarities between cladograms are most accurately depicted in tree spaces derived from information-theoretic tree distances or the quartet distance.”",
+        "refs": [
+          4
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific mechanisms behind the prominent distortions in Robinson-Foulds tree spaces?",
+      "How does the strong influence of tree shape on the Kendall-Colijn distance affect the accuracy of phylogenetic tree reconstruction?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

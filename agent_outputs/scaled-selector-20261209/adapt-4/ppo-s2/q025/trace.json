@@ -1,0 +1,473 @@
+{
+  "query": "sat from single bit supervision",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "gnn",
+  "selector": "ppo",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 6,
+  "seed": 2,
+  "initial_anchors": [
+    "W2786776430",
+    "W2948811271",
+    "W2995373617",
+    "W2952317021",
+    "W3193251185"
+  ],
+  "training": true,
+  "focus_terms": [
+    "singlebitsat",
+    "supervisionreduction",
+    "constraintpropagation"
+  ],
+  "focused_retry": false,
+  "required_concepts": [],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "single bit supervision in SAT solver optimization",
+      "picked": "W2786776430",
+      "title": "Learning a SAT Solver from Single-Bit Supervision",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2786776430",
+        "W2948811271",
+        "W2995373617",
+        "W2952317021",
+        "W3193251185"
+      ],
+      "shortlist": [
+        {
+          "id": "W2469490737",
+          "score": 0.02,
+          "ranks": {
+            "question": 40
+          }
+        },
+        {
+          "id": "W3018757597",
+          "score": 0.04195240016135539,
+          "ranks": {
+            "question": 14,
+            "gap": 7
+          }
+        },
+        {
+          "id": "W2785837881",
+          "score": 0.07799822114967206,
+          "ranks": {
+            "question": 7,
+            "gap": 4,
+            "citation": 1,
+            "embedding": 2
+          }
+        },
+        {
+          "id": "W2786776430",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "question": 1,
+            "gap": 1
+          }
+        }
+      ],
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: Although it is not competitive with state-of-the-art SAT solvers, NeuroSAT can solve problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations."
+    },
+    {
+      "step": 2,
+      "gap": "neurosat message passing neural network",
+      "picked": "W2785837881",
+      "title": "On the Glucose SAT Solver",
+      "bank_size_before": 2,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2786776430",
+        "W2948811271",
+        "W2995373617",
+        "W2952317021",
+        "W3193251185"
+      ],
+      "shortlist": [
+        {
+          "id": "W2785837881",
+          "score": 0.06282550518404564,
+          "ranks": {
+            "question": 6,
+            "citation": 1,
+            "embedding": 2
+          }
+        },
+        {
+          "id": "W2995373617",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W4405279515",
+          "score": 0.028169014084507043,
+          "ranks": {
+            "question": 11
+          }
+        },
+        {
+          "id": "W2809624076",
+          "score": 0.027782497875955818,
+          "ranks": {
+            "question": 47,
+            "embedding": 50
+          }
+        }
+      ],
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "reward": 0,
+      "reward_reason": "new excerpts are about Glucose SAT Solver, which is not directly related to NeuroSAT or the query about learning SAT from single-bit supervision"
+    },
+    {
+      "step": 3,
+      "gap": "neurosat message passing neural network",
+      "picked": "W2952317021",
+      "title": "DeepSat - A Learning framework for Satellite Imagery",
+      "bank_size_before": 4,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2786776430",
+        "W2948811271",
+        "W2995373617",
+        "W2952317021",
+        "W3193251185",
+        "W2785837881"
+      ],
+      "shortlist": [
+        {
+          "id": "W2995373617",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W2952317021",
+          "score": 0.031746031746031744,
+          "ranks": {
+            "question": 3
+          }
+        }
+      ],
+      "evidence_ids": [
+        5
+      ],
+      "reward": 0,
+      "reward_reason": "new excerpt is about satellite imagery and not related to SAT solver learning from single-bit supervision"
+    },
+    {
+      "step": 4,
+      "gap": "neurosat message passing neural network",
+      "picked": "W2804069376",
+      "title": "Hyperbolic Attention Networks",
+      "bank_size_before": 5,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2786776430",
+        "W2948811271",
+        "W2995373617",
+        "W2952317021",
+        "W3193251185",
+        "W2785837881"
+      ],
+      "shortlist": [
+        {
+          "id": "W3158216587",
+          "score": 0.029979035639412996,
+          "ranks": {
+            "question": 46,
+            "embedding": 30
+          }
+        },
+        {
+          "id": "W2804069376",
+          "score": 0.027149321266968326,
+          "ranks": {
+            "gap": 25,
+            "embedding": 5
+          }
+        }
+      ],
+      "evidence_ids": [
+        6,
+        7
+      ],
+      "reward": 0,
+      "reward_reason": "new excerpts do not provide information about solving SAT problems from single-bit supervision"
+    },
+    {
+      "step": 5,
+      "gap": "neurosat message passing neural network",
+      "picked": "W2212515300",
+      "title": "Clause Elimination for SAT and QSAT",
+      "bank_size_before": 7,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2786776430",
+        "W2948811271",
+        "W2995373617",
+        "W2952317021",
+        "W3193251185",
+        "W2785837881",
+        "W2804069376"
+      ],
+      "shortlist": [
+        {
+          "id": "W2212515300",
+          "score": 0.030303030303030304,
+          "ranks": {
+            "question": 6
+          }
+        },
+        {
+          "id": "W2612837156",
+          "score": 0.029850746268656716,
+          "ranks": {
+            "question": 7
+          }
+        }
+      ],
+      "evidence_ids": [
+        8,
+        9
+      ],
+      "reward": 0,
+      "reward_reason": "new excerpts do not provide specific information about solving SAT problems from single-bit supervision"
+    },
+    {
+      "step": 6,
+      "gap": "neurosat message passing neural network",
+      "picked": "W2612837156",
+      "title": "Universality of the SAT-UNSAT (jamming) threshold in non-convex continuous constraint satisfaction problems",
+      "bank_size_before": 9,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2786776430",
+        "W2948811271",
+        "W2995373617",
+        "W2952317021",
+        "W3193251185",
+        "W2785837881",
+        "W2804069376",
+        "W2212515300"
+      ],
+      "shortlist": [
+        {
+          "id": "W2612837156",
+          "score": 0.030303030303030304,
+          "ranks": {
+            "question": 6
+          }
+        },
+        {
+          "id": "W4385326807",
+          "score": 0.02744107744107744,
+          "ranks": {
+            "question": 50,
+            "embedding": 48
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "reward": 0,
+      "reward_reason": "No supported excerpt."
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W2786776430",
+      "title": "Learning a SAT Solver from Single-Bit Supervision",
+      "abstract_sha256": "fe409900d43a21a10a49a9441385536e44c0f9f39585efa7c815c1596169fd5d",
+      "start": 0,
+      "end": 155,
+      "excerpt": "We present NeuroSAT, a message passing neural network that learns to solve SAT problems after only being trained as a classifier to predict satisfiability.",
+      "facet": "short topic",
+      "claim": "NeuroSAT learns to solve SAT problems after only being trained as a classifier to predict satisfiability",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W2786776430",
+      "title": "Learning a SAT Solver from Single-Bit Supervision",
+      "abstract_sha256": "fe409900d43a21a10a49a9441385536e44c0f9f39585efa7c815c1596169fd5d",
+      "start": 156,
+      "end": 370,
+      "excerpt": "Although it is not competitive with state-of-the-art SAT solvers, NeuroSAT can solve problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.",
+      "facet": "short topic",
+      "claim": "NeuroSAT can solve problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W2785837881",
+      "title": "On the Glucose SAT Solver",
+      "abstract_sha256": "f15ab53aae038d550fb7d7bb72e853944698b0f48f66c0355a5c8d9abcaf8b13",
+      "start": 0,
+      "end": 118,
+      "excerpt": "The set of novelties introduced with the SAT solver Glucose is now considered as a standard for practical SAT solving.",
+      "facet": "short topic",
+      "claim": "Glucose is a message passing neural network",
+      "qualifier": "",
+      "relation": "conflicts"
+    },
+    {
+      "evidence_id": 4,
+      "paper_id": "W2785837881",
+      "title": "On the Glucose SAT Solver",
+      "abstract_sha256": "f15ab53aae038d550fb7d7bb72e853944698b0f48f66c0355a5c8d9abcaf8b13",
+      "start": 119,
+      "end": 218,
+      "excerpt": "In this paper, we review the different strategies and technologies added in Glucose over the years.",
+      "facet": "short topic",
+      "claim": "Glucose is a message passing neural network",
+      "qualifier": "",
+      "relation": "conflicts"
+    },
+    {
+      "evidence_id": 5,
+      "paper_id": "W2952317021",
+      "title": "DeepSat - A Learning framework for Satellite Imagery",
+      "abstract_sha256": "fe05d7eb99bf2d1394e8854db82cb0f5f34e287e03bb32d00b809d98076fa014",
+      "start": 451,
+      "end": 767,
+      "excerpt": "The contributions of this paper are twofold - (1) first, we present two new satellite datasets called SAT-4 and SAT-6, and (2) then, we propose a classification framework that extracts features from an input image, normalizes them and feeds the normalized feature vectors to a Deep Belief Network for classification.",
+      "facet": "neurosat message passing neural network",
+      "claim": "The contributions of this paper are twofold - (1) first, we present two new satellite datasets called SAT-4 and SAT-6, and (2) then, we propose a classification framework that extracts features from an input image, normalizes them and feeds the normalized feature vectors to a Deep Belief Network for classification.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 6,
+      "paper_id": "W2804069376",
+      "title": "Hyperbolic Attention Networks",
+      "abstract_sha256": "95d81937c3d9f29098fb5fee9155a5cdf739742db2d6b4d125d1b077d6bf5fdc",
+      "start": 0,
+      "end": 163,
+      "excerpt": "We introduce hyperbolic attention networks to endow neural networks with enough capacity to match the complexity of data with hierarchical and power-law structure.",
+      "facet": "short topic",
+      "claim": "hyperbolic attention networks",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 7,
+      "paper_id": "W2804069376",
+      "title": "Hyperbolic Attention Networks",
+      "abstract_sha256": "95d81937c3d9f29098fb5fee9155a5cdf739742db2d6b4d125d1b077d6bf5fdc",
+      "start": 303,
+      "end": 401,
+      "excerpt": "We extend this line of work by imposing hyperbolic geometry on the activations of neural networks.",
+      "facet": "short topic",
+      "claim": "hyperbolic geometry",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 8,
+      "paper_id": "W2212515300",
+      "title": "Clause Elimination for SAT and QSAT",
+      "abstract_sha256": "01d2fe288e017241cae179c52f02476ea4d76452e4ee29149ada13897e5ad4c9",
+      "start": 481,
+      "end": 834,
+      "excerpt": "Here, simplification techniques for conjunctive normal form (CNF) for SAT and for prenex conjunctive normal form (PCNF) for QSAT---the standard input formats of SAT and QSAT solvers---have recently proven very effective in increasing solver efficiency when applied before (i.e., in preprocessing) or during (i.e., in inprocessing) satisfiability search.",
+      "facet": "short topic",
+      "claim": "clause elimination techniques have proven very effective in increasing solver efficiency",
+      "qualifier": "when applied before (i.e., in preprocessing) or during (i.e., in inprocessing)",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 9,
+      "paper_id": "W2212515300",
+      "title": "Clause Elimination for SAT and QSAT",
+      "abstract_sha256": "01d2fe288e017241cae179c52f02476ea4d76452e4ee29149ada13897e5ad4c9",
+      "start": 1173,
+      "end": 1504,
+      "excerpt": "Extending known procedures such as tautology, subsumption, and blocked clause elimination, we introduce novel elimination procedures based on asymmetric variants of these techniques, and also develop a novel family of so-called covered clause elimination procedures, as well as natural liftings of the CNF-level procedures to PCNF.",
+      "facet": "short topic",
+      "claim": "novel elimination procedures based on asymmetric variants of tautology, subsumption, and blocked clause elimination have been introduced",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {},
+  "tokens": 17158,
+  "stop_reason": "read budget",
+  "answer": {
+    "findings": [
+      {
+        "text": "“We present NeuroSAT, a message passing neural network that learns to solve SAT problems after only being trained as a classifier to predict satisfiability.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“Although it is not competitive with state-of-the-art SAT solvers, NeuroSAT can solve problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.”",
+        "refs": [
+          2
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "text": "Compare NeuroSAT with state-of-the-art SAT solvers, measuring solving problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.",
+        "refs": [
+          1,
+          2
+        ]
+      }
+    ],
+    "limitations": [
+      "Can NeuroSAT be further optimized to solve even larger and more difficult SAT problems?",
+      "What are the limitations of NeuroSAT when compared to Glucose in terms of solving time and resource usage?"
+    ]
+  }
+}

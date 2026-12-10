@@ -1,0 +1,214 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“However, a key contribution of this work is that we consider the face anatomy and introduce subspace skin thickness constraints into our model, which constrain the face to only valid expressions and helps counteract depth ambiguities in monocular tracking.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "However, a key contribution of this work is that we consider the face anatomy and introduce subspace skin thickness constraints into our model, which constrain the face to only valid expressions and helps counteract depth ambiguities in monocular tracking.",
+      "reason": "The excerpt directly supports the finding by explaining how the work considers face anatomy and introduces subspace skin thickness constraints to constrain the face to valid expressions and counteract depth ambiguities in monocular tracking.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "introduce subspace skin thickness constraints",
+          "margin": -3.353325843811035,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Furthermore, by incorporating anatomical constraints we can automatically estimate the rigid motion of the skull, obtaining a rigid stabilization of the performance for free.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Furthermore, by incorporating anatomical constraints we can automatically estimate the rigid motion of the skull, obtaining a rigid stabilization of the performance for free.",
+      "reason": "The excerpt directly supports the finding by explaining how anatomical constraints can be used to automatically estimate rigid motion of the skull, which is a form of balancing image matching and anatomical regularity.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "by incorporating anatomical constraints",
+          "margin": -7.075010299682617,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In particular, we use a conditional variational autoencoder network and constrain transformations to be symmetric and diffeomorphic by applying a differentiable exponentiation layer with a symmetric loss function.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "In particular, we use a conditional variational autoencoder network and constrain transformations to be symmetric and diffeomorphic by applying a differentiable exponentiation layer with a symmetric loss function.",
+      "reason": "The excerpt directly supports the finding by describing the use of a conditional variational autoencoder network and the application of a differentiable exponentiation layer with a symmetric loss function to ensure transformations are symmetric and diffeomorph",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "by applying a differentiable exponentiation layer with a symmetric loss function",
+          "margin": -2.1990411281585693,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Tikhonov regularization (squared l2 -norm) is unable to correctly represent non-smooth displacement fields, that can, for example, occur at sliding interfaces in the thorax and abdomen in image time-series during respiration.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"Tikhonov regularization (squared l2 -norm) is unable to correctly represent non-smooth displacement fields, that can, for example, occur at sliding interfaces in the thorax and abdomen in image time-series during respiration.\"",
+      "reason": "The excerpt directly supports the finding by stating that Tikhonov regularization fails to represent non-smooth displacement fields, which can occur at interfaces in the thorax and abdomen during respiration.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, isotropic Total Variation (TV) regularization is used to enable accurate registration near such interfaces.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"In this paper, isotropic Total Variation (TV) regularization is used to enable accurate registration near such interfaces.\"",
+      "reason": "The excerpt directly supports the finding by stating that isotropic Total Variation regularization is used to enable accurate registration near interfaces, which is relevant to balancing image matching and anatomical regularity in deformable registration.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“However, a key contribution of this work is that we consider the face anatomy and introduce subspace skin thickness constraints into our model, which constrain the face to only valid expressions and helps counteract depth ambiguities in monocular tracking.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the introduction of subspace skin thickness constraints into the model, which is stated in the claim to help counteract depth ambiguities in monocular tracking."
+      },
+      {
+        "text": "“Furthermore, by incorporating anatomical constraints we can automatically estimate the rigid motion of the skull, obtaining a rigid stabilization of the performance for free.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that incorporating anatomical constraints can automatically estimate the rigid motion of the skull, which is relevant to balancing image matching and anatomical regularity in deformable registration."
+      },
+      {
+        "text": "“In particular, we use a conditional variational autoencoder network and constrain transformations to be symmetric and diffeomorphic by applying a differentiable exponentiation layer with a symmetric loss function.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of a conditional variational autoencoder network and symmetric transformations, which are key elements in balancing image matching and anatomical regularity as described in the claim."
+      },
+      {
+        "text": "“Tikhonov regularization (squared l2 -norm) is unable to correctly represent non-smooth displacement fields, that can, for example, occur at sliding interfaces in the thorax and abdomen in image time-series during respiration.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that Tikhonov regularization (squared l2-norm) is unable to correctly represent non-smooth displacement fields, which aligns with the claim about non-smooth displacement fields occurring at sliding interfaces in the thorax and abdomen during respiration."
+      },
+      {
+        "text": "“In this paper, isotropic Total Variation (TV) regularization is used to enable accurate registration near such interfaces.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that isotropic Total Variation (TV) regularization is used in the paper to enable accurate registration near interfaces, which is relevant to balancing image matching and anatomical regularity in deformable registration."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare weakly-supervised convolutional neural networks with voxel-level correspondence, measuring reliable and practical labels for reference sets of image pairs.",
+        "basis": "The proposal draws on the sources' argument that reliable and practical labels for reference sets of image pairs are more important than voxel-level correspondence.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare conditional variational autoencoder network with symmetric and diffeomorphic transformations, measuring symmetric and diffeomorphic transformations.",
+        "basis": "The proposal uses a conditional variational autoencoder network, which is mentioned in the source text.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration and anatomical constraints",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deformable Registration and Image Matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "image registration and machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

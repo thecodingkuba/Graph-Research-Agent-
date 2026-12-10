@@ -1,0 +1,4908 @@
+{
+  "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "citation",
+  "selector": "context-joint",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 20,
+  "seed": 0,
+  "initial_anchors": [
+    "W4392360160",
+    "W2590810375",
+    "W2972147476",
+    "W4402741273",
+    "W4396722127"
+  ],
+  "training": false,
+  "focus_terms": [
+    "image-based rendering",
+    "material property estimation",
+    "illumination modeling"
+  ],
+  "focused_retry": false,
+  "required_concepts": [],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "material and illumination property inference from scene images",
+      "picked": "W2890894871",
+      "title": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127"
+      ],
+      "shortlist": [
+        {
+          "id": "W2890894871",
+          "score": 0.03644501278772379,
+          "ranks": {
+            "question": 32,
+            "gap": 8
+          }
+        },
+        {
+          "id": "W2559991484",
+          "score": 0.04580520732883317,
+          "ranks": {
+            "question": 8,
+            "gap": 1
+          }
+        },
+        {
+          "id": "W2589016937",
+          "score": 0.035165484633569735,
+          "ranks": {
+            "question": 34,
+            "gap": 12
+          }
+        },
+        {
+          "id": "W1541667274",
+          "score": 0.0320757035762566,
+          "ranks": {
+            "question": 43,
+            "gap": 19
+          }
+        }
+      ],
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2559991484",
+          "W2890894871",
+          "W2589016937",
+          "W1541667274"
+        ],
+        "presented_order": [
+          "W2559991484",
+          "W2589016937",
+          "W2890894871",
+          "W1541667274"
+        ],
+        "candidates": [
+          {
+            "paper": "W2559991484",
+            "title": "Learning to Generate Images of Outdoor Scenes from Attributes and Semantic Layouts",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6892,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.126,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.259,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.4447,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.007,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W2589016937",
+            "title": "24/7 Place Recognition by View Synthesis",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6193,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.003,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.1989,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.3789,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.0312,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W2890894871",
+            "title": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.671,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.1371,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.3509,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.3296,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.0898,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W1541667274",
+            "title": "Shadow Remover: Image Shadow Removal Based on Illumination Recovering Optimization",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6634,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.2126,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.4394,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.4028,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.0293,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": null
+            }
+          }
+        ],
+        "embedding_top": "W1541667274",
+        "selected": "W2890894871",
+        "reads_remaining": 20
+      }
+    },
+    {
+      "step": 2,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W2566376500",
+      "title": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+      "bank_size_before": 2,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871"
+      ],
+      "shortlist": [
+        {
+          "id": "W2566376500",
+          "score": 0.03472735333234816,
+          "ranks": {
+            "question": 41,
+            "gap": 7
+          }
+        },
+        {
+          "id": "W3011440129",
+          "score": 0.03744369369369369,
+          "ranks": {
+            "question": 14,
+            "gap": 36
+          }
+        },
+        {
+          "id": "W1640745651",
+          "score": 0.03470588235294118,
+          "ranks": {
+            "question": 40,
+            "gap": 8
+          }
+        },
+        {
+          "id": "W2281375574",
+          "score": 0.03139717425431711,
+          "ranks": {
+            "question": 38,
+            "gap": 31
+          }
+        }
+      ],
+      "evidence_ids": [
+        3
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W3011440129",
+          "W2566376500",
+          "W1640745651",
+          "W2281375574"
+        ],
+        "presented_order": [
+          "W1640745651",
+          "W2281375574",
+          "W3011440129",
+          "W2566376500"
+        ],
+        "candidates": [
+          {
+            "paper": "W1640745651",
+            "title": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6271,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9174
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.957,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.957
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.953,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.953
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9738,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9738
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.4547,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.4547
+            }
+          },
+          {
+            "paper": "W2281375574",
+            "title": "Illuminant-Based Transformed Spaces for Image Forensics",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6131,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.8996
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.8675,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.8675
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.821,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.821
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9264,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9264
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1014,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.1014
+            }
+          },
+          {
+            "paper": "W3011440129",
+            "title": "STAR: A Structure and Texture Aware Retinex Model",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6036,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9385
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9694,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9694
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9452,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9452
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9779,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9779
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.4203,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.4203
+            }
+          },
+          {
+            "paper": "W2566376500",
+            "title": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6346,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9437
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9692,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9692
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9631,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9631
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9764,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9764
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.455,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.455
+            }
+          }
+        ],
+        "embedding_top": "W2566376500",
+        "selected": "W2566376500",
+        "reads_remaining": 19
+      }
+    },
+    {
+      "step": 3,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W3125869362",
+      "title": "Sparse Gradient Regularized Deep Retinex Network for Robust Low-Light Image Enhancement",
+      "bank_size_before": 3,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500"
+      ],
+      "shortlist": [
+        {
+          "id": "W3125869362",
+          "score": 0.02749719416386083,
+          "ranks": {
+            "gap": 21,
+            "citation": 6
+          }
+        },
+        {
+          "id": "W4386562672",
+          "score": 0.044704544704544706,
+          "ranks": {
+            "question": 39,
+            "gap": 31,
+            "citation": 14
+          }
+        },
+        {
+          "id": "W1600550542",
+          "score": 0.03170289855072464,
+          "ranks": {
+            "question": 36,
+            "gap": 32
+          }
+        },
+        {
+          "id": "W4313026854",
+          "score": 0.028283227848101264,
+          "ranks": {
+            "gap": 4,
+            "citation": 19
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4386562672",
+          "W1600550542",
+          "W4313026854",
+          "W3125869362"
+        ],
+        "presented_order": [
+          "W1600550542",
+          "W4313026854",
+          "W4386562672",
+          "W3125869362"
+        ],
+        "candidates": [
+          {
+            "paper": "W1600550542",
+            "title": "Nuclear Norm Based Matrix Regression with Applications to Face Recognition with Occlusion and Illumination Changes",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5715,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9258
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.9039,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9039
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.7002,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.7002
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.8753,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.8753
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1842,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.1842
+            }
+          },
+          {
+            "paper": "W4313026854",
+            "title": "Multi-Purpose Oriented Single Nighttime Image Haze Removal Based on Unified Variational Retinex Model",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5994,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9401
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9466,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9466
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9379,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9379
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9885,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9885
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.7691,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.7691
+            }
+          },
+          {
+            "paper": "W4386562672",
+            "title": "Low-Light Image Enhancement With Multi-Scale Attention and Frequency-Domain Optimization",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5963,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9609
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9734,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9734
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9856,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9856
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9963,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9963
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8899,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8899
+            }
+          },
+          {
+            "paper": "W3125869362",
+            "title": "Sparse Gradient Regularized Deep Retinex Network for Robust Low-Light Image Enhancement",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6075,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9449
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9817,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9817
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9794,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9794
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.998,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.998
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.894,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.894
+            }
+          }
+        ],
+        "embedding_top": "W3125869362",
+        "selected": "W3125869362",
+        "reads_remaining": 18
+      }
+    },
+    {
+      "step": 4,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W2887817889",
+      "title": "Deep Retinex Decomposition for Low-Light Enhancement",
+      "bank_size_before": 3,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500"
+      ],
+      "shortlist": [
+        {
+          "id": "W2887817889",
+          "score": 0.05341445587973846,
+          "ranks": {
+            "question": 11,
+            "gap": 33,
+            "citation": 9
+          }
+        },
+        {
+          "id": "W4386562672",
+          "score": 0.045011761450117614,
+          "ranks": {
+            "question": 39,
+            "gap": 30,
+            "citation": 13
+          }
+        },
+        {
+          "id": "W2972147476",
+          "score": 0.031746031746031744,
+          "ranks": {
+            "question": 3
+          }
+        },
+        {
+          "id": "W4313026854",
+          "score": 0.02844551282051282,
+          "ranks": {
+            "gap": 4,
+            "citation": 18
+          }
+        }
+      ],
+      "evidence_ids": [
+        4
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4386562672",
+          "W2972147476",
+          "W4313026854",
+          "W2887817889"
+        ],
+        "presented_order": [
+          "W2972147476",
+          "W4313026854",
+          "W4386562672",
+          "W2887817889"
+        ],
+        "candidates": [
+          {
+            "paper": "W2972147476",
+            "title": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5538,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": 0.8651
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.77,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": 0.0923
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.7155,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": 0.0236
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.8546,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": 0.2593
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1924,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": -0.0258
+            }
+          },
+          {
+            "paper": "W4313026854",
+            "title": "Multi-Purpose Oriented Single Nighttime Image Haze Removal Based on Unified Variational Retinex Model",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.5994,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9401
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9466,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9466
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9379,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9379
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9885,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9885
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.7691,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.7691
+            }
+          },
+          {
+            "paper": "W4386562672",
+            "title": "Low-Light Image Enhancement With Multi-Scale Attention and Frequency-Domain Optimization",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5963,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9609
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9734,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9734
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9856,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9856
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9963,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9963
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8899,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8899
+            }
+          },
+          {
+            "paper": "W2887817889",
+            "title": "Deep Retinex Decomposition for Low-Light Enhancement",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5937,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9343
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9649,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9649
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9809,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9809
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9992,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9992
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.9457,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9457
+            }
+          }
+        ],
+        "embedding_top": "W4386562672",
+        "selected": "W2887817889",
+        "reads_remaining": 17
+      }
+    },
+    {
+      "step": 5,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W2988734173",
+      "title": "Dual Illumination Estimation for Robust Exposure Correction",
+      "bank_size_before": 4,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889"
+      ],
+      "shortlist": [
+        {
+          "id": "W2988734173",
+          "score": 0.043176210060107564,
+          "ranks": {
+            "question": 49,
+            "gap": 27,
+            "citation": 15
+          }
+        },
+        {
+          "id": "W3011440129",
+          "score": 0.05223445548826914,
+          "ranks": {
+            "question": 13,
+            "gap": 33,
+            "citation": 11
+          }
+        },
+        {
+          "id": "W1640745651",
+          "score": 0.03512739333634856,
+          "ranks": {
+            "question": 39,
+            "gap": 7
+          }
+        },
+        {
+          "id": "W1541667274",
+          "score": 0.03333333333333333,
+          "ranks": {
+            "question": 40,
+            "gap": 15
+          }
+        }
+      ],
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W3011440129",
+          "W2988734173",
+          "W1640745651",
+          "W1541667274"
+        ],
+        "presented_order": [
+          "W1640745651",
+          "W3011440129",
+          "W1541667274",
+          "W2988734173"
+        ],
+        "candidates": [
+          {
+            "paper": "W1640745651",
+            "title": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6271,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9359
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.957,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.957
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9709,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9709
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9974,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9974
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.911,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.911
+            }
+          },
+          {
+            "paper": "W3011440129",
+            "title": "STAR: A Structure and Texture Aware Retinex Model",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6036,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9455
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9694,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9694
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9716,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9716
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9962,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9962
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8775,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8775
+            }
+          },
+          {
+            "paper": "W1541667274",
+            "title": "Shadow Remover: Image Shadow Removal Based on Illumination Recovering Optimization",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6237,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9362
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9774,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9774
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.9099,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9099
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9638,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9638
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1888,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.1888
+            }
+          },
+          {
+            "paper": "W2988734173",
+            "title": "Dual Illumination Estimation for Robust Exposure Correction",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5913,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9442
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.9559,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9559
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.961,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.961
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9937,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9937
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.8017,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8017
+            }
+          }
+        ],
+        "embedding_top": "W1640745651",
+        "selected": "W2988734173",
+        "reads_remaining": 16
+      }
+    },
+    {
+      "step": 6,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W4226245048",
+      "title": "Unsupervised Decomposition and Correction Network for Low-Light Image Enhancement",
+      "bank_size_before": 6,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173"
+      ],
+      "shortlist": [
+        {
+          "id": "W4226245048",
+          "score": 0.04527766140669367,
+          "ranks": {
+            "question": 45,
+            "gap": 39,
+            "citation": 2
+          }
+        },
+        {
+          "id": "W3011440129",
+          "score": 0.05215571438025279,
+          "ranks": {
+            "question": 13,
+            "gap": 32,
+            "citation": 12
+          }
+        },
+        {
+          "id": "W1640745651",
+          "score": 0.03512739333634856,
+          "ranks": {
+            "question": 39,
+            "gap": 7
+          }
+        },
+        {
+          "id": "W4315703368",
+          "score": 0.029850746268656716,
+          "ranks": {
+            "question": 7
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W3011440129",
+          "W4226245048",
+          "W1640745651",
+          "W4315703368"
+        ],
+        "presented_order": [
+          "W4226245048",
+          "W1640745651",
+          "W4315703368",
+          "W3011440129"
+        ],
+        "candidates": [
+          {
+            "paper": "W4226245048",
+            "title": "Unsupervised Decomposition and Correction Network for Low-Light Image Enhancement",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6171,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9612
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9829,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9829
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9844,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9844
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9994,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9994
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.9049,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9049
+            }
+          },
+          {
+            "paper": "W1640745651",
+            "title": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6271,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9359
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.957,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.957
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9709,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9709
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9974,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9974
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.911,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.911
+            }
+          },
+          {
+            "paper": "W4315703368",
+            "title": "SDEGen: learning to evolve molecular conformations from thermodynamic noise for conformation generation",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5088,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.8975
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.7479,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.2538
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.8251,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.2358
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9378,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.4238
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.2361,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.0443
+            }
+          },
+          {
+            "paper": "W3011440129",
+            "title": "STAR: A Structure and Texture Aware Retinex Model",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6036,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9455
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9694,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9694
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9716,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9716
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9962,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9962
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.8775,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8775
+            }
+          }
+        ],
+        "embedding_top": "W4226245048",
+        "selected": "W4226245048",
+        "reads_remaining": 15
+      }
+    },
+    {
+      "step": 7,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W3011440129",
+      "title": "STAR: A Structure and Texture Aware Retinex Model",
+      "bank_size_before": 6,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173"
+      ],
+      "shortlist": [
+        {
+          "id": "W3011440129",
+          "score": 0.05235133253361743,
+          "ranks": {
+            "question": 13,
+            "gap": 32,
+            "citation": 11
+          }
+        },
+        {
+          "id": "W3091618893",
+          "score": 0.04496124031007752,
+          "ranks": {
+            "question": 45,
+            "gap": 26,
+            "citation": 10
+          }
+        },
+        {
+          "id": "W1600550542",
+          "score": 0.03216374269005848,
+          "ranks": {
+            "question": 35,
+            "gap": 30
+          }
+        },
+        {
+          "id": "W4315703368",
+          "score": 0.029850746268656716,
+          "ranks": {
+            "question": 7
+          }
+        }
+      ],
+      "evidence_ids": [
+        7,
+        8
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W3011440129",
+          "W3091618893",
+          "W1600550542",
+          "W4315703368"
+        ],
+        "presented_order": [
+          "W4315703368",
+          "W1600550542",
+          "W3091618893",
+          "W3011440129"
+        ],
+        "candidates": [
+          {
+            "paper": "W4315703368",
+            "title": "SDEGen: learning to evolve molecular conformations from thermodynamic noise for conformation generation",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5088,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.8975
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.7479,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.2538
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.8251,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.2358
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9378,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.4238
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.2361,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.0443
+            }
+          },
+          {
+            "paper": "W1600550542",
+            "title": "Nuclear Norm Based Matrix Regression with Applications to Face Recognition with Occlusion and Illumination Changes",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5715,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9258
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.908,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.908
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.7143,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.7143
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.8753,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.8753
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1842,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.1842
+            }
+          },
+          {
+            "paper": "W3091618893",
+            "title": "Structure and Illumination Constrained GAN for Medical Image Enhancement",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5938,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9506
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.8781,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.8781
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9474,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.9474
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9935,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9935
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8594,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8594
+            }
+          },
+          {
+            "paper": "W3011440129",
+            "title": "STAR: A Structure and Texture Aware Retinex Model",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6036,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9455
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9694,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9694
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9716,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9716
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9962,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9962
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8775,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8775
+            }
+          }
+        ],
+        "embedding_top": "W3011440129",
+        "selected": "W3011440129",
+        "reads_remaining": 14
+      }
+    },
+    {
+      "step": 8,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W4382365354",
+      "title": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+      "bank_size_before": 8,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129"
+      ],
+      "shortlist": [
+        {
+          "id": "W4382365354",
+          "score": 0.05193836014731537,
+          "ranks": {
+            "question": 28,
+            "gap": 10,
+            "citation": 7
+          }
+        },
+        {
+          "id": "W2281375574",
+          "score": 0.032196969696969696,
+          "ranks": {
+            "question": 36,
+            "gap": 28
+          }
+        },
+        {
+          "id": "W3091618893",
+          "score": 0.04455730634449972,
+          "ranks": {
+            "question": 44,
+            "gap": 26,
+            "citation": 13
+          }
+        },
+        {
+          "id": "W4313026854",
+          "score": 0.030117753623188408,
+          "ranks": {
+            "gap": 4,
+            "citation": 9
+          }
+        }
+      ],
+      "evidence_ids": [
+        9,
+        10
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2281375574",
+          "W3091618893",
+          "W4313026854",
+          "W4382365354"
+        ],
+        "presented_order": [
+          "W4382365354",
+          "W2281375574",
+          "W4313026854",
+          "W3091618893"
+        ],
+        "candidates": [
+          {
+            "paper": "W4382365354",
+            "title": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5997,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9556
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9786,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9786
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9714,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9714
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9899,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9899
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.5543,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.5543
+            }
+          },
+          {
+            "paper": "W2281375574",
+            "title": "Illuminant-Based Transformed Spaces for Image Forensics",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6131,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9325
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.8675,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.8675
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.821,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.821
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9354,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9354
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.2058,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.2058
+            }
+          },
+          {
+            "paper": "W4313026854",
+            "title": "Multi-Purpose Oriented Single Nighttime Image Haze Removal Based on Unified Variational Retinex Model",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5994,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9423
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9691,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9691
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9652,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9652
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9956,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9956
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.7691,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.7691
+            }
+          },
+          {
+            "paper": "W3091618893",
+            "title": "Structure and Illumination Constrained GAN for Medical Image Enhancement",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5938,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9506
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.8781,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.8781
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9474,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.9474
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9935,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9935
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8594,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8594
+            }
+          }
+        ],
+        "embedding_top": "W4313026854",
+        "selected": "W4382365354",
+        "reads_remaining": 13
+      }
+    },
+    {
+      "step": 9,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W1640745651",
+      "title": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354"
+      ],
+      "shortlist": [
+        {
+          "id": "W1640745651",
+          "score": 0.04943281872424817,
+          "ranks": {
+            "question": 37,
+            "gap": 7,
+            "citation": 12
+          }
+        },
+        {
+          "id": "W4299418106",
+          "score": 0.050216726741798605,
+          "ranks": {
+            "question": 41,
+            "gap": 10,
+            "citation": 2
+          }
+        },
+        {
+          "id": "W1541667274",
+          "score": 0.03392167677881963,
+          "ranks": {
+            "question": 38,
+            "gap": 14
+          }
+        },
+        {
+          "id": "W2281375574",
+          "score": 0.03254688445251058,
+          "ranks": {
+            "question": 35,
+            "gap": 27
+          }
+        }
+      ],
+      "evidence_ids": [
+        11
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4299418106",
+          "W1640745651",
+          "W1541667274",
+          "W2281375574"
+        ],
+        "presented_order": [
+          "W1640745651",
+          "W2281375574",
+          "W4299418106",
+          "W1541667274"
+        ],
+        "candidates": [
+          {
+            "paper": "W1640745651",
+            "title": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6271,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9454
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9795,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9795
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9925,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9925
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9976,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9976
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.911,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.911
+            }
+          },
+          {
+            "paper": "W2281375574",
+            "title": "Illuminant-Based Transformed Spaces for Image Forensics",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6131,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9325
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.8675,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.8675
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.821,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.821
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9354,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9354
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.2058,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.2058
+            }
+          },
+          {
+            "paper": "W4299418106",
+            "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6332,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9404
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9484,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9484
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9584,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9584
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9823,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9823
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.83,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.83
+            }
+          },
+          {
+            "paper": "W1541667274",
+            "title": "Shadow Remover: Image Shadow Removal Based on Illumination Recovering Optimization",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6237,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9362
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9774,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9774
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.912,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.912
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9638,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9638
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.3726,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.3726
+            }
+          }
+        ],
+        "embedding_top": "W1640745651",
+        "selected": "W1640745651",
+        "reads_remaining": 12
+      }
+    },
+    {
+      "step": 10,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W4313026854",
+      "title": "Multi-Purpose Oriented Single Nighttime Image Haze Removal Based on Unified Variational Retinex Model",
+      "bank_size_before": 11,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651"
+      ],
+      "shortlist": [
+        {
+          "id": "W4313026854",
+          "score": 0.031009615384615385,
+          "ranks": {
+            "gap": 4,
+            "citation": 5
+          }
+        },
+        {
+          "id": "W1541667274",
+          "score": 0.034317186838017225,
+          "ranks": {
+            "question": 37,
+            "gap": 13
+          }
+        },
+        {
+          "id": "W4299418106",
+          "score": 0.04964426877470356,
+          "ranks": {
+            "question": 40,
+            "gap": 9,
+            "citation": 6
+          }
+        },
+        {
+          "id": "W4318586184",
+          "score": 0.032247765006385695,
+          "ranks": {
+            "question": 27,
+            "gap": 48
+          }
+        }
+      ],
+      "evidence_ids": [
+        12
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4313026854",
+          "W1541667274",
+          "W4299418106",
+          "W4318586184"
+        ],
+        "presented_order": [
+          "W4313026854",
+          "W4318586184",
+          "W4299418106",
+          "W1541667274"
+        ],
+        "candidates": [
+          {
+            "paper": "W4313026854",
+            "title": "Multi-Purpose Oriented Single Nighttime Image Haze Removal Based on Unified Variational Retinex Model",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5994,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.945
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9902,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9902
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9729,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9729
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9956,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9956
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8219,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.8219
+            }
+          },
+          {
+            "paper": "W4318586184",
+            "title": "E-NeRF: Neural Radiance Fields From a Moving Event Camera",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5927,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9403
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.8789,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.8789
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.8369,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.8369
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.8966,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.8966
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1607,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.1607
+            }
+          },
+          {
+            "paper": "W4299418106",
+            "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6332,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9404
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9484,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9484
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9584,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9584
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9823,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9823
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.83,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.83
+            }
+          },
+          {
+            "paper": "W1541667274",
+            "title": "Shadow Remover: Image Shadow Removal Based on Illumination Recovering Optimization",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6237,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9362
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9774,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9774
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.912,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.912
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9638,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9638
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.3726,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.3726
+            }
+          }
+        ],
+        "embedding_top": "W4313026854",
+        "selected": "W4313026854",
+        "reads_remaining": 11
+      }
+    },
+    {
+      "step": 11,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W4323022579",
+      "title": "Illumination-Guided RGBT Object Detection With Inter- and Intra-Modality Fusion",
+      "bank_size_before": 12,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651",
+        "W4313026854"
+      ],
+      "shortlist": [
+        {
+          "id": "W4323022579",
+          "score": 0.03132223763291724,
+          "ranks": {
+            "question": 43,
+            "gap": 24
+          }
+        },
+        {
+          "id": "W4299418106",
+          "score": 0.05009049773755656,
+          "ranks": {
+            "question": 40,
+            "gap": 8,
+            "citation": 5
+          }
+        },
+        {
+          "id": "W1541667274",
+          "score": 0.03450744558991982,
+          "ranks": {
+            "question": 37,
+            "gap": 12
+          }
+        },
+        {
+          "id": "W4315703368",
+          "score": 0.029850746268656716,
+          "ranks": {
+            "question": 7
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4299418106",
+          "W1541667274",
+          "W4323022579",
+          "W4315703368"
+        ],
+        "presented_order": [
+          "W4323022579",
+          "W4315703368",
+          "W4299418106",
+          "W1541667274"
+        ],
+        "candidates": [
+          {
+            "paper": "W4323022579",
+            "title": "Illumination-Guided RGBT Object Detection With Inter- and Intra-Modality Fusion",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5992,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.9252
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.8955,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.8955
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.8743,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.8743
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9528,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9528
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.2395,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.2395
+            }
+          },
+          {
+            "paper": "W4315703368",
+            "title": "SDEGen: learning to evolve molecular conformations from thermodynamic noise for conformation generation",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5088,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.9053
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.7479,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.2538
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.8251,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.258
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9378,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.4238
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.2361,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.0443
+            }
+          },
+          {
+            "paper": "W4299418106",
+            "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6332,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9404
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9484,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9484
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9584,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9584
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9823,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9823
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.83,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.83
+            }
+          },
+          {
+            "paper": "W1541667274",
+            "title": "Shadow Remover: Image Shadow Removal Based on Illumination Recovering Optimization",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6237,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9362
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9774,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9774
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.912,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.912
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9638,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9638
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.3726,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.3726
+            }
+          }
+        ],
+        "embedding_top": "W4299418106",
+        "selected": "W4323022579",
+        "reads_remaining": 10
+      }
+    },
+    {
+      "step": 12,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W2810993953",
+      "title": "High-fidelity facial reflectance and geometry inference from an unconstrained image",
+      "bank_size_before": 12,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651",
+        "W4313026854"
+      ],
+      "shortlist": [
+        {
+          "id": "W2810993953",
+          "score": 0.031646222038965055,
+          "ranks": {
+            "question": 29,
+            "gap": 49
+          }
+        },
+        {
+          "id": "W2590810375",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W2589016937",
+          "score": 0.03212321232123212,
+          "ranks": {
+            "question": 30,
+            "gap": 41
+          }
+        },
+        {
+          "id": "W2972147476",
+          "score": 0.031746031746031744,
+          "ranks": {
+            "question": 3
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2590810375",
+          "W2589016937",
+          "W2972147476",
+          "W2810993953"
+        ],
+        "presented_order": [
+          "W2589016937",
+          "W2972147476",
+          "W2590810375",
+          "W2810993953"
+        ],
+        "candidates": [
+          {
+            "paper": "W2589016937",
+            "title": "24/7 Place Recognition by View Synthesis",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.5836,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9173
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.8915,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.8915
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.7905,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.7905
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9189,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9189
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.1792,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.1792
+            }
+          },
+          {
+            "paper": "W2972147476",
+            "title": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5538,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": 0.8658
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.77,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": 0.0923
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.7155,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": 0.0877
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.8546,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": 0.2677
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.1924,
+              "closest_anchor": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+              "similarity_to_prior_evidence": -0.0119
+            }
+          },
+          {
+            "paper": "W2590810375",
+            "title": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5121,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.8587
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.77,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.115
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.7155,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.1883
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.8546,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.2345
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.1924,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.0898
+            }
+          },
+          {
+            "paper": "W2810993953",
+            "title": "High-fidelity facial reflectance and geometry inference from an unconstrained image",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5668,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9252
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9177,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9177
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.885,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.885
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.915,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.915
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1693,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.1693
+            }
+          }
+        ],
+        "embedding_top": "W2589016937",
+        "selected": "W2810993953",
+        "reads_remaining": 9
+      }
+    },
+    {
+      "step": 13,
+      "gap": "Which approaches infer material and illumination properties from observed images of a scene?",
+      "picked": "W4288071427",
+      "title": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+      "bank_size_before": 12,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": true,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651",
+        "W4313026854"
+      ],
+      "shortlist": [
+        {
+          "id": "W4288071427",
+          "score": 0.03470588235294118,
+          "ranks": {
+            "question": 40,
+            "citation": 8
+          }
+        },
+        {
+          "id": "W4386562672",
+          "score": 0.036677631578947364,
+          "ranks": {
+            "question": 35,
+            "citation": 4
+          }
+        },
+        {
+          "id": "W4388694364",
+          "score": 0.03611111111111111,
+          "ranks": {
+            "question": 30,
+            "citation": 12
+          }
+        },
+        {
+          "id": "W4299418106",
+          "score": 0.03558663558663559,
+          "ranks": {
+            "question": 39,
+            "citation": 5
+          }
+        }
+      ],
+      "evidence_ids": [
+        13,
+        14
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4386562672",
+          "W4388694364",
+          "W4299418106",
+          "W4288071427"
+        ],
+        "presented_order": [
+          "W4288071427",
+          "W4388694364",
+          "W4386562672",
+          "W4299418106"
+        ],
+        "candidates": [
+          {
+            "paper": "W4288071427",
+            "title": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6343,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9445
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9756,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9756
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9687,
+              "closest_anchor": "Multi-Purpose Oriented Single Nighttime Image Haze Removal Based on Unified Variational Retinex Model",
+              "similarity_to_prior_evidence": 0.9687
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9971,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9971
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8704,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8704
+            }
+          },
+          {
+            "paper": "W4388694364",
+            "title": "Illuminating protein space with a programmable generative model",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6825,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.8786
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.827,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.0635
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.8749,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.1863
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9267,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.3608
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.5019,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": -0.0177
+            }
+          },
+          {
+            "paper": "W4386562672",
+            "title": "Low-Light Image Enhancement With Multi-Scale Attention and Frequency-Domain Optimization",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6441,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9609
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9741,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9741
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9856,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9856
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9963,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9963
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8899,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8899
+            }
+          },
+          {
+            "paper": "W4299418106",
+            "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6915,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9404
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9484,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9484
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9584,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9584
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9823,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9823
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.83,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.83
+            }
+          }
+        ],
+        "embedding_top": "W4386562672",
+        "selected": "W4288071427",
+        "reads_remaining": 8
+      }
+    },
+    {
+      "step": 14,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W4402741273",
+      "title": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+      "bank_size_before": 14,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651",
+        "W4313026854",
+        "W4288071427"
+      ],
+      "shortlist": [
+        {
+          "id": "W4402741273",
+          "score": 0.03125,
+          "ranks": {
+            "question": 4
+          }
+        },
+        {
+          "id": "W4299418106",
+          "score": 0.050292517939576765,
+          "ranks": {
+            "question": 39,
+            "gap": 8,
+            "citation": 5
+          }
+        },
+        {
+          "id": "W1541667274",
+          "score": 0.034722222222222224,
+          "ranks": {
+            "question": 36,
+            "gap": 12
+          }
+        },
+        {
+          "id": "W4396722127",
+          "score": 0.03076923076923077,
+          "ranks": {
+            "question": 5
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4299418106",
+          "W1541667274",
+          "W4402741273",
+          "W4396722127"
+        ],
+        "presented_order": [
+          "W4402741273",
+          "W4299418106",
+          "W1541667274",
+          "W4396722127"
+        ],
+        "candidates": [
+          {
+            "paper": "W4402741273",
+            "title": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.4924,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.8619
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9344,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.2694
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9669,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.4476
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9934,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.3827
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8321,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.0005
+            }
+          },
+          {
+            "paper": "W4299418106",
+            "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6332,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9404
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9484,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9484
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9584,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9584
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9823,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9823
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.83,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.83
+            }
+          },
+          {
+            "paper": "W1541667274",
+            "title": "Shadow Remover: Image Shadow Removal Based on Illumination Recovering Optimization",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6237,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9362
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9831,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9831
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9237,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9237
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9638,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9638
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.3726,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.3726
+            }
+          },
+          {
+            "paper": "W4396722127",
+            "title": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5388,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.9037
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.9311,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.0524
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.877,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.271
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9307,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": 0.3496
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.4516,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": 0.0007
+            }
+          }
+        ],
+        "embedding_top": "W4299418106",
+        "selected": "W4402741273",
+        "reads_remaining": 7
+      }
+    },
+    {
+      "step": 15,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W2590810375",
+      "title": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+      "bank_size_before": 14,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651",
+        "W4313026854",
+        "W4288071427"
+      ],
+      "shortlist": [
+        {
+          "id": "W2590810375",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W1541667274",
+          "score": 0.03494152046783626,
+          "ranks": {
+            "question": 35,
+            "gap": 12
+          }
+        },
+        {
+          "id": "W4396722127",
+          "score": 0.03125,
+          "ranks": {
+            "question": 4
+          }
+        },
+        {
+          "id": "W2994639710",
+          "score": 0.03170584689572031,
+          "ranks": {
+            "question": 45,
+            "gap": 19
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W1541667274",
+          "W4396722127",
+          "W2994639710",
+          "W2590810375"
+        ],
+        "presented_order": [
+          "W2590810375",
+          "W2994639710",
+          "W1541667274",
+          "W4396722127"
+        ],
+        "candidates": [
+          {
+            "paper": "W2590810375",
+            "title": "History of EPI Suite™ and future perspectives on chemical property estimation in US Toxic Substances Control Act new chemical risk assessments",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5121,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.8633
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.77,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.4673
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.7155,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.4515
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.8546,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.5261
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.1924,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.0898
+            }
+          },
+          {
+            "paper": "W2994639710",
+            "title": "Invariant Attribute Profiles: A Spatial-Frequency Joint Feature Extractor for Hyperspectral Image Classification",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6095,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9464
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9009,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9009
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.784,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.784
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.8701,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.8701
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1368,
+              "closest_anchor": "Multi-Purpose Oriented Single Nighttime Image Haze Removal Based on Unified Variational Retinex Model",
+              "similarity_to_prior_evidence": 0.1368
+            }
+          },
+          {
+            "paper": "W1541667274",
+            "title": "Shadow Remover: Image Shadow Removal Based on Illumination Recovering Optimization",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6237,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9362
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9831,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9831
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9237,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9237
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9638,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9638
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.3726,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.3726
+            }
+          },
+          {
+            "paper": "W4396722127",
+            "title": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5388,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.9037
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9311,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.8467
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.877,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.8408
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9307,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": 0.9307
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.4516,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": 0.4516
+            }
+          }
+        ],
+        "embedding_top": "W1541667274",
+        "selected": "W2590810375",
+        "reads_remaining": 6
+      }
+    },
+    {
+      "step": 16,
+      "gap": "Which approaches infer material and illumination properties from observed images of a scene?",
+      "picked": "W4386562672",
+      "title": "Low-Light Image Enhancement With Multi-Scale Attention and Frequency-Domain Optimization",
+      "bank_size_before": 14,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 1,
+        "recovery": true,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651",
+        "W4313026854",
+        "W4288071427"
+      ],
+      "shortlist": [
+        {
+          "id": "W4386562672",
+          "score": 0.03713037634408602,
+          "ranks": {
+            "question": 33,
+            "citation": 4
+          }
+        },
+        {
+          "id": "W4388694364",
+          "score": 0.03681177976952625,
+          "ranks": {
+            "question": 28,
+            "citation": 11
+          }
+        },
+        {
+          "id": "W4299418106",
+          "score": 0.03600317208564631,
+          "ranks": {
+            "question": 37,
+            "citation": 5
+          }
+        },
+        {
+          "id": "W3091618893",
+          "score": 0.03429705215419501,
+          "ranks": {
+            "question": 38,
+            "citation": 12
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4386562672",
+          "W4388694364",
+          "W4299418106",
+          "W3091618893"
+        ],
+        "presented_order": [
+          "W4388694364",
+          "W4386562672",
+          "W3091618893",
+          "W4299418106"
+        ],
+        "candidates": [
+          {
+            "paper": "W4388694364",
+            "title": "Illuminating protein space with a programmable generative model",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6825,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.8907
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.827,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.678
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.8749,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.6458
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9267,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.7588
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.5019,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.1187
+            }
+          },
+          {
+            "paper": "W4386562672",
+            "title": "Low-Light Image Enhancement With Multi-Scale Attention and Frequency-Domain Optimization",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6441,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9609
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9741,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9741
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9856,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9856
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9989,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9989
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8899,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8899
+            }
+          },
+          {
+            "paper": "W3091618893",
+            "title": "Structure and Illumination Constrained GAN for Medical Image Enhancement",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6696,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9506
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.8781,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.8781
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9474,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.9474
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9955,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9955
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8594,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8594
+            }
+          },
+          {
+            "paper": "W4299418106",
+            "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6915,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9404
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9484,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9484
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9584,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9584
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9823,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9823
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.83,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.83
+            }
+          }
+        ],
+        "embedding_top": "W4386562672",
+        "selected": "W4386562672",
+        "reads_remaining": 5
+      }
+    },
+    {
+      "step": 17,
+      "gap": "Which approaches infer material and illumination properties from observed images of a scene?",
+      "picked": "W4299418106",
+      "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+      "bank_size_before": 14,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": true,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651",
+        "W4313026854",
+        "W4288071427"
+      ],
+      "shortlist": [
+        {
+          "id": "W4299418106",
+          "score": 0.03645833333333333,
+          "ranks": {
+            "question": 36,
+            "citation": 4
+          }
+        },
+        {
+          "id": "W4388694364",
+          "score": 0.03701298701298701,
+          "ranks": {
+            "question": 28,
+            "citation": 10
+          }
+        },
+        {
+          "id": "W3091618893",
+          "score": 0.03470306374328445,
+          "ranks": {
+            "question": 37,
+            "citation": 11
+          }
+        },
+        {
+          "id": "W2612911136",
+          "score": 0.0333064732742412,
+          "ranks": {
+            "question": 42,
+            "citation": 13
+          }
+        }
+      ],
+      "evidence_ids": [
+        15,
+        16
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4388694364",
+          "W4299418106",
+          "W3091618893",
+          "W2612911136"
+        ],
+        "presented_order": [
+          "W4388694364",
+          "W3091618893",
+          "W4299418106",
+          "W2612911136"
+        ],
+        "candidates": [
+          {
+            "paper": "W4388694364",
+            "title": "Illuminating protein space with a programmable generative model",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6825,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.8907
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.827,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.678
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.8749,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.6458
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9267,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.7588
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.5019,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.1187
+            }
+          },
+          {
+            "paper": "W3091618893",
+            "title": "Structure and Illumination Constrained GAN for Medical Image Enhancement",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6696,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9506
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.8781,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.8781
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9474,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.9474
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9955,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9955
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8594,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8594
+            }
+          },
+          {
+            "paper": "W4299418106",
+            "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6915,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9404
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9484,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9484
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9584,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9584
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9823,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.9823
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.83,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.83
+            }
+          },
+          {
+            "paper": "W2612911136",
+            "title": "Contrast Enhancement Based on Intrinsic Image Decomposition",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6568,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9567
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9725,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9725
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9787,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9787
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9956,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9956
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8735,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.8735
+            }
+          }
+        ],
+        "embedding_top": "W2612911136",
+        "selected": "W4299418106",
+        "reads_remaining": 4
+      }
+    },
+    {
+      "step": 18,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W4392399455",
+      "title": "A Pixel Distribution Remapping and Multi-Prior Retinex Variational Model for Underwater Image Enhancement",
+      "bank_size_before": 16,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651",
+        "W4313026854",
+        "W4288071427",
+        "W4299418106"
+      ],
+      "shortlist": [
+        {
+          "id": "W4392399455",
+          "score": 0.028370221327967807,
+          "ranks": {
+            "gap": 10,
+            "citation": 11
+          }
+        },
+        {
+          "id": "W4285234777",
+          "score": 0.04324447482342219,
+          "ranks": {
+            "question": 50,
+            "gap": 24,
+            "citation": 16
+          }
+        },
+        {
+          "id": "W1541667274",
+          "score": 0.035589883386339546,
+          "ranks": {
+            "question": 33,
+            "gap": 11
+          }
+        },
+        {
+          "id": "W2014106677",
+          "score": 0.030953621677957267,
+          "ranks": {
+            "question": 35,
+            "gap": 41
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4285234777",
+          "W1541667274",
+          "W2014106677",
+          "W4392399455"
+        ],
+        "presented_order": [
+          "W4392399455",
+          "W2014106677",
+          "W4285234777",
+          "W1541667274"
+        ],
+        "candidates": [
+          {
+            "paper": "W4392399455",
+            "title": "A Pixel Distribution Remapping and Multi-Prior Retinex Variational Model for Underwater Image Enhancement",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6222,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.9579
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9807,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9807
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9882,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.9882
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9984,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.9984
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.9006,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.9006
+            }
+          },
+          {
+            "paper": "W2014106677",
+            "title": "A NEW COLOR CORRECTION METHOD FOR UNDERWATER IMAGING",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6013,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9271
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.9654,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.9654
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9656,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9656
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9973,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.9973
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.8365,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.8365
+            }
+          },
+          {
+            "paper": "W4285234777",
+            "title": "Multiscale Low-Light Image Enhancement Network With Illumination Constraint",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5302,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9519
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9819,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9819
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.986,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.986
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.997,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.997
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.867,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.867
+            }
+          },
+          {
+            "paper": "W1541667274",
+            "title": "Shadow Remover: Image Shadow Removal Based on Illumination Recovering Optimization",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6237,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9362
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9831,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9831
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.9237,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9237
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9674,
+              "closest_anchor": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+              "similarity_to_prior_evidence": 0.9674
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.3726,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.3726
+            }
+          }
+        ],
+        "embedding_top": "W4392399455",
+        "selected": "W4392399455",
+        "reads_remaining": 3
+      }
+    },
+    {
+      "step": 19,
+      "gap": "atmospheric illumination prior for image dehazing",
+      "picked": "W2014106677",
+      "title": "A NEW COLOR CORRECTION METHOD FOR UNDERWATER IMAGING",
+      "bank_size_before": 16,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651",
+        "W4313026854",
+        "W4288071427",
+        "W4299418106"
+      ],
+      "shortlist": [
+        {
+          "id": "W2014106677",
+          "score": 0.031052631578947366,
+          "ranks": {
+            "question": 35,
+            "gap": 40
+          }
+        },
+        {
+          "id": "W2765946592",
+          "score": 0.034432234432234435,
+          "ranks": {
+            "question": 45,
+            "gap": 5
+          }
+        },
+        {
+          "id": "W4396722127",
+          "score": 0.031746031746031744,
+          "ranks": {
+            "question": 3
+          }
+        },
+        {
+          "id": "W847235678",
+          "score": 0.03128054740957967,
+          "ranks": {
+            "gap": 2,
+            "citation": 6
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2765946592",
+          "W4396722127",
+          "W847235678",
+          "W2014106677"
+        ],
+        "presented_order": [
+          "W2014106677",
+          "W847235678",
+          "W2765946592",
+          "W4396722127"
+        ],
+        "candidates": [
+          {
+            "paper": "W2014106677",
+            "title": "A NEW COLOR CORRECTION METHOD FOR UNDERWATER IMAGING",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6013,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9271
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9654,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.9654
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9656,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9656
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9973,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.9973
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8365,
+              "closest_anchor": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+              "similarity_to_prior_evidence": 0.8365
+            }
+          },
+          {
+            "paper": "W847235678",
+            "title": "Enhanced Variational Image Dehazing",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6359,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9647
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9884,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9884
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9796,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.9796
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9922,
+              "closest_anchor": "Multi-Purpose Oriented Single Nighttime Image Haze Removal Based on Unified Variational Retinex Model",
+              "similarity_to_prior_evidence": 0.9922
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8771,
+              "closest_anchor": "Multi-Purpose Oriented Single Nighttime Image Haze Removal Based on Unified Variational Retinex Model",
+              "similarity_to_prior_evidence": 0.8771
+            }
+          },
+          {
+            "paper": "W2765946592",
+            "title": "Improving Shadow Suppression for Illumination Robust Face Recognition",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6474,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9414
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.9227,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9227
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.7556,
+              "closest_anchor": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+              "similarity_to_prior_evidence": 0.7556
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.8817,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.8817
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1254,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.1254
+            }
+          },
+          {
+            "paper": "W4396722127",
+            "title": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5388,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.9037
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9311,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.8467
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.877,
+              "closest_anchor": "Sequence-dependent material properties of biomolecular condensates and their relation to dilute phase conformations",
+              "similarity_to_prior_evidence": 0.8408
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9307,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": 0.9307
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.4516,
+              "closest_anchor": "Amino acid-dependent phase equilibrium and material properties of tetrapeptide condensates",
+              "similarity_to_prior_evidence": 0.4516
+            }
+          }
+        ],
+        "embedding_top": "W847235678",
+        "selected": "W2014106677",
+        "reads_remaining": 2
+      }
+    },
+    {
+      "step": 20,
+      "gap": "Which approaches infer material and illumination properties from observed images of a scene?",
+      "picked": "W2612911136",
+      "title": "Contrast Enhancement Based on Intrinsic Image Decomposition",
+      "bank_size_before": 16,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 3,
+        "recovery": true,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4392360160",
+        "W2590810375",
+        "W2972147476",
+        "W4402741273",
+        "W4396722127",
+        "W2890894871",
+        "W2566376500",
+        "W2887817889",
+        "W2988734173",
+        "W3011440129",
+        "W4382365354",
+        "W1640745651",
+        "W4313026854",
+        "W4288071427",
+        "W4299418106"
+      ],
+      "shortlist": [
+        {
+          "id": "W2612911136",
+          "score": 0.03408450704225352,
+          "ranks": {
+            "question": 40,
+            "citation": 11
+          }
+        },
+        {
+          "id": "W4388694364",
+          "score": 0.037220026350461136,
+          "ranks": {
+            "question": 28,
+            "citation": 9
+          }
+        },
+        {
+          "id": "W3091618893",
+          "score": 0.035338345864661655,
+          "ranks": {
+            "question": 35,
+            "citation": 10
+          }
+        },
+        {
+          "id": "W4285234777",
+          "score": 0.031681957186544346,
+          "ranks": {
+            "question": 49,
+            "citation": 15
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4388694364",
+          "W3091618893",
+          "W2612911136",
+          "W4285234777"
+        ],
+        "presented_order": [
+          "W4388694364",
+          "W4285234777",
+          "W3091618893",
+          "W2612911136"
+        ],
+        "candidates": [
+          {
+            "paper": "W4388694364",
+            "title": "Illuminating protein space with a programmable generative model",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6825,
+              "closest_anchor": "DENOPTIM: Software for Computational de Novo Design of Organic and Inorganic Molecules",
+              "similarity_to_prior_evidence": 0.8907
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.827,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.678
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.8749,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.6458
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9267,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.7588
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.5019,
+              "closest_anchor": "Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models",
+              "similarity_to_prior_evidence": 0.1187
+            }
+          },
+          {
+            "paper": "W4285234777",
+            "title": "Multiscale Low-Light Image Enhancement Network With Illumination Constraint",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5807,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9519
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9819,
+              "closest_anchor": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+              "similarity_to_prior_evidence": 0.9819
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.986,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.986
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.997,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.997
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.867,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.867
+            }
+          },
+          {
+            "paper": "W3091618893",
+            "title": "Structure and Illumination Constrained GAN for Medical Image Enhancement",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6696,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.9506
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.8781,
+              "closest_anchor": "Deep Retinex Decomposition for Low-Light Enhancement",
+              "similarity_to_prior_evidence": 0.8781
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9474,
+              "closest_anchor": "Dual Illumination Estimation for Robust Exposure Correction",
+              "similarity_to_prior_evidence": 0.9474
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9955,
+              "closest_anchor": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+              "similarity_to_prior_evidence": 0.9955
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.8594,
+              "closest_anchor": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+              "similarity_to_prior_evidence": 0.8594
+            }
+          },
+          {
+            "paper": "W2612911136",
+            "title": "Contrast Enhancement Based on Intrinsic Image Decomposition",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6568,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9567
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9725,
+              "closest_anchor": "STAR: A Structure and Texture Aware Retinex Model",
+              "similarity_to_prior_evidence": 0.9725
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9787,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9787
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9956,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.9956
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8735,
+              "closest_anchor": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+              "similarity_to_prior_evidence": 0.8735
+            }
+          }
+        ],
+        "embedding_top": "W4285234777",
+        "selected": "W2612911136",
+        "reads_remaining": 1
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W2890894871",
+      "title": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+      "abstract_sha256": "eae2f24c589be9cf271aff09ec2a6c2ac318fbdf311c5b1811fb24d697642c58",
+      "start": 224,
+      "end": 392,
+      "excerpt": "To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.",
+      "facet": "material and illumination property inference from scene images",
+      "claim": "To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W2890894871",
+      "title": "AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior",
+      "abstract_sha256": "eae2f24c589be9cf271aff09ec2a6c2ac318fbdf311c5b1811fb24d697642c58",
+      "start": 665,
+      "end": 775,
+      "excerpt": "According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.",
+      "facet": "material and illumination property inference from scene images",
+      "claim": "According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W2566376500",
+      "title": "LIME: Low-Light Image Enhancement via Illumination Map Estimation",
+      "abstract_sha256": "639e1a79b2f8cee293a96955b217027adb9acf9f0bbdfaa209a68bdd54c5a458",
+      "start": 543,
+      "end": 662,
+      "excerpt": "Furthermore, we refine the initial illumination map by imposing a structure prior on it, as the final illumination map.",
+      "facet": "atmospheric illumination prior for image dehazing",
+      "claim": "We refine the initial illumination map by imposing a structure prior on it, as the final illumination map.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 4,
+      "paper_id": "W2887817889",
+      "title": "Deep Retinex Decomposition for Low-Light Enhancement",
+      "abstract_sha256": "78abe0f1754eeaa0d37d611db3108315b23686ce820712f9117f8afa43d6394d",
+      "start": 68,
+      "end": 156,
+      "excerpt": "It assumes that observed images can be decomposed into the reflectance and illumination.",
+      "facet": "atmospheric illumination prior for image dehazing",
+      "claim": "It assumes that observed images can be decomposed into the reflectance and illumination.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 5,
+      "paper_id": "W2988734173",
+      "title": "Dual Illumination Estimation for Robust Exposure Correction",
+      "abstract_sha256": "832b8fcbc358cb52791930f4300189cb7369c1fc0f24d49646e06e7bece6c7f1",
+      "start": 517,
+      "end": 738,
+      "excerpt": "At the core of our approach is the proposed dual illumination estimation, where we separately cast the under‐and over‐exposure correction as trivial illumination estimation of the input image and the inverted input image.",
+      "facet": "short topic",
+      "claim": "Dual illumination estimation for robust exposure correction",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 6,
+      "paper_id": "W2988734173",
+      "title": "Dual Illumination Estimation for Robust Exposure Correction",
+      "abstract_sha256": "832b8fcbc358cb52791930f4300189cb7369c1fc0f24d49646e06e7bece6c7f1",
+      "start": 951,
+      "end": 1166,
+      "excerpt": "A multi‐exposure image fusion technique is then employed to adaptively blend the visually best exposed parts in the two intermediate exposure correction images and the input image into a globally well‐exposed image.",
+      "facet": "short topic",
+      "claim": "Separately cast the under‐and over‐exposure correction as trivial illumination estimation of the input image and the inverted input image",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 7,
+      "paper_id": "W3011440129",
+      "title": "STAR: A Structure and Texture Aware Retinex Model",
+      "abstract_sha256": "9317832b9ff44a4b15fac8dc65cb3952ac863e1da7e8ad0a9d84a9104742fe97",
+      "start": 291,
+      "end": 437,
+      "excerpt": "In this paper, we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map.",
+      "facet": "short topic",
+      "claim": "we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 8,
+      "paper_id": "W3011440129",
+      "title": "STAR: A Structure and Texture Aware Retinex Model",
+      "abstract_sha256": "9317832b9ff44a4b15fac8dc65cb3952ac863e1da7e8ad0a9d84a9104742fe97",
+      "start": 438,
+      "end": 559,
+      "excerpt": "The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.",
+      "facet": "short topic",
+      "claim": "the structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 9,
+      "paper_id": "W4382365354",
+      "title": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+      "abstract_sha256": "a0d2a61dc454e5b56b1de6b5ed73ec8809441cd31d35e5eeca59f5a3e0c71ffa",
+      "start": 87,
+      "end": 192,
+      "excerpt": "Although artificial illumination can assist imaging, it often brings non-uniform illumination phenomenon.",
+      "facet": "short topic",
+      "claim": "atmospheric illumination prior for image dehazing",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 10,
+      "paper_id": "W4382365354",
+      "title": "Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior",
+      "abstract_sha256": "a0d2a61dc454e5b56b1de6b5ed73ec8809441cd31d35e5eeca59f5a3e0c71ffa",
+      "start": 193,
+      "end": 350,
+      "excerpt": "To this end, we develop an illumination channel sparsity prior (ICSP) guided variational framework for non-uniform illumination underwater image restoration.",
+      "facet": "short topic",
+      "claim": "illumination channel sparsity prior",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 11,
+      "paper_id": "W1640745651",
+      "title": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+      "abstract_sha256": "9943f7dcba2dab68a8d1bdaf386f72ba3d57dbd989b626a4f4c574fbc3ec2098",
+      "start": 166,
+      "end": 324,
+      "excerpt": "We show that the linear domain model can better represent prior information for better estimation of reflectance and illumination than the logarithmic domain.",
+      "facet": "atmospheric illumination prior for image dehazing",
+      "claim": "We show that the linear domain model can better represent prior information for better estimation of reflectance and illumination than the logarithmic domain.",
+      "qualifier": "limits stated by the source",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 12,
+      "paper_id": "W4313026854",
+      "title": "Multi-Purpose Oriented Single Nighttime Image Haze Removal Based on Unified Variational Retinex Model",
+      "abstract_sha256": "1af3375a63cfa448794784befedd52f66be36395b1331e8aec64346abc3cd3b6",
+      "start": 935,
+      "end": 1115,
+      "excerpt": "Afterwards, the haze in the illumination component is removed based on prior-based dehazing method and the contrast of the reflectance component is improved in the gradient domain.",
+      "facet": "atmospheric illumination prior for image dehazing",
+      "claim": "Afterwards, the haze in the illumination component is removed based on prior-based dehazing method",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 13,
+      "paper_id": "W4288071427",
+      "title": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+      "abstract_sha256": "46c4061abf38c0a6f9ecfeabe8c71fa3418cc72da107c95368f2f6ce81f97e41",
+      "start": 299,
+      "end": 508,
+      "excerpt": "In this paper, we pioneer an anti-illumination approach toward SISR named Light-guided and Cross-fusion U-Net (LCUN), which can simultaneously improve the texture details and lighting of low-resolution images.",
+      "facet": "short topic",
+      "claim": "In this paper, we pioneer an anti-illumination approach toward SISR named Light-guided and Cross-fusion U-Net (LCUN), which can simultaneously improve the texture details and lighting of low-resolution images.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 14,
+      "paper_id": "W4288071427",
+      "title": "Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution",
+      "abstract_sha256": "46c4061abf38c0a6f9ecfeabe8c71fa3418cc72da107c95368f2f6ce81f97e41",
+      "start": 509,
+      "end": 692,
+      "excerpt": "In our design, we develop a U-Net for SISR (SRU) to reconstruct super- resolution (SR) images from coarse to fine, effectively suppressing noise and absorbing illuminance information.",
+      "facet": "short topic",
+      "claim": "In our design, we develop a U-Net for SISR (SRU) to reconstruct super-resolution (SR) images from coarse to fine, effectively suppressing noise and absorbing illuminance information.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 15,
+      "paper_id": "W4299418106",
+      "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+      "abstract_sha256": "b6182c33b0e862367e4112c7e361d6ed1ca7fccb263e0095350f36c23f06b213",
+      "start": 527,
+      "end": 663,
+      "excerpt": "Specifically, IAT uses attention queries to represent and adjust the ISP-related parameters such as colour correction, gamma correction.",
+      "facet": "short topic",
+      "claim": "IAT uses attention queries to represent and adjust the ISP-related parameters such as colour correction, gamma correction.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 16,
+      "paper_id": "W4299418106",
+      "title": "You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction",
+      "abstract_sha256": "b6182c33b0e862367e4112c7e361d6ed1ca7fccb263e0095350f36c23f06b213",
+      "start": 664,
+      "end": 861,
+      "excerpt": "With only ~90k parameters and ~0.004s processing speed, our IAT consistently achieves superior performance over SOTA on the current benchmark low-light enhancement and exposure correction datasets.",
+      "facet": "short topic",
+      "claim": "IAT consistently achieves superior performance over SOTA on the current benchmark low-light enhancement and exposure correction datasets.",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {
+    "5": {
+      "findings": [
+        {
+          "text": "“To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.”",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "“It assumes that observed images can be decomposed into the reflectance and illumination.”",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "“At the core of our approach is the proposed dual illumination estimation, where we separately cast the under‐and over‐exposure correction as trivial illumination estimation of the input image and the inverted input image.”",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "text": "“A multi‐exposure image fusion technique is then employed to adaptively blend the visually best exposed parts in the two intermediate exposure correction images and the input image into a globally well‐exposed image.”",
+          "refs": [
+            6
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare Deep Retinex Decomposition for Low-Light Enhancement with No Retinex Decomposition, measuring Improved Low-Light Image Quality.",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "Compare Dual Illumination Estimation for Robust Exposure Correction with Single Illumination Estimation, measuring Robust Exposure Correction.",
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ],
+      "limitations": [
+        "What is the effect of the multi-exposure image fusion technique on the overall image quality?",
+        "How does the dual illumination estimation method improve the accuracy of exposure correction in images with varying lighting conditions?"
+      ]
+    },
+    "10": {
+      "findings": [
+        {
+          "text": "“To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.”",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "“It assumes that observed images can be decomposed into the reflectance and illumination.”",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "“At the core of our approach is the proposed dual illumination estimation, where we separately cast the under‐and over‐exposure correction as trivial illumination estimation of the input image and the inverted input image.”",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "text": "“In this paper, we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map.”",
+          "refs": [
+            7
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare Dual Illumination Estimation with Single Exposure Image, measuring Robust Exposure Correction.",
+          "refs": [
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Compare STAR Retinex Model with Logarithmic Domain Model, measuring Simultaneous Illumination and Reflectance Estimation.",
+          "refs": [
+            8,
+            11
+          ]
+        }
+      ],
+      "limitations": [
+        "What is the effect of different values of γ on the structure and texture maps generated by STAR Retinex Model?",
+        "How does the illumination channel sparsity prior (ICSP) improve the non-uniform illumination underwater image restoration?"
+      ]
+    },
+    "15": {
+      "findings": [
+        {
+          "text": "“To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.”",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "“It assumes that observed images can be decomposed into the reflectance and illumination.”",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "“In this paper, we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map.”",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "text": "“The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.”",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare Dual Illumination Estimation with Single Exposure Image, measuring Robust Exposure Correction.",
+          "refs": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Compare STAR Retinex Model with Logarithmic Domain, measuring Simultaneous Illumination and Reflectance Estimation.",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "limitations": [
+        "What is the effect of varying the exponent γ in the STAR Retinex Model on the quality of the structure and texture maps?",
+        "How does the multi-exposure image fusion technique in Dual Illumination Estimation for Robust Exposure Correction adaptively blend the visually best exposed parts to improve global exposure?"
+      ]
+    },
+    "20": {
+      "findings": [
+        {
+          "text": "“To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.”",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "“It assumes that observed images can be decomposed into the reflectance and illumination.”",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "“In this paper, we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map.”",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "text": "“The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.”",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare Dual Illumination Estimation with Single Exposure Correction, measuring Global well-exposed image.",
+          "refs": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Compare Retinex Decomposition with Single Exposure Correction, measuring Enhanced visual contrast.",
+          "refs": [
+            4,
+            7,
+            8
+          ]
+        }
+      ],
+      "limitations": [
+        "What is the effect of different exponents γ on the structure and texture maps generated by STAR?",
+        "How does the multi-exposure image fusion technique improve the visual quality of images compared to the gradient domain contrast improvement?"
+      ]
+    }
+  },
+  "tokens": 110220,
+  "stop_reason": "read budget",
+  "answer": {
+    "findings": [
+      {
+        "text": "“To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.”",
+        "refs": [
+          2
+        ]
+      },
+      {
+        "text": "“It assumes that observed images can be decomposed into the reflectance and illumination.”",
+        "refs": [
+          4
+        ]
+      },
+      {
+        "text": "“In this paper, we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map.”",
+        "refs": [
+          7
+        ]
+      },
+      {
+        "text": "“The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.”",
+        "refs": [
+          8
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "text": "Compare Dual Illumination Estimation with Single Exposure Correction, measuring Global well-exposed image.",
+        "refs": [
+          5,
+          6
+        ]
+      },
+      {
+        "text": "Compare Retinex Decomposition with Single Exposure Correction, measuring Enhanced visual contrast.",
+        "refs": [
+          4,
+          7,
+          8
+        ]
+      }
+    ],
+    "limitations": [
+      "What is the effect of different exponents γ on the structure and texture maps generated by STAR?",
+      "How does the multi-exposure image fusion technique improve the visual quality of images compared to the gradient domain contrast improvement?"
+    ]
+  }
+}

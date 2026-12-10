@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.\"",
+      "reason": "The excerpt directly supports the finding by stating that RaBitQ achieves both a sharp theoretical error bound and good empirical accuracy simultaneously.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Some early graph-based approaches have shown attractive theoretical guarantees on search time complexity, but they all suffer from the problem of high indexing time complexity.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Some early graph-based approaches have shown attractive theoretical guarantees on search time complexity, but they all suffer from the problem of high indexing time complexity.\"",
+      "reason": "The excerpt directly supports the finding by stating that early graph-based approaches have attractive theoretical guarantees on search time complexity, but they suffer from high indexing time complexity.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).\"'}解释：该摘录直接支持了原研究问题中的发现，指出了LSH方法由于边界问题而难以达到高质量查询，而基于图的方法通过在近似邻域图（APG）中进行贪婪扩展来实现更好的查询性能。因此，该摘录明确说明了在高维嵌入中，近邻索引如何通过牺牲查询准确性来换取查询时间。摘录中的“近似",
+      "reason": "#greedy expansion",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.\"",
+      "reason": "The excerpt supports the finding by stating that ANN search is integral to computer vision systems and deep learning, but does not provide information about trade-offs between search accuracy and query time.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).",
+      "reason": "The excerpt directly supports the finding by stating that in high-dimensional space, the time consumption of AKNN algorithms is primarily due to distance comparison operations.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "distance comparison operations",
+          "margin": -4.908167839050293,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy."
+      },
+      {
+        "text": "“Some early graph-based approaches have shown attractive theoretical guarantees on search time complexity, but they all suffer from the problem of high indexing time complexity.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that early graph-based approaches have attractive theoretical guarantees on search time complexity but suffer from high indexing time complexity, which aligns with the claim about trade-offs between search accuracy and query time."
+      },
+      {
+        "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that LSH-based methods can be costly to reach high query quality due to hash-boundary issues, and graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG)."
+      },
+      {
+        "text": "“Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that approximate nearest neighbor (ANN) search is integral to several computer vision systems and important in deep learning with explicit memory representations, which aligns with the claim."
+      },
+      {
+        "text": "“We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by distance comparison operations (DCOs)."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare NSG with LSH-based methods, measuring query performance comparison.",
+        "basis": "The proposal suggests comparing NSG with LSH-based methods, which aligns with the sources that discuss ACORN and NSG. However, the sources do not provide a direct basis for comparing NSG with LSH-based methods. The sources focus on ACORN and its high",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      8,
+      13,
+      15,
+      18,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph-based Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Locality-Sensitive Hashing (LSH) and Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Fast approximate nearest neighbor search in high-dimensional embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and high-dimensional embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search on High Dimensional Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search Algorithms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "High-Dimensional Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Locality Sensitive Hashing (LSH) and its applications in high-dimensional embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Nearest neighbor search on embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Scalable Remote Sensing Image Search and Retrieval",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "High-dimensional embeddings and indexing methods",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "similarity-search",
+  "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+  "index": 6,
+  "arm": "ranked",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": null
+}

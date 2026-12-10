@@ -1,0 +1,214 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In chemoinformatics and drug discovery, SVM has been a state-of-the-art ML approach for more than a decade.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In chemoinformatics and drug discovery, SVM has been a state-of-the-art ML approach for more than a decade.\"",
+      "reason": "This excerpt directly supports the finding by stating that SVM has been a state-of-the-art machine learning approach in chemoinformatics and drug discovery for over a decade.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The SVM approach is applicable to compound classification, and ranking, multi-class predictions, and -in algorithmically modified form- regression modeling.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The SVM approach is applicable to compound classification, and ranking, multi-class predictions, and -in algorithmically modified form- regression modeling.\"",
+      "reason": "This excerpt directly supports the finding by stating that SVM is applicable to regression modeling in an algorithmically modified form.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Here, based on three different types of fingerprints and Extreme Gradient Boosting (XGBoost) methods, we developed three groups of models in that each group contained a classification model and a regression model to accurately acquire highly potent JAK2 kinase inhibitors from the ZINC database.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Here, based on three different types of fingerprints and Extreme Gradient Boosting (XGBoost) methods, we developed three groups of models in that each group contained a classification model and a regression model to accurately acquire highly potent JAK2 kinase inhibitors from the ZINC database.",
+      "reason": "The excerpt directly supports the finding by stating that the authors developed models containing both classification and regression models to discover JAK2 kinase inhibitors using fingerprints and XGBoost methods.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "regression model to accurately acquire highly potent JAK2 kinase inhibitors from the ZINC database",
+          "margin": -13.544927597045898,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The R2 of three regression models were 0.80, 0.78, and 0.80.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"The R2 of three regression models were 0.80, 0.78, and 0.80.\"",
+      "reason": "This verbatim phrase directly supports the finding stated in the question.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The results show that for all data sets RRegrs reports models with equal or better performance for both training and test sets than those reported in the original publications.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"The results show that for all data sets RRegrs reports models with equal or better performance for both training and test sets than those reported in the original publications.\"",
+      "reason": "The excerpt directly supports the finding by stating that RRegrs reports models with equal or better performance for both training and test sets compared to original publications.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In chemoinformatics and drug discovery, SVM has been a state-of-the-art ML approach for more than a decade.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that SVM has been a state-of-the-art ML approach in chemoinformatics and drug discovery for more than a decade."
+      },
+      {
+        "text": "“The SVM approach is applicable to compound classification, and ranking, multi-class predictions, and -in algorithmically modified form- regression modeling.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the SVM approach is applicable to regression modeling, which is part of the claim."
+      },
+      {
+        "text": "“Here, based on three different types of fingerprints and Extreme Gradient Boosting (XGBoost) methods, we developed three groups of models in that each group contained a classification model and a regression model to accurately acquire highly potent JAK2 kinase inhibitors from the ZINC database.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of three different types of fingerprints and Extreme Gradient Boosting (XGBoost) methods to develop models for acquiring highly potent JAK2 kinase inhibitors from the ZINC database, which is consistent with the statement in the claim."
+      },
+      {
+        "text": "“The R2 of three regression models were 0.80, 0.78, and 0.80.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the R2 values for the three regression models mentioned in the claim."
+      },
+      {
+        "text": "“The results show that for all data sets RRegrs reports models with equal or better performance for both training and test sets than those reported in the original publications.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that RRegrs reports models with equal or better performance for both training and test sets than those reported in the original publications."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Elastic-Net Regularization with SVM, measuring Improved regression performance and margin enlargement.",
+        "basis": "The sources suggest that Elastic-Net Regularization and SVM both have potential in regression and classification tasks, with SVM being flexible and adaptable to various types of problems. The sources also indicate that both methods can improve margin",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Extreme Gradient Boosting (XGBoost) with Traditional Machine Learning Models, measuring Discovery of potent JAK2 kinase inhibitors.",
+        "basis": "The source text provides a recognizable basis for the proposed method of comparing Extreme Gradient Boosting (XGBoost) with Traditional Machine Learning Models to discover potent JAK2 kinase inhibitors.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Support Vector Machine and Regression Modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gradient-based optimization techniques for regression problems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Regression Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Gradient-based optimization techniques for regression problems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Ensemble Classification and Regression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Gradient-based optimization techniques for regression problems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Regression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Gradient-based optimization techniques for regression problems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Molecular Inhibitors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Gradient-based optimization techniques for regression problems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Regression analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Gradient-based optimization techniques for regression problems",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "regression-recent developments, applications and future directions",
+  "index": 30,
+  "family": "Machine Learning and Data Classification",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "efe3a01e2ee189b7f90e64ad5232634e462d205f59d8b50c5337f2809fc39116"
+}

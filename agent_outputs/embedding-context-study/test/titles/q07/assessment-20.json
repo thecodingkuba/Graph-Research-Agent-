@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we present the first graph-based ANNS index that reflects corpus updates into the index in real-time without compromising on search performance.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions a graph-based ANNS index that reflects corpus updates in real-time without compromising search performance. However, the excerpt does not provide information about which index structures speed up similarity search or what happens to recall",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.\"",
+      "reason": "The excerpt directly supports the finding by stating a reduction in the cost of maintaining freshness in indices, which is related to the speed up of similarity search.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.",
+      "reason": "The excerpt directly supports the finding by providing the specific details about Starling's performance, including the number of vectors it can accommodate, the precision and recall rates, and the latency.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "top-10",
+          "margin": -0.16579031944274902,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Further, NSSG is proposed to reduce the indexing complexity of the SSG for large-scale applications.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions NSSG reducing indexing complexity for large-scale applications, but does not specify which index structures speed up similarity search or what happens to recall and memory.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In contrast to existing methods, SpaceLight is able to utilize the combinatorial character of these chemical spaces for efficiency while maintaining a high correlation of the description of molecular similarity to well-known molecular fingerprints like ECFP.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions SpaceLight utilizing the combinatorial character of chemical spaces for efficiency while maintaining high correlation to molecular fingerprints, but it does not specify which index structures are used or what happens to recall and memory.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we present the first graph-based ANNS index that reflects corpus updates into the index in real-time without compromising on search performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper 'FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search' directly supports the claim by stating that the presented graph-based ANNS index reflects corpus updates into the index in real-time without compromising on search performance."
+      },
+      {
+        "text": "“This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that 'This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.'"
+      },
+      {
+        "text": "“On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about Starling's performance on a 2GB memory and 10GB disk capacity data segment, including the number of vectors, precision, recall rate, and latency."
+      },
+      {
+        "text": "“Further, NSSG is proposed to reduce the indexing complexity of the SSG for large-scale applications.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that NSSG is proposed to reduce the indexing complexity of SSG for large-scale applications, which is relevant to the question about index structures that speed up similarity search."
+      },
+      {
+        "text": "“In contrast to existing methods, SpaceLight is able to utilize the combinatorial character of these chemical spaces for efficiency while maintaining a high correlation of the description of molecular similarity to well-known molecular fingerprints like ECFP.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that SpaceLight utilizes the combinatorial character of chemical spaces for efficiency while maintaining a high correlation to molecular fingerprints, which is consistent with the claim about maintaining high correlation to ECFP."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare FreshDiskANN with existing methods, measuring 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.",
+        "basis": "The sources provide information about FreshDiskANN and existing ANNS methods, suggesting a comparison can be made.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Starling with data segment with 2GB memory and 10GB disk capacity, measuring HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.",
+        "basis": "The proposed experiment uses Starling, which is introduced in the source text. The source text mentions Starling's performance on a data segment with 2GB memory and 10GB disk capacity, which aligns with the proposed experiment's settings.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "High-dimensional vector similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Semantic SPARQL similarity search over RDF knowledge graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Topological Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "protein language models and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Deep-learning-based target screening and similarity search for the pathways in Parkinson's disease",
+          "plausible": false
+        },
+        "search": {
+          "topic": "index structures for high-dimensional vector similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high-dimensional vector similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Pharmacophore modeling and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Index structures and similarity search in biomolecular structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Chemical Structure Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Drug Target and Bioactivity Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Chemical similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

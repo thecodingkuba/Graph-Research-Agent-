@@ -1,0 +1,201 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions DECI, a model that can perform causal discovery and inference, including CATE estimation. However, it does not explicitly mention estimators that compare policies from observational interaction logs. The excerpt provides information about",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses methods that break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment. The excerpt mentions hyperparameter selection methods for offline RL, but does not specify which estimators,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning that the developed model, DECI, can perform conditional average treatment effect (CATE) estimation, which is relevant to the question of estimators comparing policies from observational interaction logs."
+      },
+      {
+        "text": "“However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that existing hyperparameter selection methods for offline RL evaluate policies corresponding to each hyperparameter setting in the environment, which breaks the offline assumption."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Importance Weighted Autoencoders (IWAE) with Vanilla Variational Autoencoders (VAE), measuring Improved log-likelihood lower bound.",
+        "basis": "The proposal draws on the sources to suggest comparing IWAE and VAE, which are both generative models with similar architectures but different objectives. The sources indicate that VAEs can lead to overly simplified representations, while IWAEs use a",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Hyperparameter Selection for Offline Reinforcement Learning with Online execution, measuring Feasibility of offline RL.",
+        "basis": "The proposal suggests comparing hyperparameter selection methods for offline reinforcement learning with online execution, which aligns with the source text that mentions existing methods break the offline assumption by evaluating policies in the env",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      5,
+      8
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deep End-to-end Causal Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "gene regulatory networks and models",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Counterfactual Multi-Agent Policy Gradients",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Counterfactually-Guided Policy Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Policy Gradient Methods and Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Neighborhood Regularized Logistic Matrix Factorization for Drug-Target Interaction Prediction",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Reinforcement Learning (RL) and Policy Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

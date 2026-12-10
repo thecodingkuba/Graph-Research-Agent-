@@ -1,0 +1,337 @@
+{
+  "query": "Which approaches help LLM agents learn what to retain or forget without retraining the base model?",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "gnn",
+  "selector": "ppo",
+  "selector_schema": "paper-text-graph-ppo-v1",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 3,
+  "seed": 0,
+  "initial_anchors": [
+    "W4404371571",
+    "W4386907423",
+    "W4392011958",
+    "W2765895026",
+    "W4390833824"
+  ],
+  "training": false,
+  "focus_terms": [
+    "LLM Retention",
+    "Adaptive Forgetting",
+    "Reinforcement Learning"
+  ],
+  "focused_retry": true,
+  "required_concepts": [
+    [
+      "LLM",
+      "LLM Retention",
+      "retention"
+    ],
+    [
+      "forget",
+      "Adaptive Forgetting",
+      "forgetting"
+    ]
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "reinforcement learning for knowledge retention in large language models",
+      "picked": "W4394708837",
+      "title": "Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "ppo_argmax",
+        "shortlist_rank": 1,
+        "action_probabilities": [
+          0.2516213059425354,
+          0.24830575287342072,
+          0.24968235194683075,
+          0.2503906488418579
+        ],
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4404371571",
+        "W4386907423",
+        "W4392011958",
+        "W2765895026",
+        "W4390833824"
+      ],
+      "shortlist": [
+        {
+          "id": "W4394708837",
+          "score": 0.06230507843411069,
+          "ranks": {
+            "question": 6,
+            "citation": 2,
+            "embedding": 3
+          }
+        },
+        {
+          "id": "W4386907423",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W2765895026",
+          "score": 0.03125,
+          "ranks": {
+            "question": 4
+          }
+        },
+        {
+          "id": "W4404371571",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "question": 1
+          }
+        }
+      ],
+      "evidence_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "step": 2,
+      "gap": "negative preference optimization for effective unlearning in large language models",
+      "picked": "W4390833824",
+      "title": "TOFU: A Task of Fictitious Unlearning for LLMs",
+      "bank_size_before": 2,
+      "selection": {
+        "mode": "ppo_argmax",
+        "shortlist_rank": 1,
+        "action_probabilities": [
+          0.25104084610939026,
+          0.24982942640781403,
+          0.2498069703578949,
+          0.2493227869272232
+        ],
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4404371571",
+        "W4386907423",
+        "W4392011958",
+        "W2765895026",
+        "W4390833824",
+        "W4394708837"
+      ],
+      "shortlist": [
+        {
+          "id": "W4390833824",
+          "score": 0.047162673392181595,
+          "ranks": {
+            "question": 5,
+            "gap": 1
+          }
+        },
+        {
+          "id": "W4378505261",
+          "score": 0.06083788706739526,
+          "ranks": {
+            "question": 10,
+            "citation": 1,
+            "embedding": 3
+          }
+        },
+        {
+          "id": "W2765895026",
+          "score": 0.03125,
+          "ranks": {
+            "question": 4
+          }
+        },
+        {
+          "id": "W4392011958",
+          "score": 0.04787506400409626,
+          "ranks": {
+            "question": 3,
+            "gap": 2
+          }
+        }
+      ],
+      "evidence_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "step": 3,
+      "gap": "negative preference optimization for effective unlearning in large language models",
+      "picked": "W4388748032",
+      "title": "Think-in-Memory: Recalling and Post-thinking Enable LLMs with Long-Term Memory",
+      "bank_size_before": 4,
+      "selection": {
+        "mode": "ppo_argmax",
+        "shortlist_rank": 2,
+        "action_probabilities": [
+          0.2503458857536316,
+          0.2504742443561554,
+          0.24985234439373016,
+          0.24932754039764404
+        ],
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4404371571",
+        "W4386907423",
+        "W4392011958",
+        "W2765895026",
+        "W4390833824",
+        "W4394708837"
+      ],
+      "shortlist": [
+        {
+          "id": "W4392011958",
+          "score": 0.04813947436898257,
+          "ranks": {
+            "question": 3,
+            "gap": 1
+          }
+        },
+        {
+          "id": "W4388748032",
+          "score": 0.046244188891607536,
+          "ranks": {
+            "question": 7,
+            "embedding": 1
+          }
+        },
+        {
+          "id": "W4392828353",
+          "score": 0.04479638009049774,
+          "ranks": {
+            "question": 8,
+            "embedding": 5
+          }
+        },
+        {
+          "id": "W4386907423",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        }
+      ],
+      "evidence_ids": [
+        5,
+        6
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W4394708837",
+      "title": "Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning",
+      "abstract_sha256": "e84042fe911dd87ab350c74bd3935c32826550b0387dd7577a94c393cb7aac4b",
+      "start": 589,
+      "end": 754,
+      "excerpt": "In this paper, we propose Negative Preference Optimization (NPO), a simple alignment-inspired method that could efficiently and effectively unlearn a target dataset.",
+      "facet": "short topic",
+      "claim": "Negative Preference Optimization (NPO) is a simple alignment-inspired method for LLM unlearning",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W4394708837",
+      "title": "Negative Preference Optimization: From Catastrophic Collapse to Effective Unlearning",
+      "abstract_sha256": "e84042fe911dd87ab350c74bd3935c32826550b0387dd7577a94c393cb7aac4b",
+      "start": 887,
+      "end": 1098,
+      "excerpt": "Through experiments on synthetic data and the benchmark TOFU dataset, we demonstrate that NPO-based methods achieve a better balance between unlearning the undesirable data and maintaining the model's utilities.",
+      "facet": "short topic",
+      "claim": "NPO-based methods achieve a better balance between unlearning the undesirable data and maintaining the model's utilities",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W4390833824",
+      "title": "TOFU: A Task of Fictitious Unlearning for LLMs",
+      "abstract_sha256": "8582318c2c82ce487b20e426e1a388a5e7b1b7a703373d18cee5e6af79cf61f8",
+      "start": 502,
+      "end": 650,
+      "excerpt": "To address this challenge, we present TOFU, a Task of Fictitious Unlearning, as a benchmark aimed at helping deepen our understanding of unlearning.",
+      "facet": "short topic",
+      "claim": "TOFU, a Task of Fictitious Unlearning, is presented as a benchmark",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 4,
+      "paper_id": "W4390833824",
+      "title": "TOFU: A Task of Fictitious Unlearning for LLMs",
+      "abstract_sha256": "8582318c2c82ce487b20e426e1a388a5e7b1b7a703373d18cee5e6af79cf61f8",
+      "start": 1038,
+      "end": 1288,
+      "excerpt": "Importantly, none of the baselines we consider show effective unlearning motivating continued efforts to develop approaches for unlearning that effectively tune models so that they truly behave as if they were never trained on the forget data at all.",
+      "facet": "short topic",
+      "claim": "None of the baselines show effective unlearning",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 5,
+      "paper_id": "W4388748032",
+      "title": "Think-in-Memory: Recalling and Post-thinking Enable LLMs with Long-Term Memory",
+      "abstract_sha256": "83adbcc9eae0a58bade84ae0723f03fab3d5c1a7596032c6d92a68dc6e8338cc",
+      "start": 413,
+      "end": 512,
+      "excerpt": "On the contrary, humans can keep thoughts in the memory and recall them without repeated reasoning.",
+      "facet": "short topic",
+      "claim": "Motivated by the human capability of keeping thoughts in memory and recalling them without repeated reasoning, a novel memory mechanism called TiM (Think-in-Memory) is proposed.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 6,
+      "paper_id": "W4388748032",
+      "title": "Think-in-Memory: Recalling and Post-thinking Enable LLMs with Long-Term Memory",
+      "abstract_sha256": "83adbcc9eae0a58bade84ae0723f03fab3d5c1a7596032c6d92a68dc6e8338cc",
+      "start": 995,
+      "end": 1103,
+      "excerpt": "Thus, TiM can eliminate the issue of repeated reasoning by saving the post-thinking thoughts as the history.",
+      "facet": "short topic",
+      "claim": "The TiM framework consists of two crucial stages: (1) before generating a response, a LLM agent recalls relevant thoughts from memory, and (2) after generating a response, the LLM agent post-thinks and incorporates both historical and new thoughts to update the memory.",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {},
+  "tokens": 5363,
+  "stop_reason": "read budget",
+  "answer": {
+    "findings": [
+      {
+        "text": "“In this paper, we propose Negative Preference Optimization (NPO), a simple alignment-inspired method that could efficiently and effectively unlearn a target dataset.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“Through experiments on synthetic data and the benchmark TOFU dataset, we demonstrate that NPO-based methods achieve a better balance between unlearning the undesirable data and maintaining the model's utilities.”",
+        "refs": [
+          2
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific conditions under which NPO achieves better unlearning results?",
+      "How does NPO's effectiveness compare to other methods in handling different types of data?"
+    ]
+  },
+  "revised_from": "focused",
+  "quality_status": "reviewed evidence only"
+}

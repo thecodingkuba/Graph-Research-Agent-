@@ -1,0 +1,166 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.\"",
+      "reason": "This excerpt directly supports the finding by stating that the bi-LSTM implements soft feature fusion and two hard-fusion methods using the confusion matrices of both sensors (wearable sensors and radar data).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.",
+      "reason": "The excerpt directly supports the finding by stating that the hybrid-fusion approach reduces accuracy variance and increases minimum, worst-case accuracy, which are fusion strategies that preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classifier-level sensor fusion technique",
+          "margin": -9.509988784790039,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is one of the fusion strategies mentioned in the claim."
+      },
+      {
+        "text": "“The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same empirical claim about the hybrid-fusion approach's performance improvements."
+      },
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model combining class-probabilities from multiple sensor modalities can improve classification performance, which is equivalent to preserving prediction quality under incomplete sensor modalities."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare soft feature fusion with hard-fusion methods, measuring stabilizing the classification performance and reducing accuracy variance.",
+        "basis": "The sources provide a basis for the proposed method by comparing soft feature fusion with hard-fusion methods, as mentioned in the sources.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare classifier-level sensor fusion with individual use of each sensing modality, measuring improving the classification performance.",
+        "basis": "The proposal draws inspiration from the source text which discusses a two-level ensemble model for combining class-probabilities of multiple sensor modalities, suggesting a fusion strategy.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Human Activity Recognition using Wearable Sensors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

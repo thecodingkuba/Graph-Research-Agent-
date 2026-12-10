@@ -1,0 +1,316 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We demonstrate that the model-based (or “plug-in”) approach achieves minimax-optimal sample complexity without any burn-in cost for tabular Markov decision processes (MDPs).”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "We demonstrate that the model-based (or “plug-in”) approach achieves minimax-optimal sample complexity without any burn-in cost for tabular Markov decision processes (MDPs).",
+      "reason": "The excerpt directly supports the finding by stating that the model-based approach achieves minimax-optimal sample complexity without any burn-in cost for tabular MDPs, which answers how logged decisions can estimate the value of an untried policy without full",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "model-based",
+          "margin": -3.8446507453918457,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.\"",
+      "reason": "\"We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We demonstrate that the model-based (or “plug-in”) approach achieves minimax-optimal sample complexity without any burn-in cost for tabular Markov decision processes (MDPs).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the model-based (or 'plug-in') approach achieves minimax-optimal sample complexity without any burn-in cost for tabular Markov decision processes (MDPs), which is relevant to the question of estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a mathematical proof for the sample complexity of model-based offline reinforcement learning, which is relevant to estimating the value of an untried policy without deploying it."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare model-based offline RL with model-based offline RL with different hyperparameters, measuring reaching ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log-f.",
+        "basis": "The proposal suggests comparing model-based offline RL with different hyperparameters, which aligns with the source text that discusses choosing the best policy from a set of trained policies using logged data. However, the source text does not offer",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare offline RL algorithms with carefully controlled offline RL algorithms and methods for estimating Q values, measuring reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.",
+        "basis": "The sources suggest that offline RL algorithms can estimate Q values and rank policies, which can be applied to estimate the value of an untried policy.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12,
+      15
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Markov Decision Processes and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Value Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "model-based reinforcement learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Markov Decision Processes (MDPs) and logged decisions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model-based offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model-based offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model-based offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "AI, Opacity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model-based offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Policy Search and Counterfactual Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model-based offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning, Artificial Intelligence",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Safe Exploration in Continuous Action Spaces",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Combining IC 50 or K i Values from Different Sources",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Machine Learning and Decision Making",
+          "plausible": false
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Policy Optimization and Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Planning and Decision Making in Dynamic Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Fairness in Decision Making",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Humanoid Locomotion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "strategic marketing decision-making and artificial intelligence",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

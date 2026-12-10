@@ -1,0 +1,315 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.",
+      "reason": "The excerpt mentions DECI, a model that can perform causal discovery and inference, including CATE estimation. However, it does not explicitly mention estimators that compare policies from observational interaction logs or assumptions that can fail.",
+      "source_judge_direct": false,
+      "witness_verified": true,
+      "extractive_checks": []
+    },
+    {
+      "text": "“methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt discusses methods for choosing the best policy from a set of policies trained with different hyperparameters using only logged data. This is related to the finding about choosing the best policy from a set of policies, but it does not specifically,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning that the developed model, DECI, can perform conditional average treatment effect (CATE) estimation, which is relevant to the question of estimators comparing policies from observational interaction logs."
+      },
+      {
+        "text": "“methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses methods for choosing the best policy from a set of many policies trained with different hyperparameters using logged data, which is not directly related to the claim about estimators comparing policies from observational interaction logs."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Hyperparameter Selection for Offline Reinforcement Learning with different hyperparameters, measuring reliable ranking of policies across hyperparameter choices.",
+        "basis": "The proposal draws on the sources' discussion of offline reinforcement learning and the impact of hyperparameters, suggesting a method to compare policies based on hyperparameter selection.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning with no uncertainty weighting, measuring substantial improvement in model stability during training.",
+        "basis": "The proposal draws on the Uncertainty Weighted Actor-Critic (UWAC) method from the source text, which compares policies from observational interaction logs by detecting Out-Of-Distribution (OOD) state-action pairs and down-weighting their influence. ",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      6,
+      8,
+      17,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Imitation learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Policy Gradient Methods and Estimators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Causal Inference and Observational Studies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Meta reinforcement learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Observational Studies and Policy Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Policy Gradient Methods and Baselines",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Pharmacodynamics and Drug Interactions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Counterfactual Multi-Agent Policy Gradients",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Online Planning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Approximate policy iteration and its applications",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Policy Gradient Methods and Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of causal effects from observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "reinforcement learning and policy evaluation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "offline-policy-evaluation",
+  "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+  "index": 11,
+  "arm": "ranked",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": null
+}

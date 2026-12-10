@@ -1,0 +1,326 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9333333333333333,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when the individual sensors would otherwise produce degenerate estimation.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "The key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when the individual sensors would otherwise produce degenerate estimation.",
+      "reason": "The excerpt directly supports the finding by stating that the key novelty is the tight fusion of four different sensor modalities, which preserves prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "tight fusion",
+          "margin": -2.0111262798309326,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This bias is observable because of the tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "This bias is observable because of the tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors.",
+      "reason": "The excerpt directly supports the finding by identifying the factors that cause the bias, which are the preintegrated velocity factor and the integration of vision, lidar, and inertial measurement unit (IMU) factors.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors",
+          "margin": -6.007402420043945,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This paper describes a robust vision-based relative-localization approach for a moving target based on an RGB-depth (RGB-D) camera and sensor measurements from two-dimensional (2-D) light detection and ranging (LiDAR).”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt mentions a robust vision-based relative-localization approach using an RGB-D camera and LiDAR sensor fusion, but it does not specify any fusion strategies or mention how these preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“With the proposed approach, a target's three-dimensional (3-D) and 2-D position information is measured with an RGB-D camera and LiDAR sensor, respectively, to find the location of a target by incorporating visual-tracking algorithms, depth information of the structured light sensor, and a low-level vision-LiDAR fusion algorithm, e.g., extrinsic calibration.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "\"With the proposed approach, a target's three-dimensional (3-D) and 2-D position information is measured with an RGB-D camera and LiDAR sensor, respectively, to find the location of a target by incorporating visual-tracking algorithms, depth information of the structured light sensor, and a low-level vision-LiDAR fusion algorithm, e.g., extrinsic calibration",
+      "reason": "The excerpt directly supports the finding by describing a fusion strategy that combines RGB-D camera and LiDAR sensor data to find a target's location, using visual-tracking algorithms and depth information from the structured light sensor, and mentions extrin",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Experimental results show that the proposed method outperforms using original HOG and modified HOG, and provides lower false positive rates for the camera-based detection.”",
+      "refs": [
+        27
+      ],
+      "direct": false,
+      "witness": "Experimental results show that the proposed method outperforms using original HOG and modified HOG, and provides lower false positive rates for the camera-based detection.",
+      "reason": "The excerpt directly supports the finding by stating that the proposed method outperforms using original HOG and modified HOG, which implies that it preserves prediction quality under incomplete sensor modalities, specifically camera-based detection.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "original HOG and modified HOG",
+          "margin": -3.2942874431610107,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when the individual sensors would otherwise produce degenerate estimation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when individual sensors produce degenerate estimation, which aligns with the empirical claim."
+      },
+      {
+        "text": "“This bias is observable because of the tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the bias is observable due to the tight fusion of a preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors, which matches the context of the claim."
+      },
+      {
+        "text": "“This paper describes a robust vision-based relative-localization approach for a moving target based on an RGB-depth (RGB-D) camera and sensor measurements from two-dimensional (2-D) light detection and ranging (LiDAR).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing a robust vision-based relative-localization approach using an RGB-depth camera and sensor measurements from LiDAR, which is consistent with the claim."
+      },
+      {
+        "text": "“With the proposed approach, a target's three-dimensional (3-D) and 2-D position information is measured with an RGB-D camera and LiDAR sensor, respectively, to find the location of a target by incorporating visual-tracking algorithms, depth information of the structured light sensor, and a low-level vision-LiDAR fusion algorithm, e.g., extrinsic calibration.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing how a target's 3D and 2D position information is measured using an RGB-D camera and LiDAR sensor, and how these measurements are fused using a low-level vision-LiDAR fusion algorithm, such as extrinsic calibration."
+      },
+      {
+        "text": "“Experimental results show that the proposed method outperforms using original HOG and modified HOG, and provides lower false positive rates for the camera-based detection.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing experimental results that show the proposed method outperforms using original HOG and modified HOG, and reduces false positive rates in camera-based detection, which is relevant to the question of fusion strategies preserving prediction quality under incomplete"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RGB-D camera and LiDAR sensor fusion with no sensor fusion, measuring improved target localization accuracy and robustness to GNSS jumps and low battery life issues in mobile devices.",
+        "basis": "The sources provide a basis for the proposed method by describing a robust vision-based relative-localization approach using RGB-D cameras and LiDAR sensors. The sources also mention the use of extrinsic calibration for fusion, which aligns with the ",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Visual, Inertial, Lidar, and Leg Odometry with single sensor, measuring reliable operation in all-terrain environments with improved odometry accuracy.",
+        "basis": "The proposal suggests comparing different sensor modalities (Visual, Inertial, Lidar, and Leg Odometry) to improve odometry accuracy, which aligns with the source text's emphasis on fusion of multiple sensor types.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      15
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "spatiotemporal calibration and sensor fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Data Fusion and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Robot Navigation and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Vision-Based Relative-Localization and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Chemical Language Models and Fusion Strategies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Multi-sensor data fusion and incomplete measurements",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Medical image fusion and synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Neural Networks and Multimodal Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Fall Detection and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Simultaneous State Initialization and Gyroscope Bias Calibration in Visual Inertial Aided Navigation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

@@ -1,0 +1,216 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“We show that linear and ridge regression often outperform RF and similarity searching, reducing the number of iterations to find an active compound by a factor of 2 or more.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "We show that linear and ridge regression often outperform RF and similarity searching, reducing the number of iterations to find an active compound by a factor of 2 or more.",
+      "reason": "The excerpt directly supports the finding by stating that linear and ridge regression outperform RF and similarity searching, and it mentions that this outperformance reduces the number of iterations needed to find an active compound by a factor of 2 or more.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "linear and ridge regression",
+          "margin": 0.3317704200744629,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“In addition, examination of the scaffold diversity in the data sets used shows that in some cases similarity searching and RF require two times as many iterations as random selection depending on the chemical space covered in the initial training data.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "In addition, examination of the scaffold diversity in the data sets used shows that in some cases similarity searching and RF require two times as many iterations as random selection depending on the chemical space covered in the initial training data.",
+      "reason": "The finding states that in some cases, similarity searching and RF require twice as many iterations as random selection. The excerpt directly supports this finding by mentioning that examination of scaffold diversity shows this relationship.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "two times as many iterations",
+          "margin": -5.793900012969971,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In this paper, we present the first graph-based ANNS index that reflects corpus updates into the index in real-time without compromising on search performance.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions a graph-based ANNS index that reflects corpus updates in real-time without compromising search performance. However, the excerpt does not provide information about which index structures speed up similarity search or what happens to recall",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.\"",
+      "reason": "The excerpt directly supports the finding by stating a reduction in the cost of maintaining freshness in indices, which is related to the speed up of similarity search.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions Starling as an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment. However, it does not specifically address which index structures speed up similarity search or what happens",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We show that linear and ridge regression often outperform RF and similarity searching, reducing the number of iterations to find an active compound by a factor of 2 or more.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that linear and ridge regression outperform RF and similarity searching, reducing the number of iterations by a factor of 2 or more."
+      },
+      {
+        "text": "“In addition, examination of the scaffold diversity in the data sets used shows that in some cases similarity searching and RF require two times as many iterations as random selection depending on the chemical space covered in the initial training data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing an example where similarity searching and RF require two times as many iterations as random selection, depending on the chemical space covered in the initial training data."
+      },
+      {
+        "text": "“In this paper, we present the first graph-based ANNS index that reflects corpus updates into the index in real-time without compromising on search performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper 'FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search' directly supports the claim by stating that the presented graph-based ANNS index reflects corpus updates into the index in real-time without compromising on search performance."
+      },
+      {
+        "text": "“This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that 'This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.'"
+      },
+      {
+        "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment, which aligns with the claim about optimizing data layout and search strategy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare FreshDiskANN with existing methods, measuring reduction in the cost of maintaining freshness in indices by 5-10x.",
+        "basis": "The sources provide a basis for the proposed method, mentioning FreshDiskANN and existing ANNS methods.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Starling with existing methods, measuring accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency of.",
+        "basis": "The proposal mentions Starling, which is presented in a paper about an I/O-efficient disk-resident graph index framework. However, the excerpt does not provide specific details about Starling's performance or how it compares to existing methods in a ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "High-dimensional vector similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Topological Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“We show that linear and ridge regression often outperform RF and similarity searching, reducing the number of iterations to find an active compound by a factor of 2 or more.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of similarity search on the number of iterations required for finding an active compound?",
+      "How does the performance of Starling compare to that of FreshDiskANN in terms of memory usage and search efficiency?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

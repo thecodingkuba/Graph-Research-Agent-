@@ -1,0 +1,377 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.\"",
+      "reason": "This excerpt directly supports the finding by stating that RaBitQ achieves both a sharp theoretical error bound and good empirical accuracy simultaneously, addressing the trade-off between search accuracy and query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "(1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.",
+      "reason": "The excerpt directly supports the finding by stating that the method outperforms PQ and its variants in terms of accuracy-efficiency trade-off and that its empirical performance aligns well with theoretical analysis.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "efficiency trade-off",
+          "margin": -2.9620304107666016,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).",
+      "reason": "The excerpt directly supports the finding by explaining how the segment graph structure reduces indexing cost by compressing n ANNS indexes, thereby trading search accuracy for query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "losslessly compress the n ANNS indexes",
+          "margin": -1.7059557437896729,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“PQ computes distances to neighbors using cache-resident lookup tables, thus its performance remains limited by (i) the many cache accesses that the algorithm requires, and (ii) its inability to leverage SIMD instructions available on modern CPUs.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"PQ computes distances to neighbors using cache-resident lookup tables, thus its performance remains limited by (i) the many cache accesses that the algorithm requires, and (ii) its inability to leverage SIMD instructions available on modern CPUs.",
+      "reason": "The excerpt directly supports the finding by explaining that PQ's performance is limited by cache accesses and its inability to use SIMD instructions, which trade off search accuracy for query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Since PQT (Wiescholleket al., 2016), FAISS (Johnsonet al., 2021), and SONG (Zhaoet al., 2020) started to leverage the massive parallelism offered by GPUs, GPU-based implementations are a crucial resource for today’s state-of-the-art ANN methods.”",
+      "refs": [
+        20
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt discusses the use of GPUs in ANN methods but does not provide information about how approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy."
+      },
+      {
+        "text": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by confirming that the method outperforms PQ and its variants in terms of accuracy-efficiency trade-off and aligns well with theoretical analysis."
+      },
+      {
+        "text": "“To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing a structure called the segment graph that reduces indexing cost by a factor of Ω(n) when compressing n ANNS indexes."
+      },
+      {
+        "text": "“PQ computes distances to neighbors using cache-resident lookup tables, thus its performance remains limited by (i) the many cache accesses that the algorithm requires, and (ii) its inability to leverage SIMD instructions available on modern CPUs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing details on how PQ's performance is limited by cache accesses and its inability to leverage SIMD instructions, which are relevant to understanding the trade-off between search accuracy and query time in high-dimensional embeddings."
+      },
+      {
+        "text": "“Since PQT (Wiescholleket al., 2016), FAISS (Johnsonet al., 2021), and SONG (Zhaoet al., 2020) started to leverage the massive parallelism offered by GPUs, GPU-based implementations are a crucial resource for today’s state-of-the-art ANN methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that since PQT, FAISS, and SONG started to leverage the massive parallelism offered by GPUs, GPU-based implementations are crucial for state-of-the-art ANN methods."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Segment Graph with Single ANNS index, measuring Reducing the indexing cost by a factor of Ω(n) for query range containing all attribute values smaller than a user-provided threshold.",
+        "basis": "The proposal suggests comparing Segment Graph with Single ANNS index, which is directly related to the source text that introduces Segment Graph as a structure for indexing. However, the proposal is not clearly tentative and seems to be a suggestion,",
+        "motivated": false,
+        "tentative": false
+      },
+      {
+        "text": "Compare Product Quantization Fast Scan with Product Quantization, measuring 4 to 6 times lower response time for 25 million vectors.",
+        "basis": "The proposal draws on the source text which states that Product Quantization Fast Scan (PQ Fast Scan) has the same accuracy as Product Quantization (PQ) but significantly reduces the response time.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      16,
+      17,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph-based Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Locality-sensitive hashing and nearest neighbor search in high-dimensional spaces",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Fast approximate nearest neighbor search in high-dimensional embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search Algorithms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and high-dimensional embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search on High Dimensional Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "High-Dimensional Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Locality Sensitive Hashing (LSH) and its applications in high-dimensional embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Machine Learning and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Scalable Remote Sensing Image Search and Retrieval",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

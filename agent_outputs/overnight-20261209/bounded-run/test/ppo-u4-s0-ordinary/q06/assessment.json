@@ -1,0 +1,390 @@
+{
+  "passed": false,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Recent advances in graph-based indices have made it possible to index and search billion-point datasets with high recall and millisecond-level latency on a single commodity machine with an SSD.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Recent advances in graph-based indices have made it possible to index and search billion-point datasets with high recall and millisecond-level latency on a single commodity machine with an SSD.\"",
+      "reason": "The excerpt directly supports the finding by stating that recent advances in graph-based indices enable high recall and millisecond-level latency for searching large datasets, which aligns with the claim about approximate nearest-neighbor indexes trading query",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+      "refs": [
+        5
+      ],
+      "direct": true,
+      "witness": "The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).",
+      "reason": "The excerpt directly supports the finding by explaining that graph-based methods improve query performance through greedy expansion in an approximate proximity graph (APG), which is a concrete trade-off for search accuracy in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "greedy expansion",
+          "margin": 1.004328727722168,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.\"",
+      "reason": "The excerpt directly supports the finding by stating that these techniques are developed to accelerate both index construction and query processing, thereby reducing the number of points accessed during the search.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.\"",
+      "reason": "The excerpt directly supports the finding by stating that RaBitQ achieves both a sharp theoretical error bound and good empirical accuracy simultaneously.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "(1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.",
+      "reason": "The excerpt directly supports the finding by stating that the method outperforms PQ and its variants in terms of accuracy-efficiency trade-off and that its empirical performance aligns well with theoretical analysis.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "efficiency trade-off",
+          "margin": -2.9620230197906494,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Recent advances in graph-based indices have made it possible to index and search billion-point datasets with high recall and millisecond-level latency on a single commodity machine with an SSD.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper 'FreshDiskANN' directly supports the claim by stating that recent advances in graph-based indices allow for indexing and searching billion-point datasets with high recall and millisecond-level latency on a single commodity machine with an SSD, which aligns with the claim about approximate NN-"
+      },
+      {
+        "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing information about the cost of achieving high query quality with LSH-based methods and the better query performance of graph-based methods through greedy expansion in an approximate proximity graph (APG)."
+      },
+      {
+        "text": "“A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing, which are key aspects of trading search accuracy for query time in high-dimensional embeddings."
+      },
+      {
+        "text": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy."
+      },
+      {
+        "text": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by confirming that the method outperforms PQ and its variants in terms of accuracy-efficiency trade-off and aligns well with theoretical analysis."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RaBitQ with PQ and its variants, measuring outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin.",
+        "basis": "The proposal draws on RaBitQ's theoretical guarantees and empirical performance, suggesting a comparison with PQ and its variants.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare ACORN with prior methods, measuring achieves state-of-the-art performance on all datasets, outperforming prior methods with 2--1,000× higher throughput at a fixed recall.",
+        "basis": "The proposal mentions ACORN and its performance, suggesting a connection to the source text.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      8,
+      10,
+      13,
+      14,
+      17,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph-based Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and Locality-Sensitive Hashing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Embeddings and Nearest-Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "High-dimensional embeddings and indexing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "High-dimensional embeddings and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "High-dimensional vector similarity search and indexing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high-dimensional embeddings and search algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "high-dimensional embeddings and search algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high-dimensional embeddings and search algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Nearest neighbor search on embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+        "refs": [
+          5
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of query-aware locality-sensitive hashing on the accuracy of approximate nearest neighbor search?",
+      "How does the design fork-selection in Billion-Scale Similarity Search with GPUs affect the performance on large-scale datasets?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "similarity-search",
+  "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+  "index": 6,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

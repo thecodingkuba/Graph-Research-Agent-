@@ -1,0 +1,376 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“However, this method creates a new issue known as the data fusion problem.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"However, this method creates a new issue known as the data fusion problem.\"",
+      "reason": "The excerpt mentions a new issue called the data fusion problem, but it does not specify which fusion strategies preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our contribution is to propose a method to determine the reliability of each tracked 3D position of a joint and then combine multiple observations based on measurement confidence.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "Our contribution is to propose a method to determine the reliability of each tracked 3D position of a joint and then combine multiple observations based on measurement confidence.",
+      "reason": "The excerpt directly supports the finding by stating that the method proposed combines multiple observations based on measurement confidence, which aligns with the idea of fusion strategies preserving prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "combine multiple observations based on measurement confidence",
+          "margin": -5.1121416091918945,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The GMU improved the macro f-score performance of single-modality approaches and outperformed other fusion strategies, including mixture of experts models.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "The GMU improved the macro f-score performance of single-modality approaches and outperformed other fusion strategies, including mixture of experts models.",
+      "reason": "The excerpt directly supports the finding by stating that GMU improved the macro f-score performance and outperformed other fusion strategies, including mixture of experts models.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "mixture of experts models",
+          "margin": -3.748305320739746,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We propose: i) learning to exploit the latent relationships between multi-channel sensor modalities and specific activities; ii) investigating the effectiveness of data-agnostic augmentation for multi-modal sensor data streams to regularize deep HAR models; and iii) incorporating a classification loss criterion to encourage minimal intra-class representation differences whilst maximising inter-class differences to achieve more discriminative features.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"We propose: i) learning to exploit the latent relationships between multi-channel sensor modalities and specific activities; ii) investigating the effectiveness of data-agnostic augmentation for multi-modal sensor data streams to regularize deep HAR models; and iii) incorporating a classification loss criterion to encourage minimal intra-class...\".",
+      "reason": "The excerpt directly supports the finding by providing three proposed strategies: exploiting latent relationships, data-agnostic augmentation, and a classification loss criterion. These strategies are explicitly stated to preserve prediction quality under the",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.\"",
+      "reason": "The excerpt directly supports the finding by mentioning the three types of sensors (visual sensor, LiDAR sensor, and IMU) that are used in multi-sensor fusion, and it explains why this fusion is becoming common due to the complementary sensing capabilities and",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“However, this method creates a new issue known as the data fusion problem.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the creation of a new issue known as the data fusion problem, which is relevant to the question about fusion strategies preserving prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“Our contribution is to propose a method to determine the reliability of each tracked 3D position of a joint and then combine multiple observations based on measurement confidence.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method proposed combines multiple observations based on measurement confidence, which is relevant to the question of fusion strategies preserving prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“The GMU improved the macro f-score performance of single-modality approaches and outperformed other fusion strategies, including mixture of experts models.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the GMU improved the macro f-score performance of single-modality approaches and outperformed other fusion strategies, including mixture of experts models."
+      },
+      {
+        "text": "“We propose: i) learning to exploit the latent relationships between multi-channel sensor modalities and specific activities; ii) investigating the effectiveness of data-agnostic augmentation for multi-modal sensor data streams to regularize deep HAR models; and iii) incorporating a classification loss criterion to encourage minimal intra-class representation differences whilst maximising inter-class differences to achieve more discriminative features.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by proposing three strategies: exploiting latent relationships between multi-channel sensor modalities, investigating data-agnostic augmentation for multi-modal sensor data streams, and incorporating a classification loss criterion to achieve more discriminat"
+      },
+      {
+        "text": "“Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of visual sensor, LiDAR sensor, and IMU as the most popular three types of sensors in multi-sensor fusion, which is consistent with the claim about the popularity of these sensors in SLAM."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Gated Multimodal Unit (GMU) model with other fusion strategies, measuring improved macro f-score performance and outperformed other fusion strategies including mixture of experts models.",
+        "basis": "The proposal suggests comparing the GMU model with other fusion strategies, which aligns with the source text that describes the GMU model as an internal unit in a neural network architecture for multimodal data fusion.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Attend and Discriminate with state-of-the-art algorithms, measuring learning to exploit the latent relationships between multi-channel sensor modalities and specific activities, and investigating the effects.",
+        "basis": "The proposal draws on the sources' discussion of learning latent relationships between multi-channel sensor modalities and specific activities, which aligns with the aim of the proposed experiment.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      6
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "multi-modality data integration and prediction quality preservation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "multi-sensor fusion and underwater SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Synthesis and Modality Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor data fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Human Skeleton Tracking and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor data fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Unified Multi-Modal Landmark Tracking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Semantic scene understanding and sensor modalities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Stress Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Reinforcement Learning and Sensor Modalities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Information Fusion and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Human Activity Recognition using Wearable Sensors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "information fusion and sensor modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "information fusion and sensor modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Robot Navigation and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "information fusion and sensor modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Fusion strategies in sensor modalities for 3D mapping",
+          "plausible": true
+        },
+        "search": {
+          "topic": "information fusion and sensor modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "information fusion and sensor modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "information fusion and sensor modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "LiDAR and Inertial Sensor Integration for Robust State Estimation and Mapping",
+          "plausible": true
+        },
+        "search": {
+          "topic": "information fusion and sensor modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Drug-Target Affinity Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "information fusion and sensor modalities",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

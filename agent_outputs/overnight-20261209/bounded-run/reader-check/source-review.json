@@ -1,0 +1,89 @@
+{
+  "reviewer": "Codex reading the exact source passages. This follow-up review was not blinded.",
+  "queries": {
+    "agent-memory": {
+      "original": "abstained",
+      "read_count": 20,
+      "reviewed_queue": [
+        {
+          "paper_id": "W4388748032",
+          "grade": "partial",
+          "reason": "TiM retrieves thoughts before responding and updates the memory afterward. The passage does not teach a retention policy from later task utility."
+        },
+        {
+          "paper_id": "W4402701012",
+          "grade": "off-topic",
+          "reason": "Model fine-tuning and preference alignment do not supply a persistent-memory retention policy under a frozen base model."
+        },
+        {
+          "paper_id": "W4378768661",
+          "grade": "background",
+          "reason": "GITM combines memory and text knowledge in an agent. This excerpt gives no rule for retaining or forgetting items based on later use."
+        }
+      ]
+    },
+    "image-generation": {
+      "original": "abstained",
+      "read_count": 20,
+      "reviewed_queue": [
+        {
+          "paper_id": "W4308163867",
+          "grade": "direct",
+          "reason": "The passage describes iterative image synthesis from random noise with prompt conditioning, including how conditioning changes during sampling."
+        },
+        {
+          "paper_id": "W4382372079",
+          "grade": "direct",
+          "reason": "The conditional image-translation variant maps noise and a source image toward the target through reverse diffusion steps."
+        },
+        {
+          "paper_id": "W3175528029",
+          "grade": "partial",
+          "reason": "The cascade explains successive super-resolution after the initial generation but does not explain how the first model converts noise into an image."
+        }
+      ]
+    },
+    "low-rank-adaptation": {
+      "original": "abstained",
+      "read_count": 20,
+      "reviewed_queue": [
+        {
+          "paper_id": "W4394029298",
+          "grade": "direct",
+          "reason": "The source identifies the two trainable low-rank matrices whose product represents the change to the frozen original weights."
+        },
+        {
+          "paper_id": "W4378465252",
+          "grade": "partial",
+          "reason": "The source says it trains lightweight adapters. It does not name the factor matrices."
+        },
+        {
+          "paper_id": "W4399405802",
+          "grade": "partial",
+          "reason": "The passage identifies an orthonormal initialization variant of LoRA, but not which standard LoRA parameters are updated."
+        }
+      ]
+    },
+    "sparse-experts": {
+      "original": "abstained",
+      "read_count": 20,
+      "reviewed_queue": [
+        {
+          "paper_id": "W4391420732",
+          "grade": "direct",
+          "reason": "The model routes each token to its highest-scoring expert under a routing function."
+        },
+        {
+          "paper_id": "W4392781399",
+          "grade": "partial",
+          "reason": "BTX learns token-level routing, but the quoted sentences do not state the selection rule."
+        },
+        {
+          "paper_id": "W2581624817",
+          "grade": "direct",
+          "reason": "A learned gating network selects a sparse combination of experts in this language-model application."
+        }
+      ]
+    }
+  }
+}

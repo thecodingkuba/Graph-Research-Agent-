@@ -1,0 +1,395 @@
+[
+  [
+    {
+      "family": "offline-policy-evaluation",
+      "arm": "ppo",
+      "query_index": 11,
+      "reads": 20,
+      "seconds": 398.86707370809745,
+      "tokens": 66678,
+      "stop": "read budget"
+    },
+    {
+      "family": "offline-policy-evaluation",
+      "arm": "gnn",
+      "query_index": 11,
+      "reads": 20,
+      "seconds": 334.9180709589273,
+      "tokens": 54474,
+      "stop": "read budget"
+    }
+  ],
+  [
+    [
+      {
+        "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# Which estimators compare policies from observational interaction logs, and what assumptions can fail?\n\n## Findings\n\n“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.” [W4225434639](https://openalex.org/W4225434639)\n\n“We provide a theoretical guarantee that DECI can recover the ground truth causal graph under standard causal discovery assumptions.” [W4225434639](https://openalex.org/W4225434639)\n\n## Research directions\n\nCompare DECI with standard causal discovery assumptions, measuring theoretical guarantee of recovering ground truth causal graph. [W4225434639](https://openalex.org/W4225434639)\n\nCompare random CV (RCV) with unseen data, measuring assumption doesn't hold true for different experimental conditions. [W2950761565](https://openalex.org/W2950761565)\n\n## Open questions\n\n- What specific assumptions can fail in the context of DECI for causal discovery?\n- How does the failure of random CV assumptions relate to the nature of the data used in gene regulatory networks?\n\n## Source excerpts\n\n**1. [Deep End-to-end Causal Inference](https://openalex.org/W4225434639)**\n\n> In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.\n\n**2. [Deep End-to-end Causal Inference](https://openalex.org/W4225434639)**\n\n> We provide a theoretical guarantee that DECI can recover the ground truth causal graph under standard causal discovery assumptions.\n\n**3. [A closer look at cross-validation for assessing the accuracy of gene regulatory networks and models](https://openalex.org/W2950761565)**\n\n> For example, random CV (RCV) assumes that a randomly selected set of samples, the test set, well represents unseen data.\n\n**4. [A closer look at cross-validation for assessing the accuracy of gene regulatory networks and models](https://openalex.org/W2950761565)**\n\n> This assumption doesn't hold true where samples are obtained from different experimental conditions, and the goal is to learn regulatory relationships among the genes that generalize beyond the observed conditions.\n\n**5. [Importance Weighted Autoencoders](https://openalex.org/W1779483307)**\n\n> As we show empirically, the VAE objective can lead to overly simplified representations which fail to use the network's entire modeling capacity.\n\n**6. [Importance Weighted Autoencoders](https://openalex.org/W1779483307)**\n\n> We present the importance weighted autoencoder (IWAE), a generative model with the same architecture as the VAE, but which uses a strictly tighter log-likelihood lower bound derived from importance weighting.\n\n**7. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.\n\n**8. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> This online execution is often infeasible and hence undermines the main aim of offline RL.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“We provide a theoretical guarantee that DECI can recover the ground truth causal graph under standard causal discovery assumptions.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 11,
+        "arm": "ppo",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# Which estimators compare policies from observational interaction logs, and what assumptions can fail?\n\n## Findings\n\n“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.” [W4225434639](https://openalex.org/W4225434639)\n\n“However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.” [W4287714048](https://openalex.org/W4287714048)\n\n## Research directions\n\nCompare Importance Weighted Autoencoders (IWAE) with Vanilla Variational Autoencoders (VAE), measuring Improved log-likelihood lower bound. [W1779483307](https://openalex.org/W1779483307)\n\nCompare Hyperparameter Selection for Offline Reinforcement Learning with Online execution, measuring Feasibility of offline RL. [W4287714048](https://openalex.org/W4287714048)\n\n## Open questions\n\n- What specific assumptions can fail in cross-validation for gene regulatory networks?\n- How does the curse of horizon affect off-policy evaluation in reinforcement learning?\n\n## Source excerpts\n\n**1. [Deep End-to-end Causal Inference](https://openalex.org/W4225434639)**\n\n> In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.\n\n**2. [Deep End-to-end Causal Inference](https://openalex.org/W4225434639)**\n\n> We provide a theoretical guarantee that DECI can recover the ground truth causal graph under standard causal discovery assumptions.\n\n**3. [A closer look at cross-validation for assessing the accuracy of gene regulatory networks and models](https://openalex.org/W2950761565)**\n\n> For example, random CV (RCV) assumes that a randomly selected set of samples, the test set, well represents unseen data.\n\n**4. [A closer look at cross-validation for assessing the accuracy of gene regulatory networks and models](https://openalex.org/W2950761565)**\n\n> This assumption doesn't hold true where samples are obtained from different experimental conditions, and the goal is to learn regulatory relationships among the genes that generalize beyond the observed conditions.\n\n**5. [Importance Weighted Autoencoders](https://openalex.org/W1779483307)**\n\n> As we show empirically, the VAE objective can lead to overly simplified representations which fail to use the network's entire modeling capacity.\n\n**6. [Importance Weighted Autoencoders](https://openalex.org/W1779483307)**\n\n> We present the importance weighted autoencoder (IWAE), a generative model with the same architecture as the VAE, but which uses a strictly tighter log-likelihood lower bound derived from importance weighting.\n\n**7. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.\n\n**8. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> This online execution is often infeasible and hence undermines the main aim of offline RL.\n\n**9. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**10. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.\n\n**11. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> On the one hand, this shows why the curse necessarily plagues standard estimators: they work even in non-Markov models and therefore must be limited by the corresponding bound.\n\n**12. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> On the other hand, greater efficiency is possible in certain Markovian models, and they give the first estimator achieving these much lower efficiency bounds in infinite-horizon Markov decision processes.\n\n**13. [Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone](https://openalex.org/W4405254492)**\n\n> However, instantiating RL training of a new policy class often presents a different challenge: most deep RL machinery is co-developed with assumptions on the policy class and backbone, resulting in poor performance when the policy class changes.\n\n**14. [Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone](https://openalex.org/W4405254492)**\n\n> We build off the basic idea that a universal supervised learning loss can replace the policy improvement step in RL, as long as it is applied on \"optimized\" actions.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 11,
+        "arm": "ppo",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# Which estimators compare policies from observational interaction logs, and what assumptions can fail?\n\n## Findings\n\n“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.” [W4225434639](https://openalex.org/W4225434639)\n\n“However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.” [W4287714048](https://openalex.org/W4287714048)\n\n## Research directions\n\nCompare Importance Weighted Autoencoders (IWAE) with Vanilla Variational Autoencoders (VAE), measuring Improved log-likelihood lower bound and more accurate representations of the data distribution. [W1779483307](https://openalex.org/W1779483307)\n\nCompare Hyperparameter Selection for Offline Reinforcement Learning with Online execution of policies corresponding to each hyperparameter setting, measuring Avoiding the offline assumption and enabling offline RL to evaluate policies. [W4287714048](https://openalex.org/W4287714048)\n\n## Open questions\n\n- What are the specific assumptions that can fail when using random cross-validation for gene regulatory networks?\n- How does the optimal proposal distribution in particle filters reduce degeneracy compared to other proposal distributions?\n\n## Source excerpts\n\n**1. [Deep End-to-end Causal Inference](https://openalex.org/W4225434639)**\n\n> In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.\n\n**2. [Deep End-to-end Causal Inference](https://openalex.org/W4225434639)**\n\n> We provide a theoretical guarantee that DECI can recover the ground truth causal graph under standard causal discovery assumptions.\n\n**3. [A closer look at cross-validation for assessing the accuracy of gene regulatory networks and models](https://openalex.org/W2950761565)**\n\n> For example, random CV (RCV) assumes that a randomly selected set of samples, the test set, well represents unseen data.\n\n**4. [A closer look at cross-validation for assessing the accuracy of gene regulatory networks and models](https://openalex.org/W2950761565)**\n\n> This assumption doesn't hold true where samples are obtained from different experimental conditions, and the goal is to learn regulatory relationships among the genes that generalize beyond the observed conditions.\n\n**5. [Importance Weighted Autoencoders](https://openalex.org/W1779483307)**\n\n> As we show empirically, the VAE objective can lead to overly simplified representations which fail to use the network's entire modeling capacity.\n\n**6. [Importance Weighted Autoencoders](https://openalex.org/W1779483307)**\n\n> We present the importance weighted autoencoder (IWAE), a generative model with the same architecture as the VAE, but which uses a strictly tighter log-likelihood lower bound derived from importance weighting.\n\n**7. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.\n\n**8. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> This online execution is often infeasible and hence undermines the main aim of offline RL.\n\n**9. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**10. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.\n\n**11. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> On the one hand, this shows why the curse necessarily plagues standard estimators: they work even in non-Markov models and therefore must be limited by the corresponding bound.\n\n**12. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> On the other hand, greater efficiency is possible in certain Markovian models, and they give the first estimator achieving these much lower efficiency bounds in infinite-horizon Markov decision processes.\n\n**13. [Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone](https://openalex.org/W4405254492)**\n\n> However, instantiating RL training of a new policy class often presents a different challenge: most deep RL machinery is co-developed with assumptions on the policy class and backbone, resulting in poor performance when the policy class changes.\n\n**14. [Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone](https://openalex.org/W4405254492)**\n\n> We build off the basic idea that a universal supervised learning loss can replace the policy improvement step in RL, as long as it is applied on \"optimized\" actions.\n\n**15. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.\n\n**16. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> Our method can be seen as an extension of recent work on batch-RL that enables stable learning from conflicting data-sources.\n\n**17. [Performance Bounds for Particle Filters Using the Optimal Proposal](https://openalex.org/W1828859704)**\n\n> Particle filters may suffer from degeneracy of the particle weights.\n\n**18. [Performance Bounds for Particle Filters Using the Optimal Proposal](https://openalex.org/W1828859704)**\n\n> The present article shows first that a similar result applies to particle filters using sequential importance sampling and the optimal proposal distribution and, second, that the optimal proposal yields minimal degeneracy when compared to any other proposal distribution that depends only on the previous state and the most recent observations.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 11,
+        "arm": "ppo",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# Which estimators compare policies from observational interaction logs, and what assumptions can fail?\n\n## Findings\n\n“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.” [W4225434639](https://openalex.org/W4225434639)\n\n“However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.” [W4287714048](https://openalex.org/W4287714048)\n\n## Research directions\n\nCompare Importance Weighted Autoencoders (IWAE) with Variational Autoencoders (VAE), measuring Improved log-likelihood lower bound and more complex representations. [W1779483307](https://openalex.org/W1779483307)\n\nCompare Hyperparameter Selection for Offline Reinforcement Learning with Online execution, measuring Evaluation of policies without online execution. [W4287714048](https://openalex.org/W4287714048)\n\n## Open questions\n\n- What are the specific assumptions that can fail in cross-validation for gene regulatory networks?\n- How does the optimal proposal distribution in particle filters reduce degeneracy compared to other proposal distributions?\n\n## Source excerpts\n\n**1. [Deep End-to-end Causal Inference](https://openalex.org/W4225434639)**\n\n> In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.\n\n**2. [Deep End-to-end Causal Inference](https://openalex.org/W4225434639)**\n\n> We provide a theoretical guarantee that DECI can recover the ground truth causal graph under standard causal discovery assumptions.\n\n**3. [A closer look at cross-validation for assessing the accuracy of gene regulatory networks and models](https://openalex.org/W2950761565)**\n\n> For example, random CV (RCV) assumes that a randomly selected set of samples, the test set, well represents unseen data.\n\n**4. [A closer look at cross-validation for assessing the accuracy of gene regulatory networks and models](https://openalex.org/W2950761565)**\n\n> This assumption doesn't hold true where samples are obtained from different experimental conditions, and the goal is to learn regulatory relationships among the genes that generalize beyond the observed conditions.\n\n**5. [Importance Weighted Autoencoders](https://openalex.org/W1779483307)**\n\n> As we show empirically, the VAE objective can lead to overly simplified representations which fail to use the network's entire modeling capacity.\n\n**6. [Importance Weighted Autoencoders](https://openalex.org/W1779483307)**\n\n> We present the importance weighted autoencoder (IWAE), a generative model with the same architecture as the VAE, but which uses a strictly tighter log-likelihood lower bound derived from importance weighting.\n\n**7. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.\n\n**8. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> This online execution is often infeasible and hence undermines the main aim of offline RL.\n\n**9. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**10. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.\n\n**11. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> On the one hand, this shows why the curse necessarily plagues standard estimators: they work even in non-Markov models and therefore must be limited by the corresponding bound.\n\n**12. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> On the other hand, greater efficiency is possible in certain Markovian models, and they give the first estimator achieving these much lower efficiency bounds in infinite-horizon Markov decision processes.\n\n**13. [Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone](https://openalex.org/W4405254492)**\n\n> However, instantiating RL training of a new policy class often presents a different challenge: most deep RL machinery is co-developed with assumptions on the policy class and backbone, resulting in poor performance when the policy class changes.\n\n**14. [Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone](https://openalex.org/W4405254492)**\n\n> We build off the basic idea that a universal supervised learning loss can replace the policy improvement step in RL, as long as it is applied on \"optimized\" actions.\n\n**15. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.\n\n**16. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> Our method can be seen as an extension of recent work on batch-RL that enables stable learning from conflicting data-sources.\n\n**17. [Performance Bounds for Particle Filters Using the Optimal Proposal](https://openalex.org/W1828859704)**\n\n> Particle filters may suffer from degeneracy of the particle weights.\n\n**18. [Performance Bounds for Particle Filters Using the Optimal Proposal](https://openalex.org/W1828859704)**\n\n> The present article shows first that a similar result applies to particle filters using sequential importance sampling and the optimal proposal distribution and, second, that the optimal proposal yields minimal degeneracy when compared to any other proposal distribution that depends only on the previous state and the most recent observations.\n\n**19. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.\n\n**20. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> Offline REM trained on the DQN replay dataset surpasses strong RL baselines.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“In this work, we develop Deep End-to-end Causal Inference (DECI), a single flow-based non-linear additive noise model that takes in observational data and can perform both causal discovery and inference, including conditional average treatment effect (CATE) estimation.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 11,
+        "arm": "ppo",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ],
+    [
+      {
+        "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# Which estimators compare policies from observational interaction logs, and what assumptions can fail?\n\n## Findings\n\n“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.” [W3009584650](https://openalex.org/W3009584650)\n\n“Offline REM trained on the DQN replay dataset surpasses strong RL baselines.” [W3009584650](https://openalex.org/W3009584650)\n\n“In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.” [W2995706821](https://openalex.org/W2995706821)\n\n“Our method can be seen as an extension of recent work on batch-RL that enables stable learning from conflicting data-sources.” [W2995706821](https://openalex.org/W2995706821)\n\n## Research directions\n\nCompare Offline REM with strong RL baselines, measuring surpassing strong RL baselines. [W3009584650](https://openalex.org/W3009584650)\n\nCompare Our method with standard off-policy algorithms, measuring enables stable learning from conflicting data-sources. [W2995706821](https://openalex.org/W2995706821)\n\n## Open questions\n\n- What specific assumptions can fail when using standard off-policy algorithms in the batch setting for continuous control?\n- How do existing hyperparameter selection methods for offline reinforcement learning break the offline assumption?\n\n## Source excerpts\n\n**1. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.\n\n**2. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> Offline REM trained on the DQN replay dataset surpasses strong RL baselines.\n\n**3. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.\n\n**4. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> Our method can be seen as an extension of recent work on batch-RL that enables stable learning from conflicting data-sources.\n\n**5. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.\n\n**6. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> This online execution is often infeasible and hence undermines the main aim of offline RL.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Offline REM trained on the DQN replay dataset surpasses strong RL baselines.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Our method can be seen as an extension of recent work on batch-RL that enables stable learning from conflicting data-sources.”",
+            "cited_evidence": [
+              4
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 11,
+        "arm": "gnn",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# Which estimators compare policies from observational interaction logs, and what assumptions can fail?\n\n## Findings\n\n“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.” [W3009584650](https://openalex.org/W3009584650)\n\n“In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.” [W2995706821](https://openalex.org/W2995706821)\n\n“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.” [W3170059879](https://openalex.org/W3170059879)\n\n## Research directions\n\nCompare Uncertainty Weighted Actor-Critic (UWAC) with standard off-policy algorithms, measuring detect OOD state-action pairs and down-weight their contribution in the training objectives. [W3170059879](https://openalex.org/W3170059879)\n\nCompare Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines with existing policy gradient methods, measuring derive a bias-free action-dependent baseline for variance reduction. [W2786303200](https://openalex.org/W2786303200)\n\n## Open questions\n\n- What are the specific assumptions that fail when using standard off-policy algorithms in the batch setting for continuous control?\n- How does the implementation of UWAC differ from existing RL algorithms in terms of overhead and practicality?\n\n## Source excerpts\n\n**1. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.\n\n**2. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> Offline REM trained on the DQN replay dataset surpasses strong RL baselines.\n\n**3. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.\n\n**4. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> Our method can be seen as an extension of recent work on batch-RL that enables stable learning from conflicting data-sources.\n\n**5. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.\n\n**6. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> This online execution is often infeasible and hence undermines the main aim of offline RL.\n\n**7. [Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning](https://openalex.org/W3170059879)**\n\n> We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.\n\n**8. [Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning](https://openalex.org/W3170059879)**\n\n> Implementation-wise, we adopt a practical and effective dropout-based uncertainty estimation method that introduces very little overhead over existing RL algorithms.\n\n**9. [Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines](https://openalex.org/W2786303200)**\n\n> To mitigate this issue, we derive a bias-free action-dependent baseline for variance reduction which fully exploits the structural form of the stochastic policy itself and does not make any additional assumptions about the MDP.\n\n**10. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**11. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 11,
+        "arm": "gnn",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# Which estimators compare policies from observational interaction logs, and what assumptions can fail?\n\n## Findings\n\n“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.” [W3009584650](https://openalex.org/W3009584650)\n\n“In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.” [W2995706821](https://openalex.org/W2995706821)\n\n“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.” [W3170059879](https://openalex.org/W3170059879)\n\n## Research directions\n\nCompare Uncertainty Weighted Actor-Critic (UWAC) with standard off-policy algorithms, measuring detect OOD state-action pairs and down-weight their contribution in the training objectives accordingly. [W3170059879](https://openalex.org/W3170059879)\n\nCompare Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines with standard off-policy algorithms, measuring derive a bias-free action-dependent baseline for variance reduction which fully exploits the structural form of the stochastic policy itself. [W2786303200](https://openalex.org/W2786303200)\n\n## Open questions\n\n- What specific assumptions can fail when using REM for offline reinforcement learning?\n- How does the implementation of UWAC differ from standard off-policy algorithms in terms of handling OOD state-action pairs?\n\n## Source excerpts\n\n**1. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.\n\n**2. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> Offline REM trained on the DQN replay dataset surpasses strong RL baselines.\n\n**3. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.\n\n**4. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> Our method can be seen as an extension of recent work on batch-RL that enables stable learning from conflicting data-sources.\n\n**5. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.\n\n**6. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> This online execution is often infeasible and hence undermines the main aim of offline RL.\n\n**7. [Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning](https://openalex.org/W3170059879)**\n\n> We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.\n\n**8. [Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning](https://openalex.org/W3170059879)**\n\n> Implementation-wise, we adopt a practical and effective dropout-based uncertainty estimation method that introduces very little overhead over existing RL algorithms.\n\n**9. [Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines](https://openalex.org/W2786303200)**\n\n> To mitigate this issue, we derive a bias-free action-dependent baseline for variance reduction which fully exploits the structural form of the stochastic policy itself and does not make any additional assumptions about the MDP.\n\n**10. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**11. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.\n\n**12. [Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone](https://openalex.org/W4405254492)**\n\n> However, instantiating RL training of a new policy class often presents a different challenge: most deep RL machinery is co-developed with assumptions on the policy class and backbone, resulting in poor performance when the policy class changes.\n\n**13. [Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone](https://openalex.org/W4405254492)**\n\n> We build off the basic idea that a universal supervised learning loss can replace the policy improvement step in RL, as long as it is applied on \"optimized\" actions.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 11,
+        "arm": "gnn",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# Which estimators compare policies from observational interaction logs, and what assumptions can fail?\n\n## Findings\n\n“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.” [W3009584650](https://openalex.org/W3009584650)\n\n“In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.” [W2995706821](https://openalex.org/W2995706821)\n\n“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.” [W3170059879](https://openalex.org/W3170059879)\n\n“To mitigate this issue, we derive a bias-free action-dependent baseline for variance reduction which fully exploits the structural form of the stochastic policy itself and does not make any additional assumptions about the MDP.” [W2786303200](https://openalex.org/W2786303200)\n\n“However, instantiating RL training of a new policy class often presents a different challenge: most deep RL machinery is co-developed with assumptions on the policy class and backbone, resulting in poor performance when the policy class changes.” [W4405254492](https://openalex.org/W4405254492)\n\n## Research directions\n\nCompare Policy Agnostic RL with Online RL, measuring Improved performance when policy class changes. [W4405254492](https://openalex.org/W4405254492)\n\nCompare Uncertainty Weighted Actor-Critic with Existing RL algorithms, measuring Reduced contribution of OOD state-action pairs. [W3170059879](https://openalex.org/W3170059879)\n\n## Open questions\n\n- What are the specific assumptions that fail when using existing hyperparameter selection methods for offline reinforcement learning?\n- How does the implementation of Uncertainty Weighted Actor-Critic differ from existing RL algorithms in terms of overhead and performance?\n\n## Source excerpts\n\n**1. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.\n\n**2. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> Offline REM trained on the DQN replay dataset surpasses strong RL baselines.\n\n**3. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.\n\n**4. [Keep Doing What Worked: Behavioral Modelling Priors for Offline Reinforcement Learning](https://openalex.org/W2995706821)**\n\n> Our method can be seen as an extension of recent work on batch-RL that enables stable learning from conflicting data-sources.\n\n**5. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.\n\n**6. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> This online execution is often infeasible and hence undermines the main aim of offline RL.\n\n**7. [Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning](https://openalex.org/W3170059879)**\n\n> We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.\n\n**8. [Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning](https://openalex.org/W3170059879)**\n\n> Implementation-wise, we adopt a practical and effective dropout-based uncertainty estimation method that introduces very little overhead over existing RL algorithms.\n\n**9. [Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines](https://openalex.org/W2786303200)**\n\n> To mitigate this issue, we derive a bias-free action-dependent baseline for variance reduction which fully exploits the structural form of the stochastic policy itself and does not make any additional assumptions about the MDP.\n\n**10. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**11. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.\n\n**12. [Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone](https://openalex.org/W4405254492)**\n\n> However, instantiating RL training of a new policy class often presents a different challenge: most deep RL machinery is co-developed with assumptions on the policy class and backbone, resulting in poor performance when the policy class changes.\n\n**13. [Policy Agnostic RL: Offline RL and Online RL Fine-Tuning of Any Class and Backbone](https://openalex.org/W4405254492)**\n\n> We build off the basic idea that a universal supervised learning loss can replace the policy improvement step in RL, as long as it is applied on \"optimized\" actions.\n\n**14. [Machine Learning for Fast, Quantum Mechanics-Based Approximation of Drug Lipophilicity](https://openalex.org/W4313485037)**\n\n> This work explores a set of machine learning models (Random Forest, Lasso, XGBoost, Chemprop, and Chemprop3D) to learn calculated log P values on both a public data set and an in-house data set to obtain a computationally affordable, QM-based estimation of drug lipophilicity.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“To mitigate this issue, we derive a bias-free action-dependent baseline for variance reduction which fully exploits the structural form of the stochastic policy itself and does not make any additional assumptions about the MDP.”",
+            "cited_evidence": [
+              9
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“However, instantiating RL training of a new policy class often presents a different challenge: most deep RL machinery is co-developed with assumptions on the policy class and backbone, resulting in poor performance when the policy class changes.”",
+            "cited_evidence": [
+              12
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 11,
+        "arm": "gnn",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ]
+  ],
+  [],
+  []
+]

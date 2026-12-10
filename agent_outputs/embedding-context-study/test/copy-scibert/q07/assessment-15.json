@@ -1,0 +1,294 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we present the first graph-based ANNS index that reflects corpus updates into the index in real-time without compromising on search performance.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions a graph-based ANNS index that reflects corpus updates in real-time without compromising search performance. However, the excerpt does not provide information about which index structures speed up similarity search or what happens to recall",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.\"",
+      "reason": "The excerpt directly supports the finding by stating a reduction in the cost of maintaining freshness in indices, which is related to the speed up of similarity search.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions Starling as an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment. However, it does not specifically address which index structures speed up similarity search or what happens",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.",
+      "reason": "The excerpt directly supports the finding by providing the specific details about Starling's performance, including the number of vectors it can accommodate, the precision and recall rates, and the latency.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "top-10",
+          "margin": -0.16579031944274902,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we present the first graph-based ANNS index that reflects corpus updates into the index in real-time without compromising on search performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper 'FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search' directly supports the claim by stating that the presented graph-based ANNS index reflects corpus updates into the index in real-time without compromising on search performance."
+      },
+      {
+        "text": "“This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that 'This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.'"
+      },
+      {
+        "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment, which aligns with the claim about optimizing data layout and search strategy."
+      },
+      {
+        "text": "“On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about Starling's performance on a 2GB memory and 10GB disk capacity data segment, including the number of vectors, precision, recall rate, and latency."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Starling with existing methods, measuring HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.",
+        "basis": "The excerpt provides a basis for the proposed method by introducing Starling, an I/O-efficient disk-resident graph index framework. It also mentions that Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare FreshDiskANN with existing methods, measuring 5-10x reduction in the cost of maintaining freshness in indices.",
+        "basis": "The proposal draws on the paper that introduces a graph-based ANNS index, which reflects corpus updates into the index in real-time without compromising on search performance. This suggests a connection to the FreshDiskANN method, which is implied to",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "High-dimensional vector similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Drug Target and Bioactivity Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Topological Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Chemical Structure Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "protein language models and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Index structures and similarity search in biomolecular structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Protein Sequence Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for high-dimensional similarity search",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

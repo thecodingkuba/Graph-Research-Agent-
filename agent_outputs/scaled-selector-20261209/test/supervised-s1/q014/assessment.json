@@ -1,0 +1,342 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“While implementing convolutions as matrix products, we particularly show that intra-kernel strided sparsity with a simple constraint can significantly reduce the size of the kernel and feature map tensors.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"While implementing convolutions as matrix products, we particularly show that intra-kernel strided sparsity with a simple constraint can significantly reduce the size of the kernel and feature map tensors.\"",
+      "reason": "The excerpt directly supports the finding by stating that intra-kernel strided sparsity can reduce the size of the kernel and feature map tensors, which is a form of pruning that removes whole channels.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“By removing whole filters in the network together with their connecting feature maps, the computation costs are reduced significantly.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"By removing whole filters in the network together with their connecting feature maps, the computation costs are reduced significantly.\"",
+      "reason": "The excerpt directly supports the finding by stating that removing whole filters and their feature maps reduces computation costs.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We propose a new criterion based on Taylor expansion that approximates the change in the cost function induced by pruning network parameters.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"We propose a new criterion based on Taylor expansion that approximates the change in the cost function induced by pruning network parameters.\"",
+      "reason": "The excerpt directly supports the finding by stating that a new pruning criterion based on Taylor expansion is proposed, which approximates the change in the cost function due to pruning network parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“the norm of kernel weights or feature map activation, for pruning large CNNs after adaptation to fine-grained classification tasks (Birds-200 and Flowers-102) relaying only on the first order gradient information.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"the norm of kernel weights or feature map activation, for pruning large CNNs after adaptation to fine-grained classification tasks (Birds-200 and Flowers-102) relaying only on the first order gradient information.\"",
+      "reason": "The excerpt directly supports the finding by stating that pruning criteria based on the norm of kernel weights or feature map activation can be used for large CNNs adapted to fine-grained classification tasks, using only first order gradient information.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“While implementing convolutions as matrix products, we particularly show that intra-kernel strided sparsity with a simple constraint can significantly reduce the size of the kernel and feature map tensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that intra-kernel strided sparsity with a simple constraint can reduce the size of the kernel and feature map tensors, which is relevant to removing whole channels from a convolutional network while preserving accuracy."
+      },
+      {
+        "text": "“By removing whole filters in the network together with their connecting feature maps, the computation costs are reduced significantly.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that removing whole filters together with their connecting feature maps reduces computation costs significantly."
+      },
+      {
+        "text": "“We propose a new criterion based on Taylor expansion that approximates the change in the cost function induced by pruning network parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a new criterion based on Taylor expansion is proposed for approximating the change in the cost function induced by pruning network parameters, which is relevant to the question of pruning criteria for removing whole channels from a convolutional network."
+      },
+      {
+        "text": "“the norm of kernel weights or feature map activation, for pruning large CNNs after adaptation to fine-grained classification tasks (Birds-200 and Flowers-102) relaying only on the first order gradient information.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by mentioning the norm of kernel weights or feature map activation as a pruning criterion for removing whole channels from a convolutional network while preserving accuracy, specifically in the context of fine-grained classification tasks like Birds-200 and Flowers-102."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Structured Pruning of Deep Convolutional Neural Networks with dense convolution, measuring significantly reduced the size of the kernel and feature map tensors, reduced computation costs, and improved efficiency.",
+        "basis": "The proposal draws on the sources to suggest a new pruning criterion based on Taylor expansion, which aims to approximate the change in the cost function induced by pruning network parameters. However, the sources do not explicitly mention structured",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Pruning Convolutional Neural Networks for Resource Efficient Inference with dense convolution, measuring approximated the change in the cost function induced by pruning network parameters, reduced the norm of kernel weights or feature map.",
+        "basis": "The proposal draws on the sources provided, which discuss pruning criteria for convolutional neural networks (CNNs) and their effectiveness in reducing computational cost without significantly affecting accuracy. The sources mention pruning based on ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Convolutional Neural Networks and their application in image classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Structured Pruning of Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Channel Pruning in Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Structured Pruning for Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Discrimination-aware Network Pruning for Deep Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Pruning Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Network Pruning and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Convolutional Neural Networks and Biomedical Applications",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Network Trimming and Pruning in Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Fully Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Convolutional Neural Networks (CNNs) and pruning methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Deep Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning criteria in convolutional neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which pruning criteria can remove whole channels from a convolutional network while preserving accuracy?",
+  "index": 14,
+  "family": "model-pruning",
+  "seed": 1,
+  "arm": "supervised",
+  "checkpoint_sha256": "fcf3b9ce33b319406e3a5d39db6d9ac9fd662c470484f339d238a0e15e1d8466"
+}

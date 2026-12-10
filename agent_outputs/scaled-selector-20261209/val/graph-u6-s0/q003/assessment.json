@@ -1,0 +1,376 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We formulate this as a maximum-likelihood estimation of a Bayesian model with hidden/latent variables indicating whether matches in the putative set are outliers or inliers.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We formulate this as a maximum-likelihood estimation of a Bayesian model with hidden/latent variables indicating whether matches in the putative set are outliers or inliers.\"",
+      "reason": "The excerpt directly supports the finding by stating that the problem is formulated as a maximum-likelihood estimation of a Bayesian model with hidden/latent variables for outlier detection in feature matching.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To ensure the well-posedness of the problem, we develop a local geometrical constraint that can preserve local structures among neighboring feature points, and it is also robust to a large number of outliers.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "To ensure the well-posedness of the problem, we develop a local geometrical constraint that can preserve local structures among neighboring feature points, and it is also robust to a large number of outliers.",
+      "reason": "The excerpt directly supports the finding by stating that the developed local geometrical constraint is robust to a large number of outliers, which is relevant to the need for robustness in noisy or incomplete correspondences.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "local geometrical constraint",
+          "margin": -5.859379768371582,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This enables us to deal with the noise and outliers which arise in the correspondence step.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"This enables us to deal with the noise and outliers which arise in the correspondence step.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method enables dealing with noise and outliers that occur during the correspondence step, which is relevant to the question of how registration can estimate a rigid transformation when correspondenc",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To precisely learn the underlying transformation from noisy correspondences, we cast the point set registration into a semisupervised learning problem, where a set of indicator variables is adopted to help distinguish outliers in a mixture model.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "To precisely learn the underlying transformation from noisy correspondences, we cast the point set registration into a semisupervised learning problem, where a set of indicator variables is adopted to help distinguish outliers in a mixture model.",
+      "reason": "The excerpt directly supports the finding by explaining how to use a semisupervised learning approach with indicator variables to help identify and correct outliers in a mixture model, thereby precisely learning the underlying transformation from noisy point-­",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "semisupervised learning problem",
+          "margin": -6.046288967132568,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This work describes a method to infer voxel-level transformation from higher-level correspondence information contained in anatomical labels.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"This work describes a method to infer voxel-level transformation from higher-level correspondence information contained in anatomical labels.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method infers voxel-level transformation from higher-level correspondence information, which is relevant to estimating a rigid transformation from noisy or incomplete correspondences.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We formulate this as a maximum-likelihood estimation of a Bayesian model with hidden/latent variables indicating whether matches in the putative set are outliers or inliers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the problem is formulated as a maximum-likelihood estimation of a Bayesian model with hidden/latent variables indicating whether matches are outliers or inliers, which is directly relevant to estimating a rigid transformation with noisy or non"
+      },
+      {
+        "text": "“To ensure the well-posedness of the problem, we develop a local geometrical constraint that can preserve local structures among neighboring feature points, and it is also robust to a large number of outliers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a local geometrical constraint is developed to preserve local structures among neighboring feature points and is robust to a large number of outliers, which addresses the need for robust registration in the presence of noisy or incomplete data"
+      },
+      {
+        "text": "“This enables us to deal with the noise and outliers which arise in the correspondence step.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the method enables dealing with noise and outliers in the correspondence step, which is relevant to the question of how registration can estimate a rigid transformation when correspondences are noisy or incomplete."
+      },
+      {
+        "text": "“To precisely learn the underlying transformation from noisy correspondences, we cast the point set registration into a semisupervised learning problem, where a set of indicator variables is adopted to help distinguish outliers in a mixture model.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by describing how point set registration can be cast into a semisupervised learning problem using indicator variables to help distinguish outliers in a mixture model, which addresses the need for precise transformation learning from noisy correspondences."
+      },
+      {
+        "text": "“This work describes a method to infer voxel-level transformation from higher-level correspondence information contained in anatomical labels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the work describes a method to infer voxel-level transformation from higher-level correspondence information, which aligns with the claim about estimating a rigid transformation using anatomical labels."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Guided Locality Preserving Feature Matching with Intensity-based methods, measuring Significant advantage in providing highly accurate real-time 2-D/3-D registration with a significantly enlarged capture range.",
+        "basis": "The proposal draws on the observation that there is a practical but understudied problem in multi-view clustering (MVC) related to noisy correspondences.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare TransMatch with Commonly utilized registration methods, measuring State-of-the-art performance in several evaluation metrics.",
+        "basis": "The proposal draws on the idea of preserving neighborhood structures of potential true matches, which is mentioned in the source text.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      7,
+      10,
+      14
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Rigid Transformation and Feature Matching in Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Non-Rigid Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "computer vision and robust feature matching",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Nonrigid Point Set Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Rigid Transformation and Correspondence Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Remote Sensing Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Rigid Transformation Estimation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "rigid transformation estimation and noisy/incomplete correspondences",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "registration and transformation estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "rigid transformation estimation and noisy/incomplete correspondences",
+          "plausible": false
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "image registration and transformation estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Image Registration and Deformable Transformation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Transformations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "rigid transformation and molecular similarity",
+          "plausible": false
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Image-to-Template Rigid Registration and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Feature Correspondence and Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Image Registration and Deformable Transformations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "rigid transformation estimation from noisy or incomplete correspondences",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Medical Image Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How can registration estimate a rigid transformation when correspondences are noisy or incomplete?",
+  "index": 3,
+  "family": "point-cloud-registration",
+  "seed": 0,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "81cc542e6dfdc8ce43e0931febe6dfbc125d8d201ee2d27d0ae26bff4bb75adc"
+}

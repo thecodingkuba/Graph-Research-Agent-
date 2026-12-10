@@ -1,0 +1,3337 @@
+{
+  "query": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "citation",
+  "selector": "copy-joint",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 20,
+  "seed": 0,
+  "initial_anchors": [
+    "W2896757914",
+    "W1828859704",
+    "W2773092701",
+    "W2256553158",
+    "W1613782521"
+  ],
+  "training": false,
+  "focus_terms": [
+    "policy_estimators",
+    "observational_logs",
+    "assumption_failures"
+  ],
+  "focused_retry": false,
+  "required_concepts": [],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "assumptions-violating-estimators-in-observational-learning",
+      "picked": "W2900677074",
+      "title": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521"
+      ],
+      "shortlist": [
+        {
+          "id": "W2900677074",
+          "score": 0.02857142857142857,
+          "ranks": {
+            "question": 10
+          }
+        },
+        {
+          "id": "W1779483307",
+          "score": 0.04434349989184512,
+          "ranks": {
+            "question": 7,
+            "gap": 9
+          }
+        },
+        {
+          "id": "W2964161785",
+          "score": 0.02702702702702703,
+          "ranks": {
+            "question": 14
+          }
+        },
+        {
+          "id": "W3170059879",
+          "score": 0.02666666666666667,
+          "ranks": {
+            "question": 15
+          }
+        }
+      ],
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W1779483307",
+          "W2900677074",
+          "W2964161785",
+          "W3170059879"
+        ],
+        "presented_order": [
+          "W1779483307",
+          "W3170059879",
+          "W2900677074",
+          "W2964161785"
+        ],
+        "candidates": [
+          {
+            "paper": "W1779483307",
+            "title": "Importance Weighted Autoencoders",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.544,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.595,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.5423,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.708,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.0736,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W3170059879",
+            "title": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.5875,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.7186,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.6363,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.8317,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.066,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W2900677074",
+            "title": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5522,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.6653,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.6008,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.834,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.1201,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W2964161785",
+            "title": "End-to-End Training of Deep Visuomotor Policies",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5156,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.62,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.4674,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.7927,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.0992,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": null
+            }
+          }
+        ],
+        "embedding_top": "W2900677074",
+        "selected": "W2900677074",
+        "reads_remaining": 20
+      }
+    },
+    {
+      "step": 2,
+      "gap": "assumptions-violating-estimators-in-observational-learning",
+      "picked": "W2994709386",
+      "title": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+      "bank_size_before": 2,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074"
+      ],
+      "shortlist": [
+        {
+          "id": "W2994709386",
+          "score": 0.028169014084507043,
+          "ranks": {
+            "question": 11
+          }
+        },
+        {
+          "id": "W3009584650",
+          "score": 0.027777777777777776,
+          "ranks": {
+            "question": 12
+          }
+        },
+        {
+          "id": "W4386853599",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        },
+        {
+          "id": "W2025000087",
+          "score": 0.02666666666666667,
+          "ranks": {
+            "question": 15
+          }
+        }
+      ],
+      "evidence_ids": [
+        3,
+        4
+      ],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W3009584650",
+          "W4386853599",
+          "W2994709386",
+          "W2025000087"
+        ],
+        "presented_order": [
+          "W4386853599",
+          "W2025000087",
+          "W2994709386",
+          "W3009584650"
+        ],
+        "candidates": [
+          {
+            "paper": "W4386853599",
+            "title": "Mapping tropical forest degradation with deep learning and Planet NICFI data",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5475,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": 0.8544
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.6614,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": 0.2603
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.595,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": 0.2092
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.6307,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": 0.4764
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.0626,
+              "closest_anchor": "Neighborhood Regularized Logistic Matrix Factorization for Drug-Target Interaction Prediction",
+              "similarity_to_prior_evidence": -0.0468
+            }
+          },
+          {
+            "paper": "W2025000087",
+            "title": "Why weight? Modelling sample and observational level variability improves power in RNA-seq analyses",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.4996,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.8812
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.4787,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": -0.2377
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.4426,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": -0.0056
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.6801,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": 0.2621
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.0546,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": -0.024
+            }
+          },
+          {
+            "paper": "W2994709386",
+            "title": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.5849,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9149
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.8803,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.8803
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9264,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9264
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9583,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9583
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.455,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.455
+            }
+          },
+          {
+            "paper": "W3009584650",
+            "title": "An Optimistic Perspective on Offline Reinforcement Learning",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5506,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9285
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.871,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.871
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9176,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9176
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9751,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9751
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.5444,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.5444
+            }
+          }
+        ],
+        "embedding_top": "W2994709386",
+        "selected": "W2994709386",
+        "reads_remaining": 19
+      }
+    },
+    {
+      "step": 3,
+      "gap": "assumptions-violating-estimators-in-observational-learning",
+      "picked": "W3009584650",
+      "title": "An Optimistic Perspective on Offline Reinforcement Learning",
+      "bank_size_before": 4,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386"
+      ],
+      "shortlist": [
+        {
+          "id": "W3009584650",
+          "score": 0.028169014084507043,
+          "ranks": {
+            "question": 11
+          }
+        },
+        {
+          "id": "W1779483307",
+          "score": 0.04434349989184512,
+          "ranks": {
+            "question": 7,
+            "gap": 9
+          }
+        }
+      ],
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W1779483307",
+          "W3009584650"
+        ],
+        "presented_order": [
+          "W1779483307",
+          "W3009584650"
+        ],
+        "candidates": [
+          {
+            "paper": "W1779483307",
+            "title": "Importance Weighted Autoencoders",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.544,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9122
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.7754,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.7754
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.7687,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.7687
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.8936,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.8936
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.244,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.244
+            }
+          },
+          {
+            "paper": "W3009584650",
+            "title": "An Optimistic Perspective on Offline Reinforcement Learning",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.5506,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9285
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9197,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9197
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9457,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9457
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9751,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9751
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.711,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.711
+            }
+          }
+        ],
+        "embedding_top": "W3009584650",
+        "selected": "W3009584650",
+        "reads_remaining": 18
+      }
+    },
+    {
+      "step": 4,
+      "gap": "assumptions-violating-estimators-in-observational-learning",
+      "picked": "W2902098903",
+      "title": "Deep Reinforcement Learning and the Deadly Triad",
+      "bank_size_before": 6,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650"
+      ],
+      "shortlist": [
+        {
+          "id": "W2902098903",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        },
+        {
+          "id": "W2804329956",
+          "score": 0.02857142857142857,
+          "ranks": {
+            "question": 10
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2804329956",
+          "W2902098903"
+        ],
+        "presented_order": [
+          "W2902098903",
+          "W2804329956"
+        ],
+        "candidates": [
+          {
+            "paper": "W2902098903",
+            "title": "Deep Reinforcement Learning and the Deadly Triad",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.617,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9227
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9284,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9284
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.969,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.969
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9957,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9957
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.7441,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.7441
+            }
+          },
+          {
+            "paper": "W2804329956",
+            "title": "Stochastic Variance-Reduced Policy Gradient",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5542,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9187
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9302,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9302
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9145,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9145
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9503,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9503
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.3132,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.3132
+            }
+          }
+        ],
+        "embedding_top": "W2902098903",
+        "selected": "W2902098903",
+        "reads_remaining": 17
+      }
+    },
+    {
+      "step": 5,
+      "gap": "assumptions-violating-estimators-in-observational-learning",
+      "picked": "W2804329956",
+      "title": "Stochastic Variance-Reduced Policy Gradient",
+      "bank_size_before": 6,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650"
+      ],
+      "shortlist": [
+        {
+          "id": "W2804329956",
+          "score": 0.02857142857142857,
+          "ranks": {
+            "question": 10
+          }
+        },
+        {
+          "id": "W2889291212",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2804329956",
+          "W2889291212"
+        ],
+        "presented_order": [
+          "W2889291212",
+          "W2804329956"
+        ],
+        "candidates": [
+          {
+            "paper": "W2889291212",
+            "title": "Overcoming systematic errors caused by log-transformation of normalized single-cell RNA sequencing data",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5537,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.8921
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.5496,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.017
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.4583,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.1187
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.6625,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": 0.3319
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.0387,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": -0.0084
+            }
+          },
+          {
+            "paper": "W2804329956",
+            "title": "Stochastic Variance-Reduced Policy Gradient",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.5542,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9187
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9302,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9302
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9145,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9145
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9503,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9503
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.3132,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.3132
+            }
+          }
+        ],
+        "embedding_top": "W2804329956",
+        "selected": "W2804329956",
+        "reads_remaining": 16
+      }
+    },
+    {
+      "step": 6,
+      "gap": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+      "picked": "W3170059879",
+      "title": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+      "bank_size_before": 6,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 1,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650"
+      ],
+      "shortlist": [
+        {
+          "id": "W3170059879",
+          "score": 0.0433205292360222,
+          "ranks": {
+            "question": 11,
+            "citation": 6
+          }
+        },
+        {
+          "id": "W4327555752",
+          "score": 0.02631578947368421,
+          "ranks": {
+            "question": 16
+          }
+        }
+      ],
+      "evidence_ids": [
+        7,
+        8
+      ],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W3170059879",
+          "W4327555752"
+        ],
+        "presented_order": [
+          "W3170059879",
+          "W4327555752"
+        ],
+        "candidates": [
+          {
+            "paper": "W3170059879",
+            "title": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6847,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.95
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9603,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9603
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9613,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9613
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9962,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9962
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8553,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8553
+            }
+          },
+          {
+            "paper": "W4327555752",
+            "title": "Using Machine Learning To Predict Partition Coefficient (Log P) and Distribution Coefficient (Log D) with Molecular Descriptors and Liquid Chromatography Retention Time",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6539,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.8826
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.782,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.0829
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.6332,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.2394
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.8714,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.4683
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.1799,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.0509
+            }
+          }
+        ],
+        "embedding_top": "W3170059879",
+        "selected": "W3170059879",
+        "reads_remaining": 15
+      }
+    },
+    {
+      "step": 7,
+      "gap": "assumptions-violating-estimators-in-observational-learning",
+      "picked": "W4287714048",
+      "title": "Hyperparameter Selection for Offline Reinforcement Learning",
+      "bank_size_before": 8,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879"
+      ],
+      "shortlist": [
+        {
+          "id": "W4287714048",
+          "score": 0.057800224466891134,
+          "ranks": {
+            "question": 6,
+            "gap": 21,
+            "citation": 6
+          }
+        },
+        {
+          "id": "W2953981431",
+          "score": 0.03911753800519095,
+          "ranks": {
+            "question": 27,
+            "citation": 2
+          }
+        }
+      ],
+      "evidence_ids": [
+        9,
+        10
+      ],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4287714048",
+          "W2953981431"
+        ],
+        "presented_order": [
+          "W2953981431",
+          "W4287714048"
+        ],
+        "candidates": [
+          {
+            "paper": "W2953981431",
+            "title": "Way Off-Policy Batch Deep Reinforcement Learning of Implicit Human Preferences in Dialog",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5319,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9409
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9541,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9541
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9685,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9685
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9765,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9765
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.7985,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.7985
+            }
+          },
+          {
+            "paper": "W4287714048",
+            "title": "Hyperparameter Selection for Offline Reinforcement Learning",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.5577,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9483
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9749,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9749
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9841,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9841
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9991,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9991
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8703,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8703
+            }
+          }
+        ],
+        "embedding_top": "W4287714048",
+        "selected": "W4287714048",
+        "reads_remaining": 14
+      }
+    },
+    {
+      "step": 8,
+      "gap": "assumptions-violating-estimators-in-observational-learning",
+      "picked": "W2945020056",
+      "title": "Meta reinforcement learning as task inference",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W2945020056",
+          "score": 0.028782155063860407,
+          "ranks": {
+            "question": 42,
+            "gap": 49
+          }
+        },
+        {
+          "id": "W2786303200",
+          "score": 0.0421964252810024,
+          "ranks": {
+            "question": 7,
+            "gap": 21
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2786303200",
+          "W2945020056"
+        ],
+        "presented_order": [
+          "W2786303200",
+          "W2945020056"
+        ],
+        "candidates": [
+          {
+            "paper": "W2786303200",
+            "title": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5421,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9429
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9683,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9683
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9586,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9586
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9906,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9906
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.5736,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.5736
+            }
+          },
+          {
+            "paper": "W2945020056",
+            "title": "Meta reinforcement learning as task inference",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.5641,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9276
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9544,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9544
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9614,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9614
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9932,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9932
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.607,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.607
+            }
+          }
+        ],
+        "embedding_top": "W2945020056",
+        "selected": "W2945020056",
+        "reads_remaining": 13
+      }
+    },
+    {
+      "step": 9,
+      "gap": "assumptions-violating-estimators-in-observational-learning",
+      "picked": "W3015082424",
+      "title": "Distributional Soft Actor-Critic: Off-Policy Reinforcement Learning for Addressing Value Estimation Errors",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W3015082424",
+          "score": 0.023529411764705882,
+          "ranks": {
+            "question": 25
+          }
+        },
+        {
+          "id": "W1779483307",
+          "score": 0.04479578392621871,
+          "ranks": {
+            "question": 6,
+            "gap": 9
+          }
+        },
+        {
+          "id": "W2952258289",
+          "score": 0.0273972602739726,
+          "ranks": {
+            "question": 13
+          }
+        },
+        {
+          "id": "W1943808550",
+          "score": 0.024096385542168676,
+          "ranks": {
+            "question": 23
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W1779483307",
+          "W2952258289",
+          "W1943808550",
+          "W3015082424"
+        ],
+        "presented_order": [
+          "W1943808550",
+          "W1779483307",
+          "W3015082424",
+          "W2952258289"
+        ],
+        "candidates": [
+          {
+            "paper": "W1943808550",
+            "title": "The Invariant Extended Kalman Filter as a Stable Observer",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5442,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.9049
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9422,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.8274
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.8181,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.6954
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9277,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.8439
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1039,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.1039
+            }
+          },
+          {
+            "paper": "W1779483307",
+            "title": "Importance Weighted Autoencoders",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.544,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9232
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.8297,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8297
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.7687,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.7687
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.8936,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.8936
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.244,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.244
+            }
+          },
+          {
+            "paper": "W3015082424",
+            "title": "Distributional Soft Actor-Critic: Off-Policy Reinforcement Learning for Addressing Value Estimation Errors",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.5725,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9478
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9668,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9668
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9449,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9449
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9892,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9892
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.7241,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.7241
+            }
+          },
+          {
+            "paper": "W2952258289",
+            "title": "DESPOT: Online POMDP Planning with Regularization",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5242,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9299
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9432,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9432
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9575,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9575
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9747,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9747
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.6143,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.6143
+            }
+          }
+        ],
+        "embedding_top": "W3015082424",
+        "selected": "W3015082424",
+        "reads_remaining": 12
+      }
+    },
+    {
+      "step": 10,
+      "gap": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+      "picked": "W2905364877",
+      "title": "Residual Policy Learning",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W2905364877",
+          "score": 0.023809523809523808,
+          "ranks": {
+            "question": 24
+          }
+        },
+        {
+          "id": "W1943808550",
+          "score": 0.024096385542168676,
+          "ranks": {
+            "question": 23
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W1943808550",
+          "W2905364877"
+        ],
+        "presented_order": [
+          "W1943808550",
+          "W2905364877"
+        ],
+        "candidates": [
+          {
+            "paper": "W1943808550",
+            "title": "The Invariant Extended Kalman Filter as a Stable Observer",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.688,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.9049
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9422,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.8274
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.8181,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.6954
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9277,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.8439
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.1039,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.1039
+            }
+          },
+          {
+            "paper": "W2905364877",
+            "title": "Residual Policy Learning",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.7057,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9395
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9201,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9201
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.949,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.949
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9936,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9936
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.7109,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.7109
+            }
+          }
+        ],
+        "embedding_top": "W2905364877",
+        "selected": "W2905364877",
+        "reads_remaining": 11
+      }
+    },
+    {
+      "step": 11,
+      "gap": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+      "picked": "W2953981431",
+      "title": "Way Off-Policy Batch Deep Reinforcement Learning of Implicit Human Preferences in Dialog",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 1,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W2953981431",
+          "score": 0.04020296643247463,
+          "ranks": {
+            "question": 24,
+            "citation": 1
+          }
+        },
+        {
+          "id": "W4225434639",
+          "score": 0.02564102564102564,
+          "ranks": {
+            "question": 18
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2953981431",
+          "W4225434639"
+        ],
+        "presented_order": [
+          "W2953981431",
+          "W4225434639"
+        ],
+        "candidates": [
+          {
+            "paper": "W2953981431",
+            "title": "Way Off-Policy Batch Deep Reinforcement Learning of Implicit Human Preferences in Dialog",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6747,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9424
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9604,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9604
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9772,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9772
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9769,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9769
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.7985,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.7985
+            }
+          },
+          {
+            "paper": "W4225434639",
+            "title": "Deep End-to-end Causal Inference",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.7012,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9307
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.7591,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.7591
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.7585,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.7585
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.8973,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.8973
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.3634,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.3634
+            }
+          }
+        ],
+        "embedding_top": "W2953981431",
+        "selected": "W2953981431",
+        "reads_remaining": 10
+      }
+    },
+    {
+      "step": 12,
+      "gap": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+      "picked": "W4318586184",
+      "title": "E-NeRF: Neural Radiance Fields From a Moving Event Camera",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W4318586184",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W2734442787",
+          "score": 0.025,
+          "ranks": {
+            "question": 20
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2734442787",
+          "W4318586184"
+        ],
+        "presented_order": [
+          "W2734442787",
+          "W4318586184"
+        ],
+        "candidates": [
+          {
+            "paper": "W2734442787",
+            "title": "Biochemical complexity drives log‐normal variation in genetic expression",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6954,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.8647
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.5623,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.2777
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.4815,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.419
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.6936,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": 0.4784
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.0125,
+              "closest_anchor": "Neighborhood Regularized Logistic Matrix Factorization for Drug-Target Interaction Prediction",
+              "similarity_to_prior_evidence": -0.0049
+            }
+          },
+          {
+            "paper": "W4318586184",
+            "title": "E-NeRF: Neural Radiance Fields From a Moving Event Camera",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6743,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": 0.9142
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.7777,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": 0.7378
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.686,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": 0.6022
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.824,
+              "closest_anchor": "Gaussian Process Regression-Based Video Anomaly Detection and Localization With Hierarchical Feature Representation",
+              "similarity_to_prior_evidence": 0.7765
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.063,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.063
+            }
+          }
+        ],
+        "embedding_top": "W4318586184",
+        "selected": "W4318586184",
+        "reads_remaining": 9
+      }
+    },
+    {
+      "step": 13,
+      "gap": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+      "picked": "W2962938168",
+      "title": "Counterfactual Multi-Agent Policy Gradients",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W2962938168",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W2734442787",
+          "score": 0.025,
+          "ranks": {
+            "question": 20
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2734442787",
+          "W2962938168"
+        ],
+        "presented_order": [
+          "W2734442787",
+          "W2962938168"
+        ],
+        "candidates": [
+          {
+            "paper": "W2734442787",
+            "title": "Biochemical complexity drives log‐normal variation in genetic expression",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6954,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.8647
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.5623,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.2777
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.4815,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.419
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.6936,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": 0.4784
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.0125,
+              "closest_anchor": "Neighborhood Regularized Logistic Matrix Factorization for Drug-Target Interaction Prediction",
+              "similarity_to_prior_evidence": -0.0049
+            }
+          },
+          {
+            "paper": "W2962938168",
+            "title": "Counterfactual Multi-Agent Policy Gradients",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.656,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9268
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9644,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9644
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9488,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9488
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9878,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9878
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.5445,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.5445
+            }
+          }
+        ],
+        "embedding_top": "W2962938168",
+        "selected": "W2962938168",
+        "reads_remaining": 8
+      }
+    },
+    {
+      "step": 14,
+      "gap": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+      "picked": "W2896757914",
+      "title": "Realizing private and practical pharmacological collaboration",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W2896757914",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "question": 1
+          }
+        },
+        {
+          "id": "W3196654640",
+          "score": 0.0196078431372549,
+          "ranks": {
+            "question": 42
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W3196654640",
+          "W2896757914"
+        ],
+        "presented_order": [
+          "W3196654640",
+          "W2896757914"
+        ],
+        "candidates": [
+          {
+            "paper": "W3196654640",
+            "title": "Education for AI, not AI for Education: The Role of Education and Ethics in National AI Policy Strategies",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6094,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.8463
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.6109,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.6109
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.5742,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.5742
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.7726,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.7726
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.0619,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.0619
+            }
+          },
+          {
+            "paper": "W2896757914",
+            "title": "Realizing private and practical pharmacological collaboration",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.705,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.9107
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.7018,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.2446
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.7958,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.4534
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.8919,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.5356
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.348,
+              "closest_anchor": "Neighborhood Regularized Logistic Matrix Factorization for Drug-Target Interaction Prediction",
+              "similarity_to_prior_evidence": -0.0259
+            }
+          }
+        ],
+        "embedding_top": "W2896757914",
+        "selected": "W2896757914",
+        "reads_remaining": 7
+      }
+    },
+    {
+      "step": 15,
+      "gap": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+      "picked": "W1943808550",
+      "title": "The Invariant Extended Kalman Filter as a Stable Observer",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 1,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W1943808550",
+          "score": 0.025,
+          "ranks": {
+            "question": 20
+          }
+        },
+        {
+          "id": "W2979863294",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W1943808550",
+          "W2979863294"
+        ],
+        "presented_order": [
+          "W1943808550",
+          "W2979863294"
+        ],
+        "candidates": [
+          {
+            "paper": "W1943808550",
+            "title": "The Invariant Extended Kalman Filter as a Stable Observer",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.688,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.9049
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9422,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.8274
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.8181,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.6954
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9277,
+              "closest_anchor": "Performance Bounds for Particle Filters Using the Optimal Proposal",
+              "similarity_to_prior_evidence": 0.8439
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.1039,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.1039
+            }
+          },
+          {
+            "paper": "W2979863294",
+            "title": "Imitation learning for agile autonomous driving",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6713,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9386
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.8964,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8964
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.8142,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8142
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.8986,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8986
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.5288,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.5288
+            }
+          }
+        ],
+        "embedding_top": "W1943808550",
+        "selected": "W1943808550",
+        "reads_remaining": 6
+      }
+    },
+    {
+      "step": 16,
+      "gap": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+      "picked": "W1191599655",
+      "title": "High-Dimensional Continuous Control Using Generalized Advantage Estimation",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W1191599655",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W2979863294",
+          "score": 0.025,
+          "ranks": {
+            "question": 20
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2979863294",
+          "W1191599655"
+        ],
+        "presented_order": [
+          "W2979863294",
+          "W1191599655"
+        ],
+        "candidates": [
+          {
+            "paper": "W2979863294",
+            "title": "Imitation learning for agile autonomous driving",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6713,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9386
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.8964,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8964
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.8142,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8142
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.8986,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8986
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.5288,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.5288
+            }
+          },
+          {
+            "paper": "W1191599655",
+            "title": "High-Dimensional Continuous Control Using Generalized Advantage Estimation",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6978,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9277
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.892,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.892
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.8892,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8892
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9929,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9929
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.707,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.707
+            }
+          }
+        ],
+        "embedding_top": "W1191599655",
+        "selected": "W1191599655",
+        "reads_remaining": 5
+      }
+    },
+    {
+      "step": 17,
+      "gap": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+      "picked": "W2890347272",
+      "title": "Near-Optimal Time and Sample Complexities for Solving Markov Decision Processes with a Generative Model",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W2890347272",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W2979863294",
+          "score": 0.025,
+          "ranks": {
+            "question": 20
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2979863294",
+          "W2890347272"
+        ],
+        "presented_order": [
+          "W2979863294",
+          "W2890347272"
+        ],
+        "candidates": [
+          {
+            "paper": "W2979863294",
+            "title": "Imitation learning for agile autonomous driving",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6713,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9386
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.8964,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8964
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.8142,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8142
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.8986,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8986
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.5288,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.5288
+            }
+          },
+          {
+            "paper": "W2890347272",
+            "title": "Near-Optimal Time and Sample Complexities for Solving Markov Decision Processes with a Generative Model",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5765,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8138
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9257,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9257
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.8618,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8618
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9671,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9671
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.5362,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.5362
+            }
+          }
+        ],
+        "embedding_top": "W2890347272",
+        "selected": "W2890347272",
+        "reads_remaining": 4
+      }
+    },
+    {
+      "step": 18,
+      "gap": "Which estimators compare policies from observational interaction logs, and what assumptions can fail?",
+      "picked": "W2609650878",
+      "title": "Equivalence Between Policy Gradients and Soft Q-Learning",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": true,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048"
+      ],
+      "shortlist": [
+        {
+          "id": "W2609650878",
+          "score": 0.01834862385321101,
+          "ranks": {
+            "question": 49
+          }
+        },
+        {
+          "id": "W2734442787",
+          "score": 0.02531645569620253,
+          "ranks": {
+            "question": 19
+          }
+        }
+      ],
+      "evidence_ids": [
+        11,
+        12
+      ],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2734442787",
+          "W2609650878"
+        ],
+        "presented_order": [
+          "W2609650878",
+          "W2734442787"
+        ],
+        "candidates": [
+          {
+            "paper": "W2609650878",
+            "title": "Equivalence Between Policy Gradients and Soft Q-Learning",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6844,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9163
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9198,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9198
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9321,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9321
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9946,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9946
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.733,
+              "closest_anchor": "An Optimistic Perspective on Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.733
+            }
+          },
+          {
+            "paper": "W2734442787",
+            "title": "Biochemical complexity drives log‐normal variation in genetic expression",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6954,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.8657
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.5623,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.3431
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.4815,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.419
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.6936,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": 0.6936
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.0125,
+              "closest_anchor": "Neighborhood Regularized Logistic Matrix Factorization for Drug-Target Interaction Prediction",
+              "similarity_to_prior_evidence": -0.0039
+            }
+          }
+        ],
+        "embedding_top": "W2609650878",
+        "selected": "W2609650878",
+        "reads_remaining": 3
+      }
+    },
+    {
+      "step": 19,
+      "gap": "assumptions failure in policy gradient methods",
+      "picked": "W2786303200",
+      "title": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+      "bank_size_before": 12,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048",
+        "W2609650878"
+      ],
+      "shortlist": [
+        {
+          "id": "W2786303200",
+          "score": 0.04568764568764569,
+          "ranks": {
+            "question": 6,
+            "gap": 5
+          }
+        },
+        {
+          "id": "W4221157223",
+          "score": 0.03911753800519095,
+          "ranks": {
+            "question": 27,
+            "gap": 2
+          }
+        }
+      ],
+      "evidence_ids": [
+        13,
+        14
+      ],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2786303200",
+          "W4221157223"
+        ],
+        "presented_order": [
+          "W4221157223",
+          "W2786303200"
+        ],
+        "candidates": [
+          {
+            "paper": "W4221157223",
+            "title": "On the Convergence Rates of Policy Gradient Methods",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6845,
+              "closest_anchor": "Equivalence Between Policy Gradients and Soft Q-Learning",
+              "similarity_to_prior_evidence": 0.9156
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9403,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9403
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.8692,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.8692
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9597,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9597
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.5666,
+              "closest_anchor": "Equivalence Between Policy Gradients and Soft Q-Learning",
+              "similarity_to_prior_evidence": 0.5666
+            }
+          },
+          {
+            "paper": "W2786303200",
+            "title": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6485,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9429
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9683,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9683
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9586,
+              "closest_anchor": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+              "similarity_to_prior_evidence": 0.9586
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9906,
+              "closest_anchor": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9906
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.7174,
+              "closest_anchor": "Equivalence Between Policy Gradients and Soft Q-Learning",
+              "similarity_to_prior_evidence": 0.7174
+            }
+          }
+        ],
+        "embedding_top": "W2786303200",
+        "selected": "W2786303200",
+        "reads_remaining": 2
+      }
+    },
+    {
+      "step": 20,
+      "gap": "assumptions failure in policy gradient methods",
+      "picked": "W2736601468",
+      "title": "Proximal Policy Optimization Algorithms",
+      "bank_size_before": 14,
+      "selection": {
+        "mode": "copy-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2896757914",
+        "W1828859704",
+        "W2773092701",
+        "W2256553158",
+        "W1613782521",
+        "W2900677074",
+        "W2994709386",
+        "W3009584650",
+        "W3170059879",
+        "W4287714048",
+        "W2609650878",
+        "W2786303200"
+      ],
+      "shortlist": [
+        {
+          "id": "W2736601468",
+          "score": 0.029631255487269532,
+          "ranks": {
+            "gap": 7,
+            "citation": 8
+          }
+        },
+        {
+          "id": "W4221157223",
+          "score": 0.03938484621155289,
+          "ranks": {
+            "question": 26,
+            "gap": 2
+          }
+        },
+        {
+          "id": "W4313485037",
+          "score": 0.02702702702702703,
+          "ranks": {
+            "question": 14
+          }
+        },
+        {
+          "id": "W2889291212",
+          "score": 0.025974025974025976,
+          "ranks": {
+            "question": 17
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "copy",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4221157223",
+          "W2736601468",
+          "W4313485037",
+          "W2889291212"
+        ],
+        "presented_order": [
+          "W4313485037",
+          "W4221157223",
+          "W2889291212",
+          "W2736601468"
+        ],
+        "candidates": [
+          {
+            "paper": "W4313485037",
+            "title": "Machine Learning for Fast, Quantum Mechanics-Based Approximation of Drug Lipophilicity",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5545,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9084
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.7147,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.5924
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.6237,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": 0.6237
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.8279,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.7694
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.1277,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.0893
+            }
+          },
+          {
+            "paper": "W4221157223",
+            "title": "On the Convergence Rates of Policy Gradient Methods",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6845,
+              "closest_anchor": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+              "similarity_to_prior_evidence": 0.9366
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9403,
+              "closest_anchor": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9403
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.8877,
+              "closest_anchor": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+              "similarity_to_prior_evidence": 0.8877
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9624,
+              "closest_anchor": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+              "similarity_to_prior_evidence": 0.9624
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.5666,
+              "closest_anchor": "Equivalence Between Policy Gradients and Soft Q-Learning",
+              "similarity_to_prior_evidence": 0.5666
+            }
+          },
+          {
+            "paper": "W2889291212",
+            "title": "Overcoming systematic errors caused by log-transformation of normalized single-cell RNA sequencing data",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6145,
+              "closest_anchor": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+              "similarity_to_prior_evidence": 0.8979
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.5496,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.3845
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.4583,
+              "closest_anchor": "A general pharmacodynamic interaction model identifies perpetrators and victims in drug interactions",
+              "similarity_to_prior_evidence": 0.3372
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.6625,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": 0.6625
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.0387,
+              "closest_anchor": "Realizing private and practical pharmacological collaboration",
+              "similarity_to_prior_evidence": 0.0387
+            }
+          },
+          {
+            "paper": "W2736601468",
+            "title": "Proximal Policy Optimization Algorithms",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6626,
+              "closest_anchor": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+              "similarity_to_prior_evidence": 0.9346
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9469,
+              "closest_anchor": "Equivalence Between Policy Gradients and Soft Q-Learning",
+              "similarity_to_prior_evidence": 0.9469
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9254,
+              "closest_anchor": "Equivalence Between Policy Gradients and Soft Q-Learning",
+              "similarity_to_prior_evidence": 0.9254
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9778,
+              "closest_anchor": "Hyperparameter Selection for Offline Reinforcement Learning",
+              "similarity_to_prior_evidence": 0.9778
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.738,
+              "closest_anchor": "Equivalence Between Policy Gradients and Soft Q-Learning",
+              "similarity_to_prior_evidence": 0.738
+            }
+          }
+        ],
+        "embedding_top": "W2736601468",
+        "selected": "W2736601468",
+        "reads_remaining": 1
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W2900677074",
+      "title": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+      "abstract_sha256": "2c8712425f5e6296713a63b456f9c8a2558991cfacbddf2ba1f755a730bc167d",
+      "start": 704,
+      "end": 828,
+      "excerpt": "It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.",
+      "facet": "short topic",
+      "claim": "Counterfactual evaluation of arbitrary policies on individual off-policy episodes",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W2900677074",
+      "title": "Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search",
+      "abstract_sha256": "2c8712425f5e6296713a63b456f9c8a2558991cfacbddf2ba1f755a730bc167d",
+      "start": 954,
+      "end": 1173,
+      "excerpt": "In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.",
+      "facet": "short topic",
+      "claim": "Importance Sampling based off-policy algorithms",
+      "qualifier": "",
+      "relation": "conflicts"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W2994709386",
+      "title": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+      "abstract_sha256": "4524adf684c0e97c4ecff6a97e45b2c68d334c64ae646da4b6b630750b13434c",
+      "start": 978,
+      "end": 1154,
+      "excerpt": "On the one hand, this shows why the curse necessarily plagues standard estimators: they work even in non-Markov models and therefore must be limited by the corresponding bound.",
+      "facet": "short topic",
+      "claim": "standard estimators are limited by the curse of horizon",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 4,
+      "paper_id": "W2994709386",
+      "title": "Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning",
+      "abstract_sha256": "4524adf684c0e97c4ecff6a97e45b2c68d334c64ae646da4b6b630750b13434c",
+      "start": 1155,
+      "end": 1359,
+      "excerpt": "On the other hand, greater efficiency is possible in certain Markovian models, and they give the first estimator achieving these much lower efficiency bounds in infinite-horizon Markov decision processes.",
+      "facet": "short topic",
+      "claim": "certain Markovian models allow for greater efficiency",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 5,
+      "paper_id": "W3009584650",
+      "title": "An Optimistic Perspective on Offline Reinforcement Learning",
+      "abstract_sha256": "e1779f2ef67530e0000ccb5c2f5b70ae1e4b41338d8428da9b584114ad0e5e20",
+      "start": 434,
+      "end": 658,
+      "excerpt": "To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.",
+      "facet": "short topic",
+      "claim": "Random Ensemble Mixture (REM) is a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.",
+      "qualifier": " ",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 6,
+      "paper_id": "W3009584650",
+      "title": "An Optimistic Perspective on Offline Reinforcement Learning",
+      "abstract_sha256": "e1779f2ef67530e0000ccb5c2f5b70ae1e4b41338d8428da9b584114ad0e5e20",
+      "start": 659,
+      "end": 735,
+      "excerpt": "Offline REM trained on the DQN replay dataset surpasses strong RL baselines.",
+      "facet": "short topic",
+      "claim": "Offline REM trained on the DQN replay dataset surpasses strong RL baselines.",
+      "qualifier": " ",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 7,
+      "paper_id": "W3170059879",
+      "title": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+      "abstract_sha256": "f83292b4ae95af0fdc7856ccd4fcc231ca7404769fb5e2ee6bb347e18fbe94df",
+      "start": 428,
+      "end": 605,
+      "excerpt": "We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.",
+      "facet": "short topic",
+      "claim": "UWAC detects OOD state-action pairs and down-weights their contribution in the training objectives",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 8,
+      "paper_id": "W3170059879",
+      "title": "Uncertainty Weighted Actor-Critic for Offline Reinforcement Learning",
+      "abstract_sha256": "f83292b4ae95af0fdc7856ccd4fcc231ca7404769fb5e2ee6bb347e18fbe94df",
+      "start": 606,
+      "end": 771,
+      "excerpt": "Implementation-wise, we adopt a practical and effective dropout-based uncertainty estimation method that introduces very little overhead over existing RL algorithms.",
+      "facet": "short topic",
+      "claim": "UWAC down-weights the contribution of OOD state-action pairs",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 9,
+      "paper_id": "W4287714048",
+      "title": "Hyperparameter Selection for Offline Reinforcement Learning",
+      "abstract_sha256": "28c6c0c0520236708b2b8ff524bb8784352572c56804409bf3f312f51bf53a95",
+      "start": 136,
+      "end": 318,
+      "excerpt": "However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.",
+      "facet": "short topic",
+      "claim": "existing hyperparameter selection methods for offline RL break the offline assumption",
+      "qualifier": "evaluating policies corresponding to each hyperparameter setting in the environment",
+      "relation": "conflicts"
+    },
+    {
+      "evidence_id": 10,
+      "paper_id": "W4287714048",
+      "title": "Hyperparameter Selection for Offline Reinforcement Learning",
+      "abstract_sha256": "28c6c0c0520236708b2b8ff524bb8784352572c56804409bf3f312f51bf53a95",
+      "start": 625,
+      "end": 1062,
+      "excerpt": "Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.",
+      "facet": "short topic",
+      "claim": "offline RL algorithms are not robust to hyperparameter choices",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 11,
+      "paper_id": "W2609650878",
+      "title": "Equivalence Between Policy Gradients and Soft Q-Learning",
+      "abstract_sha256": "9e8ac318a957291eb63ea7e88859f02f625caf36c66ebee6c2494b8cc6ad5fca",
+      "start": 316,
+      "end": 674,
+      "excerpt": "A partial explanation may be that $Q$-learning methods are secretly implementing policy gradient updates: we show that there is a precise equivalence between $Q$-learning and policy gradient methods in the setting of entropy-regularized reinforcement learning, that \"soft\" (entropy-regularized) $Q$-learning is exactly equivalent to a policy gradient method.",
+      "facet": "short topic",
+      "claim": "soft Q-learning is exactly equivalent to a policy gradient method",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 12,
+      "paper_id": "W2609650878",
+      "title": "Equivalence Between Policy Gradients and Soft Q-Learning",
+      "abstract_sha256": "9e8ac318a957291eb63ea7e88859f02f625caf36c66ebee6c2494b8cc6ad5fca",
+      "start": 981,
+      "end": 1197,
+      "excerpt": "We also show that the equivalence holds in practical settings by constructing a $Q$-learning method that closely matches the learning dynamics of A3C without using a target network or $ε$-greedy exploration schedule.",
+      "facet": "short topic",
+      "claim": "there is a connection between $Q$-learning methods and natural policy gradient methods",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 13,
+      "paper_id": "W2786303200",
+      "title": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+      "abstract_sha256": "c5b0cc85104d7fd6a6b8f93d76e25399155e16531deeec30fb0160aed31d4925",
+      "start": 0,
+      "end": 134,
+      "excerpt": "Policy gradient methods have enjoyed great success in deep reinforcement learning but suffer from high variance of gradient estimates.",
+      "facet": "short topic",
+      "claim": "Policy gradient methods suffer from high variance of gradient estimates",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 14,
+      "paper_id": "W2786303200",
+      "title": "Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines",
+      "abstract_sha256": "c5b0cc85104d7fd6a6b8f93d76e25399155e16531deeec30fb0160aed31d4925",
+      "start": 135,
+      "end": 254,
+      "excerpt": "The high variance problem is particularly exasperated in problems with long horizons or high-dimensional action spaces.",
+      "facet": "short topic",
+      "claim": "The high variance problem is particularly exasperated in problems with long horizons or high-dimensional action spaces",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {
+    "5": {
+      "findings": [
+        {
+          "text": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.”",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare CF-GPS with standard estimators, measuring better use of experience data.",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Compare Double Reinforcement Learning with standard estimators, measuring greater efficiency.",
+          "refs": [
+            3,
+            4
+          ]
+        }
+      ],
+      "limitations": [
+        "What specific assumptions can fail in the context of using structural causal models for counterfactual evaluation?",
+        "How does the efficiency of Double Reinforcement Learning compare to standard estimators in infinite-horizon Markov decision processes?"
+      ]
+    },
+    "10": {
+      "findings": [
+        {
+          "text": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.”",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare Uncertainty Weighted Actor-Critic (UWAC) with standard estimators, measuring detect OOD state-action pairs and down-weight their contribution in the training objectives.",
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "text": "Compare Random Ensemble Mixture (REM) with strong RL baselines, measuring surpass strong RL baselines.",
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ],
+      "limitations": [
+        "What are the specific assumptions that can fail in the estimators discussed?",
+        "How do the proposed methods in REM and UWAC enhance robustness to hyperparameter choices?"
+      ]
+    },
+    "15": {
+      "findings": [
+        {
+          "text": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.”",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare Uncertainty Weighted Actor-Critic (UWAC) with standard estimators, measuring detect OOD state-action pairs and down-weight their contribution in the training objectives.",
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "text": "Compare Random Ensemble Mixture (REM) with strong RL baselines, measuring surpass strong RL baselines.",
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ],
+      "limitations": [
+        "What are the specific assumptions that can fail in the estimators discussed?",
+        "How do the proposed methods in REM and UWAC enhance robustness to hyperparameter choices?"
+      ]
+    },
+    "20": {
+      "findings": [
+        {
+          "text": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.”",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "“However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.”",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "text": "“Policy gradient methods have enjoyed great success in deep reinforcement learning but suffer from high variance of gradient estimates.”",
+          "refs": [
+            13
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare Uncertainty Weighted Actor-Critic (UWAC) with existing hyperparameter selection methods, measuring reliably rank policies across hyperparameter choices, and choose policies which are close to the best policy in the set.",
+          "refs": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "text": "Compare Random Ensemble Mixture (REM) with strong RL baselines, measuring surpass strong RL baselines.",
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ],
+      "limitations": [
+        "What are the specific assumptions that can fail when using Importance Sampling for off-policy evaluation?",
+        "How does the high variance problem in policy gradient methods affect the performance in problems with long horizons or high-dimensional action spaces?"
+      ]
+    }
+  },
+  "tokens": 55662,
+  "stop_reason": "read budget",
+  "answer": {
+    "findings": [
+      {
+        "text": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“In contrast to off-policy algorithms based on Importance Sampling which re-weight data, CF-GPS leverages a model to explicitly consider alternative outcomes, allowing the algorithm to make better use of experience data.”",
+        "refs": [
+          2
+        ]
+      },
+      {
+        "text": "“However, existing hyperparameter selection methods for offline RL break the offline assumption by evaluating policies corresponding to each hyperparameter setting in the environment.”",
+        "refs": [
+          9
+        ]
+      },
+      {
+        "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+        "refs": [
+          10
+        ]
+      },
+      {
+        "text": "“Policy gradient methods have enjoyed great success in deep reinforcement learning but suffer from high variance of gradient estimates.”",
+        "refs": [
+          13
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "text": "Compare Uncertainty Weighted Actor-Critic (UWAC) with existing hyperparameter selection methods, measuring reliably rank policies across hyperparameter choices, and choose policies which are close to the best policy in the set.",
+        "refs": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "text": "Compare Random Ensemble Mixture (REM) with strong RL baselines, measuring surpass strong RL baselines.",
+        "refs": [
+          5,
+          6
+        ]
+      }
+    ],
+    "limitations": [
+      "What are the specific assumptions that can fail when using Importance Sampling for off-policy evaluation?",
+      "How does the high variance problem in policy gradient methods affect the performance in problems with long horizons or high-dimensional action spaces?"
+    ]
+  }
+}

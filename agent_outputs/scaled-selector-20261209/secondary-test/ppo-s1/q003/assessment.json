@@ -1,0 +1,338 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we advance the concept of end-to-end learning of optical flow and make it work really well.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we advance the concept of end-to-end learning of optical flow and make it work really well.\"",
+      "reason": "The excerpt mentions advancing the concept of end-to-end learning of optical flow, but does not specify any techniques or methods used to estimate optical flow in occluded regions.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Specifically, we first propose an optical flow reconstruction network (OFRnet) to infer HR optical flows in a coarse-to-fine manner.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Specifically, we first propose an optical flow reconstruction network (OFRnet) to infer HR optical flows in a coarse-to-fine manner.",
+      "reason": "The excerpt directly states that the OFRnet network is used to infer high-resolution optical flows in a coarse-to-fine manner, which addresses the technique for estimating optical flow in occluded regions.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "optical flow reconstruction network (OFRnet) to infer HR optical flows in a coarse-to-fine manner",
+          "margin": -4.908056735992432,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Comparing to LiteFlowNet [3] , LiteFlowNet2 improves the optical flow accuracy on Sintel Clean by 23.3 percent, Sintel Final by 12.8 percent, KITTI 2012 by 19.6 percent, and KITTI 2015 by 18.8 percent, while being 2.2 times faster.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "Comparing to LiteFlowNet [3] , LiteFlowNet2 improves the optical flow accuracy on Sintel Clean by 23.3 percent, Sintel Final by 12.8 percent, KITTI 2012 by 19.6 percent, and KITTI 2015 by 18.8 percent, while being 2.2 times faster.",
+      "reason": "The excerpt directly states that LiteFlowNet2 improves optical flow accuracy on various datasets, which implies techniques for estimating optical flow in occluded regions.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "LiteFlowNet2",
+          "margin": -1.8615407943725586,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we advance the concept of end-to-end learning of optical flow and make it work really well.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper 'FlowNet 2.0: Evolution of Optical Flow Estimation with Deep Networks' directly supports the claim by stating that the authors advance the concept of end-to-end learning of optical flow and make it work well."
+      },
+      {
+        "text": "“Specifically, we first propose an optical flow reconstruction network (OFRnet) to infer HR optical flows in a coarse-to-fine manner.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that an optical flow reconstruction network (OFRnet) is proposed to infer high-resolution (HR) optical flows in a coarse-to-fine manner."
+      },
+      {
+        "text": "“Comparing to LiteFlowNet [3] , LiteFlowNet2 improves the optical flow accuracy on Sintel Clean by 23.3 percent, Sintel Final by 12.8 percent, KITTI 2012 by 19.6 percent, and KITTI 2015 by 18.8 percent, while being 2.2 times faster.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same comparative accuracy improvements and speed increase for LiteFlowNet2 compared to LiteFlowNet [3] as stated in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare OFRnet with approximate nearest neighbor fields, measuring accuracy of optical flow estimation in a coarse-to-fine manner.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method of comparing OFRnet with approximate nearest neighbor fields, measuring accuracy in a coarse-to-fine manner.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare LiteFlowNet2 with LiteFlowNet, measuring improvement in optical flow accuracy on Sintel Clean, Sintel Final, KITTI 2012, and KITTI 2015 datasets.",
+        "basis": "The proposal draws on the comparison of LiteFlowNet2 with LiteFlowNet, which is mentioned in the sources.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      17
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Optical Flow Estimation and Video Super-Resolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Real-Time Traffic Flow Parameter Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Optical Flow Estimation using Convolutional Neural Networks (CNNs)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Optical Flow and Video Quality Assessment",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Optical Flow and Motion Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Video Frame Interpolation and Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Optical Flow Estimation and Video Denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Optical Flow Estimation and Video Summarization",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Optical Flow and Stereo Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Computer Vision and Video Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which techniques estimate optical flow in regions that become occluded between video frames?",
+  "index": 3,
+  "family": "visual-correspondence",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

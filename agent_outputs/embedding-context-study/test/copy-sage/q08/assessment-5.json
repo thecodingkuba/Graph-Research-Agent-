@@ -1,0 +1,150 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.",
+      "reason": "The excerpt directly supports the finding by stating that the researchers developed an image analysis pipeline to address the challenge of linking individual cells over time, even when objects overlap or divide.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "robust lineage reconstruction",
+          "margin": -3.2833526134490967,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Our theoretical results motivate new experimental methods for decomposing protein noise levels from synchronized and asynchronized single-cell expression data.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"Our theoretical results motivate new experimental methods for decomposing protein noise levels from synchronized and asynchronized single-cell expression data.\"",
+      "reason": "The excerpt directly supports the finding by stating that theoretical results motivate new experimental methods for analyzing protein noise levels in single-cell expression data, which is relevant to the question of linking individual cells over time.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the development of an image analysis pipeline for robust lineage reconstruction, which addresses the challenge of linking individual cells over time when objects overlap or divide."
+      },
+      {
+        "text": "“Our theoretical results motivate new experimental methods for decomposing protein noise levels from synchronized and asynchronized single-cell expression data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning new experimental methods for decomposing protein noise levels from single-cell expression data, which is relevant to the question of how microscopy pipelines link individual cells over time."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare developing an image analysis pipeline with enhanced microfluidic cell-culture device, measuring robust lineage reconstruction of individual cells over time when objects overlap or divide.",
+        "basis": "The proposed experiment draws on the results from the source text, which mentions enhancing a microfluidic cell-culture device and developing an image analysis pipeline for robust lineage reconstruction. This suggests that the proposed experiment is,",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare decomposing protein noise levels with synchronized and asynchronized single-cell expression data, measuring understanding intercellular variability in protein levels from stochastic expression and noisy cell cycle processes.",
+        "basis": "The proposal draws on the theoretical results from the source text, suggesting a method to compare decomposing protein noise levels with single-cell expression data.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Microscopy and Cell Division",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "microscopy and cell tracking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cell tracking and lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Embryonic Development and Cell Dynamics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and lineage reconstruction",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

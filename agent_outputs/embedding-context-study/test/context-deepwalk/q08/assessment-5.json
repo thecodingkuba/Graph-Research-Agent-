@@ -1,0 +1,148 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.",
+      "reason": "The excerpt directly supports the finding by stating that the researchers developed an image analysis pipeline to address the challenge of linking individual cells over time, even when objects overlap or divide.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "robust lineage reconstruction",
+          "margin": -3.2833526134490967,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This paper presents a method for segmentation of clustered partially overlapping objects with a shape that can be approximated using an ellipse.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"This paper presents a method for segmentation of clustered partially overlapping objects with a shape that can be approximated using an ellipse.\"",
+      "reason": "The excerpt directly supports the finding by stating that the paper presents a method for segmentation of objects that are partially overlapping and can be approximated as ellipses, which is relevant to linking individual cells over time when objects overlap.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the development of an image analysis pipeline for robust lineage reconstruction, which addresses the challenge of linking individual cells over time when objects overlap or divide."
+      },
+      {
+        "text": "“This paper presents a method for segmentation of clustered partially overlapping objects with a shape that can be approximated using an ellipse.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the paper presents a method for segmentation of clustered partially overlapping objects, which can be approximated using an ellipse. This directly addresses the question of how microscopy pipelines can handle overlapping or dividing objects."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare develop an image analysis pipeline with enhanced microfluidic cell-culture device, measuring robust lineage reconstruction of coccoid cyanobacterial cells over time.",
+        "basis": "The proposed experiment draws on the results from the source text, which mentions enhancing a microfluidic cell-culture device and developing an image analysis pipeline for lineage reconstruction. This suggests that the proposed experiment is based, ",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare segmentation of clustered partially overlapping objects with silhouette images, measuring segmentation of overlapping elliptical objects.",
+        "basis": "The proposed experiment draws on the source text's method for segmentation of clustered partially overlapping objects, which can be applied to the problem of linking individual cells over time, especially when objects overlap or divide.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Microscopy and Cell Division",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Processing and Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Segmentation and Microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell tracking",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

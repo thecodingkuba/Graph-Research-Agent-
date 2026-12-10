@@ -1,0 +1,401 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.",
+      "reason": "The excerpt directly supports the finding by describing how the bi-LSTM combines measurements from wearable sensors and radar data, including both soft and hard fusion methods.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "soft feature fusion",
+          "margin": 1.4250699281692505,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.",
+      "reason": "The excerpt directly supports the finding by describing a novel hybrid fusion scheme that combines soft and hard fusion to achieve high accuracy in identifying activities and fall events.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "hybrid fusion scheme is then proposed to combine soft and hard fusion",
+          "margin": -1.4524681568145752,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Our results show that the framework can be applied to homogeneous sensor modalities, but can also fuse multimodal sensors to improve performance.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "Our results show that the framework can be applied to homogeneous sensor modalities, but can also fuse multimodal sensors to improve performance.",
+      "reason": "The excerpt directly supports the finding by stating that the framework can improve performance by fusing multimodal sensors, addressing the need for combining measurements from unreliable or missing sensors.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "improve performance",
+          "margin": -1.4380295276641846,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This system leverages the complementary characteristics of LiDAR and visual data to capture the geometric structures of large-scale 3D scenes and restore their visual surface information with high fidelity.”",
+      "refs": [
+        21
+      ],
+      "direct": false,
+      "witness": "This system leverages the complementary characteristics of LiDAR and visual data to capture the geometric structures of large-scale 3D scenes and restore their visual surface information with high fidelity.",
+      "reason": "The excerpt directly addresses how multimodal models (LiDAR and visual data) combine measurements to capture geometric structures and restore visual surface information, even when one sensor is unreliable or missing.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "leverages the complementary characteristics of LiDAR and visual data",
+          "margin": -3.0899813175201416,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“After summarizing the basic idea of SLAM and the necessity of multi-sensor fusion, this paper introduces the basic principles and recent work of multi-sensor fusion in detail from four aspects based on the types of fused sensors and data coupling methods.”",
+      "refs": [
+        23
+      ],
+      "direct": false,
+      "witness": "After summarizing the basic idea of SLAM and the necessity of multi-sensor fusion, this paper introduces the basic principles and recent work of multi-sensor fusion in detail from four aspects based on the types of fused sensors and data coupling methods.",
+      "reason": "The excerpt directly supports the finding by explaining the detailed aspects of multi-sensor fusion based on the types of fused sensors and data coupling methods, which is relevant to how multimodal models combine measurements when one sensor is unreliable or/",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "multi-sensor fusion",
+          "margin": -2.2909457683563232,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is consistent with the claim about soft feature fusion."
+      },
+      {
+        "text": "“A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a novel hybrid fusion scheme is proposed to combine soft and hard fusion, achieving approximately 96% accuracy in identifying continuous activities and fall events, which is relevant to the question of how multimodal models handle unreliable or missing sensor data"
+      },
+      {
+        "text": "“Our results show that the framework can be applied to homogeneous sensor modalities, but can also fuse multimodal sensors to improve performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the framework can be applied to homogeneous sensor modalities and also fuse multimodal sensors to improve performance."
+      },
+      {
+        "text": "“This system leverages the complementary characteristics of LiDAR and visual data to capture the geometric structures of large-scale 3D scenes and restore their visual surface information with high fidelity.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of LiDAR and visual data to capture geometric structures and restore visual surface information, which is relevant to the question of how multimodal models combine measurements when one sensor is unreliable or missing."
+      },
+      {
+        "text": "“After summarizing the basic idea of SLAM and the necessity of multi-sensor fusion, this paper introduces the basic principles and recent work of multi-sensor fusion in detail from four aspects based on the types of fused sensors and data coupling methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by introducing the basic principles and recent work of multi-sensor fusion in detail, which aligns with the claim's mention of four aspects based on the types of fused sensors and data coupling methods."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare sensor fusion with single sensor, measuring improved performance in multimodal sensor systems.",
+        "basis": "The sources provide a basis for the proposed method by discussing sensor fusion and multimodal systems, but they do not specifically compare sensor fusion with single sensor or measure improved performance in multimodal sensor systems. The sources do",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare ensemble model with single sensor, measuring improved classification performance.",
+        "basis": "The sources provide a basis for the proposed method, as they discuss the use of ensemble models and sensor fusion to improve classification performance.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Multimodal Sensor Fusion and Data Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Human Action Recognition and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "missing data imputation and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Multimodal sensor data and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "underwater robotics and sensor fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "LiDAR, Inertial Measurement, and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "multi-sensor fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Anomaly Detection and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Simultaneous State Initialization and Gyroscope Bias Calibration in Visual Inertial Aided Navigation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "LiDAR-Inertial-Visual Fusion for Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "multi-sensor fusion and SLAM systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Human Skeleton Tracking and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Multimodal Models and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Robust Vision-Based Relative-Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Multimodal Data Fusion and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Clinical Data and Missing Data Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Visual SLAM and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the combination of different sensor modalities affect the robustness of multimodal sensor fusion systems?",
+      "What are the specific advantages of using LiDAR and visual sensors in multimodal SLAM systems compared to using only one type of sensor?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

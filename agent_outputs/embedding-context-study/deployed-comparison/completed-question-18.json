@@ -1,0 +1,358 @@
+[
+  [
+    {
+      "family": "inverse-rendering",
+      "arm": "ppo",
+      "query_index": 18,
+      "reads": 20,
+      "seconds": 720.9760425420245,
+      "tokens": 53167,
+      "stop": "read budget"
+    },
+    {
+      "family": "inverse-rendering",
+      "arm": "gnn",
+      "query_index": 18,
+      "reads": 20,
+      "seconds": 690.6085257499944,
+      "tokens": 54869,
+      "stop": "read budget"
+    }
+  ],
+  [
+    [
+      {
+        "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# Which approaches infer material and illumination properties from observed images of a scene?\n\n## Open questions\n\n- No supporting excerpt was found within the reading budget.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 18,
+        "arm": "ppo",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# Which approaches infer material and illumination properties from observed images of a scene?\n\n## Findings\n\n“Most existing Retinex-based methods have carefully designed hand-crafted constraints and parameters for this highly ill-posed decomposition, which may be limited by model capacity when applied in various scenes.” [W2887817889](https://openalex.org/W2887817889)\n\n“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.” [W2887817889](https://openalex.org/W2887817889)\n\n## Research directions\n\nCompare Deep Retinex Decomposition with Hand-crafted constraints, measuring Improved material and illumination property inference. [W2887817889](https://openalex.org/W2887817889)\n\n## Open questions\n\n- What are the limitations of the consistent reflectance constraint in the Deep Retinex Decomposition method?\n- How does the smoothness of illumination constraint affect the performance of material and illumination property inference?\n\n## Source excerpts\n\n**1. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> Most existing Retinex-based methods have carefully designed hand-crafted constraints and parameters for this highly ill-posed decomposition, which may be limited by model capacity when applied in various scenes.\n\n**2. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Most existing Retinex-based methods have carefully designed hand-crafted constraints and parameters for this highly ill-posed decomposition, which may be limited by model capacity when applied in various scenes.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 18,
+        "arm": "ppo",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# Which approaches infer material and illumination properties from observed images of a scene?\n\n## Findings\n\n“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.” [W2887817889](https://openalex.org/W2887817889)\n\n“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.” [W2566376500](https://openalex.org/W2566376500)\n\n## Research directions\n\nCompare LIME with normal-light images, measuring enhanced illumination estimation accuracy. [W2566376500](https://openalex.org/W2566376500)\n\nCompare STAR with normal-light images, measuring improved structure and texture separation. [W3011440129](https://openalex.org/W3011440129)\n\n## Open questions\n\n- What is the effect of varying the exponent γ in the STAR model on illumination map estimation accuracy?\n- How does the LIME method compare to other low-light image enhancement techniques in terms of computational efficiency?\n\n## Source excerpts\n\n**1. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> Most existing Retinex-based methods have carefully designed hand-crafted constraints and parameters for this highly ill-posed decomposition, which may be limited by model capacity when applied in various scenes.\n\n**2. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.\n\n**3. [LIME: Low-Light Image Enhancement via Illumination Map Estimation](https://openalex.org/W2566376500)**\n\n> In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.\n\n**4. [LIME: Low-Light Image Enhancement via Illumination Map Estimation](https://openalex.org/W2566376500)**\n\n> More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.\n\n**5. [STAR: A Structure and Texture Aware Retinex Model](https://openalex.org/W3011440129)**\n\n> In this paper, we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map.\n\n**6. [STAR: A Structure and Texture Aware Retinex Model](https://openalex.org/W3011440129)**\n\n> The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.\n\n**7. [A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation](https://openalex.org/W1640745651)**\n\n> A maximum a posteriori (MAP) formulation is employed with priors of both illumination and reflectance.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+            "cited_evidence": [
+              4
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 18,
+        "arm": "ppo",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# Which approaches infer material and illumination properties from observed images of a scene?\n\n## Findings\n\n“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.” [W2887817889](https://openalex.org/W2887817889)\n\n“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.” [W2566376500](https://openalex.org/W2566376500)\n\n“The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.” [W3011440129](https://openalex.org/W3011440129)\n\n“A maximum a posteriori (MAP) formulation is employed with priors of both illumination and reflectance.” [W1640745651](https://openalex.org/W1640745651)\n\n“In our design, we develop a U-Net for SISR (SRU) to reconstruct super- resolution (SR) images from coarse to fine, effectively suppressing noise and absorbing illuminance information.” [W4288071427](https://openalex.org/W4288071427)\n\n## Research directions\n\nCompare A maximum a posteriori (MAP) formulation with other methods, measuring simultaneous illumination and reflectance estimation. [W1640745651](https://openalex.org/W1640745651)\n\nCompare U-Net for SISR with cross-fusion U-Net, measuring anti-illumination image super-resolution. [W4288071427](https://openalex.org/W4288071427)\n\n## Open questions\n\n- What are the specific priors used in the MAP formulation for image enhancement?\n- How does the Advanced Fusion Block (AFB) in the cross-fusion U-Net improve the anti-illumination image super-resolution?\n\n## Source excerpts\n\n**1. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> Most existing Retinex-based methods have carefully designed hand-crafted constraints and parameters for this highly ill-posed decomposition, which may be limited by model capacity when applied in various scenes.\n\n**2. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.\n\n**3. [LIME: Low-Light Image Enhancement via Illumination Map Estimation](https://openalex.org/W2566376500)**\n\n> In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.\n\n**4. [LIME: Low-Light Image Enhancement via Illumination Map Estimation](https://openalex.org/W2566376500)**\n\n> More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.\n\n**5. [STAR: A Structure and Texture Aware Retinex Model](https://openalex.org/W3011440129)**\n\n> In this paper, we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map.\n\n**6. [STAR: A Structure and Texture Aware Retinex Model](https://openalex.org/W3011440129)**\n\n> The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.\n\n**7. [A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation](https://openalex.org/W1640745651)**\n\n> A maximum a posteriori (MAP) formulation is employed with priors of both illumination and reflectance.\n\n**8. [Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution](https://openalex.org/W4288071427)**\n\n> In our design, we develop a U-Net for SISR (SRU) to reconstruct super- resolution (SR) images from coarse to fine, effectively suppressing noise and absorbing illuminance information.\n\n**9. [Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution](https://openalex.org/W4288071427)**\n\n> Further, aiming at efficiently utilizing key features and avoiding light interference, an Advanced Fusion Block (AFB) is developed to cross-fuse low-resolution features, reconstructed features and illuminance features in pairs.\n\n**10. [Eulerian video magnification and analysis](https://openalex.org/W2566335221)**\n\n> In addition, these small changes can be quantitatively analyzed and used to recover sounds from vibrations in distant objects, characterize material properties, and remotely measure a person's pulse.\n\n**11. [A Bio-Inspired Multi-Exposure Fusion Framework for Low-light Image Enhancement](https://openalex.org/W2767030724)**\n\n> Inspired by human visual system, we design a multi-exposure fusion framework for low-light image enhancement.\n\n**12. [A Bio-Inspired Multi-Exposure Fusion Framework for Low-light Image Enhancement](https://openalex.org/W2767030724)**\n\n> Next, we find the best exposure ratio so that the synthetic image is well-exposed in the regions where the original image is under-exposed.\n\n**13. [Blind Hyperspectral Unmixing Using an Extended Linear Mixing Model to Address Spectral Variability](https://openalex.org/W4319993469)**\n\n> It can be formulated as a source separation problem, whose goal is to recover the spectral signatures of the materials present in the observed scene (called endmembers) as well as their relative proportions (called fractional abundances), and this for every pixel in the image.\n\n**14. [Blind Hyperspectral Unmixing Using an Extended Linear Mixing Model to Address Spectral Variability](https://openalex.org/W4319993469)**\n\n> The results of the proposed algorithm on two different synthetic datasets, including one simulating the effect of topography on the measured reflectance through physical modelling, and on two real data sets, show that the proposed technique outperforms other methods aimed at addressing spectral variability, and can provide an accurate estimation of endmember variability along the scene because of the scaling factors estimation.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+            "cited_evidence": [
+              4
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.”",
+            "cited_evidence": [
+              6
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“A maximum a posteriori (MAP) formulation is employed with priors of both illumination and reflectance.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In our design, we develop a U-Net for SISR (SRU) to reconstruct super- resolution (SR) images from coarse to fine, effectively suppressing noise and absorbing illuminance information.”",
+            "cited_evidence": [
+              8
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 18,
+        "arm": "ppo",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ],
+    [
+      {
+        "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# Which approaches infer material and illumination properties from observed images of a scene?\n\n## Open questions\n\n- No supporting excerpt was found within the reading budget.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 18,
+        "arm": "gnn",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# Which approaches infer material and illumination properties from observed images of a scene?\n\n## Findings\n\n“Most existing Retinex-based methods have carefully designed hand-crafted constraints and parameters for this highly ill-posed decomposition, which may be limited by model capacity when applied in various scenes.” [W2887817889](https://openalex.org/W2887817889)\n\n“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.” [W2887817889](https://openalex.org/W2887817889)\n\n## Research directions\n\nCompare Deep Retinex Decomposition for Low-Light Enhancement with Hand-crafted constraints, measuring Improved illumination and reflectance estimation in various scenes. [W2887817889](https://openalex.org/W2887817889)\n\nCompare LIME: Low-Light Image Enhancement via Illumination Map Estimation with Individual pixel illumination estimation, measuring Enhanced low-light images with accurate illumination maps. [W2566376500](https://openalex.org/W2566376500)\n\n## Open questions\n\n- What is the impact of varying the exponent γ in the STAR model on the quality of the generated structure and texture maps?\n- How does the Deep Retinex Decomposition method compare to LIME in terms of computational efficiency and memory usage?\n\n## Source excerpts\n\n**1. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> Most existing Retinex-based methods have carefully designed hand-crafted constraints and parameters for this highly ill-posed decomposition, which may be limited by model capacity when applied in various scenes.\n\n**2. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.\n\n**3. [LIME: Low-Light Image Enhancement via Illumination Map Estimation](https://openalex.org/W2566376500)**\n\n> In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.\n\n**4. [LIME: Low-Light Image Enhancement via Illumination Map Estimation](https://openalex.org/W2566376500)**\n\n> More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.\n\n**5. [STAR: A Structure and Texture Aware Retinex Model](https://openalex.org/W3011440129)**\n\n> In this paper, we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map.\n\n**6. [STAR: A Structure and Texture Aware Retinex Model](https://openalex.org/W3011440129)**\n\n> The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Most existing Retinex-based methods have carefully designed hand-crafted constraints and parameters for this highly ill-posed decomposition, which may be limited by model capacity when applied in various scenes.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 18,
+        "arm": "gnn",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# Which approaches infer material and illumination properties from observed images of a scene?\n\n## Findings\n\n“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.” [W2887817889](https://openalex.org/W2887817889)\n\n“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.” [W2566376500](https://openalex.org/W2566376500)\n\n“The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.” [W3011440129](https://openalex.org/W3011440129)\n\n“Furthermore, to effectively suppress noise potentially amplified by the illumination adjustment, we introduce a wavelet-based attention network that efficiently perceives and removes noise in the frequency domain.” [W4386562672](https://openalex.org/W4386562672)\n\n“Specifically, IAT uses attention queries to represent and adjust the ISP-related parameters such as colour correction, gamma correction.” [W4299418106](https://openalex.org/W4299418106)\n\n## Research directions\n\nCompare Multi-scale Attention and Frequency-Domain Optimization with Single-scale illumination adjustment, measuring Improved noise suppression and contrast balance. [W4386562672](https://openalex.org/W4386562672)\n\nCompare Attention queries for ISP-related parameters with Fixed ISP-related parameters, measuring Enhanced colour correction and gamma correction. [W4299418106](https://openalex.org/W4299418106)\n\n## Open questions\n\n- What is the effect of varying the exponent γ in the STAR model on the structure and texture maps?\n- How does the use of wavelet-based attention networks in multi-scale illumination adjustment networks impact the overall image quality?\n\n## Source excerpts\n\n**1. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> Most existing Retinex-based methods have carefully designed hand-crafted constraints and parameters for this highly ill-posed decomposition, which may be limited by model capacity when applied in various scenes.\n\n**2. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.\n\n**3. [LIME: Low-Light Image Enhancement via Illumination Map Estimation](https://openalex.org/W2566376500)**\n\n> In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.\n\n**4. [LIME: Low-Light Image Enhancement via Illumination Map Estimation](https://openalex.org/W2566376500)**\n\n> More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.\n\n**5. [STAR: A Structure and Texture Aware Retinex Model](https://openalex.org/W3011440129)**\n\n> In this paper, we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map.\n\n**6. [STAR: A Structure and Texture Aware Retinex Model](https://openalex.org/W3011440129)**\n\n> The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.\n\n**7. [Low-Light Image Enhancement With Multi-Scale Attention and Frequency-Domain Optimization](https://openalex.org/W4386562672)**\n\n> To address these issues, we first propose a multi-scale illumination adjustment network to balance both global illumination and local contrast.\n\n**8. [Low-Light Image Enhancement With Multi-Scale Attention and Frequency-Domain Optimization](https://openalex.org/W4386562672)**\n\n> Furthermore, to effectively suppress noise potentially amplified by the illumination adjustment, we introduce a wavelet-based attention network that efficiently perceives and removes noise in the frequency domain.\n\n**9. [Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior](https://openalex.org/W4382365354)**\n\n> To this end, we develop an illumination channel sparsity prior (ICSP) guided variational framework for non-uniform illumination underwater image restoration.\n\n**10. [Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior](https://openalex.org/W4382365354)**\n\n> Then according to the Retinex theory, we design a variational model with L0 norm term, constraint term, and gradient term, by integrating the proposed ICSP into an extended underwater image formation model.\n\n**11. [You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction](https://openalex.org/W4299418106)**\n\n> Specifically, IAT uses attention queries to represent and adjust the ISP-related parameters such as colour correction, gamma correction.\n\n**12. [Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution](https://openalex.org/W4288071427)**\n\n> In this paper, we pioneer an anti-illumination approach toward SISR named Light-guided and Cross-fusion U-Net (LCUN), which can simultaneously improve the texture details and lighting of low-resolution images.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+            "cited_evidence": [
+              4
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.”",
+            "cited_evidence": [
+              6
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Furthermore, to effectively suppress noise potentially amplified by the illumination adjustment, we introduce a wavelet-based attention network that efficiently perceives and removes noise in the frequency domain.”",
+            "cited_evidence": [
+              8
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Specifically, IAT uses attention queries to represent and adjust the ISP-related parameters such as colour correction, gamma correction.”",
+            "cited_evidence": [
+              11
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 18,
+        "arm": "gnn",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# Which approaches infer material and illumination properties from observed images of a scene?\n\n## Findings\n\n“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.” [W2887817889](https://openalex.org/W2887817889)\n\n“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.” [W2566376500](https://openalex.org/W2566376500)\n\n## Research directions\n\nCompare Multi-scale Attention and Frequency-Domain Optimization with No specific comparator mentioned, measuring Effective suppression of noise potentially amplified by the illumination adjustment. [W4386562672](https://openalex.org/W4386562672)\n\nCompare Attention Queries with No specific comparator mentioned, measuring Adaptation of light for image enhancement and exposure correction. [W4299418106](https://openalex.org/W4299418106)\n\n## Open questions\n\n- What is the impact of the noise map on the robust Retinex model's performance in enhancing low-light images with noise?\n- How does the multi-scale convolutional network in the multiscale low-light image enhancement network with illumination constraint (MLLEN-IC) improve the model's ability to restore deficient texture information?\n\n## Source excerpts\n\n**1. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> Most existing Retinex-based methods have carefully designed hand-crafted constraints and parameters for this highly ill-posed decomposition, which may be limited by model capacity when applied in various scenes.\n\n**2. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.\n\n**3. [LIME: Low-Light Image Enhancement via Illumination Map Estimation](https://openalex.org/W2566376500)**\n\n> In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.\n\n**4. [LIME: Low-Light Image Enhancement via Illumination Map Estimation](https://openalex.org/W2566376500)**\n\n> More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.\n\n**5. [STAR: A Structure and Texture Aware Retinex Model](https://openalex.org/W3011440129)**\n\n> In this paper, we utilize exponentiated local derivatives (with an exponent γ) of an observed image to generate its structure map and texture map.\n\n**6. [STAR: A Structure and Texture Aware Retinex Model](https://openalex.org/W3011440129)**\n\n> The structure map is produced by been amplified with γ > 1, while the texture map is generated by been shrank with γ < 1.\n\n**7. [Low-Light Image Enhancement With Multi-Scale Attention and Frequency-Domain Optimization](https://openalex.org/W4386562672)**\n\n> To address these issues, we first propose a multi-scale illumination adjustment network to balance both global illumination and local contrast.\n\n**8. [Low-Light Image Enhancement With Multi-Scale Attention and Frequency-Domain Optimization](https://openalex.org/W4386562672)**\n\n> Furthermore, to effectively suppress noise potentially amplified by the illumination adjustment, we introduce a wavelet-based attention network that efficiently perceives and removes noise in the frequency domain.\n\n**9. [Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior](https://openalex.org/W4382365354)**\n\n> To this end, we develop an illumination channel sparsity prior (ICSP) guided variational framework for non-uniform illumination underwater image restoration.\n\n**10. [Non-Uniform Illumination Underwater Image Restoration via Illumination Channel Sparsity Prior](https://openalex.org/W4382365354)**\n\n> Then according to the Retinex theory, we design a variational model with L0 norm term, constraint term, and gradient term, by integrating the proposed ICSP into an extended underwater image formation model.\n\n**11. [You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement and Exposure Correction](https://openalex.org/W4299418106)**\n\n> Specifically, IAT uses attention queries to represent and adjust the ISP-related parameters such as colour correction, gamma correction.\n\n**12. [Light-Guided and Cross-Fusion U-Net for Anti-Illumination Image Super-Resolution](https://openalex.org/W4288071427)**\n\n> In this paper, we pioneer an anti-illumination approach toward SISR named Light-guided and Cross-fusion U-Net (LCUN), which can simultaneously improve the texture details and lighting of low-resolution images.\n\n**13. [AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior](https://openalex.org/W2890894871)**\n\n> To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.\n\n**14. [AIPNet: Image-to-Image Single Image Dehazing With Atmospheric Illumination Prior](https://openalex.org/W2890894871)**\n\n> To this end, we apply the multiscale convolutional networks that can automatically identify hazy regions and restore deficient texture information.\n\n**15. [Multiscale Low-Light Image Enhancement Network With Illumination Constraint](https://openalex.org/W4285234777)**\n\n> To address these issues, we propose an end-to-end low-light image enhancement model, which is called multiscale low-light image enhancement network with illumination constraint (MLLEN-IC), to achieve preferable generalization ability and stable performance.\n\n**16. [Multiscale Low-Light Image Enhancement Network With Illumination Constraint](https://openalex.org/W4285234777)**\n\n> On the one hand, we use the squeeze-and-excitation-Res2Net block (SE-Res2block) as a base unit to enhance the model’s ability by extracting deep multiscale features.\n\n**17. [Structure-Revealing Low-Light Image Enhancement Via Robust Retinex Model](https://openalex.org/W2791710889)**\n\n> In this paper, we propose the robust Retinex model, which additionally considers a noise map compared with the conventional Retinex model, to improve the performance of enhancing low-light images accompanied by intensive noise.\n\n**18. [Structure-Revealing Low-Light Image Enhancement Via Robust Retinex Model](https://openalex.org/W2791710889)**\n\n> Based on the robust Retinex model, we present an optimization function that includes novel regularization terms for the illumination and reflectance.\n\n**19. [Sparse Gradient Regularized Deep Retinex Network for Robust Low-Light Image Enhancement](https://openalex.org/W3125869362)**\n\n> A Sparse Gradient Minimization sub-Network (SGM-Net) is constructed to remove the low-amplitude structures and preserve major edge information, which facilitates extracting paired illumination maps of low/normal-light images.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+            "cited_evidence": [
+              4
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 18,
+        "arm": "gnn",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ]
+  ],
+  [],
+  []
+]

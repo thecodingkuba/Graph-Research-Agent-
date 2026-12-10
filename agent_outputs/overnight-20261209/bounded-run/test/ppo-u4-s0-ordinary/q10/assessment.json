@@ -1,0 +1,345 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We consider infinite-horizon discounted Markov decision problems with finite state and action spaces and study the convergence rates of the projected policy gradient method and a general class of policy mirror descent methods, all with direct parametrization in the policy space.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "We consider infinite-horizon discounted Markov decision problems with finite state and action spaces and study the convergence rates of the projected policy gradient method and a general class of policy mirror descent methods, all with direct parametrization in the policy space.",
+      "reason": "The excerpt directly supports the finding by stating that the projected policy gradient method and policy mirror descent methods have direct parametrization in the policy space, which is relevant to estimating the value of an untried policy without deploying.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "direct parametrization",
+          "margin": -5.83308219909668,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We demonstrate that the model-based (or “plug-in”) approach achieves minimax-optimal sample complexity without any burn-in cost for tabular Markov decision processes (MDPs).”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "We demonstrate that the model-based (or “plug-in”) approach achieves minimax-optimal sample complexity without any burn-in cost for tabular Markov decision processes (MDPs).",
+      "reason": "The excerpt directly supports the finding by stating that the model-based approach achieves minimax-optimal sample complexity without any burn-in cost, which answers how logged decisions can estimate the value of an untried policy without deployment.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "model-based",
+          "margin": -3.8446526527404785,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.\"",
+      "reason": "\"We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We consider infinite-horizon discounted Markov decision problems with finite state and action spaces and study the convergence rates of the projected policy gradient method and a general class of policy mirror descent methods, all with direct parametrization in the policy space.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by discussing infinite-horizon discounted Markov decision problems and the convergence rates of policy gradient methods, which are relevant to estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“We demonstrate that the model-based (or “plug-in”) approach achieves minimax-optimal sample complexity without any burn-in cost for tabular Markov decision processes (MDPs).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the model-based (or 'plug-in') approach achieves minimax-optimal sample complexity without any burn-in cost for tabular Markov decision processes (MDPs), which is relevant to the question of estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a mathematical proof for the sample complexity of model-based offline reinforcement learning, which is relevant to estimating the value of an untried policy without deploying it."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Hyperparameter Selection for Offline Reinforcement Learning with fully trained DQN agent, measuring achieves minimax-optimal sample complexity without any burn-in cost for tabular Markov decision processes (MDPs).",
+        "basis": "The proposal draws on the paper's comparison of Hyperparameter Selection for Offline Reinforcement Learning with a fully trained DQN agent, suggesting a method to estimate the value of an untried policy without deploying it.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Settling the sample complexity of model-based offline reinforcement learning with fully trained DQN agent, measuring model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horiz.",
+        "basis": "The proposal draws on the paper's comparison of model-based offline reinforcement learning with a fully trained DQN agent, suggesting a method to estimate the value of an untried policy without deploying it. However, the excerpt does not provide a 't",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      4,
+      7,
+      9,
+      12,
+      14
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Causal Inference and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Planning and Decision Making in Dynamic Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "end-to-end causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Reinforcement Learning and Autonomous Vehicles",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Decision Making",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Federated Learning and Graph Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Single-cell RNA-seq and rheumatoid arthritis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Policy Gradient Methods and Decision Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "policy gradient methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Counterfactual decision making and policy evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy gradient methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Distributed Learning and Policy Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "offline-reinforcement-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "model-based reinforcement learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline-reinforcement-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Reinforcement Learning (RL) and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline-reinforcement-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline-reinforcement-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Deep Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Reinforcement Learning and Decision Making",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Mean-Field Games",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "offline-policy-evaluation",
+  "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+  "index": 10,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

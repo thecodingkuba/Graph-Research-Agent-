@@ -1,0 +1,374 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“It enables the construction of a high accuracyk-NN graph on 95 million images from the Yfcc100M dataset in 35 minutes, and of a graph connecting 1 billion vectors in less than 12 hours on 4 Maxwell Titan X GPUs.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "It enables the construction of a high accuracyk-NN graph on 95 million images from the Yfcc100M dataset in 35 minutes, and of a graph connecting 1 billion vectors in less than 12 hours on 4 Maxwell Titan X GPUs.",
+      "reason": "The excerpt directly supports the finding by providing a specific example of an index structure (k-NN graph) that speeds up similarity search, and it quantifies the time required for construction on a large dataset (95 million images) and a much larger dataset",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "accuracyk-NN graph on 95 million images from the Yfcc100M dataset in 35 minutes, and of a graph connecting 1 billion vectors",
+          "margin": -9.009602546691895,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Through the design and implementation of spatial structure indexing, GTalign parallelizes all stages of superposition search across residues and protein structure pairs, yielding rapid identification of optimal superpositions.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions spatial structure indexing and rapid identification of optimal superpositions, but it does not specify which index structures are used or what happens to recall and memory. The excerpt focuses on the design and implementation of spatially-",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In response to the challenge posed by vast protein structure repositories, GTalign offers an innovative solution to protein structure alignment and search-an algorithm that achieves optimal superposition at high speeds.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses GTalign's solution to protein structure alignment and search, but does not mention any index structures or their effect on recall and memory. The excerpt focuses on GTalign achieving optimal superposition at high speeds, which does not p[",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.",
+      "reason": "The excerpt directly supports the finding by stating that navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance, which answers the question about which index structures speed up similarity search.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "navigating spreading-out graph",
+          "margin": -2.3843817710876465,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions Starling as an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment. However, it does not specifically address which index structures speed up similarity search or what happens",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“It enables the construction of a high accuracyk-NN graph on 95 million images from the Yfcc100M dataset in 35 minutes, and of a graph connecting 1 billion vectors in less than 12 hours on 4 Maxwell Titan X GPUs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about constructing high accuracy k-NN graphs on large datasets using GPUs."
+      },
+      {
+        "text": "“Through the design and implementation of spatial structure indexing, GTalign parallelizes all stages of superposition search across residues and protein structure pairs, yielding rapid identification of optimal superpositions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that GTalign, through spatial structure indexing, parallelizes superposition search stages and rapidly identifies optimal superpositions."
+      },
+      {
+        "text": "“In response to the challenge posed by vast protein structure repositories, GTalign offers an innovative solution to protein structure alignment and search-an algorithm that achieves optimal superposition at high speeds.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses GTalign's innovative solution for protein structure alignment and search, but it does not mention any index structures or their impact on recall and memory. The claim about index structures and their effects on recall and memory is not addressed in the provided excerpt."
+      },
+      {
+        "text": "“Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance, which is part of the claim."
+      },
+      {
+        "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment, which aligns with the claim about optimizing data layout and search strategy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare GGNN with NSG, measuring performance comparison of index structures.",
+        "basis": "The sources provide context about ANN search and the limitations of NSG, but do not directly support the comparison of GGNN with NSG for similarity search.",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      7,
+      8,
+      9,
+      16
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "3CLpro and RdRp proteins of SARS-CoV-2",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Hyperparameter Optimization of Deep Convolutional Neural Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Heterogeneous Information Networks and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for efficient similarity search and their impact on recall and memory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Sequence alignment and indexing for similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "index structures for efficient similarity search and their impact on recall and memory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Chemical Structure Search and Indexing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Drug Target and Bioactivity Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Molecular Dynamics and Index Structures",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "High-dimensional vector similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "protein structure alignment and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search index structures",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "similarity-search",
+  "query": "Which index structures speed up similarity search, and what happens to recall and memory?",
+  "index": 7,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

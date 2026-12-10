@@ -1,0 +1,324 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.\"",
+      "reason": "This excerpt directly supports the finding by stating that the bi-LSTM implements soft feature fusion and two hard-fusion methods using the confusion matrices of both sensors (wearable sensors and radar data).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.",
+      "reason": "The excerpt directly supports the finding by stating that the hybrid-fusion approach reduces accuracy variance and increases minimum, worst-case accuracy, which are fusion strategies that preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classifier-level sensor fusion technique",
+          "margin": -9.509988784790039,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Moreover, a camera provides an abundance of information, and the results presented here show that fusing camera and accelerometer data not only increases the detection rate, but also decreases the number of false alarms compared to only accelerometer-based or only camera-based systems.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Moreover, a camera provides an abundance of information, and the results presented here show that fusing camera and accelerometer data not only increases the detection rate, but also decreases the number of false alarms compared to only accelerometer-based or only camera-based systems.",
+      "reason": "The excerpt directly supports the finding by stating that fusing camera and accelerometer data improves both detection rate and reduces false alarms compared to using either modality alone.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "fusing camera and accelerometer data",
+          "margin": -1.683769941329956,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Experimental results show that the proposed method outperforms using original HOG and modified HOG, and provides lower false positive rates for the camera-based detection.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "Experimental results show that the proposed method outperforms using original HOG and modified HOG, and provides lower false positive rates for the camera-based detection.",
+      "reason": "The excerpt directly supports the finding by stating that the proposed method outperforms using original HOG and modified HOG, which implies that it preserves prediction quality under incomplete sensor modalities, specifically camera-based detection.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "original HOG and modified HOG",
+          "margin": -3.2942874431610107,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is one of the fusion strategies mentioned in the claim."
+      },
+      {
+        "text": "“The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same empirical claim about the hybrid-fusion approach's performance improvements."
+      },
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model combining class-probabilities from multiple sensor modalities can improve classification performance, which is equivalent to preserving prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“Moreover, a camera provides an abundance of information, and the results presented here show that fusing camera and accelerometer data not only increases the detection rate, but also decreases the number of false alarms compared to only accelerometer-based or only camera-based systems.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that fusing camera and accelerometer data improves both the detection rate and reduces false alarms compared to using either sensor alone."
+      },
+      {
+        "text": "“Experimental results show that the proposed method outperforms using original HOG and modified HOG, and provides lower false positive rates for the camera-based detection.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing experimental results that show the proposed method outperforms using original HOG and modified HOG, and reduces false positive rates in camera-based detection, which is relevant to the question of fusion strategies preserving prediction quality under incomplete"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare fusing camera and accelerometer data with only accelerometer-based or only camera-based systems, measuring increases the detection rate, decreases the number of false alarms compared to only accelerometer-based or only camera-based systems.",
+        "basis": "The sources provide a basis for the proposed method, as they suggest comparing fusing camera and accelerometer data with only accelerometer-based or only camera-based systems, and measure the detection rate and false alarms.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare using multiple Kinect sensors with using a single Kinect sensor, measuring solves the problem of tracking multiple joints more accurately.",
+        "basis": "The proposal suggests comparing multiple Kinect sensors with a single one to improve joint tracking accuracy, which aligns with the source text's focus on improving reliability and prediction quality through fusion strategies.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Human Activity Recognition using Wearable Sensors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Learning and Data Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Visual SLAM in Dynamic Environment",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Fall Detection and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Vision-Based Relative-Localization and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Human Skeleton Tracking and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "fusion strategies for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Neural Plasticity and Multimodal Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "fusion strategies for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Event Cameras and Sensor Modality Challenges",
+          "plausible": true
+        },
+        "search": {
+          "topic": "fusion strategies for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Cross-modality learning and sensor data fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "fusion strategies for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Medical image fusion and synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, a new efficient image encryption technique is presented.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this paper, a new efficient image encryption technique is presented.\"",
+      "reason": "The excerpt directly supports the finding by stating the existence of a new efficient image encryption technique presented in the paper.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“It is based on modifying the mixing matrix in Independent Component Analysis (ICA) using the chaotic Arnold’s Cat Map (ACM) for encryption.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"It is based on modifying the mixing matrix in Independent Component Analysis (ICA) using the chaotic Arnold’s Cat Map (ACM) for encryption.\"",
+      "reason": "The excerpt directly supports the finding by stating that the encryption method modifies the mixing matrix in ICA using ACM.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, a new efficient image encryption technique is presented.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim in the stated setting, as it explicitly mentions the presentation of a new efficient image encryption technique."
+      },
+      {
+        "text": "“It is based on modifying the mixing matrix in Independent Component Analysis (ICA) using the chaotic Arnold’s Cat Map (ACM) for encryption.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the encryption method indeed modifies the mixing matrix in Independent Component Analysis (ICA) using the chaotic Arnold’s Cat Map (ACM)."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare embedding the scrambled image into the elliptic curve for encryption with no embedding, measuring improved security and key management problems solving.",
+        "basis": "The sources provide a basis for the proposed method, as they describe the generation of initial values using SHA-512 and the scrambling of the plain-image using a chaotic system and permutation.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare using Josephus traversing and mixed chaotic map with no Josephus traversing and mixed chaotic map, measuring enhanced security.",
+        "basis": "The source text does provide a recognizable basis for the proposed method, as it mentions the use of Josephus traversing and mixed chaotic map in a chaotic image encryption scheme.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Encryption and Signal Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image encryption and security",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Encryption and Cryptography",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image encryption and security",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "image encryption and chaotic maps",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image encryption and security",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Encryption",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image encryption and chaotic systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "image encryption and cryptanalysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image encryption and chaotic systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image Encryption and Cryptography",
+          "plausible": true
+        },
+        "search": {
+          "topic": "chaotic systems and cryptography",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "image encryption based on component analysis and",
+  "index": 10,
+  "family": "Chaos-based Image/Signal Encryption",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "5ea9806571482b8a0950a239dc604e3f8a7cd274870640cb6999f9154bf83ffb"
+}

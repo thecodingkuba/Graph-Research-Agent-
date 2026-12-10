@@ -1,0 +1,330 @@
+{
+  "passed": false,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“The gPool layer adaptively selects some nodes to form a smaller graph based on their scalar projection values on a trainable projection vector.”",
+      "refs": [
+        11
+      ],
+      "direct": true,
+      "witness": "The gPool layer adaptively selects some nodes to form a smaller graph based on their scalar projection values on a trainable projection vector.",
+      "reason": "The excerpt directly supports the finding by describing how the gPool layer operates, selecting nodes based on scalar projection values on a trainable vector.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "adaptively selects some nodes to form a smaller graph based on their scalar projection values on a trainable projection vector",
+          "margin": 2.6706795692443848,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“We benchmark LaPool on molecular graph prediction and understanding tasks and show that it outperforms recent GNNs.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"We benchmark LaPool on molecular graph prediction and understanding tasks and show that it outperforms recent GNNs.\"",
+      "reason": "The excerpt directly supports the finding by stating that LaPool outperforms recent GNNs in molecular graph tasks, which is a form of benchmarking that can be interpreted as producing a graph-level representation.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The gPool layer adaptively selects some nodes to form a smaller graph based on their scalar projection values on a trainable projection vector.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the gPool layer selects nodes based on their scalar projection values on a trainable projection vector, which is consistent with the claim."
+      },
+      {
+        "text": "“We benchmark LaPool on molecular graph prediction and understanding tasks and show that it outperforms recent GNNs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a benchmark result that shows LaPool outperforms recent GNNs on molecular graph prediction and understanding tasks."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare gPool with traditional protein sequence-based function prediction model, measuring better results achieved by Struct2GO model compared to traditional model on protein function prediction tasks.",
+        "basis": "The proposal compares gPool with traditional protein sequence-based function prediction models, suggesting a connection based on the provided source text.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare LaPool with recent GNNs, measuring outperforms recent GNNs on molecular graph prediction and understanding tasks.",
+        "basis": "The proposal draws on the source text which benchmarks LaPool on molecular graph prediction and understanding tasks, showing it outperforms recent GNNs.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      9,
+      13,
+      16,
+      18,
+      19,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Neural Networks and Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Neural Networks and Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Pooling and Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Pooling and Protein Function Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Pooling and CNNs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph U-Nets",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph-Level Representation and Drug Discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Genetics and Molecular Biology",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph Pooling and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph pooling and graph-level representation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Graph U-Nets",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Attention Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Very Deep Convolutional Networks for Natural Language Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“The gPool layer adaptively selects some nodes to form a smaller graph based on their scalar projection values on a trainable projection vector.”",
+        "refs": [
+          11
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the effect of the scalar projection values on the selection of nodes in gPool layer?",
+      "How does LaPool method improve molecular representation compared to recent GNNs?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "graph-pooling",
+  "query": "How do graph pooling operators produce a graph-level representation from a variable number of nodes?",
+  "index": 4,
+  "arm": "ranked",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": null
+}

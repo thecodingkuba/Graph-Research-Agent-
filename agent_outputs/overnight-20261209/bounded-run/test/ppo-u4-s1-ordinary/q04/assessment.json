@@ -1,0 +1,372 @@
+{
+  "passed": false,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 4,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we provide an introduction to the topic of uncertainty in machine learning as well as an overview of attempts so far at handling uncertainty in general and formalizing this distinction in particular.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we provide an introduction to the topic of uncertainty in machine learning as well as an overview of attempts so far at handling uncertainty in general and formalizing this distinction in particular.\"",
+      "reason": "The excerpt directly supports the finding by stating that the paper provides an introduction to uncertainty in machine learning and an overview of attempts to handle and formalize the distinction between aleatoric and epistemic uncertainty.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.\"",
+      "reason": "The excerpt directly supports the finding by stating the importance of distinguishing between aleatoric and epistemic uncertainty.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“As a result, different types and sources of uncertainty have been identified and various approaches to measure and quantify uncertainty in neural networks have been proposed.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "As a result, different types and sources of uncertainty have been identified and various approaches to measure and quantify uncertainty in neural networks have been proposed.",
+      "reason": "The excerpt directly supports the finding by stating that different types and sources of uncertainty have been identified and various approaches to measure and quantify uncertainty in neural networks have been proposed.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "various approaches to measure and quantify uncertainty in neural networks",
+          "margin": -1.3549647331237793,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.”",
+      "refs": [
+        4
+      ],
+      "direct": true,
+      "witness": "For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.",
+      "reason": "The excerpt directly supports the finding by explaining how uncertainty in deep neural networks can be separated into reducible model uncertainty and irreducible data uncertainty.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "reducible model uncertainty",
+          "margin": 2.6694517135620117,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we provide an introduction to the topic of uncertainty in machine learning as well as an overview of attempts so far at handling uncertainty in general and formalizing this distinction in particular.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the paper provides an introduction to uncertainty in machine learning and an overview of attempts to handle uncertainty, including formalizing the distinction between aleatoric and epistemic uncertainty."
+      },
+      {
+        "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating the importance of distinguishing between aleatoric and epistemic uncertainty, which is directly relevant to the question of how to distinguish uncertainty due to noisy observations from uncertainty about model parameters."
+      },
+      {
+        "text": "“As a result, different types and sources of uncertainty have been identified and various approaches to measure and quantify uncertainty in neural networks have been proposed.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the survey supports the claim by stating that different types and sources of uncertainty have been identified and various approaches to measure and quantify uncertainty in neural networks have been proposed."
+      },
+      {
+        "text": "“For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a comprehensive introduction to the sources of uncertainty is given, including the separation into reducible model uncertainty and irreducible data uncertainty."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RLDOCK with random sampling of binding sites, measuring accuracy of ligand poses prediction.",
+        "basis": "The proposal suggests comparing RLDOCK with random sampling of binding sites to measure the accuracy of ligand poses prediction. However, the provided sources do not explicitly discuss how RLDOCK compares to random sampling or how it distinguishes un",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare neural network with random noise, measuring uncertainty quantification.",
+        "basis": "The sources suggest that distinguishing between aleatoric and epistemic uncertainty is crucial for understanding and quantifying uncertainty in models.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      4,
+      5,
+      14,
+      17,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Model Uncertainty and Predictive Distinguishability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Species Tree Inference",
+          "plausible": false
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainty in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainty in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "uncertainty quantification in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainty in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Machine Learning and Model Uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainty in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning and Predictive Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Predictive modeling and uncertainty quantification in molecular properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Structural Identifiability of Dynamic Systems Biology Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Molecular phylogeny and taxonomic classification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Predictive modeling and uncertainty in noisy data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Algorithmic discrimination in the credit domain",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainty in machine learning models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainty in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "AI and Authorship",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Uncertainty in Predictive Models and Human-AI Interaction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Machine Learning and Computational Biology",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.”",
+        "refs": [
+          4
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the model of RLDOCK handle uncertainty in ligand poses prediction?",
+      "What is the impact of noise on the accuracy of neural network predictions of uncertainty?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "uncertainty-decomposition",
+  "query": "How can a predictive model distinguish uncertainty due to noisy observations from uncertainty about its parameters?",
+  "index": 4,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

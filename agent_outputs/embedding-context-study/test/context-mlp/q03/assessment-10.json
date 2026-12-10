@@ -1,0 +1,248 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Surprisingly, the answer is no - current GNN pooling methods often fail to recover the cluster structure in cases where simple baselines, such as k-means applied on learned representations, work well.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Surprisingly, the answer is no - current GNN pooling methods often fail to recover the cluster structure in cases where simple baselines, such as k-means applied on learned representations, work well.",
+      "reason": "The excerpt directly supports the finding by stating that GNN pooling methods often fail to recover cluster structure, even when simple baselines like k-means work well.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "k-means",
+          "margin": -9.029061317443848,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“To address these methods' poor performance in clustering, we introduce Deep Modularity Networks (DMoN), an unsupervised pooling method inspired by the modularity measure of clustering quality, and show how it tackles recovery of the challenging clustering structure of real-world graphs.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "To address these methods' poor performance in clustering, we introduce Deep Modularity Networks (DMoN), an unsupervised pooling method inspired by the modularity measure of clustering quality, and show how it tackles recovery of the challenging clustering structure of real-world graphs.",
+      "reason": "The excerpt directly supports the finding by introducing Deep Modularity Networks (DMoN) as a method that addresses the poor performance in clustering and shows how it tackles the recovery of challenging clustering structures in real-world graphs.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "clustering, we introduce Deep Modularity Networks",
+          "margin": -15.175954818725586,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Despite its simplicity, our model outperforms the existing baselines by a large margin in the task of community recovery.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding states that the model outperforms existing baselines in community recovery, but it does not specify which objectives or scale parameters change the communities recovered. The excerpt only mentions the model outperforming baselines in community (or,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.\"",
+      "reason": "The excerpt directly supports the finding by stating that the model is robust to hyperparameter settings, which includes objectives and scale parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Surprisingly, the answer is no - current GNN pooling methods often fail to recover the cluster structure in cases where simple baselines, such as k-means applied on learned representations, work well.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that current GNN pooling methods often fail to recover cluster structure, which is consistent with the claim that simple baselines like k-means applied on learned representations work well."
+      },
+      {
+        "text": "“To address these methods' poor performance in clustering, we introduce Deep Modularity Networks (DMoN), an unsupervised pooling method inspired by the modularity measure of clustering quality, and show how it tackles recovery of the challenging clustering structure of real-world graphs.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses Deep Modularity Networks (DMoN) and its application in addressing poor performance in clustering, but it does not mention any objectives or scale parameters that change the communities recovered from a graph. The claim is not supported by the given excerpt."
+      },
+      {
+        "text": "“Despite its simplicity, our model outperforms the existing baselines by a large margin in the task of community recovery.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the model outperforms existing baselines in community recovery, which is relevant to the question about objectives and scale parameters that affect community recovery."
+      },
+      {
+        "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed model is effective, scalable, and robust to hyperparameter settings, which includes objectives and scale parameters."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Deep Modularity Networks (DMoN) with k-means, measuring recovery of challenging clustering structure.",
+        "basis": "The proposal suggests comparing DMoN with k-means to assess the recovery of challenging clustering structure in graphs. The sources indicate that current GNN pooling methods often fail to recover cluster structure, while k-means applied on learned GN",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare Supervised pooling method with unsupervised pooling method, measuring recovery of challenging clustering structure.",
+        "basis": "The proposal compares Supervised and Unsupervised pooling methods, which aligns with the sources discussing GNN pooling methods and their performance in recovering cluster structure.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      7,
+      9
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Signal Recovery on Graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graph theory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Diffusion Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "signal recovery on graph communities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Network Topology Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "System Biology and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Unsupervised topological alignment for single-cell multi-omics integration",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Overlapping Community Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Theory and Community Detection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Parameter identifiability analysis and visualization in large-scale kinetic models of biosystems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

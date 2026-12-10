@@ -1,0 +1,255 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8666666666666667,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt discusses methods for choosing the best policy from a set of many policies trained with different hyperparameters using only logged data. This is related to the question of comparing policies from observational interaction logs, but it does not p[]",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices,",
+      "reason": "The excerpt directly supports the finding by stating that offline RL algorithms are not robust to hyperparameter choices and that factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection. It,",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "offline RL algorithms are not robust to hyperparameter choices",
+          "margin": -6.023407936096191,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses methods for choosing the best policy from a set of policies trained with different hyperparameters using logged data, but it does not mention estimators comparing policies from observational interaction logs or the assumptions that can fail in such settings."
+      },
+      {
+        "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim by providing evidence that offline RL algorithms are not robust to hyperparameter choices, and that controlling these factors can lead to reliable ranking of policies across different hyperparameter choices."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Hyperparameter Selection for Offline Reinforcement Learning with different hyperparameters, measuring reliable ranking of policies across hyperparameter choices.",
+        "basis": "The proposal draws on the idea that offline reinforcement learning algorithms are sensitive to hyperparameters, which aligns with the sources provided. However, the sources do not explicitly discuss comparing policies from observational interaction, ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      11,
+      15
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Policy Gradient Methods and Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Counterfactual Multi-Agent Policy Gradients",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Policy Gradient Methods and Baselines",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "policy gradients and off-policy estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Benchmarking Batch Deep Reinforcement Learning Algorithms",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

@@ -1,0 +1,209 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“ASHS uses deformable registration (Avants et al., 2008) to warp 20-30 expert-labeled example scans called atlases to a new subject’s T2w MRI scan, and combines the deformed segmentations using intelligent label fusion.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "ASHS uses deformable registration (Avants et al., 2008) to warp 20-30 expert-labeled example scans called atlases to a new subject’s T2w MRI scan, and combines the deformed segmentations using intelligent label fusion.",
+      "reason": "The excerpt directly supports the finding by describing how deformable registration is used to align and combine atlases with a new subject's MRI scan, balancing image matching and anatomical regularity.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "intelligent label fusion",
+          "margin": -0.8207268714904785,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We optimized the registration in ASHS using separable one-dimensional algorithms for computing the normalized cross-correlation metric of image similarity, as well as approximate deformation field regularization.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "We optimized the registration in ASHS using separable one-dimensional algorithms for computing the normalized cross-correlation metric of image similarity, as well as approximate deformation field regularization.",
+      "reason": "The excerpt directly supports the finding by stating that the registration optimization used algorithms for both image similarity and deformation field regularization, addressing the balance between matching images and maintaining anatomical regularity.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "separable one-dimensional algorithms for computing the normalized cross-correlation metric of image similarity, as well as approximate deformation field regularization",
+          "margin": -5.722783088684082,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“ASHS uses deformable registration (Avants et al., 2008) to warp 20-30 expert-labeled example scans called atlases to a new subject’s T2w MRI scan, and combines the deformed segmentations using intelligent label fusion.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about ASHS using deformable registration to align atlases with a new subject's MRI scan and combining the deformed segmentations using intelligent label fusion."
+      },
+      {
+        "text": "“We optimized the registration in ASHS using separable one-dimensional algorithms for computing the normalized cross-correlation metric of image similarity, as well as approximate deformation field regularization.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that separable one-dimensional algorithms for computing the normalized cross-correlation metric of image similarity, as well as approximate deformation field regularization, were used to optimize the registration in ASHS."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare ASHS with expert-labeled atlases, measuring accuracy of hippocampal subfields segmentation.",
+        "basis": "The proposal does not directly use the ASHS or expert-labeled atlases mentioned in the sources, but it suggests a method for comparing image matching and anatomical regularity through feature matching. The suggestion is tentative and not fully tested",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare VoxelMorph with unpaired training data, measuring speed of medical image analysis.",
+        "basis": "The proposal draws on VoxelMorph, which is presented in the source text as a fast learning-based framework for deformable, pairwise medical image registration. This suggests a connection between VoxelMorph and the proposed method.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deformable registration and image matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration and anatomical constraints",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Hippocampal subfields and medial temporal lobe subregions segmentation in MRI",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Registration and Synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deformable Registration and Image Matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Medical image registration and deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Image Registration and Correspondence",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

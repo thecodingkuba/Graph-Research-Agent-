@@ -1,0 +1,374 @@
+[
+  [
+    {
+      "family": "inverse-rendering",
+      "arm": "ppo",
+      "query_index": 19,
+      "reads": 20,
+      "seconds": 580.4911052089883,
+      "tokens": 58524,
+      "stop": "read budget"
+    },
+    {
+      "family": "inverse-rendering",
+      "arm": "gnn",
+      "query_index": 19,
+      "reads": 20,
+      "seconds": 487.82247375010047,
+      "tokens": 52490,
+      "stop": "read budget"
+    }
+  ],
+  [
+    [
+      {
+        "query": "How does inverse rendering address ambiguity between surface reflectance and lighting?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# How does inverse rendering address ambiguity between surface reflectance and lighting?\n\n## Findings\n\n“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.” [W2887540873](https://openalex.org/W2887540873)\n\n“We present a deep learning-based technique to infer high-quality facial reflectance and geometry given a single unconstrained image of the subject, which may contain partial occlusions and arbitrary illumination conditions.” [W2810993953](https://openalex.org/W2810993953)\n\n## Research directions\n\nCompare Inverse rendering with Direct measurement techniques, measuring Clarity in distinguishing surface reflectance and lighting conditions. [W2892786419](https://openalex.org/W2892786419)\n\nCompare Inverse rendering with Traditional imaging techniques, measuring Reduction in ambiguity between surface reflectance and lighting. [W2892786419](https://openalex.org/W2892786419)\n\n## Open questions\n\n- How does the choice of neural network architecture affect the clarity of distinguishing surface reflectance and lighting conditions in inverse rendering?\n- What are the limitations of inverse rendering when dealing with highly reflective surfaces or very low light conditions?\n\n## Source excerpts\n\n**1. [Analyzing Inverse Problems with Invertible Neural Networks](https://openalex.org/W2887540873)**\n\n> Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.\n\n**2. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> We implement a set of representative techniques to measure objects with different characteristics of reflectance and discuss the advantages and constraints of the techniques according to the comparative results.\n\n**3. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.\n\n**4. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> We present a deep learning-based technique to infer high-quality facial reflectance and geometry given a single unconstrained image of the subject, which may contain partial occlusions and arbitrary illumination conditions.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“We present a deep learning-based technique to infer high-quality facial reflectance and geometry given a single unconstrained image of the subject, which may contain partial occlusions and arbitrary illumination conditions.”",
+            "cited_evidence": [
+              4
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 19,
+        "arm": "ppo",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "How does inverse rendering address ambiguity between surface reflectance and lighting?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# How does inverse rendering address ambiguity between surface reflectance and lighting?\n\n## Findings\n\n“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.” [W2887540873](https://openalex.org/W2887540873)\n\n“It is a challenge for any optical method to measure objects with a large range of reflectivity variation across the surface.” [W2321191494](https://openalex.org/W2321191494)\n\n## Research directions\n\nCompare Inverse rendering with Direct measurement, measuring Clarity of surface reflectance and lighting conditions. [W2887540873](https://openalex.org/W2887540873) [W2321191494](https://openalex.org/W2321191494)\n\n## Open questions\n\n- How does the choice of initial parameters affect the accuracy of inverse rendering in high dynamic range measurements?\n- What is the impact of varying the number of fringe patterns on the accuracy of inverse rendering in fringe projection profilometry?\n\n## Source excerpts\n\n**1. [Analyzing Inverse Problems with Invertible Neural Networks](https://openalex.org/W2887540873)**\n\n> Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.\n\n**2. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> We implement a set of representative techniques to measure objects with different characteristics of reflectance and discuss the advantages and constraints of the techniques according to the comparative results.\n\n**3. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.\n\n**4. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> We present a deep learning-based technique to infer high-quality facial reflectance and geometry given a single unconstrained image of the subject, which may contain partial occlusions and arbitrary illumination conditions.\n\n**5. [A review on dark channel prior based image dehazing algorithms](https://openalex.org/W2287129901)**\n\n> The removal of haze, called dehazing, is typically performed under the physical degradation model, which necessitates a solution of an ill-posed inverse problem.\n\n**6. [A review on dark channel prior based image dehazing algorithms](https://openalex.org/W2287129901)**\n\n> Our detailed survey and experimental analysis on DCP-based methods will help readers understand the effectiveness of the individual step of the dehazing process and will facilitate development of advanced dehazing algorithms.\n\n**7. [Adaptive digital fringe projection technique for high dynamic range three-dimensional shape measurement](https://openalex.org/W2321191494)**\n\n> It is a challenge for any optical method to measure objects with a large range of reflectivity variation across the surface.\n\n**8. [Adaptive digital fringe projection technique for high dynamic range three-dimensional shape measurement](https://openalex.org/W2321191494)**\n\n> Compared to previous high dynamic range 3-D scan methods using many exposures and fringe pattern projections, which consumes a lot of time, the proposed technique uses only two preliminary steps of fringe pattern projection and image capture to generate the adapted fringe patterns, by adaptively adjusting the pixel-wise intensity of the projected fringe patterns based on the saturated pixels in the captured images of the surface being measured.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It is a challenge for any optical method to measure objects with a large range of reflectivity variation across the surface.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 19,
+        "arm": "ppo",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "How does inverse rendering address ambiguity between surface reflectance and lighting?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# How does inverse rendering address ambiguity between surface reflectance and lighting?\n\n## Findings\n\n“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.” [W2887540873](https://openalex.org/W2887540873)\n\n“It is a challenge for any optical method to measure objects with a large range of reflectivity variation across the surface.” [W2321191494](https://openalex.org/W2321191494)\n\n## Research directions\n\nCompare Adaptive digital fringe projection technique with previous high dynamic range 3-D scan methods, measuring reduces measurement time by using only two preliminary steps of fringe pattern projection and image capture to generate adapted fringe. [W2321191494](https://openalex.org/W2321191494)\n\nCompare Inverse rendering techniques with physical degradation model, measuring addresses ambiguity between surface reflectance and lighting by solving an ill-posed inverse problem. [W2887540873](https://openalex.org/W2887540873) [W2287129901](https://openalex.org/W2287129901)\n\n## Open questions\n\n- What is the impact of the number of preliminary steps on the accuracy of the adapted fringe patterns generated by the adaptive digital fringe projection technique?\n- How does the proposed algorithm for view synthesis from an irregular grid of sampled views improve the resolution of light field cameras compared to traditional plenoptic sampling theory?\n\n## Source excerpts\n\n**1. [Analyzing Inverse Problems with Invertible Neural Networks](https://openalex.org/W2887540873)**\n\n> Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.\n\n**2. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> We implement a set of representative techniques to measure objects with different characteristics of reflectance and discuss the advantages and constraints of the techniques according to the comparative results.\n\n**3. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.\n\n**4. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> We present a deep learning-based technique to infer high-quality facial reflectance and geometry given a single unconstrained image of the subject, which may contain partial occlusions and arbitrary illumination conditions.\n\n**5. [A review on dark channel prior based image dehazing algorithms](https://openalex.org/W2287129901)**\n\n> The removal of haze, called dehazing, is typically performed under the physical degradation model, which necessitates a solution of an ill-posed inverse problem.\n\n**6. [A review on dark channel prior based image dehazing algorithms](https://openalex.org/W2287129901)**\n\n> Our detailed survey and experimental analysis on DCP-based methods will help readers understand the effectiveness of the individual step of the dehazing process and will facilitate development of advanced dehazing algorithms.\n\n**7. [Adaptive digital fringe projection technique for high dynamic range three-dimensional shape measurement](https://openalex.org/W2321191494)**\n\n> It is a challenge for any optical method to measure objects with a large range of reflectivity variation across the surface.\n\n**8. [Adaptive digital fringe projection technique for high dynamic range three-dimensional shape measurement](https://openalex.org/W2321191494)**\n\n> Compared to previous high dynamic range 3-D scan methods using many exposures and fringe pattern projections, which consumes a lot of time, the proposed technique uses only two preliminary steps of fringe pattern projection and image capture to generate the adapted fringe patterns, by adaptively adjusting the pixel-wise intensity of the projected fringe patterns based on the saturated pixels in the captured images of the surface being measured.\n\n**9. [A Light Transport Framework for Lenslet Light Field Cameras](https://openalex.org/W2012451647)**\n\n> Moreover, it is very difficult to evaluate the design of a light field camera because a new design is usually reported with its prototype and rendering algorithm, both of which affect resolution.\n\n**10. [Local light field fusion: practical view synthesis with prescriptive sampling guidelines](https://openalex.org/W2964288609)**\n\n> Instead, we propose an algorithm for view synthesis from an irregular grid of sampled views that first expands each sampled view into a local light field via a multiplane image (MPI) scene representation, then renders novel views by blending adjacent local light fields.\n\n**11. [Local light field fusion: practical view synthesis with prescriptive sampling guidelines](https://openalex.org/W2964288609)**\n\n> We extend traditional plenoptic sampling theory to derive a bound that specifies precisely how densely users should sample views of a given scene when using our algorithm.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It is a challenge for any optical method to measure objects with a large range of reflectivity variation across the surface.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 19,
+        "arm": "ppo",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "How does inverse rendering address ambiguity between surface reflectance and lighting?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# How does inverse rendering address ambiguity between surface reflectance and lighting?\n\n## Findings\n\n“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.” [W2887540873](https://openalex.org/W2887540873)\n\n“It is a challenge for any optical method to measure objects with a large range of reflectivity variation across the surface.” [W2321191494](https://openalex.org/W2321191494)\n\n## Research directions\n\nCompare Adaptive digital fringe projection technique with previous high dynamic range 3-D scan methods, measuring reduces measurement time by using only two preliminary steps of fringe pattern projection and image capture to generate adapted fringe. [W2321191494](https://openalex.org/W2321191494)\n\nCompare Inverse rendering techniques with physical degradation model, measuring addresses ambiguity between surface reflectance and lighting by solving an ill-posed inverse problem. [W2887540873](https://openalex.org/W2887540873) [W2287129901](https://openalex.org/W2287129901)\n\n## Open questions\n\n- What is the impact of the number of preliminary steps on the accuracy of the adapted fringe patterns generated by the adaptive digital fringe projection technique?\n- How does the proposed algorithm for view synthesis from an irregular grid of sampled views improve the resolution of light field cameras compared to traditional plenoptic sampling theory?\n\n## Source excerpts\n\n**1. [Analyzing Inverse Problems with Invertible Neural Networks](https://openalex.org/W2887540873)**\n\n> Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.\n\n**2. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> We implement a set of representative techniques to measure objects with different characteristics of reflectance and discuss the advantages and constraints of the techniques according to the comparative results.\n\n**3. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.\n\n**4. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> We present a deep learning-based technique to infer high-quality facial reflectance and geometry given a single unconstrained image of the subject, which may contain partial occlusions and arbitrary illumination conditions.\n\n**5. [A review on dark channel prior based image dehazing algorithms](https://openalex.org/W2287129901)**\n\n> The removal of haze, called dehazing, is typically performed under the physical degradation model, which necessitates a solution of an ill-posed inverse problem.\n\n**6. [A review on dark channel prior based image dehazing algorithms](https://openalex.org/W2287129901)**\n\n> Our detailed survey and experimental analysis on DCP-based methods will help readers understand the effectiveness of the individual step of the dehazing process and will facilitate development of advanced dehazing algorithms.\n\n**7. [Adaptive digital fringe projection technique for high dynamic range three-dimensional shape measurement](https://openalex.org/W2321191494)**\n\n> It is a challenge for any optical method to measure objects with a large range of reflectivity variation across the surface.\n\n**8. [Adaptive digital fringe projection technique for high dynamic range three-dimensional shape measurement](https://openalex.org/W2321191494)**\n\n> Compared to previous high dynamic range 3-D scan methods using many exposures and fringe pattern projections, which consumes a lot of time, the proposed technique uses only two preliminary steps of fringe pattern projection and image capture to generate the adapted fringe patterns, by adaptively adjusting the pixel-wise intensity of the projected fringe patterns based on the saturated pixels in the captured images of the surface being measured.\n\n**9. [A Light Transport Framework for Lenslet Light Field Cameras](https://openalex.org/W2012451647)**\n\n> Moreover, it is very difficult to evaluate the design of a light field camera because a new design is usually reported with its prototype and rendering algorithm, both of which affect resolution.\n\n**10. [Local light field fusion: practical view synthesis with prescriptive sampling guidelines](https://openalex.org/W2964288609)**\n\n> Instead, we propose an algorithm for view synthesis from an irregular grid of sampled views that first expands each sampled view into a local light field via a multiplane image (MPI) scene representation, then renders novel views by blending adjacent local light fields.\n\n**11. [Local light field fusion: practical view synthesis with prescriptive sampling guidelines](https://openalex.org/W2964288609)**\n\n> We extend traditional plenoptic sampling theory to derive a bound that specifies precisely how densely users should sample views of a given scene when using our algorithm.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It is a challenge for any optical method to measure objects with a large range of reflectivity variation across the surface.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 19,
+        "arm": "ppo",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ],
+    [
+      {
+        "query": "How does inverse rendering address ambiguity between surface reflectance and lighting?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# How does inverse rendering address ambiguity between surface reflectance and lighting?\n\n## Findings\n\n“Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.” [W2810993953](https://openalex.org/W2810993953)\n\n“We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.” [W2810993953](https://openalex.org/W2810993953)\n\n“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.” [W2887540873](https://openalex.org/W2887540873)\n\n## Research directions\n\nCompare Inverse rendering with Direct measurement, measuring Accuracy in surface reflectance and lighting reconstruction. [W2887540873](https://openalex.org/W2887540873)\n\nCompare Fringe projection profilometry with Other 3D measurement techniques, measuring Dynamic range and accuracy. [W2892786419](https://openalex.org/W2892786419)\n\n## Open questions\n\n- What is the impact of varying lighting conditions on the accuracy of inverse rendering?\n- How does the choice of neural network architecture affect the robustness of texture completion from occluded images?\n\n## Source excerpts\n\n**1. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.\n\n**2. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.\n\n**3. [Analyzing Inverse Problems with Invertible Neural Networks](https://openalex.org/W2887540873)**\n\n> Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.\n\n**4. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> a scenario containing both dark and bright objects.\n\n**5. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> We implement a set of representative techniques to measure objects with different characteristics of reflectance and discuss the advantages and constraints of the techniques according to the comparative results.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 19,
+        "arm": "gnn",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "How does inverse rendering address ambiguity between surface reflectance and lighting?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# How does inverse rendering address ambiguity between surface reflectance and lighting?\n\n## Findings\n\n“Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.” [W2810993953](https://openalex.org/W2810993953)\n\n“We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.” [W2810993953](https://openalex.org/W2810993953)\n\n“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.” [W2887540873](https://openalex.org/W2887540873)\n\n## Research directions\n\nCompare Inverse rendering with Direct measurement, measuring Accuracy in surface reflectance and lighting reconstruction. [W2887540873](https://openalex.org/W2887540873)\n\nCompare Fringe projection profilometry with Other 3D measurement techniques, measuring Dynamic range and accuracy. [W2892786419](https://openalex.org/W2892786419)\n\n## Open questions\n\n- What is the impact of varying lighting conditions on the accuracy of inverse rendering?\n- How does the choice of neural network architecture affect the robustness of texture completion from occluded images?\n\n## Source excerpts\n\n**1. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.\n\n**2. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.\n\n**3. [Analyzing Inverse Problems with Invertible Neural Networks](https://openalex.org/W2887540873)**\n\n> Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.\n\n**4. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> a scenario containing both dark and bright objects.\n\n**5. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> We implement a set of representative techniques to measure objects with different characteristics of reflectance and discuss the advantages and constraints of the techniques according to the comparative results.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 19,
+        "arm": "gnn",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "How does inverse rendering address ambiguity between surface reflectance and lighting?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# How does inverse rendering address ambiguity between surface reflectance and lighting?\n\n## Findings\n\n“Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.” [W2810993953](https://openalex.org/W2810993953)\n\n“We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.” [W2810993953](https://openalex.org/W2810993953)\n\n“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.” [W2887540873](https://openalex.org/W2887540873)\n\n## Research directions\n\nCompare Inverse rendering with Ambiguous lighting conditions, measuring Clear identification of surface reflectance. [W2887540873](https://openalex.org/W2887540873)\n\n## Open questions\n\n- How does the choice of neural network architecture affect the clarity of surface reflectance and lighting identification in inverse rendering?\n- What are the limitations of using only consistent reflectance and smoothness of illumination as constraints in inverse rendering?\n\n## Source excerpts\n\n**1. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.\n\n**2. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.\n\n**3. [Analyzing Inverse Problems with Invertible Neural Networks](https://openalex.org/W2887540873)**\n\n> Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.\n\n**4. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> a scenario containing both dark and bright objects.\n\n**5. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> We implement a set of representative techniques to measure objects with different characteristics of reflectance and discuss the advantages and constraints of the techniques according to the comparative results.\n\n**6. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> In this paper, we collect a LOw-Light dataset (LOL) containing low/normal-light image pairs and propose a deep Retinex-Net learned on this dataset, including a Decom-Net for decomposition and an Enhance-Net for illumination adjustment.\n\n**7. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 19,
+        "arm": "gnn",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "How does inverse rendering address ambiguity between surface reflectance and lighting?",
+        "facets": [
+          "Name an inferred scene quantity",
+          "Explain a way to constrain the ambiguity",
+          "Give a recovery metric or limitation"
+        ],
+        "brief": "# How does inverse rendering address ambiguity between surface reflectance and lighting?\n\n## Findings\n\n“Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.” [W2810993953](https://openalex.org/W2810993953)\n\n“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.” [W2887540873](https://openalex.org/W2887540873)\n\n“We implement a set of representative techniques to measure objects with different characteristics of reflectance and discuss the advantages and constraints of the techniques according to the comparative results.” [W2892786419](https://openalex.org/W2892786419)\n\n## Research directions\n\nCompare Inverse rendering with Ambiguous forward process, measuring Clear identification of surface reflectance and lighting parameters. [W2887540873](https://openalex.org/W2887540873) [W2892786419](https://openalex.org/W2892786419)\n\n## Open questions\n\n- How does the robust Retinex model improve the performance of enhancing low-light images?\n- What is the role of the noise map in the robust Retinex model?\n\n## Source excerpts\n\n**1. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.\n\n**2. [High-fidelity facial reflectance and geometry inference from an unconstrained image](https://openalex.org/W2810993953)**\n\n> We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.\n\n**3. [Analyzing Inverse Problems with Invertible Neural Networks](https://openalex.org/W2887540873)**\n\n> Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.\n\n**4. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> a scenario containing both dark and bright objects.\n\n**5. [High dynamic range 3D measurements with fringe projection profilometry: a review](https://openalex.org/W2892786419)**\n\n> We implement a set of representative techniques to measure objects with different characteristics of reflectance and discuss the advantages and constraints of the techniques according to the comparative results.\n\n**6. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> In this paper, we collect a LOw-Light dataset (LOL) containing low/normal-light image pairs and propose a deep Retinex-Net learned on this dataset, including a Decom-Net for decomposition and an Enhance-Net for illumination adjustment.\n\n**7. [Deep Retinex Decomposition for Low-Light Enhancement](https://openalex.org/W2887817889)**\n\n> The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.\n\n**8. [Low-Light Enhancement Method Based on a Retinex Model for Structure Preservation](https://openalex.org/W4366493140)**\n\n> To address the above problems, in this paper, we introduce a coefficient of variation (COV) with excellent performance in maintaining structural information, and then we propose a low-light image enhancement method that utilizes the COV to extract structural information from images.\n\n**9. [Single Image Dehazing Using Saturation Line Prior](https://openalex.org/W4378804917)**\n\n> In this paper, we observe that the pixels, which share the same surface reflectance coefficient in the local patches of haze-free images, exhibit a linear relationship between their saturation component and the reciprocal of their brightness component in the corresponding hazy images normalized by atmospheric light.\n\n**10. [Single Image Dehazing Using Saturation Line Prior](https://openalex.org/W4378804917)**\n\n> Furthermore, the intercept of the line described by this linear relationship on the saturation axis is exactly the saturation value of these pixels in the haze-free images.\n\n**11. [Structure-Revealing Low-Light Image Enhancement Via Robust Retinex Model](https://openalex.org/W2791710889)**\n\n> In this paper, we propose the robust Retinex model, which additionally considers a noise map compared with the conventional Retinex model, to improve the performance of enhancing low-light images accompanied by intensive noise.\n\n**12. [Structure-Revealing Low-Light Image Enhancement Via Robust Retinex Model](https://openalex.org/W2791710889)**\n\n> Specifically, we use norm to constrain the piece-wise smoothness of the illumination, adopt a fidelity term for gradients of the reflectance to reveal the structure details in low-light images, and make the first attempt to estimate a noise map out of the robust Retinex model.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“We implement a set of representative techniques to measure objects with different characteristics of reflectance and discuss the advantages and constraints of the techniques according to the comparative results.”",
+            "cited_evidence": [
+              5
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "inverse-rendering",
+        "query_index": 19,
+        "arm": "gnn",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ]
+  ],
+  [],
+  []
+]

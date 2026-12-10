@@ -1,0 +1,383 @@
+{
+  "passed": false,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Many recent works in the field of graph machine learning have introduced pooling operators to reduce the size of graphs.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Many recent works in the field of graph machine learning have introduced pooling operators to reduce the size of graphs.\"",
+      "reason": "The excerpt directly supports the finding by stating that recent works in graph machine learning have introduced pooling operators to reduce the size of graphs, which is a concrete part of answering how graph pooling operators produce a graph-level from a set,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).”",
+      "refs": [
+        6
+      ],
+      "direct": true,
+      "witness": "In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).",
+      "reason": "The excerpt directly supports the finding by stating that the authors present an operational framework to unify the literature on pooling operators, describing them as the combination of three functions: selection, reduction, and connection (SRC).",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "combination of three functions",
+          "margin": -1.9888815879821777,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“The pooling layer is an important layer that executes the down-sampling on the feature maps coming from the previous layer and produces new feature maps with a condensed resolution.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"The pooling layer is an important layer that executes the down-sampling on the feature maps coming from the previous layer and produces new feature maps with a condensed resolution.\"",
+      "reason": "The excerpt directly supports the finding by explaining that the pooling layer down-samples feature maps and produces new feature maps with a condensed resolution, which is a key part of how graph pooling operators produce a graph-level representation from a (",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This layer drastically reduces the spatial dimension of input.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"This layer drastically reduces the spatial dimension of input.\"",
+      "reason": "The excerpt directly supports the finding by stating that the graph pooling layer reduces the spatial dimension of the input, which aligns with producing a graph-level representation from a variable number of nodes.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In contrast to the common belief, local pooling is not responsible for the success of GNNs on relevant and widely-used benchmarks.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"In contrast to the common belief, local pooling is not responsible for the success of GNNs on relevant and widely-used benchmarks.\"",
+      "reason": "The excerpt directly contradicts the finding, stating that local pooling is not responsible for the success of GNNs, which is the opposite of what the finding claims.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Many recent works in the field of graph machine learning have introduced pooling operators to reduce the size of graphs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that many recent works in graph machine learning have introduced pooling operators to reduce the size of graphs, which is relevant to understanding how graph pooling operators produce a graph-level representation from a variable number of nodes."
+      },
+      {
+        "text": "“In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the article presents an operational framework to unify the literature on pooling operators, which includes the three functions: selection, reduction, and connection (SRC)."
+      },
+      {
+        "text": "“The pooling layer is an important layer that executes the down-sampling on the feature maps coming from the previous layer and produces new feature maps with a condensed resolution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the pooling layer executes down-sampling on feature maps and produces new feature maps with a condensed resolution, which is analogous to how graph pooling operators work on graph-level representations."
+      },
+      {
+        "text": "“This layer drastically reduces the spatial dimension of input.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the layer drastically reduces the spatial dimension of input, which is relevant to understanding how graph pooling operators reduce the number of nodes in a graph-level representation."
+      },
+      {
+        "text": "“In contrast to the common belief, local pooling is not responsible for the success of GNNs on relevant and widely-used benchmarks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the title 'Rethinking pooling in graph neural networks' directly supports the claim that local pooling is not responsible for the success of GNNs on relevant benchmarks."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Introducing a unified operational framework for pooling operators in graph neural networks with Existing literature on graph neural networks, measuring Improved understanding of how pooling operators function in graph neural networks.",
+        "basis": "The proposal draws on recent works in graph machine learning which have introduced pooling operators, providing a recognizable basis for the proposed method.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Exploring the role of local pooling in graph neural networks with Global pooling methods, measuring Clarification of the importance of local pooling in graph neural networks.",
+        "basis": "The source text suggests that local pooling is not responsible for the success of Graph Neural Networks (GNNs), which provides a recognizable basis for comparing local pooling with global pooling methods in GNNs.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      4,
+      5,
+      7,
+      10,
+      15,
+      16
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Pooling and Protein Function Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Pooling and CNNs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Theory and Neural Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Pooling and Representation Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Pooling and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Pooling and Node Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Pooling and Graph-Level Representations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Neural Networks and Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Pooling Operators and Their Applications in Graph-Level Representations",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Representations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).”",
+        "refs": [
+          6
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of different types of pooling operators on the performance of graph neural networks?",
+      "How can pooling operators be optimized to better capture the structural information in graphs?"
+    ]
+  },
+  "seed": 1,
+  "family": "graph-pooling",
+  "query": "How do graph pooling operators produce a graph-level representation from a variable number of nodes?",
+  "index": 4,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 3,
+  "weight_sha256": "b2ca8109dbe5eabf173f1dbab11b394828d60adbdd09488c279931925f293eb5"
+}

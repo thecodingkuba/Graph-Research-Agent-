@@ -7,7 +7,7 @@ import json
 import re
 import numpy as np
 import torch
-from .policy import Decision
+from .policy import Decision, PaperGraphSelector
 
 
 def save_json(path: Path, value):
@@ -97,6 +97,7 @@ def run_session(
         "model": llm.model,
         "method": method,
         "selector": "ppo" if policy else "rank",
+        **({"selector_schema": policy.schema} if isinstance(policy, PaperGraphSelector) else {}),
         "cutoff": corpus.cutoff,
         "corpus_size": len(corpus.ids),
         "read_budget": budget,
@@ -175,7 +176,11 @@ def run_session(
                 shortlist.nodes = shortlist.nodes[:4]
         decision = None
         if policy is not None:
-            features = corpus.features(query, gap, shortlist, read, (budget - step) / budget)
+            remaining = (budget - step) / budget
+            if isinstance(policy, PaperGraphSelector):
+                features = policy.candidate_features(corpus, query, gap, shortlist, read, remaining)
+            else:
+                features = corpus.features(query, gap, shortlist, read, remaining)
             with torch.no_grad():
                 dist, value = policy(features)
                 action = dist.sample() if train else dist.logits.argmax()
@@ -209,6 +214,7 @@ def run_session(
             "selection": {
                 "mode": "ppo_sample" if train else "ppo_argmax" if policy else "ranked",
                 "shortlist_rank": shortlist.nodes.index(pick) + 1,
+                **({"action_probabilities": dist.probs.tolist()} if isinstance(policy, PaperGraphSelector) else {}),
                 "recovery": recovery,
                 "title_assessment": screened_types.get(pick),
             },

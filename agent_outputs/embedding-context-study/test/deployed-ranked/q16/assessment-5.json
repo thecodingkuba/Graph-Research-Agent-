@@ -1,0 +1,148 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“There are several options to choose from when building trees from molecular data in MEGA, but the most commonly used are neighbor joining and maximum likelihood, both of which give good estimates on the relationship between different molecular sequences.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"There are several options to choose from when building trees from molecular data in MEGA, but the most commonly used are neighbor joining and maximum likelihood, both of which give good estimates on the relationship between different molecular sequences.\"'}解释：该摘录直接回答了关于如何使用重建方法从对齐的序列观察中推断进化树拓扑的问题。它指出了两种最常用的重建方法：邻近连接和最大似然法，并说明了这两种方法在分子序列之间关系估计方面的有效性。摘录还明确指出，",
+      "reason": "\"There are several options to choose from when building trees from molecular data in MEGA, but the most commonly used are neighbor joining and maximum likelihood, both of which give good estimates on the relationship between different molecular sequences.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To fill this gap, we introduce PhyKIT, a toolkit for the UNIX shell environment with 30 functions that process MSAs and trees, including but not limited to estimation of mutation rate, evaluation of sequence composition biases, calculation of the degree of violation of a molecular clock and collapsing bipartitions (internal branches) with low support.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "To fill this gap, we introduce PhyKIT, a toolkit for the UNIX shell environment with 30 functions that process MSAs and trees, including but not limited to estimation of mutation rate, evaluation of sequence composition biases, calculation of the degree of violation of a molecular clock and collapsing bipartitions (internal branches) with low support.",
+      "reason": "The excerpt directly supports the finding by listing functions of PhyKIT that include collapsing bipartitions (internal branches) with low support, which is a part of the reconstruction methods for inferring evolutionary tree topology from aligned sequence.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "estimation of mutation rate",
+          "margin": -3.121821403503418,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“There are several options to choose from when building trees from molecular data in MEGA, but the most commonly used are neighbor joining and maximum likelihood, both of which give good estimates on the relationship between different molecular sequences.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that neighbor joining and maximum likelihood are the most commonly used methods in MEGA for building trees from molecular data, and both give good estimates on the relationship between different sequences."
+      },
+      {
+        "text": "“To fill this gap, we introduce PhyKIT, a toolkit for the UNIX shell environment with 30 functions that process MSAs and trees, including but not limited to estimation of mutation rate, evaluation of sequence composition biases, calculation of the degree of violation of a molecular clock and collapsing bipartitions (internal branches) with low support.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by listing functions of PhyKIT that include estimation of mutation rate, evaluation of sequence composition biases, calculation of the degree of violation of a molecular clock, and collapsing bipartitions with low support, which are all relevant to reconstruction methods infersev"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare PhyKIT with other tools, measuring more comprehensive analysis of phylogenomic data.",
+        "basis": "The proposal suggests comparing PhyKIT with other tools, which aligns with the source text that introduces PhyKIT as a toolkit for UNIX shell environment with functions for processing MSAs and trees. However, the source text does not provide a direct",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Neighbor Joining and Maximum Likelihood with other reconstruction methods, measuring estimates of molecular sequence relationships.",
+        "basis": "The source text provides a basis for the proposed experiment by mentioning Neighbor Joining and Maximum Likelihood as commonly used methods for building trees from molecular data in MEGA.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Phylogenetics and Molecular Evolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Phylogenomics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Phylogenetic Trees and Evolutionary Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

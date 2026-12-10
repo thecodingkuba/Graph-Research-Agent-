@@ -1,0 +1,174 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8333333333333334,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this letter, a semantic segmentation neural network, which combines the strengths of residual learning and U-Net, is proposed for road area extraction.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this letter, a semantic segmentation neural network, which combines the strengths of residual learning and U-Net, is proposed for road area extraction.\"",
+      "reason": "The excerpt directly supports the finding by stating the proposed neural network for road area extraction.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our models show promising results, successfully extracting most of the roads in our test data set.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"Our models show promising results, successfully extracting most of the roads in our test data set.\"",
+      "reason": "The excerpt directly supports the finding by stating that the models successfully extract most of the roads in the test data set.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Considering that the training dataset of the deep convolutional neural network will be clipped to a fixed size, which lead to the roads run through each sample, and that different kinds of road types have different widths, this work provides a segmentation model that was designed based on densely connected convolutional networks (DenseNet) and introduces the local and global attention units.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Considering that the training dataset of the deep convolutional neural network will be clipped to a fixed size, which lead to the roads run through each sample, and that different kinds of road types have different widths, this work provides a segmentation model that was designed based on densely connected convolutional networks (DenseNet) and introduces...",
+      "reason": "The excerpt directly supports the finding by mentioning the use of DenseNet and the introduction of local and global attention units in a segmentation model designed for road marking tasks.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this letter, a semantic segmentation neural network, which combines the strengths of residual learning and U-Net, is proposed for road area extraction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a semantic segmentation neural network combining residual learning and U-Net is proposed for road area extraction."
+      },
+      {
+        "text": "“Our models show promising results, successfully extracting most of the roads in our test data set.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim about the successful extraction of most roads in the test data set using deep learning models."
+      },
+      {
+        "text": "“Considering that the training dataset of the deep convolutional neural network will be clipped to a fixed size, which lead to the roads run through each sample, and that different kinds of road types have different widths, this work provides a segmentation model that was designed based on densely connected convolutional networks (DenseNet) and introduces the local and global attention units.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing information about the segmentation model designed based on DenseNet and the introduction of local and global attention units, which are consistent with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare introduce local and global attention units with no local and global attention units, measuring improved road segmentation accuracy.",
+        "basis": "The proposal draws on the provided source text, which mentions the use of DenseNet and attention units for road segmentation. However, it does not directly propose a comparison between local and global attention units, but rather introduces them as a",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare develop a road augmentation module (RAM) with no road augmentation module, measuring enhanced road extraction from complex images.",
+        "basis": "The source text provides a basis for the proposed method by mentioning the development of a road augmentation module (RAM) to capture semantic shape information of the road. However, it does not directly supply a recognizable basis for the proposed '",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Road marking and extraction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "semantic segmentation in deep learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Deep Learning and Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "semantic segmentation of road markings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Road Segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "semantic segmentation of road markings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "deep learning and road marking recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "semantic segmentation of road markings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "protein property prediction",
+          "plausible": false
+        },
+        "search": {
+          "topic": "semantic segmentation of road markings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Learning and Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "semantic segmentation of road markings",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "deep learning framework for road marking",
+  "index": 4,
+  "family": "Automated Road and Building Extraction",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "d19ee93a35164add74e3d18eee4fc097507df57f0846b7e8e34df1a59de72e51"
+}

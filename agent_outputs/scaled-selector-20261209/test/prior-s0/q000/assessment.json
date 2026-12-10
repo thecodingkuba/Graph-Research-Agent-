@@ -1,0 +1,360 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.\"",
+      "reason": "The excerpt directly supports the finding by stating that post-training quantization methods have been applied to large language models and have been shown to perform well even down to 8-bits, addressing the handling of large activations and preserving model's",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We observe large improvements over training-free methods, especially in the low-bit settings.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We observe large improvements over training-free methods, especially in the low-bit settings.\"",
+      "reason": "The excerpt directly supports the finding by stating that post-training quantization methods show large improvements, particularly in low-bit settings, over training-free methods.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“PACT allows quantizing activations to arbitrary bit precisions, while achieving much better accuracy relative to published state-of-the-art quantization schemes.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"PACT allows quantizing activations to arbitrary bit precisions, while achieving much better accuracy relative to published state-of-the-art quantization schemes.\"",
+      "reason": "The excerpt directly supports the finding by stating that PACT enables quantization to arbitrary bit precisions and improves accuracy compared to existing methods.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We show, for the first time, that both weights and activations can be quantized to 4-bits of precision while still achieving accuracy comparable to full precision networks across a range of popular models and datasets.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"We show, for the first time, that both weights and activations can be quantized to 4-bits of precision while still achieving accuracy comparable to full precision networks across a range of popular models and datasets.\"",
+      "reason": "The excerpt directly supports the finding by stating that both weights and activations can be quantized to 4-bits of precision without sacrificing accuracy, which answers the requested setting of handling unusually large activations while preserving language-­",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We target the quantization of both activations and weights and suggest three complementary methods for minimizing quantization error at the tensor level, two of whom obtain a closed-form analytical solution.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"We target the quantization of both activations and weights and suggest three complementary methods for minimizing quantization error at the tensor level, two of whom obtain a closed-form analytical solution.\"",
+      "reason": "The excerpt directly supports the finding by stating that the methods for quantization error minimization include two with closed-form analytical solutions, which is relevant to handling large activations and preserving accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Several post-training quantization methods have been applied to large language models (LLMs), and have been shown to perform well down to 8-bits.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that post-training quantization methods have been applied to large language models and have performed well down to 8-bits."
+      },
+      {
+        "text": "“We observe large improvements over training-free methods, especially in the low-bit settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that improvements over training-free methods are observed, especially in low-bit settings, which aligns with the claim about large improvements."
+      },
+      {
+        "text": "“PACT allows quantizing activations to arbitrary bit precisions, while achieving much better accuracy relative to published state-of-the-art quantization schemes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that PACT allows quantizing activations to arbitrary bit precisions and achieving better accuracy compared to state-of-the-art schemes."
+      },
+      {
+        "text": "“We show, for the first time, that both weights and activations can be quantized to 4-bits of precision while still achieving accuracy comparable to full precision networks across a range of popular models and datasets.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that both weights and activations can be quantized to 4-bits of precision while achieving comparable accuracy to full precision networks, which is relevant to the question of handling unusually large activations while preserving language-model accuracy."
+      },
+      {
+        "text": "“We target the quantization of both activations and weights and suggest three complementary methods for minimizing quantization error at the tensor level, two of whom obtain a closed-form analytical solution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that both activations and weights are targeted for quantization and that two of the suggested methods obtain a closed-form analytical solution, which is relevant to handling large activations and preserving accuracy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Learned Step Size Quantization with Full Precision Baseline, measuring Achieve highest accuracy on ImageNet dataset with 2-, 3-, or 4-bit precision weights and activations, and train 3-bit models reaching full-3.",
+        "basis": "The sources suggest that activations in large language models are mostly similar in magnitude, which aligns with the proposed method of using power-of-2 scale-factors and per-tensor scaling. However, the sources do not provide a direct basis for the ",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare RPTQ with Training-Free Methods, measuring Significant breakthrough in 3-bit activation quantization for LLMs, reducing memory usage substantially.",
+        "basis": "The proposal draws on the source text's description of RPTQ as a method that effectively mitigates the impact of range differences between channels, suggesting a recognizable basis for the proposed method.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Open Language Model Post-Training and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Large Language Models and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Quantization and Optimization in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Quantized Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Trained Ternary Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Quantization Techniques and Activation Management in Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and large activations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Quantization and Activation Management in Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing range differences in large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Activation Optimization and Compression in Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing range differences in large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Loss aware post-training quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing range differences in large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Post-training quantization and activation management in neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing range differences in large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Model Compression and Activation Quantization in Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing range differences in large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Large Language Models and Quantization Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing range differences in large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Learned Step Size Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing range differences in large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Deep Neural Networks and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing range differences in large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Large Language Models and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing range differences in large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Model Compression and Efficient Inference for Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Large Language Models and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Model Compression and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "large language models and activation management",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do post-training quantization methods handle unusually large activations while preserving language-model accuracy?",
+  "index": 0,
+  "family": "quantization",
+  "seed": 0,
+  "arm": "prior",
+  "checkpoint_sha256": "03db6b0b2bfa790ffa741f743d4de8b103815651dab817d80d17f72568a80f55"
+}

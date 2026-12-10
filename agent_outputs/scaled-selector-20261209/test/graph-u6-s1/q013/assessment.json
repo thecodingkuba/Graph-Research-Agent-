@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“It combines a fully direct probabilistic model (minimizing a photometric error) with consistent, joint optimization of all model parameters, including geometry-represented as inverse depth in a reference frame-and camera motion.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"It combines a fully direct probabilistic model (minimizing a photometric error) with consistent, joint optimization of all model parameters, including geometry-represented as inverse depth in a reference frame-and camera motion.\"",
+      "reason": "\"It combines a fully direct probabilistic model (minimizing a photometric error) with consistent, joint optimization of all model parameters, including geometry-represented as inverse depth in a reference frame-and camera motion.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"but relies on proven feature-based methods for joint optimization of structure and motion.\"",
+      "reason": "The excerpt directly supports the finding by stating that the SVO system uses direct methods for tracking and triangulating pixels with high image gradients, while relying on feature-based methods for joint optimization of structure and motion.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“An end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for the monocular VO based on deep recurrent convolutional neural networks.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"An end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for the monocular VO based on deep recurrent convolutional neural networks.\"",
+      "reason": "The excerpt directly supports the finding by stating the proposed ESP-VO framework uses deep recurrent convolutional neural networks for monocular visual odometry.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To address the problem of estimating camera trajectory and to build a structural three-dimensional (3D) map based on inertial measurements and visual observations, this paper proposes point-line visual-inertial odometry (PL-VIO), a tightly-coupled monocular visual-inertial odometry system exploiting both point and line features.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "To address the problem of estimating camera trajectory and to build a structural three-dimensional (3D) map based on inertial measurements and visual observations, this paper proposes point-line visual-inertial odometry (PL-VIO), a tightly-coupled monocular visual-inertial odometry system exploiting both point and line features.",
+      "reason": "The excerpt directly supports the finding by stating that the proposed system, PL-VIO, addresses the problem of estimating camera trajectory and building a 3D map using both point and line features, which is relevant to the scenario where some objects move in",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "trajectory",
+          "margin": -2.766327381134033,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Photometric bundle adjustment (PBA) accurately estimates geometry from video.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"Photometric bundle adjustment (PBA) accurately estimates geometry from video.\"",
+      "reason": "The excerpt directly supports the finding by stating that photometric bundle adjustment accurately estimates geometry from video, which is relevant to estimating camera motion when some objects move independently of the camera.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“It combines a fully direct probabilistic model (minimizing a photometric error) with consistent, joint optimization of all model parameters, including geometry-represented as inverse depth in a reference frame-and camera motion.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a fully direct probabilistic model (minimizing photometric error) is combined with consistent, joint optimization of all model parameters, including camera motion and geometry (represented as inverse depth in a reference frame)."
+      },
+      {
+        "text": "“Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a semidirect VO (SVO) that uses direct methods for tracking and triangulating pixels with high image gradients, and relies on feature-based methods for joint optimization of structure and motion, which addresses the scenario where some objects move independently of a"
+      },
+      {
+        "text": "“An end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for the monocular VO based on deep recurrent convolutional neural networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that an end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for monocular visual odometry based on deep recurrent convolutional neural networks, which is consistent with the claim."
+      },
+      {
+        "text": "“To address the problem of estimating camera trajectory and to build a structural three-dimensional (3D) map based on inertial measurements and visual observations, this paper proposes point-line visual-inertial odometry (PL-VIO), a tightly-coupled monocular visual-inertial odometry system exploiting both point and line features.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper proposes point-line visual-inertial odometry (PL-VIO), which addresses the problem of estimating camera trajectory and building a 3D map using both point and line features, similar to the claim."
+      },
+      {
+        "text": "“Photometric bundle adjustment (PBA) accurately estimates geometry from video.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that photometric bundle adjustment (PBA) accurately estimates geometry from video, which is relevant to the question of how visual odometry systems estimate camera motion."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare End-to-end, sequence-to-sequence probabilistic visual odometry through deep neural networks with Independent moving objects, measuring Automatic learning of effective feature representation and sequential dynamics.",
+        "basis": "The proposal draws on the ESP-VO framework which is described in the source text. However, the source text does not specifically address the comparison with independent moving objects.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Direct Sparse Odometry with Feature-based methods, measuring Joint optimization of structure and motion.",
+        "basis": "The source text provides a recognizable basis for the proposed method of comparing Direct Sparse Odometry with Feature-based methods, focusing on the joint optimization of structure and motion.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      13,
+      17
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Event-Based Stereo Visual Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation of camera motion in visual odometry systems with partially independent object movements",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Computer Vision and Robotics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Visual Odometry and Autonomous Navigation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Monocular Visual Odometry and Camera Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Visual Odometry and Camera Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Event-Based Stereo Visual Inertial Odometry (ESVIO)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and object motion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Visual Odometry and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Structure from Motion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Robot Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry Systems and Motion Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Robotics and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Visual Odometry and Depth Estimation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Structure from Motion (SfM) and Visual Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Visual Odometry and Motion Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and object motion estimation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do visual odometry systems estimate camera motion when some objects move independently of the camera?",
+  "index": 13,
+  "family": "visual-odometry",
+  "seed": 1,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "b97f2bc39aa47aae407558fb9b3368af0767ada840ded291f2c6f50a005008b6"
+}

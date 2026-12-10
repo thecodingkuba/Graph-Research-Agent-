@@ -1,0 +1,334 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.9333333333333333,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.\"",
+      "reason": "This excerpt directly supports the finding by stating that RaBitQ achieves both a sharp theoretical error bound and good empirical accuracy simultaneously, addressing the trade-off between search accuracy and query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "(1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.",
+      "reason": "The excerpt directly supports the finding by stating that the method outperforms PQ and its variants in terms of accuracy-efficiency trade-off and that its empirical performance aligns well with theoretical analysis.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "efficiency trade-off",
+          "margin": -2.9620304107666016,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+      "refs": [
+        7
+      ],
+      "direct": true,
+      "witness": "The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).",
+      "reason": "The excerpt directly supports the finding by explaining that graph-based methods improve query performance through greedy expansion in an approximate proximity graph (APG), which is a concrete trade-off for search accuracy in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "greedy expansion",
+          "margin": 1.0043325424194336,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.\"",
+      "reason": "The excerpt directly supports the finding by stating that these techniques are developed to accelerate both index construction and query processing, thereby reducing the number of points accessed during the search.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).",
+      "reason": "The excerpt directly supports the finding by explaining how the segment graph structure reduces indexing cost by compressing n ANNS indexes, thereby trading search accuracy for query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "losslessly compress the n ANNS indexes",
+          "margin": -1.7059557437896729,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy."
+      },
+      {
+        "text": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by confirming that the method outperforms PQ and its variants in terms of accuracy-efficiency trade-off and aligns well with theoretical analysis."
+      },
+      {
+        "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing information about the trade-off between query quality and query time for LSH-based and graph-based methods in high-dimensional spaces."
+      },
+      {
+        "text": "“A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing, which are key aspects of trading search accuracy for query time in high-dimensional embeddings."
+      },
+      {
+        "text": "“To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing a structure called the segment graph that reduces indexing cost by a factor of Ω(n) when compressing n ANNS indexes."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare EFANNA with exact searching, measuring query efficiency and recall.",
+        "basis": "The proposal suggests comparing EFANNA with exact searching, which aligns with the sources indicating the inefficiency of exact searching in high-dimensional spaces and the need for approximate nearest-neighbor search methods.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare SeRF with single ANNS index, measuring index time and size.",
+        "basis": "The sources provided do not offer a recognizable basis for the proposed method or connection to SeRF or ANNS indexes. The sources discuss smoothness in function estimation and graph theory properties, which are not directly related to the proposed Se",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      10
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Fast approximate nearest neighbor search in high-dimensional embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search Algorithms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Locality-sensitive hashing and nearest neighbor search in high-dimensional spaces",
+          "plausible": true
+        },
+        "search": {
+          "topic": "approximate nearest-neighbor indexes and search accuracy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "High-Dimensional Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "query-aware locality-sensitive hashing for approximate nearest neighbor search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search on High Dimensional Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "query-aware locality-sensitive hashing for approximate nearest neighbor search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph-based Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "query-aware locality-sensitive hashing for approximate nearest neighbor search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "clustering algorithms in high-dimensional data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "query-aware locality-sensitive hashing for approximate nearest neighbor search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "query-aware locality-sensitive hashing for approximate nearest neighbor search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "query-aware locality-sensitive hashing for approximate nearest neighbor search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "query-aware locality-sensitive hashing for approximate nearest neighbor search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Nearest Neighbor Methods in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "query-aware locality-sensitive hashing for approximate nearest neighbor search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Locality Sensitive Hashing (LSH) and its applications in high-dimensional embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "query-aware locality-sensitive hashing for approximate nearest neighbor search",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+        "refs": [
+          7
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of the number of query ranges on the query performance of SeRF?",
+      "How does the clustering structure in the data influence the success of nearest neighbor methods in prediction?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    1
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

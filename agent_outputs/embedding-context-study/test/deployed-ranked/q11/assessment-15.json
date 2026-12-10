@@ -1,0 +1,273 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8666666666666667,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses Random Ensemble Mixture (REM) as a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates. However, it does not explicitly mention estimators comparing policies or",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.\"",
+      "reason": "The excerpt directly supports the finding by stating that standard off-policy algorithms fail in the batch setting for continuous control.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses UWAC, an algorithm for offline reinforcement learning that detects out-of-distribution (OOD) state-action pairs and down-weights their contribution. The excerpt does not provide information about estimators comparing policies from observa",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses Random Ensemble Mixture (REM) as a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates. It does not provide information about estimators that compare policies from observational interaction logs or discuss assumptions of"
+      },
+      {
+        "text": "“In practice, however, standard off-policy algorithms fail in the batch setting for continuous control.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim about standard off-policy algorithms failing in the batch setting for continuous control."
+      },
+      {
+        "text": "“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses UWAC for offline reinforcement learning and detecting out-of-distribution (OOD) state-action pairs, but it does not address estimators comparing policies from observational interaction logs or the assumptions that can fail in such settings."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Uncertainty Weighted Actor-Critic (UWAC) with standard off-policy algorithms, measuring detect OOD state-action pairs and down-weight their contribution in the training objectives accordingly.",
+        "basis": "The proposal draws from the source text which discusses Uncertainty Weighted Actor-Critic (UWAC) and its method of detecting and down-weighting OOD state-action pairs.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines with standard off-policy algorithms, measuring derive a bias-free action-dependent baseline for variance reduction which fully exploits the structural form of the stochastic policy itself.",
+        "basis": "The proposal suggests comparing Variance Reduction for Policy Gradient with Action-Dependent Factorized Baselines to standard off-policy algorithms, aiming to derive a bias-free action-dependent baseline that fully exploits the structural form of the",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      9
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Policy Gradient Methods and Estimators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Policy Gradient Methods and Baselines",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Neighborhood Regularized Logistic Matrix Factorization for Drug-Target Interaction Prediction",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Counterfactually-Guided Policy Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Reinforcement Learning (RL) and Policy Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Machine Learning and Policy Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

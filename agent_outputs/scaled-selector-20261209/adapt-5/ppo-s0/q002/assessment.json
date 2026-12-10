@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We start by creating a set of putative correspondences based on the feature similarity and then focus on removing outliers from the putative set and estimating the transformation as well.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "We start by creating a set of putative correspondences based on the feature similarity and then focus on removing outliers from the putative set and estimating the transformation as well.",
+      "reason": "The excerpt directly supports the finding by stating that the process begins with creating a set of putative correspondences based on feature similarity, and then it specifically mentions focusing on removing outliers from this set.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "outliers",
+          "margin": -14.791401863098145,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“To ensure the well-posedness of the problem, we develop a local geometrical constraint that can preserve local structures among neighboring feature points, and it is also robust to a large number of outliers.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"To ensure the well-posedness of the problem, we develop a local geometrical constraint that can preserve local structures among neighboring feature points, and it is also robust to a large number of outliers.\"",
+      "reason": "The excerpt directly supports the finding by stating that the local geometrical constraint developed ensures well-posedness of the problem and is robust to a large number of outliers, which aligns with the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We start by creating a set of putative correspondences based on the feature similarity and then focus on removing outliers from the putative set and estimating the transformation as well.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by describing the same steps: creating a set of putative correspondences based on feature similarity and then focusing on removing outliers and estimating the transformation."
+      },
+      {
+        "text": "“To ensure the well-posedness of the problem, we develop a local geometrical constraint that can preserve local structures among neighboring feature points, and it is also robust to a large number of outliers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a local geometrical constraint is developed to preserve local structures among neighboring feature points and is robust to a large number of outliers, which aligns with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Locally Linear Transforming with Iterated Kalman Filter, measuring reduced feature point mismatch.",
+        "basis": "The sources provide information about Kalman gain computation and its dependence on state dimension, but do not explicitly discuss Locally Linear Transforming or Iterated Kalman Filter. The sources are more focused on Kalman gain computation and its ",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Learning a Two-Class Classifier with General Classifier, measuring accurate mismatch removal.",
+        "basis": "The proposal suggests comparing a two-class classifier with a general classifier to measure accurate mismatch removal, which aligns with the source text's method of creating a set of putative correspondences based on feature similarity and then focus",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Robotics and LiDAR Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "feature point matching algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image feature point detection and registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Feature point matching and Kalman filters",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image feature point matching and registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Feature point matching and Kalman filters",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Feature Matching and Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image feature point mismatch elimination method",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Remote Sensing and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image feature point processing and outlier detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image feature point mismatch elimination",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image feature point processing and outlier detection",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": true,
+  "query": "Image feature point mismatch elimination method",
+  "index": 2,
+  "family": "Digital Media Forensic Detection",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "0ced8915acb6ea8dc7dca8544a1f862b92359fe7552a0dd8cdf51c4352fe538a"
+}

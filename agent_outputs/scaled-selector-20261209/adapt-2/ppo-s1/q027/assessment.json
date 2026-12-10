@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“2D approaches could benefit from large-scale 2D pretraining, whereas they are generally weak in capturing large 3D contexts.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"2D approaches could benefit from large-scale 2D pretraining, whereas they are generally weak in capturing large 3D contexts.\"",
+      "reason": "The excerpt directly supports the finding by stating that 2D approaches can gain from large-scale 2D pretraining and are weak in handling large 3D contexts.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“3D approaches are natively strong in 3D contexts, however few publicly available 3D medical dataset is large and diverse enough for universal 3D pretraining.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"3D approaches are natively strong in 3D contexts, however few publicly available 3D medical dataset is large and diverse enough for universal 3D pretraining.\"",
+      "reason": "The excerpt directly supports the finding by stating that 3D approaches are strong in 3D contexts, and that there are few large and diverse 3D medical datasets available for universal pretraining.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“2D approaches could benefit from large-scale 2D pretraining, whereas they are generally weak in capturing large 3D contexts.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that 2D approaches could benefit from large-scale 2D pretraining and are generally weak in capturing large 3D contexts, which aligns with the given claim."
+      },
+      {
+        "text": "“3D approaches are natively strong in 3D contexts, however few publicly available 3D medical dataset is large and diverse enough for universal 3D pretraining.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports and is relevant to the empirical claim about the limitations of publicly available 3D medical datasets for universal 3D pretraining."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare 2D-3D-Semantics Dataset with 3D medical dataset, measuring universal 3D pretraining.",
+        "basis": "The proposal suggests comparing the Stanford 2D-3D-Semantics Dataset with a 3D medical dataset to measure universal 3D pretraining. The sources indicate that 2D approaches can benefit from large-scale 2D pretraining, while 3D approaches are strong in",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Cylindrical and Asymmetrical 3D Convolution Networks with State-of-the-art methods, measuring 3D geometric pattern.",
+        "basis": "The proposal suggests comparing cylindrical and asymmetrical 3D convolution networks with state-of-the-art methods, focusing on 3D geometric patterns. The sources indicate that state-of-the-art methods often project point clouds to 2D space and then ",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "3D Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D Semantic Mapping",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Computer Vision and 3D Data Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "3D Convolutional Neural Networks and LiDAR Perception",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "2D-3D image classification and datasets",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Hyperspectral Image Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Medical Image Segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D Image Processing and Computer Vision",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Stanford 2D-3D-Semantics Dataset",
+  "index": 27,
+  "family": "Seismology and Earthquake Studies",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "a675a8dac6de32daf459d90c92d09cb2ae697fa36aa6123807a48bbe25e4ac47"
+}

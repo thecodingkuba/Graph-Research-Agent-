@@ -10,6 +10,7 @@ import random
 import time
 
 from run_research import ROOT, corpus_args, load_selector
+from src.research.search_selector import corpus_for_selector, query_hash
 from train_research_policy import questions
 import numpy as np
 import torch
@@ -80,10 +81,14 @@ def main():
         meta = torch.load(args.policy, map_location="cpu", weights_only=True)
         used_families = {f.strip().casefold() for f in meta["families"]}
         used_queries = {q.strip().casefold() for q in meta["training_queries"]}
-        if any(t["family"] in used_families or t["query"].casefold() in used_queries for t in tests):
+        used_hashes = set(meta.get("training_query_hashes", "").splitlines())
+        if meta.get("schema") == "scientific-search-selector-v1":
+            os.environ.setdefault("RESEARCH_RETRIEVAL", meta["retrieval_protocol"])
+        if any(t["family"] in used_families or t["query"].casefold() in used_queries or query_hash(t["query"]) in used_hashes for t in tests):
             p.error("Test queries or families overlap the PPO checkpoint training/validation set")
     torch.set_num_threads(4)
     corpus = Corpus(args.data_dir, cutoff=args.cutoff, walk_file=args.walk_index)
+    policy_corpus = corpus_for_selector(corpus, policy)
     runs = {
         "sage": args.checkpoint or ROOT / "runs/sage_deg_knn100_s0",
         "gat": args.gat_run,
@@ -192,7 +197,7 @@ def main():
                 else:
                     start = time.monotonic()
                     state, _ = run_session(
-                        corpus,
+                        policy_corpus if arm == "ppo" else corpus,
                         llm,
                         query,
                         "gnn" if arm == "ppo" else arm,

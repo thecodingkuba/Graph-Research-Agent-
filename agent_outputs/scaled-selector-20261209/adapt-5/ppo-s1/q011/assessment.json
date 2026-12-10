@@ -1,0 +1,226 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In addition, we have performed experiments by balancing the data and applying deep learning algorithms to minimize the false negative rate.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In addition, we have performed experiments by balancing the data and applying deep learning algorithms to minimize the false negative rate.\"",
+      "reason": "The excerpt directly supports the finding by stating that experiments were performed to balance the data and apply deep learning algorithms to reduce false negatives.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The proposed model outperforms the state-of-the-art machine learning and deep learning algorithms for credit card detection problems.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The proposed model outperforms the state-of-the-art machine learning and deep learning algorithms for credit card detection problems.\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed model outperforms state-of-the-art machine learning and deep learning algorithms in credit card detection problems.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This ensemble model tackles the dataset imbalance problem associated with most credit card datasets by implementing under-sampling and the Synthetic Over-sampling Technique (SMOTE) on some machine learning algorithms.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "This ensemble model tackles the dataset imbalance problem associated with most credit card datasets by implementing under-sampling and the Synthetic Over-sampling Technique (SMOTE) on some machine learning algorithms.",
+      "reason": "The excerpt directly supports the finding by stating that the ensemble model uses under-sampling and SMOTE to address the imbalance problem in credit card datasets, which is the key part of the requested finding.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "ensemble",
+          "margin": -6.695736885070801,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The findings demonstrate that these methods effectively detect fraud with balance of precision and recall, improving the efficiency of banking systems.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "The findings demonstrate that these methods effectively detect fraud with balance of precision and recall, improving the efficiency of banking systems.",
+      "reason": "The excerpt directly supports the finding by stating that the methods improve the efficiency of banking systems through effective fraud detection with a balance of precision and recall.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "efficiency of banking systems",
+          "margin": -8.70389461517334,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Precisely, the robustness of our model is built by combining the strength of three sub-methods; the uniform manifold approximation and projection (UMAP) for selecting the most useful predictive features, the Long Short Term Memory (LSTM) networks for incorporating transaction sequences and the attention mechanism to enhance LSTM performances.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "Precisely, the robustness of our model is built by combining the strength of three sub-methods; the uniform manifold approximation and projection (UMAP) for selecting the most useful predictive features, the Long Short Term Memory (LSTM) networks for incorporating transaction sequences and the attention mechanism to enhance LSTM performances.",
+      "reason": "The excerpt directly supports the finding by explicitly mentioning the three sub-methods used to enhance the robustness of the model, including UMAP for feature selection, LSTM networks for transaction sequences, and an attention mechanism to improve LSTM's",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "uniform manifold approximation and projection (UMAP) for selecting the most useful predictive features, the Long Short Term Memory (LSTM) networks",
+          "margin": -11.266197204589844,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In addition, we have performed experiments by balancing the data and applying deep learning algorithms to minimize the false negative rate.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that experiments were performed to balance the data and apply deep learning algorithms to minimize the false negative rate, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“The proposed model outperforms the state-of-the-art machine learning and deep learning algorithms for credit card detection problems.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim in the stated setting, as it explicitly states that the proposed model outperforms the state-of-the-art machine learning and deep learning algorithms for credit card detection problems."
+      },
+      {
+        "text": "“This ensemble model tackles the dataset imbalance problem associated with most credit card datasets by implementing under-sampling and the Synthetic Over-sampling Technique (SMOTE) on some machine learning algorithms.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the ensemble model uses under-sampling and SMOTE for addressing the dataset imbalance problem in credit card datasets."
+      },
+      {
+        "text": "“The findings demonstrate that these methods effectively detect fraud with balance of precision and recall, improving the efficiency of banking systems.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim by stating that the methods effectively detect fraud with a balance of precision and recall, which improves the efficiency of banking systems."
+      },
+      {
+        "text": "“Precisely, the robustness of our model is built by combining the strength of three sub-methods; the uniform manifold approximation and projection (UMAP) for selecting the most useful predictive features, the Long Short Term Memory (LSTM) networks for incorporating transaction sequences and the attention mechanism to enhance LSTM performances.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning the same three sub-methods (UMAP, LSTM, and attention mechanism) and their roles in enhancing the robustness of the model."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare under-sampling and SMOTE with other machine learning algorithms, measuring improved performance in tackling dataset imbalance problem associated with credit card datasets.",
+        "basis": "The source text suggests that under-sampling and SMOTE are effective methods for handling dataset imbalance in credit card datasets, which aligns with the proposed experiment.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare attention mechanism and LSTM deep recurrent neural networks with sequential modeling of data without attention mechanism and LSTM, measuring enhanced robustness in credit card fraud detection.",
+        "basis": "The sources provide a recognizable basis for the proposed method, mentioning the use of attention mechanism and LSTM deep recurrent neural networks for sequential modeling of data in credit card fraud detection.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Credit Card Fraud Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "credit card fraud detection using machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Credit Card Fraud Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "credit card fraud detection and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Fraud Detection in Banking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "credit card fraud detection and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Fraud Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "credit card fraud detection and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Fraud Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "credit card fraud detection and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Credit Card Fraud Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "credit card fraud detection and machine learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "improving credit card fraud using superbvised machine learning models",
+  "index": 11,
+  "family": "Imbalanced Data Classification Techniques",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "f64eb06f3e814655264551fa56aaf4197298476526015f54ba57f93b12c14f9c"
+}

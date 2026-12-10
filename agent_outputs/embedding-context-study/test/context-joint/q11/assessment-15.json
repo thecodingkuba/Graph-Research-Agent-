@@ -1,0 +1,272 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9333333333333333,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses UWAC, an algorithm for offline reinforcement learning that detects out-of-distribution (OOD) state-action pairs and down-weights their contribution. The excerpt does not provide information about estimators comparing policies from observa",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses Random Ensemble Mixture (REM) as a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates. However, it does not explicitly mention estimators comparing policies or",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Offline REM trained on the DQN replay dataset surpasses strong RL baselines.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding states that Offline REM trained on the DQN replay dataset surpasses strong RL baselines. However, the excerpt only mentions that Offline REM trained on the DQN replay dataset surpasses strong RL baselines, but it does not provide any information on",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses UWAC for offline reinforcement learning and detecting out-of-distribution (OOD) state-action pairs, but it does not address estimators comparing policies from observational interaction logs or the assumptions that can fail in such settings."
+      },
+      {
+        "text": "“To enhance generalization in the offline setting, we present Random Ensemble Mixture (REM), a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses Random Ensemble Mixture (REM) as a robust Q-learning algorithm that enforces optimal Bellman consistency on random convex combinations of multiple Q-value estimates. It does not provide information about estimators that compare policies from observational interaction logs or discuss assumptions of"
+      },
+      {
+        "text": "“Offline REM trained on the DQN replay dataset surpasses strong RL baselines.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses Offline REM trained on the DQN replay dataset surpassing strong RL baselines, but it does not provide any information about estimators comparing policies from observational interaction logs or the assumptions that can fail in such settings."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Random Ensemble Mixture (REM) with strong RL baselines, measuring surpasses strong RL baselines.",
+        "basis": "The proposal suggests comparing REM with strong RL baselines, which is a methodological approach. However, the source text discusses a bias-free action-dependent baseline for variance reduction, which is not directly related to REM or the proposed RL",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Offline REM with DQN replay dataset, measuring surpasses strong RL baselines.",
+        "basis": "The proposal suggests comparing Offline REM with DQN replay dataset, which seems to be a methodological approach rather than a direct basis from the provided sources.",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      13
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Policy Gradient Methods and Baselines",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Counterfactually-Guided Policy Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "policy gradients and off-policy estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Imitation learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Counterfactual Multi-Agent Policy Gradients",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

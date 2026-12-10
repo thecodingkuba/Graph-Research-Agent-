@@ -1,0 +1,371 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“At the core of our approach is the proposed dual illumination estimation, where we separately cast the under‐and over‐exposure correction as trivial illumination estimation of the input image and the inverted input image.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"At the core of our approach is the proposed dual illumination estimation, where we separately cast the under‐and over‐exposure correction as trivial illumination estimation of the input image and the inverted input image.\"",
+      "reason": "\"Dual illumination estimation\" is the approach that separately corrects underexposure and overexposure by treating them as trivial illumination estimation of the input image and its inversion.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.\"",
+      "reason": "The excerpt directly states the proposed method, which is a low-light image enhancement method, answering the question about approaches to infer material and illumination properties from observed images.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.\"",
+      "reason": "This excerpt directly supports the finding by describing the process of estimating the illumination of each pixel by finding the maximum value in the R, G, and B channels.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We use a convolutional neural network (CNN) as our learning model and present and compare three different system architectures to model the HDR merge process.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"We use a convolutional neural network (CNN) as our learning model and present and compare three different system architectures to model the HDR merge process.\"",
+      "reason": "The excerpt directly states the use of a convolutional neural network (CNN) and mentions three different system architectures for modeling the HDR merge process, which answers the question about approaches to infer material and illumination properties from the",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we pioneer an anti-illumination approach toward SISR named Light-guided and Cross-fusion U-Net (LCUN), which can simultaneously improve the texture details and lighting of low-resolution images.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we pioneer an anti-illumination approach toward SISR named Light-guided and Cross-fusion U-Net (LCUN), which can simultaneously improve the texture details and lighting of low-resolution images.\"",
+      "reason": "The excerpt directly states that the paper introduces a new approach, LCUN, which is an anti-illumination approach for Super-Resolution Image Super- (SISR) that improves both texture details and lighting of low-resolution images.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“At the core of our approach is the proposed dual illumination estimation, where we separately cast the under‐and over‐exposure correction as trivial illumination estimation of the input image and the inverted input image.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the core of the approach involves dual illumination estimation, where under- and over-exposure correction are treated as trivial illumination estimation of the input image and its inverted version."
+      },
+      {
+        "text": "“In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a method (LIME) for low-light image enhancement, which is related to inferring material and illumination properties from observed images."
+      },
+      {
+        "text": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a concrete method for estimating the illumination of each pixel using the maximum value from the R, G, and B channels."
+      },
+      {
+        "text": "“We use a convolutional neural network (CNN) as our learning model and present and compare three different system architectures to model the HDR merge process.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of a convolutional neural network (CNN) for modeling the HDR merge process, which is consistent with the claim."
+      },
+      {
+        "text": "“In this paper, we pioneer an anti-illumination approach toward SISR named Light-guided and Cross-fusion U-Net (LCUN), which can simultaneously improve the texture details and lighting of low-resolution images.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by introducing the Light-guided and Cross-fusion U-Net (LCUN) approach, which is described as pioneering an anti-illumination approach for SISR (Super-Resolution Image Super-Resolution) that improves both texture details and lighting of low-resolution images."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Learning-based approach to dynamic scenes with CNN-based system architectures, measuring Improved HDR merge process performance.",
+        "basis": "The proposal mentions a learning-based approach to infer material and illumination properties from observed images of a scene, which aligns with the source text that proposes a learning-based approach.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Anti-illumination approach with Noise suppression and illuminance information absorption, measuring Enhanced texture details and lighting of low-resolution images.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method of comparing Anti-illumination approach with Noise suppression and illuminance information absorption.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      5,
+      7,
+      14,
+      18
+    ],
+    "drifting_searches": [
+      2
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Analysis and Scene Understanding",
+          "plausible": false
+        },
+        "search": {
+          "topic": "material and illumination property inference from scene images",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Processing and Enhancement",
+          "plausible": true
+        },
+        "search": {
+          "topic": "eye movements in scene image analysis",
+          "plausible": false
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Processing and Dehazing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Computer Vision and Image Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine Learning and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Image Enhancement and Lighting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Learning and Image Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Deep learning and image processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Computer Vision and Image Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Medical Image Enhancement and Material/Illumination Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Remote Sensing Image Scene Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": false
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Image Super-Resolution and Illumination Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "inverse-rendering",
+  "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+  "index": 18,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

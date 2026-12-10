@@ -1,0 +1,283 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.6,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.",
+      "reason": "The excerpt directly supports the finding by describing how neural networks synthesize complete reflectance and displacement maps from a raw facial texture map, addressing the ambiguity between surface reflectance and lighting.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "neural networks",
+          "margin": -12.869410514831543,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt mentions robust texture completion from images of faces that are largely occluded, but it does not directly address how inverse rendering addresses ambiguity between surface reflectance and lighting. The finding is about texture completion, not the",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.",
+      "reason": "The excerpt directly supports the finding by stating that the inverse problem is ambiguous, meaning that a single measurement can correspond to multiple different sets of parameters, addressing the ambiguity between surface reflectance and lighting.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "one measurement may map to multiple different sets of parameters",
+          "margin": -5.176237106323242,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Given the raw facial texture map extracted from the input image, our neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the neural networks synthesize complete reflectance and displacement maps, as well as complete missing regions caused by occlusions, which addresses the ambiguity between surface reflectance and lighting."
+      },
+      {
+        "text": "“We demonstrate the effectiveness of our network design with robust texture completion from images of faces that are largely occluded.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by demonstrating the effectiveness of the network design with robust texture completion from images of faces that are largely occluded. This is relevant to the question of how inverse rendering addresses ambiguity between surface reflectance and lighting, as "
+      },
+      {
+        "text": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the inverse problem is ambiguous, where one measurement can map to multiple different sets of parameters."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Inverse rendering with Ambiguous lighting conditions, measuring Clear identification of surface reflectance.",
+        "basis": "The proposal compares Inverse rendering with Ambiguous lighting conditions, suggesting a method to measure Clear identification of surface reflectance.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      5,
+      10,
+      11,
+      12,
+      15
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Facial Imaging and Rendering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Inverse Rendering and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Inverse rendering and high dynamic range 3D measurements",
+          "plausible": true
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Inverse Rendering and Surface Reflectance",
+          "plausible": false
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Underwater Image Restoration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "inverse rendering and surface reflectance estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Computer Vision or Graphics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "image processing or computer vision",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Inverse Rendering and Cloud Mask Validation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Low-Rank Regularized Retinex",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

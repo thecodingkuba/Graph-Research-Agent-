@@ -1,0 +1,389 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Inference of an evolutionary tree of bacteria thus relies on accurate identification of the population genetic structure and recombination-derived mosaicism.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Inference of an evolutionary tree of bacteria thus relies on accurate identification of the population genetic structure and recombination-derived mosaicism.\"",
+      "reason": "The excerpt directly supports the finding by stating that accurate identification of population genetic structure and recombination-derived mosaicism is crucial for inferring an evolutionary tree of bacteria.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The algorithm detects both recent recombinations (affecting a few isolates) and ancestral recombinations between detected lineages (affecting entire lineages), thus providing insight into recombinations affecting deep branches of the phylogenetic tree.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The algorithm detects both recent recombinations (affecting a few isolates) and ancestral recombinations between detected lineages (affecting entire lineages), thus providing insight into recombinations affecting deep branches of the phylogenetic tree.\"",
+      "reason": "The excerpt directly supports the finding by stating that the algorithm detects both recent and ancestral recombinations, which provide insight into recombinations affecting deep branches of the phylogenetic tree.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Here we present ClonalFrameML, which uses maximum likelihood inference to simultaneously detect recombination in bacterial genomes and account for it in phylogenetic reconstruction.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "Here we present ClonalFrameML, which uses maximum likelihood inference to simultaneously detect recombination in bacterial genomes and account for it in phylogenetic reconstruction.",
+      "reason": "The excerpt directly supports the finding by stating that ClonalFrameML uses maximum likelihood inference to account for recombination in phylogenetic reconstruction.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "maximum likelihood inference",
+          "margin": -2.3362326622009277,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“To fill this gap, we introduce PhyKIT, a toolkit for the UNIX shell environment with 30 functions that process MSAs and trees, including but not limited to estimation of mutation rate, evaluation of sequence composition biases, calculation of the degree of violation of a molecular clock and collapsing bipartitions (internal branches) with low support.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "To fill this gap, we introduce PhyKIT, a toolkit for the UNIX shell environment with 30 functions that process MSAs and trees, including but not limited to estimation of mutation rate, evaluation of sequence composition biases, calculation of the degree of violation of a molecular clock and collapsing bipartitions (internal branches) with low support.",
+      "reason": "The excerpt directly supports the finding by listing functions of PhyKIT that include collapsing bipartitions (internal branches) with low support, which is a reconstruction method for inferring evolutionary tree topology.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "estimation of mutation rate",
+          "margin": -3.121830940246582,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.”",
+      "refs": [
+        8
+      ],
+      "direct": true,
+      "witness": "Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.",
+      "reason": "The excerpt directly supports the finding by stating that simulated data was generated from a defined true tree using a realistic evolutionary model, which is a key method in inferring evolutionary tree topology from sequence observations.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "realistic evolutionary model",
+          "margin": 0.8697093725204468,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Inference of an evolutionary tree of bacteria thus relies on accurate identification of the population genetic structure and recombination-derived mosaicism.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that inference of an evolutionary tree of bacteria relies on accurate identification of population genetic structure and recombination-derived mosaicism."
+      },
+      {
+        "text": "“The algorithm detects both recent recombinations (affecting a few isolates) and ancestral recombinations between detected lineages (affecting entire lineages), thus providing insight into recombinations affecting deep branches of the phylogenetic tree.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source directly supports the claim by stating that the algorithm detects both recent and ancestral recombinations, which provides insight into recombinations affecting deep branches of the phylogenetic tree."
+      },
+      {
+        "text": "“Here we present ClonalFrameML, which uses maximum likelihood inference to simultaneously detect recombination in bacterial genomes and account for it in phylogenetic reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ClonalFrameML uses maximum likelihood inference to detect recombination and account for it in phylogenetic reconstruction, which is relevant to how reconstruction methods infer evolutionary tree topology from aligned sequence observations."
+      },
+      {
+        "text": "“To fill this gap, we introduce PhyKIT, a toolkit for the UNIX shell environment with 30 functions that process MSAs and trees, including but not limited to estimation of mutation rate, evaluation of sequence composition biases, calculation of the degree of violation of a molecular clock and collapsing bipartitions (internal branches) with low support.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by listing functions of PhyKIT that include estimation of mutation rate, evaluation of sequence composition biases, calculation of the degree of violation of a molecular clock, and collapsing bipartitions with low support, which are all relevant to reconstruction methods infersev"
+      },
+      {
+        "text": "“Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that methods simulate data from a defined 'true tree' using a realistic evolutionary model, which is exactly what the claim asserts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare ClonalFrameML with Maximum Likelihood (ML), measuring Accuracy of phylogenetic reconstruction.",
+        "basis": "The proposal draws on the ClonalFrameML method presented in the sources, which uses maximum likelihood inference to detect recombination and reconstruct phylogenetic trees. The sources provide a clear basis for the proposed method.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare PhyKIT with Other phylogenetic reconstruction methods, measuring Efficiency and accuracy of processing and analyzing phylogenomic data.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method or connection by introducing PhyKIT and its functions, which are relevant to the comparison with other phylogenetic reconstruction methods. It also mentions results from PhyKIT and ezT",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Evolutionary Biology and Recombination",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "evolutionary biology and molecular evolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Evolutionary Biology and Recombination",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Phylogenomics and Evolutionary Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "phylogenetic reconstruction methods and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "phylogenetic tree inference and evolutionary relationships",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Molecular Evolutionary Genetic Analysis and Computational Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Phylogenomics and Tree Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "genomic data analysis and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Species Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and population genetics",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.”",
+        "refs": [
+          8
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of evolutionary shortcuts via multinucleotide substitutions on natural selection analyses?",
+      "How does gene flow affect the consistency of species tree methods?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "phylogenetic-inference",
+  "query": "How do reconstruction methods infer evolutionary tree topology from aligned sequence observations?",
+  "index": 16,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

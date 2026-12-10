@@ -1,0 +1,371 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt discusses methods for choosing the best policy from a set of many policies trained with different hyperparameters using only logged data. This is related to the question of comparing policies from observational interaction logs, but it does not p[]",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices,",
+      "reason": "The excerpt directly supports the finding by stating that offline RL algorithms are not robust to hyperparameter choices and that factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection. It,",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "offline RL algorithms are not robust to hyperparameter choices",
+          "margin": -6.023407936096191,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses UWAC, an algorithm for offline reinforcement learning that detects out-of-distribution (OOD) state-action pairs and down-weights their contribution. The excerpt does not provide information about estimators comparing policies from observa",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Implementation-wise, we adopt a practical and effective dropout-based uncertainty estimation method that introduces very little overhead over existing RL algorithms.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses uncertainty estimation methods in reinforcement learning, but does not mention any estimators that compare policies from observational interaction logs or assumptions that can fail. The excerpt from the source only talks about dropout for",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“More interestingly, this modified algorithm is shown to be able to escape saddle points under mild assumptions on the reward functions and the policy parameterization of the reinforcement learning (RL) problem.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses the ability of an algorithm to escape saddle points under mild assumptions, but does not specify which estimators compare policies from observational interaction logs or what assumptions can fail in this context.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses methods for choosing the best policy from a set of policies trained with different hyperparameters using logged data, but it does not mention estimators comparing policies from observational interaction logs or the assumptions that can fail in such settings."
+      },
+      {
+        "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim by providing evidence that offline RL algorithms are not robust to hyperparameter choices, and that controlling these factors can lead to reliable ranking of policies across different hyperparameter choices."
+      },
+      {
+        "text": "“We propose Uncertainty Weighted Actor-Critic (UWAC), an algorithm that detects OOD state-action pairs and down-weights their contribution in the training objectives accordingly.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses UWAC for offline reinforcement learning and detecting out-of-distribution (OOD) state-action pairs, but it does not address estimators comparing policies from observational interaction logs or the assumptions that can fail in such settings."
+      },
+      {
+        "text": "“Implementation-wise, we adopt a practical and effective dropout-based uncertainty estimation method that introduces very little overhead over existing RL algorithms.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses uncertainty estimation methods for reinforcement learning algorithms, but does not mention any estimators that compare policies from observational interaction logs or discuss assumptions that can fail in this context."
+      },
+      {
+        "text": "“More interestingly, this modified algorithm is shown to be able to escape saddle points under mild assumptions on the reward functions and the policy parameterization of the reinforcement learning (RL) problem.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the modified algorithm can escape saddle points under mild assumptions on the reward functions and policy parameterization in reinforcement learning problems."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Uncertainty Weighted Actor-Critic (UWAC) with existing RL algorithms, measuring ability to escape saddle points under mild assumptions on the reward functions and the policy parameterization of the reinforcement learning.",
+        "basis": "The proposal draws on the Uncertainty Weighted Actor-Critic (UWAC) method, which is mentioned in the source text. However, the source does not provide a detailed explanation of UWAC's method or its comparison with other algorithms. It only mentions a",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Global Convergence of Policy Gradient Methods to (Almost) Locally Optimal Policies with standard PG methods, measuring ability to escape saddle points under mild assumptions on the reward functions and the policy parameterization of the reinforcement learning.",
+        "basis": "The proposal draws on the concept of policy gradient methods and their ability to escape saddle points, which is a recognized aspect of reinforcement learning. However, the specific excerpt does not directly provide a recognizable basis for the exact",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      19,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Counterfactual Multi-Agent Policy Gradients",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Policy Gradient Methods and Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Policy Gradient Methods and Estimators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Policy Gradient Methods and Baselines",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "policy gradients and off-policy estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Deep End-to-end Causal Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Residual Policy Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "RNA-seq analyses and statistical modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Estimation methods in causal inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Data Transformation and Statistical Estimation in RNA Sequencing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Observational Studies and Policy Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Observational Studies and Policy Estimation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions-violating-estimators-in-observational-learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

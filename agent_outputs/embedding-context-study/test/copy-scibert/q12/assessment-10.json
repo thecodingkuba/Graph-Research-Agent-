@@ -1,0 +1,283 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.",
+      "reason": "The excerpt directly supports the finding by describing how the bi-LSTM combines measurements from wearable sensors and radar data, including both soft and hard fusion methods.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "soft feature fusion",
+          "margin": 1.4250699281692505,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.",
+      "reason": "The excerpt directly supports the finding by describing a novel hybrid fusion scheme that combines soft and hard fusion to achieve high accuracy in identifying activities and fall events.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "hybrid fusion scheme is then proposed to combine soft and hard fusion",
+          "margin": -1.4524681568145752,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "two-level ensemble model",
+          "margin": -2.8400747776031494,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Our results show that the framework can be applied to homogeneous sensor modalities, but can also fuse multimodal sensors to improve performance.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "Our results show that the framework can be applied to homogeneous sensor modalities, but can also fuse multimodal sensors to improve performance.",
+      "reason": "The excerpt directly supports the finding by stating that the framework can improve performance by fusing multimodal sensors, addressing the need for combining measurements from unreliable or missing sensors.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "improve performance",
+          "margin": -1.4380295276641846,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Our approach combats the weaknesses of previous approaches by utilizing additional sensors and exploiting their complementary characteristics.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"Our approach combats the weaknesses of previous approaches by utilizing additional sensors and exploiting their complementary characteristics.\"",
+      "reason": "The excerpt directly supports the finding by stating that the approach combats weaknesses and utilizes additional sensors, which aligns with the claim that the approach combines measurements from multiple sensors.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is consistent with the claim about soft feature fusion."
+      },
+      {
+        "text": "“A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a novel hybrid fusion scheme is proposed to combine soft and hard fusion, achieving approximately 96% accuracy in identifying continuous activities and fall events, which is relevant to the question of how multimodal models handle unreliable or missing sensor data"
+      },
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model is used to combine class-probabilities from multiple sensor modalities, which improves classification performance. This directly addresses how multimodal models can handle unreliable or missing sensor data."
+      },
+      {
+        "text": "“Our results show that the framework can be applied to homogeneous sensor modalities, but can also fuse multimodal sensors to improve performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the framework can be applied to homogeneous sensor modalities and also fuse multimodal sensors to improve performance."
+      },
+      {
+        "text": "“Our approach combats the weaknesses of previous approaches by utilizing additional sensors and exploiting their complementary characteristics.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the title 'SVIn2: A multi-sensor fusion-based underwater SLAM system' directly supports the claim by stating that the approach combats weaknesses of previous methods by utilizing additional sensors and exploiting their complementary characteristics, which is relevant to the question of how multimodal ("
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare sensor fusion with single sensor, measuring improved classification performance.",
+        "basis": "The sources suggest using a two-level ensemble model to combine class-probabilities from multiple sensor modalities, which aligns with the proposed method of sensor fusion.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare multi-sensor fusion with single sensor, measuring enhanced localization accuracy.",
+        "basis": "The proposal suggests comparing multi-sensor fusion with single sensor methods to enhance localization accuracy, which aligns with the source text's emphasis on utilizing additional sensors and their complementary characteristics.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Multimodal Sensor Fusion and Data Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Human Action Recognition and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "missing data imputation and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Multimodal sensor data and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "underwater robotics and sensor fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "LiDAR, Inertial Measurement, and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "multi-sensor fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the combination of visual sensor, LiDAR sensor, and IMU in SLAM improve the robustness of the state estimator?",
+      "What is the effect of sensor fusion on the drift in tightly-coupled integration of LiDAR and IMU in underwater SLAM?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

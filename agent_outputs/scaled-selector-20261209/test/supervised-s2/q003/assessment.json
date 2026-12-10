@@ -1,0 +1,312 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we advance the concept of end-to-end learning of optical flow and make it work really well.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we advance the concept of end-to-end learning of optical flow and make it work really well.\"",
+      "reason": "The excerpt mentions advancing the concept of end-to-end learning of optical flow, but does not specify any techniques or methods used to estimate optical flow in occluded regions.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Comparing to LiteFlowNet [3] , LiteFlowNet2 improves the optical flow accuracy on Sintel Clean by 23.3 percent, Sintel Final by 12.8 percent, KITTI 2012 by 19.6 percent, and KITTI 2015 by 18.8 percent, while being 2.2 times faster.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "Comparing to LiteFlowNet [3] , LiteFlowNet2 improves the optical flow accuracy on Sintel Clean by 23.3 percent, Sintel Final by 12.8 percent, KITTI 2012 by 19.6 percent, and KITTI 2015 by 18.8 percent, while being 2.2 times faster.",
+      "reason": "The excerpt directly states that LiteFlowNet2 improves optical flow accuracy on various datasets, which implies techniques for estimating optical flow in occluded regions.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "LiteFlowNet2",
+          "margin": -1.8615407943725586,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we advance the concept of end-to-end learning of optical flow and make it work really well.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper 'FlowNet 2.0: Evolution of Optical Flow Estimation with Deep Networks' directly supports the claim by stating that the authors advance the concept of end-to-end learning of optical flow and make it work well."
+      },
+      {
+        "text": "“Comparing to LiteFlowNet [3] , LiteFlowNet2 improves the optical flow accuracy on Sintel Clean by 23.3 percent, Sintel Final by 12.8 percent, KITTI 2012 by 19.6 percent, and KITTI 2015 by 18.8 percent, while being 2.2 times faster.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing the same comparative accuracy improvements and speed increase for LiteFlowNet2 compared to LiteFlowNet [3] as stated in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare UnFlow: Unsupervised Learning of Optical Flow With a Bidirectional Census Loss with Synthetic datasets, measuring Improved optical flow accuracy on various benchmarks (Sintel Clean, Sintel Final, KITTI 2012, KITTI 2015).",
+        "basis": "The proposal draws inspiration from classical energy-based optical flow methods and recent end-to-end convolutional networks for optical flow, which rely on synthetic datasets for supervision.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare MEMC-Net: Motion Estimation and Motion Compensation Driven Neural Network for Video Interpolation and Enhancement with Flow estimation and motion compensation methods that do not use neural networks, measuring Enhanced computational efficiency and interpolation accuracy.",
+        "basis": "The proposal draws on the source text's statement that learning-based methods often limit performance in computational efficiency and interpolation accuracy, which suggests a basis for comparing MEMC-Net with other methods.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Optical Flow and Motion Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Optical Flow Estimation and Video Occlusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Video Frame Interpolation and Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Optical Flow Estimation using Convolutional Neural Networks (CNNs)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Optical Flow Estimation and Video Denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning and optical flow estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Activity Recognition and Optical Flow",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning and optical flow estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Video Temporal Consistency and Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Optical Flow Estimation and Motion Compensation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Computer Vision and Video Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning and optical flow estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Real-Time Traffic Flow Parameter Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Video Summarization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which techniques estimate optical flow in regions that become occluded between video frames?",
+  "index": 3,
+  "family": "visual-correspondence",
+  "seed": 2,
+  "arm": "supervised",
+  "checkpoint_sha256": "3a7fc4718e9cb4f6bd317f721a7b863b2f02b8192ccc952c89b0c0f23887a6e7"
+}

@@ -1,0 +1,157 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.6666666666666666,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We propose deep distributed recurrent Q-networks (DDRQN), which enable teams of agents to learn to solve communication-based coordination tasks.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "We propose deep distributed recurrent Q-networks (DDRQN), which enable teams of agents to learn to solve communication-based coordination tasks.",
+      "reason": "The excerpt directly supports the finding by stating that DDRQN networks enable teams of agents to solve communication-based coordination tasks, which is analogous to solving a Rubik's Cube through communication and coordination.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "DDRQN), which enable teams of agents to learn to solve communication-based coordination tasks",
+          "margin": -15.445478439331055,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We present empirical results on two multi-agent learning problems based on well-known riddles, demonstrating that DDRQN can successfully solve such tasks and discover elegant communication protocols to do so.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We present empirical results on two multi-agent learning problems based on well-known riddles, demonstrating that DDRQN can successfully solve such tasks and discover elegant communication protocols to do so.\"",
+      "reason": "The excerpt directly supports the finding by stating that DDRQN can successfully solve multi-agent learning problems based on riddles, including discovering elegant communication protocols.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We propose deep distributed recurrent Q-networks (DDRQN), which enable teams of agents to learn to solve communication-based coordination tasks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that DDRQN networks enable teams of agents to learn to solve communication-based coordination tasks, which is relevant to solving a Rubik's cube through communication."
+      },
+      {
+        "text": "“We present empirical results on two multi-agent learning problems based on well-known riddles, demonstrating that DDRQN can successfully solve such tasks and discover elegant communication protocols to do so.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that DDRQN can successfully solve multi-agent learning problems based on well-known riddles, which is equivalent to solving Rubik's cube with deep learning as claimed."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare developing a new communication protocol with existing communication protocols, measuring solving a Rubik's cube more efficiently and elegantly.",
+        "basis": "The proposal suggests comparing a new communication protocol (DDRQN) with existing ones, but the source text focuses on solving a Rubik's cube using deep learning. This is a mismatch.",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      4
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "deep learning and puzzle solving",
+          "plausible": true
+        },
+        "search": {
+          "topic": "puzzle-solving and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and puzzle solving",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Dota 2 and machine learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Deep Learning and Puzzle Solving",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Artificial Intelligence",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Deep Learning and Puzzle Solving",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Robotics and Automation in Puzzle Solving",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rubik's Cube and Deep Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Artificial Intelligence and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Learning and Puzzle Solving",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "solving rubik's cube with deep learning",
+  "index": 20,
+  "family": "Artificial Intelligence in Games",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "950ad45141f069dc6b71e656a0948a047913ba36b232b680fe7aeca86847e40d"
+}

@@ -1,0 +1,156 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In order to promote the study on this problem while implementing the concurrent real-world image denoising datasets, we construct a new benchmark dataset which contains comprehensive real-world noisy images of different natural scenes.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In order to promote the study on this problem while implementing the concurrent real-world image denoising datasets, we construct a new benchmark dataset which contains comprehensive real-world noisy images of different natural scenes.\"",
+      "reason": "The excerpt directly states the construction of a new benchmark dataset for real-world noisy images, which matches the finding about a new benchmark dataset for real lowlight image noise reduction.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“These images are captured by different cameras under different camera settings.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"These images are captured by different cameras under different camera settings.\"",
+      "reason": "The excerpt directly supports the finding by stating that the images are captured under different camera settings, which implies they are from different cameras.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In order to promote the study on this problem while implementing the concurrent real-world image denoising datasets, we construct a new benchmark dataset which contains comprehensive real-world noisy images of different natural scenes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a new benchmark dataset containing comprehensive real-world noisy images of different natural scenes was constructed to promote the study on real-world image denoising."
+      },
+      {
+        "text": "“These images are captured by different cameras under different camera settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the images are captured by different cameras under different settings."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Develop an external prior guided internal prior learning method for real-world noisy image denoising with No external prior guided internal prior learning, measuring Improved denoising performance on real-world noisy images of different natural scenes.",
+        "basis": "The proposal suggests using external data and the given noisy image to develop a method, which aligns with the source text that proposes exploiting external data and the noisy image for denoising.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Learn external priors from an independent set of clean natural images with Do not learn external priors, measuring Enhanced denoising performance on real-world noisy images.",
+        "basis": "The proposal draws on the source text by suggesting to learn external priors from clean natural images, which is a methodological step mentioned in the source.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [
+      2
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Hyperspectral Image Denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dataset evaluation metrics for real lowlight image noise reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Denoising and Noise Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hyperspectral image denoising",
+          "plausible": false
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Noise Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Real Lowlight Image Noise Reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Real-world Noisy Image Denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Real Lowlight Image Noise Reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Denoising and Noise Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "real-world noisy image denoising",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Real-world image denoising and noise reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "real-world noisy image denoising",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "A dataset for real lowlight image noise reduction",
+  "index": 24,
+  "family": "Image and Signal Denoising Methods",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "03bc3fe010790f3de0d061d04c324f01122139e167d55448f412c7035f05be01"
+}

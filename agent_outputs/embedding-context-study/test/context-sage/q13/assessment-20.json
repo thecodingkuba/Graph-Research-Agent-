@@ -1,0 +1,334 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity between irrelevant instances.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity",
+      "reason": "The excerpt directly supports the finding by stating that COCOA is a self-supervised model designed to learn quality representations from multisensor data by computing cross-correlation and minimizing similarity between irrelevant instances. This aligns with a",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Cross mOdality COntrastive leArning",
+          "margin": -8.722023010253906,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Our results in multiple chemical translation and molecular property prediction tasks demonstrate that proper tokenization has a significant impact on prediction quality.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"Our results in multiple chemical translation and molecular property prediction tasks demonstrate that proper tokenization has a significant impact on prediction quality.\"",
+      "reason": "The excerpt directly supports the finding by stating that proper tokenization has a significant impact on prediction quality in chemical translation and molecular property prediction tasks.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.\"",
+      "reason": "The excerpt directly supports the finding by mentioning the three types of sensors (visual sensor, LiDAR sensor, and IMU) that are used in multi-sensor fusion, and it explains why this fusion is becoming common due to the complementary sensing capabilities and",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity between irrelevant instances.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing COCOA as a self-supervised model that learns quality representations from multisensor data using a novel objective function based on cross-correlation and minimizing similarity between irrelevant instances."
+      },
+      {
+        "text": "“Our results in multiple chemical translation and molecular property prediction tasks demonstrate that proper tokenization has a significant impact on prediction quality.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing evidence from chemical translation and molecular property prediction tasks that proper tokenization has a significant impact on prediction quality."
+      },
+      {
+        "text": "“Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of visual sensor, LiDAR sensor, and IMU as the most popular three types of sensors in multi-sensor fusion, which is consistent with the claim about the popularity of these sensors in SLAM."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare COCOA with state-of-the-art self-supervised models and supervised baselines, measuring improves prediction quality from multisensor data by minimizing the similarity between irrelevant instances and computing cross-correlation.",
+        "basis": "The proposal draws on the evaluation of COCOA against state-of-the-art models and baselines, which is mentioned in the sources. However, the sources do not explicitly mention COCOA's comparison with self-supervised models and supervised baselines, or",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Unified Multi-Modal Image Synthesis with no specific comparator mentioned, measuring improves missing modality imputation by exploiting both modality-invariant and specific information.",
+        "basis": "The proposal draws inspiration from the source text, which mentions a novel unified multi-modal image synthesis method for missing modality imputation. However, it lacks a specific comparator and a clear statement of the tentative nature of the idea.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      11
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Cross-modality learning and sensor data fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Deep Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Synthesis and Modality Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Chemical Language Models and Fusion Strategies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "multi-sensor fusion and underwater SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Stress Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Fall Detection and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Reinforcement Learning and Sensor Modalities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Simultaneous State Initialization and Gyroscope Bias Calibration in Visual Inertial Aided Navigation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Human Activity Recognition using Wearable Sensors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Drug–target interaction predictions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Drug-Target Affinity Prediction and Fusion Strategies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Multimodal Deep Learning and Fusion Strategies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Drug-Target Affinity Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Single-cell data integration and fusion strategies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "protein prediction and thermophilic proteins",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cross modality contrastive learning for sensor data",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

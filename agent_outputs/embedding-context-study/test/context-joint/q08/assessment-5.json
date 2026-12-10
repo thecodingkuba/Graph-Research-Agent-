@@ -1,0 +1,162 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.",
+      "reason": "The excerpt directly supports the finding by stating that the researchers developed an image analysis pipeline to address the challenge of linking individual cells over time, even when objects overlap or divide.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "robust lineage reconstruction",
+          "margin": -3.2833526134490967,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Here we present an automated, programmable platform that combines image-based gene expression and growth measurements with on-line optogenetic expression control for hundreds of individual Escherichia coli cells over days, in a dynamically adjustable environment.”",
+      "refs": [
+        2
+      ],
+      "direct": true,
+      "witness": "Here we present an automated, programmable platform that combines image-based gene expression and growth measurements with on-line optogenetic expression control for hundreds of individual Escherichia coli cells over days, in a dynamically adjustable environment.",
+      "reason": "The excerpt directly supports the finding by describing a platform that combines image-based gene expression and growth measurements for hundreds of individual Escherichia coli cells over days, which aligns with the need to link individual cells over time.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "dynamically adjustable environment",
+          "margin": 0.5436246395111084,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the development of an image analysis pipeline for robust lineage reconstruction, which addresses the challenge of linking individual cells over time when objects overlap or divide."
+      },
+      {
+        "text": "“Here we present an automated, programmable platform that combines image-based gene expression and growth measurements with on-line optogenetic expression control for hundreds of individual Escherichia coli cells over days, in a dynamically adjustable environment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt supports the claim by describing an automated platform that controls and measures hundreds of individual Escherichia coli cells over days, which directly addresses the question of linking individual cells over time, even when objects overlap or divide."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare automated, programmable platform with no control, measuring investigate and engineer microbial population behavior over days.",
+        "basis": "The source text provides a recognizable basis for the proposed method, as it describes an automated, programmable platform for studying microbial population behavior over days using image-based gene expression and growth measurements with optogenetic",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare microfluidic cell-culture device with no device, measuring robust lineage reconstruction over time.",
+        "basis": "The proposal draws on the results from the source text, which mentions enhancing a microfluidic cell-culture device to improve lineage reconstruction. However, the source does not provide a direct comparison between the device and no device.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Microscopy and Cell Division",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Single-cell phylogenetics and lineage tracing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Single-cell analysis and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and lineage reconstruction",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Here we present an automated, programmable platform that combines image-based gene expression and growth measurements with on-line optogenetic expression control for hundreds of individual Escherichia coli cells over days, in a dynamically adjustable environment.”",
+        "refs": [
+          2
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific challenges in long-term tracking of coccoid cyanobacterial cells?",
+      "How does the automated platform in the second experiment compare in terms of scalability and efficiency for tracking bacterial cells over days?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

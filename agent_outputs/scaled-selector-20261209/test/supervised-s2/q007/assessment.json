@@ -1,0 +1,384 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Adaptive binning schemes lead to more stablity of metric rank ordering when the number of bins vary, and is also recommended.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "Adaptive binning schemes lead to more stablity of metric rank ordering when the number of bins vary, and is also recommended.",
+      "reason": "The excerpt directly supports the finding by stating that adaptive binning schemes improve the stability of metric rank ordering, which is relevant to evaluating probability calibration in scenarios with varying numbers of bins.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Adaptive binning schemes",
+          "margin": -2.625223159790039,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.”",
+      "refs": [
+        4
+      ],
+      "direct": true,
+      "witness": "We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.",
+      "reason": "The excerpt directly supports the finding by stating that conditioning on the class and using the L2 norm improve calibration evaluations and metric consistency.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "conditioning on the class",
+          "margin": 0.8835477828979492,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.\"",
+      "reason": "The excerpt directly supports the finding by stating that the existing definition for calibration of regression uncertainty has limitations in distinguishing between informative and non-informative predictions, which is relevant to evaluating and calibrating a",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Additionally, we address the problem of calibrating out-of-distribution detectors, where we demonstrate that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"Additionally, we address the problem of calibrating out-of-distribution detectors, where we demonstrate that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples.\"",
+      "reason": "The excerpt directly supports the finding by explaining how misclassified in-distribution examples can serve as a proxy for out-of-distribution examples in the context of calibrating out-of-distribution detectors.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“As a first approach, we focus on the task of confidence scaling, specifically on post-hoc methods that generalize Temperature Scaling, which we refer to as the Adaptive Temperature Scaling family.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses Adaptive Temperature Scaling methods for confidence scaling, but does not provide specific details on how to evaluate a model's probability calibration when confidence bins contain few examples. The excerpt from the source discusses the",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Adaptive binning schemes lead to more stablity of metric rank ordering when the number of bins vary, and is also recommended.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that adaptive binning schemes lead to more stability of metric rank ordering when the number of bins vary, which is consistent with the claim that adaptive binning schemes are recommended."
+      },
+      {
+        "text": "“We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that conditioning on the class leads to more effective calibration evaluations and that using the L2 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency."
+      },
+      {
+        "text": "“We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions, which aligns with the claim about the limitations of the existing definition for model's "
+      },
+      {
+        "text": "“Additionally, we address the problem of calibrating out-of-distribution detectors, where we demonstrate that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by demonstrating that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples, which is relevant to evaluating probability calibration in settings where confidence bins contain few examples."
+      },
+      {
+        "text": "“As a first approach, we focus on the task of confidence scaling, specifically on post-hoc methods that generalize Temperature Scaling, which we refer to as the Adaptive Temperature Scaling family.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning Adaptive Temperature Scaling as a post-hoc method for confidence scaling, which is relevant to evaluating probability calibration in models with few examples in confidence bins."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Adaptive binning schemes with L2 norm, measuring More stable metric rank ordering and improved calibration evaluations.",
+        "basis": "The proposal draws on the sources' discussion of adaptive binning schemes and the L2 norm for improving calibration evaluations. However, the sources do not explicitly compare Adaptive binning schemes with L2 norm in the context of handling few bins.",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Conditional calibration with Original classifier, measuring More effective calibration evaluations.",
+        "basis": "The source text suggests evaluating probability calibration, which aligns with the proposed method of comparing conditional calibration with the original classifier.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      11,
+      13,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Classifier calibration and evaluation methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Measuring Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Probability Calibration and Calibration Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Evaluating and Calibrating Uncertainty Prediction in Regression Tasks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Few-shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Deep Neural Networks and Class Imbalanced Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Model Calibration and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Few-Shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Neural Networks and Out-of-Distribution Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "class imbalance in calibration metrics for deep learning models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Deep Learning and Model Calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Model Calibration and Few-Shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Confidence Calibration and Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "model evaluation and calibration",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.”",
+        "refs": [
+          4
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of using adaptive binning schemes on the stability of metric rank ordering in deep learning models?",
+      "How does conditioning on the class affect the effectiveness of calibration evaluations in deep learning models?"
+    ]
+  },
+  "query": "How can a model's probability calibration be evaluated when some confidence bins contain few examples?",
+  "index": 7,
+  "family": "probabilistic-calibration",
+  "seed": 2,
+  "arm": "supervised",
+  "checkpoint_sha256": "3a7fc4718e9cb4f6bd317f721a7b863b2f02b8192ccc952c89b0c0f23887a6e7"
+}

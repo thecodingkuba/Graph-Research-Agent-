@@ -1,0 +1,164 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.",
+      "reason": "The excerpt directly supports the finding by stating that MultiVI creates a joint representation that enables analysis of all modalities, even when some are missing or unreliable.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "joint representation",
+          "margin": 2.644637107849121,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "two-level ensemble model",
+          "margin": -2.8400747776031494,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that MultiVI creates a joint representation that allows analysis of all modalities, including for cells with missing data."
+      },
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model is used to combine class-probabilities from multiple sensor modalities, which improves classification performance. This directly addresses how multimodal models can handle unreliable or missing sensor data."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare sensor fusion with single sensor, measuring improved classification performance.",
+        "basis": "The source text discusses a Long Short-Term Memory (LSTM) network framework for human activity data, which suggests a focus on sensor fusion and deep learning models.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare deep learning with single sensor, measuring improved activity recognition.",
+        "basis": "The source text provides a basis for the proposed method by introducing a Long Short-Term Memory (LSTM) network framework for training a deep learning model on human activity data.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "multi-modal data integration and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Bayesian estimation of gene expression",
+          "plausible": false
+        },
+        "search": {
+          "topic": "integration of multimodal data with missing or unreliable sensors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Multimodal Sensor Integration and Fall Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "integration of multimodal data with missing or unreliable sensors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Feature Selection and Data Imputation in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "integration of multimodal data with missing or unreliable sensors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the joint representation in MultiVI handle missing data?",
+      "What is the improvement in classification performance when using LSTM for human activity recognition?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

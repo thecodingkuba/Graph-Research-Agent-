@@ -1,0 +1,326 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"but relies on proven feature-based methods for joint optimization of structure and motion.\"",
+      "reason": "The excerpt directly supports the finding by stating that the semidirect VO (SVO) uses direct methods for tracking and triangulating pixels with high image gradients, while relying on feature-based methods for joint optimization of structure and motion. This,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Since our method does not depend on keypoint detectors or descriptors, it can naturally sample pixels from across all image regions that have intensity gradient, including edges or smooth intensity variations on essentially featureless walls.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"Since our method does not depend on keypoint detectors or descriptors, it can naturally sample pixels from across all image regions that have intensity gradient, including edges or smooth intensity variations on essentially featureless walls.\"",
+      "reason": "The excerpt directly supports the finding by explaining how the method can sample pixels from across all image regions that have intensity gradient, including featureless walls, which helps in recognizing revisited locations without relying on keypoint-based,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“An end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for the monocular VO based on deep recurrent convolutional neural networks.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"An end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for the monocular VO based on deep recurrent convolutional neural networks.\"",
+      "reason": "The excerpt directly supports the finding by proposing an ESP-VO framework based on deep neural networks, which can help reduce accumulated pose error by recognizing revisited locations.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a semidirect VO (SVO) that uses direct methods for tracking and triangulating pixels with high image gradients, which is a method that can help reduce accumulated pose error by recognizing revisited locations."
+      },
+      {
+        "text": "“Since our method does not depend on keypoint detectors or descriptors, it can naturally sample pixels from across all image regions that have intensity gradient, including edges or smooth intensity variations on essentially featureless walls.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method can naturally sample pixels from all image regions with intensity gradient, including featureless walls, which is relevant to how visual odometry can reduce accumulated pose error by recognizing revisited locations."
+      },
+      {
+        "text": "“An end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for the monocular VO based on deep recurrent convolutional neural networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that an end-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) framework is proposed for monocular visual odometry based on deep recurrent convolutional neural networks. This supports the idea that visual odometry can reduce accumulated pose error by, "
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Direct Sparse Odometry (DSO) with Feature-based methods, measuring Accurate sparse and direct structure and motion formulation.",
+        "basis": "The proposal compares DSO with feature-based methods, which is supported by the source that mentions DSO's structure and motion formulation.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare End-to-end, sequence-to-sequence probabilistic visual odometry (ESP-VO) with Direct Sparse Odometry (DSO), measuring Automatic learning of effective feature representation and sequential dynamics.",
+        "basis": "The sources provided discuss methods like DM-VIO and PL-VIO, which involve photometric bundle adjustment and the use of both point and line features for odometry. However, they do not directly provide a basis for comparing ESP-VO and DSO, which are a",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Direct Sparse Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Monocular Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Monocular Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Event-Based Stereo Visual Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Monocular Visual-Inertial State Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Real-Time Visual-Inertial Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Event-Based Stereo Visual Inertial Odometry (ESVIO)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "RGB-D Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Computer Vision and Robotics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Visual Odometry and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "reducing accumulated pose error in monocular visual odometry",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How can visual odometry reduce accumulated pose error by recognizing that a camera revisited a location?",
+  "index": 12,
+  "family": "visual-odometry",
+  "seed": 0,
+  "arm": "prior",
+  "checkpoint_sha256": "03db6b0b2bfa790ffa741f743d4de8b103815651dab817d80d17f72568a80f55"
+}

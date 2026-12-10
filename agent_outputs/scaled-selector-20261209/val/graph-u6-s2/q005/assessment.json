@@ -1,0 +1,362 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“So, it should be helpful to represent molecular graphs by fragments that contain functional groups for molecular property prediction.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt discusses representing molecular graphs using fragments that contain functional groups for molecular property prediction. It does not specifically address mechanisms for selecting or coarsening nodes before predicting a whole-graph property.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Furthermore, our case studies show that when the fragments used to represent the molecule graphs contain functional groups, the model can make better predictions.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Furthermore, our case studies show that when the fragments used to represent the molecule graphs contain functional groups, the model can make better predictions.",
+      "reason": "The excerpt directly supports the finding by demonstrating that the presence of functional groups in the fragments used to represent molecule graphs leads to better predictions by the model.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "fragments",
+          "margin": -6.642505645751953,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Furthermore, a plug-and-play feature-wise attention block is first designed in HiGNN architecture to adaptively recalibrate atomic features after the message passing phase.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Furthermore, a plug-and-play feature-wise attention block is first designed in HiGNN architecture to adaptively recalibrate atomic features after the message passing phase.",
+      "reason": "The excerpt directly supports the finding by describing a mechanism (feature-wise attention block) that recalibrates atomic features after the message passing phase, which addresses the selection or coarsening of nodes before predicting a whole-graph property.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "plug-and-play feature-wise attention block",
+          "margin": -7.3749518394470215,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In addition, we devise a molecule-fragment similarity mechanism to comprehensively investigate the interpretability of the HiGNN model at the subgraph level, indicating that HiGNN as a powerful deep learning tool can help chemists and pharmacists identify the key components of molecules for designing better molecules with desired properties or functions.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "In addition, we devise a molecule-fragment similarity mechanism to comprehensively investigate the interpretability of the HiGNN model at the subgraph level, indicating that HiGNN as a powerful deep learning tool can help chemists and pharmacists identify the key components of molecules for designing better molecules with desired properties or functions.",
+      "reason": "The excerpt directly supports the finding by describing a mechanism (molecule-fragment similarity) used to investigate the interpretability of the HiGNN model at the subgraph level, which helps identify key components of molecules. This directly answers the 'm",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "molecule-fragment similarity mechanism",
+          "margin": -6.989117622375488,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“So, it should be helpful to represent molecular graphs by fragments that contain functional groups for molecular property prediction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by suggesting that representing molecular graphs using fragments containing functional groups is beneficial for molecular property prediction."
+      },
+      {
+        "text": "“Furthermore, our case studies show that when the fragments used to represent the molecule graphs contain functional groups, the model can make better predictions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing an example where the presence of functional groups in the fragments used to represent molecule graphs leads to better predictions."
+      },
+      {
+        "text": "“Furthermore, a plug-and-play feature-wise attention block is first designed in HiGNN architecture to adaptively recalibrate atomic features after the message passing phase.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing a feature-wise attention block in the HiGNN architecture that recalibrates atomic features after the message passing phase, which is relevant to mechanisms that select or coarsen nodes before predicting a whole-graph property."
+      },
+      {
+        "text": "“In addition, we devise a molecule-fragment similarity mechanism to comprehensively investigate the interpretability of the HiGNN model at the subgraph level, indicating that HiGNN as a powerful deep learning tool can help chemists and pharmacists identify the key components of molecules for designing better molecules with desired properties or functions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the HiGNN model, through a molecule-fragment similarity mechanism, helps identify key components of molecules for designing better molecules with desired properties or functions."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare feature-wise attention block with no feature-wise attention block, measuring improved prediction performance and better molecular property prediction.",
+        "basis": "The proposal draws on the feature-wise attention block mechanism from the source text, suggesting a comparison between feature-wise attention and no feature-wise attention in HiGNN architecture. However, the proposal does not explicitly mention the ",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare molecule-fragment similarity mechanism with no molecule-fragment similarity mechanism, measuring enhanced interpretability and molecular property prediction.",
+        "basis": "The proposal suggests comparing a molecule-fragment similarity mechanism with no molecule-fragment similarity mechanism to assess interpretability and molecular property prediction. The source text provides background on HiGNN architecture and its ad",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph representation learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening in graph property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Theory and Machine Learning in Chemistry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Molecular Graphs and Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Learning and Graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Property Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Theory and Machine Learning in Molecular Biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Neural Networks and Graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Neural Networks and Node Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Molecular Representation Learning and Graph Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Molecular Property Prediction and Domain Knowledge",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "neural networks and bioactivity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which mechanisms select or coarsen nodes before predicting a whole-graph property?",
+  "index": 5,
+  "family": "graph-pooling",
+  "seed": 2,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "85bf81fc75f7a2cff7c89bf827d22587566bbaae99738e75d339d58f6b334887"
+}

@@ -1,0 +1,156 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8333333333333334,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“To find a better way to screen early lung cancer, motivated by the great success of deep learning, we empirically investigate the challenge of classifying lung nodules in computed tomography (CT) in an end‐to‐end manner.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"To find a better way to screen early lung cancer, motivated by the great success of deep learning, we empirically investigate the challenge of classifying lung nodules in computed tomography (CT) in an end‐to‐end manner.\"",
+      "reason": "The excerpt directly supports the finding by stating the motivation for the investigation and the goal of classifying lung nodules in CT images using deep learning, which aligns with the finding's claim about investigating the challenge of classifying lung nod",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Instead, a modified U-Net trained on LUNA16 data (CT scans with labeled nodules) was used to first detect nodule candidates in the Kaggle CT scans.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"Instead, a modified U-Net trained on LUNA16 data (CT scans with labeled nodules) was used to first detect nodule candidates in the Kaggle CT scans.\"",
+      "reason": "The excerpt directly supports the finding by stating that a modified U-Net was trained on LUNA16 data (CT scans with labeled nodules) to detect nodule candidates in the Kaggle CT scans.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“To find a better way to screen early lung cancer, motivated by the great success of deep learning, we empirically investigate the challenge of classifying lung nodules in computed tomography (CT) in an end‐to‐end manner.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim by stating that deep learning has been successful and that the investigation is aimed at classifying lung nodules in computed tomography (CT) in an end-to-end manner, which aligns with the claim."
+      },
+      {
+        "text": "“Instead, a modified U-Net trained on LUNA16 data (CT scans with labeled nodules) was used to first detect nodule candidates in the Kaggle CT scans.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a modified U-Net trained on LUNA16 data (CT scans with labeled nodules) was used to detect nodule candidates in the Kaggle CT scans, which is exactly what the claim asserts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Automated Lung Nodule Detection and Classification Using Deep Learning Combined with Multiple Strategies with faster R-CNN, measuring detection of lung nodules.",
+        "basis": "The proposal suggests comparing a method that uses a U-Net convolutional neural network for lung nodule detection with another method using faster R-CNN. The source text mentions that nodule detections were performed through faster R-CNN on features,",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Lung Cancer Detection and Classification with 3D Convolutional Neural Network (3D-CNN) with U-Net trained on LUNA16 data, measuring detection of lung nodules.",
+        "basis": "The proposal suggests comparing a 3D Convolutional Neural Network (3D-CNN) with U-Net trained on LUNA16 data for lung cancer detection and classification. The source text provides a basis by mentioning the use of a modified U-Net trained on LUNA16, a",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Pulmonary Nodule Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Medical Imaging",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Multiview convolutional neural networks for lung nodule classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "lung nodule detection using UNet",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Lung Cancer Detection and Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optimization of U-Net hyperparameters for lung nodule detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Automated Lung Nodule Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optimization of U-Net hyperparameters for lung nodule detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Medical Imaging and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Optimization of U-Net hyperparameters for lung nodule detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "lung nodules and convolutional neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optimization of U-Net hyperparameters for lung nodule detection",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "detection of lung nodules with a unet convolutional neural network",
+  "index": 17,
+  "family": "AI in cancer detection",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "4a6d7c9e2132c03cba9b25e00af62ab09ae5c13228b64649687abb2df909a122"
+}

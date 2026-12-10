@@ -1,0 +1,312 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.\"",
+      "reason": "This excerpt directly supports the finding by stating that the bi-LSTM implements soft feature fusion and two hard-fusion methods using the confusion matrices of both sensors (wearable sensors and radar data).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.",
+      "reason": "The excerpt directly supports the finding by stating that the hybrid-fusion approach reduces accuracy variance and increases minimum, worst-case accuracy, which are fusion strategies that preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Moreover, a layer-wise multi-modal fusion strategy effectively exploits the correlations among multiple modalities, where a Mixed Fusion Block (MFB) is proposed to adaptively weight different fusion strategies.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Moreover, a layer-wise multi-modal fusion strategy effectively exploits the correlations among multiple modalities, where a Mixed Fusion Block (MFB) is proposed to adaptively weight different fusion strategies.",
+      "reason": "The excerpt directly supports the finding by describing a layer-wise multi-modal fusion strategy that adaptsively weights different fusion strategies using a Mixed Fusion Block (MFB).",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "layer-wise multi-modal fusion strategy",
+          "margin": -9.361957550048828,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Extensive experiments demonstrate the proposed model outperforms other state-of-the-art medical image synthesis methods.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Extensive experiments demonstrate the proposed model outperforms other state-of-the-art medical image synthesis methods.\"",
+      "reason": "The excerpt directly supports the finding by stating that extensive experiments show the proposed model outperforms other methods in medical image synthesis, which aligns with the claim of preserving prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The results show that the adoption of deep-learning approaches is effective in human emotion classification when large number of sensors input is utilised (average accuracy 95% and F-Measure=%95) and the hybrid models outperform traditional fully connected deep neural network (average accuracy 73% and F-Measure=73%).”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "The results show that the adoption of deep-learning approaches is effective in human emotion classification when large number of sensors input is utilised (average accuracy 95% and F-Measure=%95) and the hybrid models outperform traditional fully connected deep neural network (average accuracy 73% and F-Measure=73%).",
+      "reason": "The excerpt mentions that hybrid models outperform traditional fully connected deep neural networks, but it does not specifically address fusion strategies that preserve prediction quality under incomplete sensor modalities. The finding is about the overall em",
+      "source_judge_direct": false,
+      "witness_verified": true,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is one of the fusion strategies mentioned in the claim."
+      },
+      {
+        "text": "“The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same empirical claim about the hybrid-fusion approach's performance improvements."
+      },
+      {
+        "text": "“Moreover, a layer-wise multi-modal fusion strategy effectively exploits the correlations among multiple modalities, where a Mixed Fusion Block (MFB) is proposed to adaptively weight different fusion strategies.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a Mixed Fusion Block (MFB) is proposed to adaptively weight different fusion strategies, which is a layer-wise multi-modal fusion strategy that effectively exploits correlations among multiple modalities."
+      },
+      {
+        "text": "“Extensive experiments demonstrate the proposed model outperforms other state-of-the-art medical image synthesis methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed model outperforms other state-of-the-art medical image synthesis methods, which is relevant to the question about fusion strategies preserving prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“The results show that the adoption of deep-learning approaches is effective in human emotion classification when large number of sensors input is utilised (average accuracy 95% and F-Measure=%95) and the hybrid models outperform traditional fully connected deep neural network (average accuracy 73% and F-Measure=73%).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing empirical evidence of the effectiveness of deep-learning approaches in human emotion classification, particularly when large numbers of sensors are used, and it also mentions that hybrid models outperform traditional neural networks."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Develop a hybrid-fusion approach with Individual use of each sensor modality, measuring Stabilize classification performance and increase minimum, worst-case accuracy.",
+        "basis": "The sources provide evidence that hybrid-fusion approaches can stabilize classification performance and increase minimum, worst-case accuracy, which aligns with the proposed method.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Adopt a two-level ensemble model with No fusion, measuring Improve classification performance.",
+        "basis": "The source text provides a recognizable basis for the proposed method of using a two-level ensemble model for sensor fusion.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Human Activity Recognition using Wearable Sensors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Learning and Data Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Cross-modality learning and sensor data fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Medical image fusion and synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "SLAM (Simultaneous Localization and Mapping) and sensor modalities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM (Simultaneous Localization and Mapping)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Deep learning and sensor data analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Robotics and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "3D Object Detection and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

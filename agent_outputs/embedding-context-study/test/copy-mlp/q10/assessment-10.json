@@ -1,0 +1,245 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.\"",
+      "reason": "The excerpt directly supports the finding by stating methods for selecting the best policy from multiple policies with varying hyperparameters, all based solely on logged data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices,",
+      "reason": "The excerpt directly supports the finding by providing evidence that offline RL algorithms are not robust to hyperparameter choices and that controlling these factors allows for reliable ranking of policies across different hyperparameter choices.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "hyperparameter choices",
+          "margin": -10.967635154724121,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.\"",
+      "reason": "\"We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Demystifying the Curse of Horizon in Offline Reinforcement Learning in Order to Break It Offline reinforcement learning (RL), where we evaluate and learn new policies using existing off-policy data, is crucial in applications where experimentation is challenging and simulation unreliable, such as medicine.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "Demystifying the Curse of Horizon in Offline Reinforcement Learning in Order to Break It Offline reinforcement learning (RL), where we evaluate and learn new policies using existing off-policy data, is crucial in applications where experimentation is challenging and simulation unreliable, such as medicine.",
+      "reason": "The excerpt directly supports the finding by explaining the importance of offline reinforcement learning, particularly in contexts where experimentation is difficult and simulation is unreliable, such as medicine.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "using existing off-policy data",
+          "margin": -3.054211139678955,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating methods for choosing the best policy from a set of many policies trained with different hyperparameters using only logged data."
+      },
+      {
+        "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing evidence that offline RL algorithms are not robust to hyperparameter choices and that careful control of these factors allows for reliable ranking of policies across different hyperparameter choices."
+      },
+      {
+        "text": "“We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a mathematical proof for the sample complexity of model-based offline reinforcement learning, which is relevant to estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“Demystifying the Curse of Horizon in Offline Reinforcement Learning in Order to Break It Offline reinforcement learning (RL), where we evaluate and learn new policies using existing off-policy data, is crucial in applications where experimentation is challenging and simulation unreliable, such as medicine.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by explaining the importance of offline reinforcement learning in applications where experimentation is challenging and simulation unreliable, such as medicine. It also mentions the evaluation and learning of new policies using existing off-policy data, which is relevant to the '"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Hyperparameter selection with Strong RL baselines, measuring Reliably rank policies across hyperparameter choices, and choose policies close to the best policy in the set.",
+        "basis": "The proposal draws on the source text's discussion of offline RL algorithms and hyperparameter selection, suggesting a method to estimate policy value without deploying it.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Model-based offline reinforcement learning with Strong RL baselines, measuring Achieves minimax-optimal sample complexity without any burn-in cost.",
+        "basis": "The source text provides a basis for the proposed method by demonstrating that model-based offline reinforcement learning achieves minimax-optimal sample complexity without any burn-in cost, which aligns with the proposed experiment's aim of using ",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Value Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Reinforcement Learning and Decision Making",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "model-based reinforcement learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Multi-Agent Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine Learning and Decision Making",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values in offline reinforcement learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

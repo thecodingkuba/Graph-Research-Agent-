@@ -1,0 +1,357 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 3,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.",
+      "reason": "The excerpt directly supports the finding by demonstrating that Prior Networks (PNs) can distinguish between data uncertainty and distributional uncertainty in experiments on synthetic and MNIST and CIFAR-10 data sets.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "PNs are able to distinguish between data and distributional uncertainty",
+          "margin": 1.6485298871994019,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.",
+      "reason": "The excerpt directly supports the finding by stating that the existing definition for calibration of regression uncertainty has limitations in distinguishing between informative and non-informative uncertainty predictions.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "limitations",
+          "margin": -1.3498830795288086,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In contrast to classical state-estimation techniques, our method learns the missing terms in the mathematical model and a state estimate simultaneously from an approximate Bayesian perspective.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "In contrast to classical state-estimation techniques, our method learns the missing terms in the mathematical model and a state estimate simultaneously from an approximate Bayesian perspective.",
+      "reason": "The finding directly supports the idea that the method learns missing terms in the mathematical model, which is relevant to distinguishing uncertainty due to noisy observations from uncertainty about parameters.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "our method learns the missing terms in the mathematical model and a state estimate simultaneously from an approximate Bayesian perspective",
+          "margin": -0.4135349988937378,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing experimental evidence that prior networks (PNs) can distinguish between data and distributional uncertainty, which is relevant to the question of how predictive models can distinguish uncertainty due to noisy observations from uncertainty about their parameters"
+      },
+      {
+        "text": "“We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions, which aligns with the question about distinguishing uncertainty due to noisy observations"
+      },
+      {
+        "text": "“In contrast to classical state-estimation techniques, our method learns the missing terms in the mathematical model and a state estimate simultaneously from an approximate Bayesian perspective.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method learns missing terms in the mathematical model and a state estimate simultaneously from an approximate Bayesian perspective, which addresses distinguishing uncertainty due to noisy observations from uncertainty about parameters."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Hidden state exploration with Model parameter exploration, measuring Improved latent structure learning from noisy observations and temporal data ordering.",
+        "basis": "The proposal draws on the concept of 'Hidden state' exploration and 'Model parameter' exploration from the sources provided.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Approximate Bayesian perspective with Classical state-estimation techniques, measuring Learning missing terms in mathematical models and state estimates simultaneously.",
+        "basis": "The proposal draws on the source text's comparison between Approximate Bayesian perspective and Classical state-estimation techniques, suggesting a methodological connection.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      4,
+      6,
+      10,
+      17
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine Learning and Predictive Models",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Model Uncertainty and Predictive Distinguishability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Bayesian inference and probabilistic modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Uncertainty Quantification in Regression Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Machine Learning and Model Uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Deep Learning and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "State estimation of a physical system with unknown governing equations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does hidden state exploration differ from model parameter exploration in terms of uncertainty distinction?",
+      "What are the specific advantages of the approximate Bayesian perspective over classical state-estimation techniques in learning missing terms and state estimates?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

@@ -1,0 +1,384 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 5,
+  "released_findings": 4,
+  "finding_grades": [
+    {
+      "text": "“Furthermore, our structural re-parameterization design ensures that GLoRA incurs no extra inference cost, rendering it a practical solution for resource-limited applications.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "Furthermore, our structural re-parameterization design ensures that GLoRA incurs no extra inference cost, rendering it a practical solution for resource-limited applications.",
+      "reason": "The excerpt directly supports the finding by stating that GLoRA's structural re-parameterization design ensures no extra inference cost, which is a key aspect of reducing inference cost while retaining prediction quality.",
+      "witness_verified": true
+    },
+    {
+      "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+      "refs": [
+        5
+      ],
+      "direct": true,
+      "witness": "While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.",
+      "reason": "The excerpt directly supports the finding by stating that knowledge distillation during the pre-training phase can reduce the size of a BERT model by 40% while retaining 97% of its language understanding capabilities and being 60% faster.",
+      "witness_verified": true
+    },
+    {
+      "text": "“We present three findings across 4 NLP benchmarks: First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.”",
+      "refs": [
+        13
+      ],
+      "direct": true,
+      "witness": "First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.",
+      "reason": "The excerpt directly supports the finding by stating that the mechanism achieves better performance with fewer training examples compared to both finetuning and distillation, which answers the question about reducing inference cost while retaining prediction.",
+      "witness_verified": true
+    },
+    {
+      "text": "“Knowledge Distillation (KD) is a model-agnostic technique to improve model quality while having a fixed capacity budget.”",
+      "refs": [
+        20
+      ],
+      "direct": false,
+      "witness": "\"Knowledge Distillation (KD) is a model-agnostic technique to improve model quality while having a fixed capacity budget.\"",
+      "reason": "The excerpt directly supports the finding by stating that Knowledge Distillation improves model quality while maintaining a fixed capacity budget, which answers the question about how it reduces inference cost while retaining prediction quality.",
+      "witness_verified": false
+    },
+    {
+      "text": "“It is a commonly used technique for model compression, where a larger capacity teacher model with better quality is used to train a more compact student model with better inference efficiency.”",
+      "refs": [
+        21
+      ],
+      "direct": true,
+      "witness": "It is a commonly used technique for model compression, where a larger capacity teacher model with better quality is used to train a more compact student model with better inference efficiency.",
+      "reason": "The excerpt directly supports the finding by stating that model distillation is a technique used for model compression, where a larger capacity teacher model is trained to create a more compact student model with better inference efficiency.",
+      "witness_verified": true
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Furthermore, our structural re-parameterization design ensures that GLoRA incurs no extra inference cost, rendering it a practical solution for resource-limited applications.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that GLoRA incurs no extra inference cost, which is relevant to the question of how model distillation (in this case, GLoRA) reduces inference cost while retaining prediction quality."
+      },
+      {
+        "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence of reducing the size of a BERT model by 40%, retaining 97% of its language understanding capabilities, and being 60% faster, which are all aspects of the claim."
+      },
+      {
+        "text": "“We present three findings across 4 NLP benchmarks: First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the mechanism achieves better performance with fewer labeled/unlabeled training examples compared to both finetuning and distillation, which is consistent with the claim."
+      },
+      {
+        "text": "“Knowledge Distillation (KD) is a model-agnostic technique to improve model quality while having a fixed capacity budget.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that Knowledge Distillation (KD) is a model-agnostic technique to improve model quality while having a fixed capacity budget, which aligns with the claim provided."
+      },
+      {
+        "text": "“It is a commonly used technique for model compression, where a larger capacity teacher model with better quality is used to train a more compact student model with better inference efficiency.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by describing model distillation as a technique used for model compression, where a larger capacity teacher model is used to train a more compact student model with better inference efficiency."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Model Distillation with No Distillation, measuring Improved prediction quality while reducing inference cost.",
+        "basis": "The sources provide information about model distillation and its benefits, but they do not explicitly compare it with no distillation or measure the reduction in inference cost and improvement in prediction quality.",
+        "motivated": false,
+        "tentative": false
+      },
+      {
+        "text": "Compare Pruning Filters with Full Model, measuring Reduced inference cost by up to 34% and 38% on specific datasets.",
+        "basis": "The proposal draws on the source text's demonstration of filter pruning techniques reducing inference costs for VGG-16 and ResNet-110, which is relevant to the proposed experiment comparing pruning filters with a full model. However, the sources do a",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      5,
+      10,
+      13,
+      17
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Open Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Model Distillation and Parameter-Efficient Fine-tuning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Diffusion Models and Acceleration Techniques",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Natural Language Processing (NLP) and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Convolutional Neural Networks (ConvNets) and Model Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Natural Language Processing and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Federated Learning and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Communication-Efficient Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Deep Learning on Mobile and Embedded Devices",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Computer Vision and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "optimization algorithms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Large Language Models and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Model Distillation and Inference Optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Neural Network Training and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Chemical Language Models and Model Distillation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Pre-trained Summarization Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Knowledge Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Furthermore, our structural re-parameterization design ensures that GLoRA incurs no extra inference cost, rendering it a practical solution for resource-limited applications.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+        "refs": [
+          5
+        ]
+      },
+      {
+        "text": "“We present three findings across 4 NLP benchmarks: First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.”",
+        "refs": [
+          13
+        ]
+      },
+      {
+        "text": "“It is a commonly used technique for model compression, where a larger capacity teacher model with better quality is used to train a more compact student model with better inference efficiency.”",
+        "refs": [
+          21
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the choice of teacher model affect the effectiveness of knowledge distillation?",
+      "What is the impact of the number of labeled/unlabeled training examples on the performance of the mechanism presented in 'Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Size?"
+    ]
+  },
+  "seed": 2,
+  "family": "model-compression",
+  "query": "How does model distillation reduce inference cost while retaining prediction quality?",
+  "index": 0,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 3,
+  "weight_sha256": "37f304a48901bb7897a728353a7b27d24c9caac9ec6b404ba0f463b5d8965a94"
+}

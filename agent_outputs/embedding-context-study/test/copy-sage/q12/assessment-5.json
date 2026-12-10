@@ -1,0 +1,158 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.",
+      "reason": "The excerpt directly supports the finding by describing how the bi-LSTM combines measurements from wearable sensors and radar data, including both soft and hard fusion methods.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "soft feature fusion",
+          "margin": 1.4250699281692505,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.",
+      "reason": "The excerpt directly supports the finding by describing a novel hybrid fusion scheme that combines soft and hard fusion to achieve high accuracy in identifying activities and fall events.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "hybrid fusion scheme is then proposed to combine soft and hard fusion",
+          "margin": -1.4524681568145752,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is consistent with the claim about soft feature fusion."
+      },
+      {
+        "text": "“A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a novel hybrid fusion scheme is proposed to combine soft and hard fusion, achieving approximately 96% accuracy in identifying continuous activities and fall events, which is relevant to the question of how multimodal models handle unreliable or missing sensor data"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare soft and hard fusion with no sensor fusion, measuring approximately 96% accuracy in identifying continuous activities and fall events.",
+        "basis": "The proposal draws on the use of soft and hard fusion methods from the sources, suggesting a comparison between these methods and no fusion.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Multimodal Sensor Fusion and Data Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Human Action Recognition and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "multi-sensor fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Multimodal Sensor Fusion and Data Acquisition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Bayesian estimation of gene expression",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion robustness in multimodal systems with missing data",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the effect of sensor fusion on the accuracy of fall detection when one sensor is unreliable?",
+      "How does the combination of soft and hard fusion methods improve the robustness of multimodal models?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

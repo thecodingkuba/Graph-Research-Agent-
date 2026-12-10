@@ -1,0 +1,385 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Surprisingly, the answer is no - current GNN pooling methods often fail to recover the cluster structure in cases where simple baselines, such as k-means applied on learned representations, work well.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Surprisingly, the answer is no - current GNN pooling methods often fail to recover the cluster structure in cases where simple baselines, such as k-means applied on learned representations, work well.",
+      "reason": "The excerpt directly supports the finding by stating that GNN pooling methods often fail to recover cluster structure, even when simple baselines like k-means work well.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "k-means",
+          "margin": -9.029061317443848,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“They also usually optimize their objectives based on fixed graph similarity matrices of all views.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"They also usually optimize their objectives based on fixed graph similarity matrices of all views.\"",
+      "reason": "The excerpt directly supports the finding by stating that the optimization of objectives is based on fixed graph similarity matrices, which implies that these matrices influence the communities recovered from the graph.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.\"",
+      "reason": "The excerpt directly supports the finding by stating that the model is robust to hyperparameter settings, which includes objectives and scale parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Here we show that the scaling factor approach increases, compared to data-driven normalisation of the simulations, the degree of practical non-identifiability, defined as the number of directions in the parameter space, along which parameters are not identifiable.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Here we show that the scaling factor approach increases, compared to data-driven normalisation of the simulations, the degree of practical non-identifiability, defined as the number of directions in the parameter space, along which parameters are not identifiable.",
+      "reason": "The excerpt directly supports the finding by stating that the scaling factor approach increases the degree of practical non-identifiability, which is defined as the number of directions in the parameter space along which parameters are not identifiable.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "parameters are not identifiable",
+          "margin": -9.660348892211914,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Further, the results indicate that data-driven normalisation of the simulations greatly improve the speed of convergence of all tested algorithms when the overall number of unknown parameters is relatively large (74 parameters in our test problems).”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "Further, the results indicate that data-driven normalisation of the simulations greatly improve the speed of convergence of all tested algorithms when the overall number of unknown parameters is relatively large (74 parameters in our test problems).",
+      "reason": "The excerpt directly supports the finding by stating that data-driven normalisation improves the speed of convergence of algorithms when there are many unknown parameters, which aligns with the finding about the impact of the number of unknown parameters on a",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "unknown parameters",
+          "margin": -9.050877571105957,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Surprisingly, the answer is no - current GNN pooling methods often fail to recover the cluster structure in cases where simple baselines, such as k-means applied on learned representations, work well.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that current GNN pooling methods often fail to recover cluster structure, which is consistent with the claim that simple baselines like k-means applied on learned representations work well."
+      },
+      {
+        "text": "“They also usually optimize their objectives based on fixed graph similarity matrices of all views.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the objectives are optimized based on fixed graph similarity matrices of all views, which is consistent with the claim."
+      },
+      {
+        "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed model is effective, scalable, and robust to hyperparameter settings, which includes objectives and scale parameters."
+      },
+      {
+        "text": "“Here we show that the scaling factor approach increases, compared to data-driven normalisation of the simulations, the degree of practical non-identifiability, defined as the number of directions in the parameter space, along which parameters are not identifiable.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the scaling factor approach increases the degree of practical non-identifiability, which is what the claim is asserting."
+      },
+      {
+        "text": "“Further, the results indicate that data-driven normalisation of the simulations greatly improve the speed of convergence of all tested algorithms when the overall number of unknown parameters is relatively large (74 parameters in our test problems).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that data-driven normalisation improves the speed of convergence of algorithms when the number of unknown parameters is large, which aligns with the claim's mention of 74 parameters."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare anchor selecting and subsequent subspace graph construction with traditional algorithms, measuring clustering performance.",
+        "basis": "The proposal suggests comparing anchor selecting and subspace graph construction with traditional algorithms, focusing on clustering performance. The sources indicate that these procedures and hyper-parameters can affect clustering performance.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare fixed graph similarity matrices with learned representations, measuring cluster structure recovery.",
+        "basis": "The proposal suggests comparing fixed graph similarity matrices with learned representations to measure cluster structure recovery, which aligns with the source text's statement that simple baselines like k-means applied on learned representations, a",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      14,
+      16,
+      18,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Signal Recovery on Graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graph theory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "signal recovery on graph communities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning or Graph Theory",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community detection in graph theory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Multiview Clustering and Graph Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph-Based Multi-View Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Overlapping Community Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "System Biology and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Neural Networks and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Diffusion Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Subspace Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Genome binning and microbial communities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Information Recovery and Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Unsupervised topological alignment for single-cell multi-omics integration",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Network Topology Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Deep Convolutional Networks on Graph-Structured Data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Modeling intercellular communication and community recovery in tissues",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Biodiversity and Ecological Sampling",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Parameter estimation in large-scale systems biology models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "neural networks and graph theory",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

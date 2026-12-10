@@ -1,0 +1,233 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we present the first graph-based ANNS index that reflects corpus updates into the index in real-time without compromising on search performance.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions a graph-based ANNS index that reflects corpus updates in real-time without compromising search performance. However, the excerpt does not provide information about which index structures speed up similarity search or what happens to recall",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.\"",
+      "reason": "The excerpt directly supports the finding by stating a reduction in the cost of maintaining freshness in indices, which is related to the speed up of similarity search.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Further, NSSG is proposed to reduce the indexing complexity of the SSG for large-scale applications.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions NSSG reducing indexing complexity for large-scale applications, but does not specify which index structures speed up similarity search or what happens to recall and memory.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions Starling as an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment. However, it does not specifically address which index structures speed up similarity search or what happens",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we present the first graph-based ANNS index that reflects corpus updates into the index in real-time without compromising on search performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper 'FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search' directly supports the claim by stating that the presented graph-based ANNS index reflects corpus updates into the index in real-time without compromising on search performance."
+      },
+      {
+        "text": "“This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that 'This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.'"
+      },
+      {
+        "text": "“Further, NSSG is proposed to reduce the indexing complexity of the SSG for large-scale applications.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that NSSG is proposed to reduce the indexing complexity of SSG for large-scale applications, which is relevant to the question about index structures that speed up similarity search."
+      },
+      {
+        "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment, which aligns with the claim about optimizing data layout and search strategy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare fork-selection with existing methods, measuring a novel design that enables the construction of a high accuracy k-NN graph on 95 million images in 35 minutes, and of a graph connecting 100.",
+        "basis": "The proposal mentions fork-selection as a novel design to enable the construction of a high accuracy k-NN graph, which suggests a connection to the use of index structures for similarity search. However, the excerpt does not provide a clear basis for",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Starling with existing methods, measuring an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment, accommodating up to.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method of Starling, which is an I/O-efficient disk-resident graph index framework. It mentions Starling's optimization of data layout and search strategy within the segment, which aligns with",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "High-dimensional vector similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Drug Target and Bioactivity Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Topological Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

@@ -1,0 +1,375 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when the individual sensors would otherwise produce degenerate estimation.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "The key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when the individual sensors would otherwise produce degenerate estimation.",
+      "reason": "The excerpt directly supports the finding by stating that the key novelty is the tight fusion of four different sensor modalities, which preserves prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "tight fusion",
+          "margin": -2.0111262798309326,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This bias is observable because of the tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "This bias is observable because of the tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors.",
+      "reason": "The excerpt directly supports the finding by identifying the factors that cause the bias, which are the preintegrated velocity factor and the integration of vision, lidar, and inertial measurement unit (IMU) factors.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors",
+          "margin": -6.007402420043945,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This paper describes a robust vision-based relative-localization approach for a moving target based on an RGB-depth (RGB-D) camera and sensor measurements from two-dimensional (2-D) light detection and ranging (LiDAR).”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt mentions a robust vision-based relative-localization approach using an RGB-D camera and LiDAR sensor fusion, but it does not specify any fusion strategies or mention how these preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“With the proposed approach, a target's three-dimensional (3-D) and 2-D position information is measured with an RGB-D camera and LiDAR sensor, respectively, to find the location of a target by incorporating visual-tracking algorithms, depth information of the structured light sensor, and a low-level vision-LiDAR fusion algorithm, e.g., extrinsic calibration.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "\"With the proposed approach, a target's three-dimensional (3-D) and 2-D position information is measured with an RGB-D camera and LiDAR sensor, respectively, to find the location of a target by incorporating visual-tracking algorithms, depth information of the structured light sensor, and a low-level vision-LiDAR fusion algorithm, e.g., extrinsic calibration",
+      "reason": "The excerpt directly supports the finding by describing a fusion strategy that combines RGB-D camera and LiDAR sensor data to find a target's location, using visual-tracking algorithms and depth information from the structured light sensor, and mentions extrin",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.”",
+      "refs": [
+        22
+      ],
+      "direct": false,
+      "witness": "\"The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.",
+      "reason": "The excerpt directly supports the finding by stating that the hybrid-fusion approach reduces accuracy variance and increases minimum, worst-case accuracy, which are fusion strategies that preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when the individual sensors would otherwise produce degenerate estimation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when individual sensors produce degenerate estimation, which aligns with the empirical claim."
+      },
+      {
+        "text": "“This bias is observable because of the tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the bias is observable due to the tight fusion of a preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors, which matches the context of the claim."
+      },
+      {
+        "text": "“This paper describes a robust vision-based relative-localization approach for a moving target based on an RGB-depth (RGB-D) camera and sensor measurements from two-dimensional (2-D) light detection and ranging (LiDAR).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing a robust vision-based relative-localization approach using an RGB-depth camera and sensor measurements from LiDAR, which is consistent with the claim."
+      },
+      {
+        "text": "“With the proposed approach, a target's three-dimensional (3-D) and 2-D position information is measured with an RGB-D camera and LiDAR sensor, respectively, to find the location of a target by incorporating visual-tracking algorithms, depth information of the structured light sensor, and a low-level vision-LiDAR fusion algorithm, e.g., extrinsic calibration.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing how a target's 3D and 2D position information is measured using an RGB-D camera and LiDAR sensor, and how these measurements are fused using a low-level vision-LiDAR fusion algorithm, such as extrinsic calibration."
+      },
+      {
+        "text": "“The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same empirical claim about the hybrid-fusion approach's performance improvements."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RGB-D camera and LiDAR sensor fusion with stand-alone sensor, measuring improved target localization accuracy and robustness under incomplete sensor modalities.",
+        "basis": "The sources provide a basis for the proposed method by describing a robust vision-based relative-localization approach using RGB-D cameras and LiDAR sensors. The sources also mention the use of extrinsic calibration for fusion.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare bi-LSTM network with single sensor, measuring improved multimodal human activity recognition and fall detection performance.",
+        "basis": "The sources provide a basis for the proposed method by describing the implementation of soft feature fusion and hard-fusion methods between wearable sensors and radar data.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      15
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "spatiotemporal calibration and sensor fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Data Fusion and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Robot Navigation and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Vision-Based Relative-Localization and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Chemical Language Models and Fusion Strategies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Multi-sensor data fusion and incomplete measurements",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Medical image fusion and synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Neural Networks and Multimodal Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Fall Detection and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Simultaneous State Initialization and Gyroscope Bias Calibration in Visual Inertial Aided Navigation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Federated Learning and Data Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion under censored measurements",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion under censored measurements",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Industrial Cyber-Physical Systems and Sensor Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion under censored measurements",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM (Simultaneous Localization and Mapping)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

@@ -1,0 +1,380 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 4,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.",
+      "reason": "The excerpt directly supports the finding by demonstrating that Prior Networks (PNs) can distinguish between data uncertainty and distributional uncertainty in experiments on synthetic and MNIST and CIFAR-10 data sets.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "PNs are able to distinguish between data and distributional uncertainty",
+          "margin": 1.6485298871994019,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.",
+      "reason": "The excerpt directly supports the finding by identifying and naming the two types of uncertainty, aleatoric and epistemic, which are crucial for distinguishing between uncertainty due to noisy observations and uncertainty about the model's parameters.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "distinguishing between (at least) two different types of uncertainty",
+          "margin": -0.8468503952026367,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Learning and estimating confidence in what has been learned appear to be two intimately related abilities, suggesting that they arise from a single inference process.”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "Learning and estimating confidence in what has been learned appear to be two intimately related abilities, suggesting that they arise from a single inference process.",
+      "reason": "The excerpt directly supports the finding by stating that learning confidence and estimating confidence are related abilities that arise from a single inference process, which addresses the need to distinguish uncertainty due to noisy observations from the in-",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "single inference process",
+          "margin": -1.887412190437317,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Accordingly, considering sources of uncertainty leads to better-informed validations, more reliable predictions and more realistic expectations of the entire workflow.”",
+      "refs": [
+        19
+      ],
+      "direct": false,
+      "witness": "Accordingly, considering sources of uncertainty leads to better-informed validations, more reliable predictions and more realistic expectations of the entire workflow.",
+      "reason": "The excerpt directly supports the finding by stating that considering sources of uncertainty improves the reliability of predictions and the realism of expectations.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "considering sources of uncertainty leads to better-informed validations",
+          "margin": 0.6346945762634277,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing experimental evidence that prior networks (PNs) can distinguish between data and distributional uncertainty, which is relevant to the question of how predictive models can distinguish uncertainty due to noisy observations from uncertainty about their parameters"
+      },
+      {
+        "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating the importance of distinguishing between aleatoric and epistemic uncertainty, which is directly relevant to the question of how to distinguish between uncertainty due to noisy observations and uncertainty about model parameters."
+      },
+      {
+        "text": "“Learning and estimating confidence in what has been learned appear to be two intimately related abilities, suggesting that they arise from a single inference process.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that learning and estimating confidence in what has been learned are related abilities that arise from a single inference process. This supports the idea that there is a single inference process for both learning and estimating confidence, which is relevant to a "
+      },
+      {
+        "text": "“Accordingly, considering sources of uncertainty leads to better-informed validations, more reliable predictions and more realistic expectations of the entire workflow.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that considering sources of uncertainty leads to better-informed validations, more reliable predictions, and more realistic expectations, which aligns with the claim about predictive models."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Prior Networks (PNs) with Non-Bayesian methods, measuring PNs are able to distinguish between data and distributional uncertainty in experiments on synthetic and MNIST and CIFAR-10 data.",
+        "basis": "The proposal draws on the experiments described in the sources, which show that Prior Networks (PNs) can distinguish between data and distributional uncertainty.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Exploration strategies with None, measuring 'Hidden state' exploration motivates agents to sample unambiguous observations to accurately infer the (hidden) state of the world, while 'm.",
+        "basis": "The proposed experiment compares Exploration strategies with None, suggesting a methodological approach to distinguish uncertainty.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      9,
+      15,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Model Uncertainty and Predictive Distinguishability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "predictive models and uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "uncertainty quantification in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Uncertainty Quantification in Regression Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Machine Learning and Predictive Models",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Explainable uncertainty quantifications for deep learning-based molecular property prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "State estimation of a physical system with unknown governing equations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Quantum-Mechanical Approach to Predicting the Carcinogenic Potency of N -Nitroso Impurities in Pharmaceuticals",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Molecular Property Prediction and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific sources of uncertainty in the model of carcinogenic potency predictions for N-Nitroso impurities in pharmaceuticals?",
+      "How does the robustness of molecular property predictions change when considering different sources of uncertainty?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

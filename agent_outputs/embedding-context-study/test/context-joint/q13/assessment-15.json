@@ -1,0 +1,312 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.\"",
+      "reason": "This excerpt directly supports the finding by stating that the bi-LSTM implements soft feature fusion and two hard-fusion methods using the confusion matrices of both sensors (wearable sensors and radar data).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.\"",
+      "reason": "The excerpt directly supports the finding by stating the proposed hybrid fusion scheme and its effectiveness in achieving high accuracy for identifying activities and fall events.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The overall classification rate of the developed real-time system is shown to be >97%, which is at least 9% higher than when each sensing modality is used individually.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"The overall classification rate of the developed real-time system is shown to be >97%, which is at least 9% higher than when each sensing modality is used individually.\"",
+      "reason": "\"The overall classification rate\" indicates the prediction quality, and the comparison to individual modalities shows the preservation of quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We develop a Long Short-Term Memory (LSTM) network framework to support training of a deep learning model on human activity data, which is acquired in both real-world and controlled environments.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt discusses the development of an LSTM network framework for training a deep learning model on human activity data from both real-world and controlled environments. This does not directly address fusion strategies that preserve prediction quality in",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classifier-level sensor fusion technique",
+          "margin": -9.509988784790039,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is one of the fusion strategies mentioned in the claim."
+      },
+      {
+        "text": "“A novel hybrid fusion scheme is then proposed to combine soft and hard fusion to push the classification performances to approximately 96% accuracy in identifying continuous activities and fall events.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a novel hybrid fusion scheme that achieves approximately 96% accuracy in identifying continuous activities and fall events, which is consistent with the claim."
+      },
+      {
+        "text": "“The overall classification rate of the developed real-time system is shown to be >97%, which is at least 9% higher than when each sensing modality is used individually.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a specific example of a real-time human action recognition system where the overall classification rate is >97%, which is at least 9% higher than using each modality individually."
+      },
+      {
+        "text": "“We develop a Long Short-Term Memory (LSTM) network framework to support training of a deep learning model on human activity data, which is acquired in both real-world and controlled environments.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of a Long Short-Term Memory (LSTM) network framework for training a deep learning model on human activity data acquired in both real-world and controlled environments, which is relevant to the question of fusion strategies for human activity recognition."
+      },
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model combining class-probabilities from multiple sensor modalities can improve classification performance, which is equivalent to preserving prediction quality under incomplete sensor modalities."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Bi-LSTM Network with Individual Sensing Modalities, measuring Classification Accuracy Improvement.",
+        "basis": "The sources suggest that incomplete sensor modalities can limit analysis, but they do not provide a direct basis for comparing Bi-LSTM Networks with individual sensing modalities. The sources also discuss contrastive learning and auto-encoders, which",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare LSTM Network Framework with Single Sensor Data, measuring Classification Performance Enhancement.",
+        "basis": "The sources suggest the use of LSTM networks and feature fusion techniques, which aligns with the proposed experiment's comparison of LSTM Network Framework with Single Sensor Data.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Neural Networks and Multimodal Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "multi-modality data integration and prediction quality preservation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Synthesis and Modality Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "LiDAR and Inertial Sensor Integration for Robust State Estimation and Mapping",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Fusion strategies in sensor modalities for 3D mapping",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM (Simultaneous Localization and Mapping)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "fusion strategies and sensor modalities in autonomous driving",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Data Fusion and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "spatiotemporal calibration and sensor fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Deep Learning and Data Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

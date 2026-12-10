@@ -1,0 +1,402 @@
+[
+  [
+    {
+      "family": "density-clustering",
+      "arm": "ppo",
+      "query_index": 15,
+      "reads": 20,
+      "seconds": 825.6192769580521,
+      "tokens": 61141,
+      "stop": "read budget"
+    },
+    {
+      "family": "density-clustering",
+      "arm": "gnn",
+      "query_index": 15,
+      "reads": 20,
+      "seconds": 800.9960511249956,
+      "tokens": 56145,
+      "stop": "read budget"
+    }
+  ],
+  [
+    [
+      {
+        "query": "Which density-clustering mechanisms separate clusters and outliers as sampling density changes?",
+        "facets": [
+          "Identify a neighborhood or density criterion",
+          "Describe how clusters and noise are assigned",
+          "State a limitation with changing density or scale"
+        ],
+        "brief": "# Which density-clustering mechanisms separate clusters and outliers as sampling density changes?\n\n## Findings\n\n“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.” [W2180566385](https://openalex.org/W2180566385)\n\n“Although there is also a risk of clustering ASVs from different species into the same OTU when using broad distance thresholds, these risks are of less concern than artificially splitting a genome into separate ASVs and OTUs.” [W3186247356](https://openalex.org/W3186247356)\n\n## Research directions\n\nCompare KNN-BLOCK DBSCAN with traditional DBSCAN, measuring clustering speed and accuracy improvement for large-scale data. [W2996027253](https://openalex.org/W2996027253)\n\nCompare Hierarchical Density Estimates with flat clustering, measuring unified global and local perspectives of outliers. [W2180566385](https://openalex.org/W2180566385)\n\n## Open questions\n\n- What is the impact of different density thresholds on the clustering results obtained using KNN-BLOCK DBSCAN?\n- How does the risk of artificially splitting bacterial genomes into separate clusters using Amplicon Sequence Variants (ASVs) compare to the risk of clustering ASVs from different species into the same OTU?\n\n## Source excerpts\n\n**1. [Hierarchical Density Estimates for Data Clustering, Visualization, and Outlier Detection](https://openalex.org/W2180566385)**\n\n> It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.\n\n**2. [KNN-BLOCK DBSCAN: Fast Clustering for Large-Scale Data](https://openalex.org/W2996027253)**\n\n> In this article, a simple but fast approximate DBSCAN, namely, KNN-BLOCK DBSCAN, is proposed based on two findings: 1) the problem of identifying whether a point is a core point or not is, in fact, a kNN problem and 2) a point has a similar density distribution to its neighbors, and neighbor points are highly possible to be the same type (core point, border point, or noise).\n\n**3. [KNN-BLOCK DBSCAN: Fast Clustering for Large-Scale Data](https://openalex.org/W2996027253)**\n\n> KNN-BLOCK DBSCAN uses a fast approximate kNN algorithm, namely, FLANN, to detect core-blocks (CBs), noncore-blocks, and noise-blocks within which all points have the same type, then a fast algorithm for merging CBs and assigning noncore points to proper clusters is also invented to speedup the clustering process.\n\n**4. [Amplicon Sequence Variants Artificially Split Bacterial Genomes into Separate Clusters](https://openalex.org/W3186247356)**\n\n> This research highlights the risk of splitting a single bacterial genome into separate clusters when ASVs are used to analyze 16S rRNA gene sequence data.\n\n**5. [Amplicon Sequence Variants Artificially Split Bacterial Genomes into Separate Clusters](https://openalex.org/W3186247356)**\n\n> Although there is also a risk of clustering ASVs from different species into the same OTU when using broad distance thresholds, these risks are of less concern than artificially splitting a genome into separate ASVs and OTUs.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Although there is also a risk of clustering ASVs from different species into the same OTU when using broad distance thresholds, these risks are of less concern than artificially splitting a genome into separate ASVs and OTUs.”",
+            "cited_evidence": [
+              5
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "density-clustering",
+        "query_index": 15,
+        "arm": "ppo",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "Which density-clustering mechanisms separate clusters and outliers as sampling density changes?",
+        "facets": [
+          "Identify a neighborhood or density criterion",
+          "Describe how clusters and noise are assigned",
+          "State a limitation with changing density or scale"
+        ],
+        "brief": "# Which density-clustering mechanisms separate clusters and outliers as sampling density changes?\n\n## Findings\n\n“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.” [W2180566385](https://openalex.org/W2180566385)\n\n“It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.” [W3170382704](https://openalex.org/W3170382704)\n\n## Research directions\n\nCompare KNN-BLOCK DBSCAN with traditional DBSCAN, measuring faster clustering speed and improved ability to handle different density clusters. [W2996027253](https://openalex.org/W2996027253)\n\nCompare SW1PerS with other shape-agnostic methods, measuring consistent classification of damped signals as highly periodic. [W1803377658](https://openalex.org/W1803377658)\n\n## Open questions\n\n- What are the specific parameters of KNN-BLOCK DBSCAN that affect its performance in detecting clusters of varying densities?\n- How does SW1PerS handle periodic signals in gene expression time series data compared to other methods?\n\n## Source excerpts\n\n**1. [Hierarchical Density Estimates for Data Clustering, Visualization, and Outlier Detection](https://openalex.org/W2180566385)**\n\n> It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.\n\n**2. [KNN-BLOCK DBSCAN: Fast Clustering for Large-Scale Data](https://openalex.org/W2996027253)**\n\n> In this article, a simple but fast approximate DBSCAN, namely, KNN-BLOCK DBSCAN, is proposed based on two findings: 1) the problem of identifying whether a point is a core point or not is, in fact, a kNN problem and 2) a point has a similar density distribution to its neighbors, and neighbor points are highly possible to be the same type (core point, border point, or noise).\n\n**3. [KNN-BLOCK DBSCAN: Fast Clustering for Large-Scale Data](https://openalex.org/W2996027253)**\n\n> KNN-BLOCK DBSCAN uses a fast approximate kNN algorithm, namely, FLANN, to detect core-blocks (CBs), noncore-blocks, and noise-blocks within which all points have the same type, then a fast algorithm for merging CBs and assigning noncore points to proper clusters is also invented to speedup the clustering process.\n\n**4. [Amplicon Sequence Variants Artificially Split Bacterial Genomes into Separate Clusters](https://openalex.org/W3186247356)**\n\n> This research highlights the risk of splitting a single bacterial genome into separate clusters when ASVs are used to analyze 16S rRNA gene sequence data.\n\n**5. [Amplicon Sequence Variants Artificially Split Bacterial Genomes into Separate Clusters](https://openalex.org/W3186247356)**\n\n> Although there is also a risk of clustering ASVs from different species into the same OTU when using broad distance thresholds, these risks are of less concern than artificially splitting a genome into separate ASVs and OTUs.\n\n**6. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.\n\n**7. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> However, for all its accolades, the DBSCAN still has limitations in terms of performance, its ability to detect clusters of varying densities, and its dependence on user input parameters.\n\n**8. [SW1PerS: Sliding windows and 1-persistence scoring; discovering periodicity in gene expression time series data](https://openalex.org/W1803377658)**\n\n> SW1PerS is shown to be the most shape-agnostic of the evaluated methods, and the only one to consistently classify damped signals as highly periodic.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.”",
+            "cited_evidence": [
+              6
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "density-clustering",
+        "query_index": 15,
+        "arm": "ppo",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "Which density-clustering mechanisms separate clusters and outliers as sampling density changes?",
+        "facets": [
+          "Identify a neighborhood or density criterion",
+          "Describe how clusters and noise are assigned",
+          "State a limitation with changing density or scale"
+        ],
+        "brief": "# Which density-clustering mechanisms separate clusters and outliers as sampling density changes?\n\n## Findings\n\n“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.” [W2180566385](https://openalex.org/W2180566385)\n\n“It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.” [W3170382704](https://openalex.org/W3170382704)\n\n“However, for all its accolades, the DBSCAN still has limitations in terms of performance, its ability to detect clusters of varying densities, and its dependence on user input parameters.” [W3170382704](https://openalex.org/W3170382704)\n\n## Research directions\n\nCompare KNN-BLOCK DBSCAN with traditional DBSCAN, measuring improved performance in handling clusters of varying densities and reducing the need for user input parameters. [W2996027253](https://openalex.org/W2996027253)\n\nCompare SW1PerS with other shape-agnostic methods, measuring consistent classification of damped signals as highly periodic. [W1803377658](https://openalex.org/W1803377658)\n\n## Open questions\n\n- How does the choice of density threshold affect the performance of KNN-BLOCK DBSCAN?\n- What is the impact of varying the window size in SW1PerS on its ability to classify gene expression time series data?\n\n## Source excerpts\n\n**1. [Hierarchical Density Estimates for Data Clustering, Visualization, and Outlier Detection](https://openalex.org/W2180566385)**\n\n> It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.\n\n**2. [KNN-BLOCK DBSCAN: Fast Clustering for Large-Scale Data](https://openalex.org/W2996027253)**\n\n> In this article, a simple but fast approximate DBSCAN, namely, KNN-BLOCK DBSCAN, is proposed based on two findings: 1) the problem of identifying whether a point is a core point or not is, in fact, a kNN problem and 2) a point has a similar density distribution to its neighbors, and neighbor points are highly possible to be the same type (core point, border point, or noise).\n\n**3. [KNN-BLOCK DBSCAN: Fast Clustering for Large-Scale Data](https://openalex.org/W2996027253)**\n\n> KNN-BLOCK DBSCAN uses a fast approximate kNN algorithm, namely, FLANN, to detect core-blocks (CBs), noncore-blocks, and noise-blocks within which all points have the same type, then a fast algorithm for merging CBs and assigning noncore points to proper clusters is also invented to speedup the clustering process.\n\n**4. [Amplicon Sequence Variants Artificially Split Bacterial Genomes into Separate Clusters](https://openalex.org/W3186247356)**\n\n> This research highlights the risk of splitting a single bacterial genome into separate clusters when ASVs are used to analyze 16S rRNA gene sequence data.\n\n**5. [Amplicon Sequence Variants Artificially Split Bacterial Genomes into Separate Clusters](https://openalex.org/W3186247356)**\n\n> Although there is also a risk of clustering ASVs from different species into the same OTU when using broad distance thresholds, these risks are of less concern than artificially splitting a genome into separate ASVs and OTUs.\n\n**6. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.\n\n**7. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> However, for all its accolades, the DBSCAN still has limitations in terms of performance, its ability to detect clusters of varying densities, and its dependence on user input parameters.\n\n**8. [SW1PerS: Sliding windows and 1-persistence scoring; discovering periodicity in gene expression time series data](https://openalex.org/W1803377658)**\n\n> SW1PerS is shown to be the most shape-agnostic of the evaluated methods, and the only one to consistently classify damped signals as highly periodic.\n\n**9. [OD-seq: outlier detection in multiple sequence alignments](https://openalex.org/W1936788844)**\n\n> Outlier sequences are found by examining the average distance of each sequence to the rest.\n\n**10. [OD-seq: outlier detection in multiple sequence alignments](https://openalex.org/W1936788844)**\n\n> Anomalous average distances are then found using the interquartile range of the distribution of average distances or by bootstrapping them.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.”",
+            "cited_evidence": [
+              6
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“However, for all its accolades, the DBSCAN still has limitations in terms of performance, its ability to detect clusters of varying densities, and its dependence on user input parameters.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "density-clustering",
+        "query_index": 15,
+        "arm": "ppo",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "Which density-clustering mechanisms separate clusters and outliers as sampling density changes?",
+        "facets": [
+          "Identify a neighborhood or density criterion",
+          "Describe how clusters and noise are assigned",
+          "State a limitation with changing density or scale"
+        ],
+        "brief": "# Which density-clustering mechanisms separate clusters and outliers as sampling density changes?\n\n## Findings\n\n“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.” [W2180566385](https://openalex.org/W2180566385)\n\n“It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.” [W3170382704](https://openalex.org/W3170382704)\n\n“However, for all its accolades, the DBSCAN still has limitations in terms of performance, its ability to detect clusters of varying densities, and its dependence on user input parameters.” [W3170382704](https://openalex.org/W3170382704)\n\n## Research directions\n\nCompare KNN-BLOCK DBSCAN with traditional DBSCAN, measuring improved performance in handling clusters of varying densities and reducing the need for user input parameters. [W2996027253](https://openalex.org/W2996027253)\n\nCompare SW1PerS with other shape-agnostic methods, measuring consistent classification of damped signals as highly periodic. [W1803377658](https://openalex.org/W1803377658)\n\n## Open questions\n\n- How does the choice of density threshold affect the performance of KNN-BLOCK DBSCAN?\n- What is the impact of varying the window size in SW1PerS on its ability to classify gene expression time series data?\n\n## Source excerpts\n\n**1. [Hierarchical Density Estimates for Data Clustering, Visualization, and Outlier Detection](https://openalex.org/W2180566385)**\n\n> It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.\n\n**2. [KNN-BLOCK DBSCAN: Fast Clustering for Large-Scale Data](https://openalex.org/W2996027253)**\n\n> In this article, a simple but fast approximate DBSCAN, namely, KNN-BLOCK DBSCAN, is proposed based on two findings: 1) the problem of identifying whether a point is a core point or not is, in fact, a kNN problem and 2) a point has a similar density distribution to its neighbors, and neighbor points are highly possible to be the same type (core point, border point, or noise).\n\n**3. [KNN-BLOCK DBSCAN: Fast Clustering for Large-Scale Data](https://openalex.org/W2996027253)**\n\n> KNN-BLOCK DBSCAN uses a fast approximate kNN algorithm, namely, FLANN, to detect core-blocks (CBs), noncore-blocks, and noise-blocks within which all points have the same type, then a fast algorithm for merging CBs and assigning noncore points to proper clusters is also invented to speedup the clustering process.\n\n**4. [Amplicon Sequence Variants Artificially Split Bacterial Genomes into Separate Clusters](https://openalex.org/W3186247356)**\n\n> This research highlights the risk of splitting a single bacterial genome into separate clusters when ASVs are used to analyze 16S rRNA gene sequence data.\n\n**5. [Amplicon Sequence Variants Artificially Split Bacterial Genomes into Separate Clusters](https://openalex.org/W3186247356)**\n\n> Although there is also a risk of clustering ASVs from different species into the same OTU when using broad distance thresholds, these risks are of less concern than artificially splitting a genome into separate ASVs and OTUs.\n\n**6. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.\n\n**7. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> However, for all its accolades, the DBSCAN still has limitations in terms of performance, its ability to detect clusters of varying densities, and its dependence on user input parameters.\n\n**8. [SW1PerS: Sliding windows and 1-persistence scoring; discovering periodicity in gene expression time series data](https://openalex.org/W1803377658)**\n\n> SW1PerS is shown to be the most shape-agnostic of the evaluated methods, and the only one to consistently classify damped signals as highly periodic.\n\n**9. [OD-seq: outlier detection in multiple sequence alignments](https://openalex.org/W1936788844)**\n\n> Outlier sequences are found by examining the average distance of each sequence to the rest.\n\n**10. [OD-seq: outlier detection in multiple sequence alignments](https://openalex.org/W1936788844)**\n\n> Anomalous average distances are then found using the interquartile range of the distribution of average distances or by bootstrapping them.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.”",
+            "cited_evidence": [
+              6
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“However, for all its accolades, the DBSCAN still has limitations in terms of performance, its ability to detect clusters of varying densities, and its dependence on user input parameters.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "density-clustering",
+        "query_index": 15,
+        "arm": "ppo",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ],
+    [
+      {
+        "query": "Which density-clustering mechanisms separate clusters and outliers as sampling density changes?",
+        "facets": [
+          "Identify a neighborhood or density criterion",
+          "Describe how clusters and noise are assigned",
+          "State a limitation with changing density or scale"
+        ],
+        "brief": "# Which density-clustering mechanisms separate clusters and outliers as sampling density changes?\n\n## Findings\n\n“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.” [W2180566385](https://openalex.org/W2180566385)\n\n“Density‐based clusters are separated from each other by contiguous regions of low density of objects.” [W4285781363](https://openalex.org/W4285781363)\n\n“Data objects located in low‐density regions are typically considered noise or outliers.” [W4285781363](https://openalex.org/W4285781363)\n\n## Research directions\n\nCompare RNN-DBSCAN with DBSCAN, measuring clustering performance and outlier detection. [W2779640815](https://openalex.org/W2779640815)\n\nCompare Hierarchical Density Estimates with flat clustering, measuring clustering and outlier separation. [W2180566385](https://openalex.org/W2180566385)\n\n## Open questions\n\n- What is the impact of varying the density threshold on the clustering performance of RNN-DBSCAN?\n- How does the choice of k nearest neighbors in RNN-DBSCAN affect the ability to handle large variations in cluster density?\n\n## Source excerpts\n\n**1. [Hierarchical Density Estimates for Data Clustering, Visualization, and Outlier Detection](https://openalex.org/W2180566385)**\n\n> It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.\n\n**2. [Density‐based clustering](https://openalex.org/W4285781363)**\n\n> Density‐based clusters are separated from each other by contiguous regions of low density of objects.\n\n**3. [Density‐based clustering](https://openalex.org/W4285781363)**\n\n> Data objects located in low‐density regions are typically considered noise or outliers.\n\n**4. [Progress in Outlier Detection Techniques: A Survey](https://openalex.org/W2966559104)**\n\n> The open research issues and challenges at the end will provide researchers with a clear path for the future of outlier detection methods.\n\n**5. [A Review of Local Outlier Factor Algorithms for Outlier Detection in Big Data Streams](https://openalex.org/W3117098906)**\n\n> Global outliers fall outside the normal range for an entire dataset, whereas local outliers may fall within the normal range for the entire dataset, but outside the normal range for the surrounding data points.\n\n**6. [RNN-DBSCAN: A Density-Based Clustering Algorithm Using Reverse Nearest Neighbor Density Estimates](https://openalex.org/W2779640815)**\n\n> RNN-DBSCAN is preferable to the popular density-based clustering algorithm DBSCAN in two aspects.\n\n**7. [RNN-DBSCAN: A Density-Based Clustering Algorithm Using Reverse Nearest Neighbor Density Estimates](https://openalex.org/W2779640815)**\n\n> First, problem complexity is reduced to the use of a single parameter (choice of k nearest neighbors), and second, an improved ability for handling large variations in cluster density (heterogeneous density).\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Density‐based clusters are separated from each other by contiguous regions of low density of objects.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Data objects located in low‐density regions are typically considered noise or outliers.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "density-clustering",
+        "query_index": 15,
+        "arm": "gnn",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "Which density-clustering mechanisms separate clusters and outliers as sampling density changes?",
+        "facets": [
+          "Identify a neighborhood or density criterion",
+          "Describe how clusters and noise are assigned",
+          "State a limitation with changing density or scale"
+        ],
+        "brief": "# Which density-clustering mechanisms separate clusters and outliers as sampling density changes?\n\n## Findings\n\n“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.” [W2180566385](https://openalex.org/W2180566385)\n\n“Density‐based clusters are separated from each other by contiguous regions of low density of objects.” [W4285781363](https://openalex.org/W4285781363)\n\n“Data objects located in low‐density regions are typically considered noise or outliers.” [W4285781363](https://openalex.org/W4285781363)\n\n## Research directions\n\nCompare RNN-DBSCAN with DBSCAN, measuring ability to handle outlier objects and detect clusters of different densities. [W2779640815](https://openalex.org/W2779640815)\n\nCompare Hierarchical Density Estimates with Flat clustering, measuring ability to obtain a flat clustering solution composed of clusters extracted from local cuts through the cluster tree. [W2180566385](https://openalex.org/W2180566385) [W3170382704](https://openalex.org/W3170382704)\n\n## Open questions\n\n- What are the specific parameters of RNN-DBSCAN that improve its ability to handle large variations in cluster density?\n- How does the flat clustering solution obtained from hierarchical density estimates differ from a flat clustering solution obtained from a flat clustering approach?\n\n## Source excerpts\n\n**1. [Hierarchical Density Estimates for Data Clustering, Visualization, and Outlier Detection](https://openalex.org/W2180566385)**\n\n> It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.\n\n**2. [Density‐based clustering](https://openalex.org/W4285781363)**\n\n> Density‐based clusters are separated from each other by contiguous regions of low density of objects.\n\n**3. [Density‐based clustering](https://openalex.org/W4285781363)**\n\n> Data objects located in low‐density regions are typically considered noise or outliers.\n\n**4. [Progress in Outlier Detection Techniques: A Survey](https://openalex.org/W2966559104)**\n\n> The open research issues and challenges at the end will provide researchers with a clear path for the future of outlier detection methods.\n\n**5. [A Review of Local Outlier Factor Algorithms for Outlier Detection in Big Data Streams](https://openalex.org/W3117098906)**\n\n> Global outliers fall outside the normal range for an entire dataset, whereas local outliers may fall within the normal range for the entire dataset, but outside the normal range for the surrounding data points.\n\n**6. [RNN-DBSCAN: A Density-Based Clustering Algorithm Using Reverse Nearest Neighbor Density Estimates](https://openalex.org/W2779640815)**\n\n> RNN-DBSCAN is preferable to the popular density-based clustering algorithm DBSCAN in two aspects.\n\n**7. [RNN-DBSCAN: A Density-Based Clustering Algorithm Using Reverse Nearest Neighbor Density Estimates](https://openalex.org/W2779640815)**\n\n> First, problem complexity is reduced to the use of a single parameter (choice of k nearest neighbors), and second, an improved ability for handling large variations in cluster density (heterogeneous density).\n\n**8. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.\n\n**9. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> However, for all its accolades, the DBSCAN still has limitations in terms of performance, its ability to detect clusters of varying densities, and its dependence on user input parameters.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Density‐based clusters are separated from each other by contiguous regions of low density of objects.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Data objects located in low‐density regions are typically considered noise or outliers.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "density-clustering",
+        "query_index": 15,
+        "arm": "gnn",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "Which density-clustering mechanisms separate clusters and outliers as sampling density changes?",
+        "facets": [
+          "Identify a neighborhood or density criterion",
+          "Describe how clusters and noise are assigned",
+          "State a limitation with changing density or scale"
+        ],
+        "brief": "# Which density-clustering mechanisms separate clusters and outliers as sampling density changes?\n\n## Findings\n\n“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.” [W2180566385](https://openalex.org/W2180566385)\n\n“Density‐based clusters are separated from each other by contiguous regions of low density of objects.” [W4285781363](https://openalex.org/W4285781363)\n\n“Data objects located in low‐density regions are typically considered noise or outliers.” [W4285781363](https://openalex.org/W4285781363)\n\n## Research directions\n\nCompare iterative adaptive mini-minimum spanning tree generation with prior knowledge of outlier percentages, measuring identification of outliers in datasets with different densities and shapes. [W4387638841](https://openalex.org/W4387638841)\n\nCompare RNN-DBSCAN with DBSCAN, measuring ability to handle outlier objects and detect clusters of different shapes. [W2779640815](https://openalex.org/W2779640815) [W3170382704](https://openalex.org/W3170382704)\n\n## Open questions\n\n- What are the specific parameters of RNN-DBSCAN that improve its ability to handle large variations in cluster density?\n- How does the iterative adaptive mini-minimum spanning tree generation method compare to DBSCAN in terms of performance when dealing with datasets containing different densities and shapes?\n\n## Source excerpts\n\n**1. [Hierarchical Density Estimates for Data Clustering, Visualization, and Outlier Detection](https://openalex.org/W2180566385)**\n\n> It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.\n\n**2. [Density‐based clustering](https://openalex.org/W4285781363)**\n\n> Density‐based clusters are separated from each other by contiguous regions of low density of objects.\n\n**3. [Density‐based clustering](https://openalex.org/W4285781363)**\n\n> Data objects located in low‐density regions are typically considered noise or outliers.\n\n**4. [Progress in Outlier Detection Techniques: A Survey](https://openalex.org/W2966559104)**\n\n> The open research issues and challenges at the end will provide researchers with a clear path for the future of outlier detection methods.\n\n**5. [A Review of Local Outlier Factor Algorithms for Outlier Detection in Big Data Streams](https://openalex.org/W3117098906)**\n\n> Global outliers fall outside the normal range for an entire dataset, whereas local outliers may fall within the normal range for the entire dataset, but outside the normal range for the surrounding data points.\n\n**6. [RNN-DBSCAN: A Density-Based Clustering Algorithm Using Reverse Nearest Neighbor Density Estimates](https://openalex.org/W2779640815)**\n\n> RNN-DBSCAN is preferable to the popular density-based clustering algorithm DBSCAN in two aspects.\n\n**7. [RNN-DBSCAN: A Density-Based Clustering Algorithm Using Reverse Nearest Neighbor Density Estimates](https://openalex.org/W2779640815)**\n\n> First, problem complexity is reduced to the use of a single parameter (choice of k nearest neighbors), and second, an improved ability for handling large variations in cluster density (heterogeneous density).\n\n**8. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.\n\n**9. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> However, for all its accolades, the DBSCAN still has limitations in terms of performance, its ability to detect clusters of varying densities, and its dependence on user input parameters.\n\n**10. [Outlier detection using iterative adaptive mini-minimum spanning tree generation with applications on medical data](https://openalex.org/W4387638841)**\n\n> For datasets containing different densities and taking on different shapes, our method can identify outliers without prior knowledge of outlier percentages.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Density‐based clusters are separated from each other by contiguous regions of low density of objects.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Data objects located in low‐density regions are typically considered noise or outliers.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "density-clustering",
+        "query_index": 15,
+        "arm": "gnn",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "Which density-clustering mechanisms separate clusters and outliers as sampling density changes?",
+        "facets": [
+          "Identify a neighborhood or density criterion",
+          "Describe how clusters and noise are assigned",
+          "State a limitation with changing density or scale"
+        ],
+        "brief": "# Which density-clustering mechanisms separate clusters and outliers as sampling density changes?\n\n## Findings\n\n“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.” [W2180566385](https://openalex.org/W2180566385)\n\n“Density‐based clusters are separated from each other by contiguous regions of low density of objects.” [W4285781363](https://openalex.org/W4285781363)\n\n“Data objects located in low‐density regions are typically considered noise or outliers.” [W4285781363](https://openalex.org/W4285781363)\n\n“The open research issues and challenges at the end will provide researchers with a clear path for the future of outlier detection methods.” [W2966559104](https://openalex.org/W2966559104)\n\n“Global outliers fall outside the normal range for an entire dataset, whereas local outliers may fall within the normal range for the entire dataset, but outside the normal range for the surrounding data points.” [W3117098906](https://openalex.org/W3117098906)\n\n## Research directions\n\nCompare RNN-DBSCAN with DBSCAN, measuring ability to handle outlier objects and detect clusters of different densities. [W2779640815](https://openalex.org/W2779640815)\n\nCompare Iterative Adaptive Mini-Minimum Spanning Tree with traditional outlier detection methods, measuring identification of outliers without prior knowledge of outlier percentages. [W3170382704](https://openalex.org/W3170382704)\n\n## Open questions\n\n- What are the specific conditions under which RNN-DBSCAN outperforms DBSCAN in terms of handling outlier objects and detecting clusters of different densities?\n- How does the iterative adaptive mini-minimum spanning tree method improve upon traditional outlier detection methods in terms of identifying outliers without prior knowledge of outlier percentages?\n\n## Source excerpts\n\n**1. [Hierarchical Density Estimates for Data Clustering, Visualization, and Outlier Detection](https://openalex.org/W2180566385)**\n\n> It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.\n\n**2. [Density‐based clustering](https://openalex.org/W4285781363)**\n\n> Density‐based clusters are separated from each other by contiguous regions of low density of objects.\n\n**3. [Density‐based clustering](https://openalex.org/W4285781363)**\n\n> Data objects located in low‐density regions are typically considered noise or outliers.\n\n**4. [Progress in Outlier Detection Techniques: A Survey](https://openalex.org/W2966559104)**\n\n> The open research issues and challenges at the end will provide researchers with a clear path for the future of outlier detection methods.\n\n**5. [A Review of Local Outlier Factor Algorithms for Outlier Detection in Big Data Streams](https://openalex.org/W3117098906)**\n\n> Global outliers fall outside the normal range for an entire dataset, whereas local outliers may fall within the normal range for the entire dataset, but outside the normal range for the surrounding data points.\n\n**6. [RNN-DBSCAN: A Density-Based Clustering Algorithm Using Reverse Nearest Neighbor Density Estimates](https://openalex.org/W2779640815)**\n\n> RNN-DBSCAN is preferable to the popular density-based clustering algorithm DBSCAN in two aspects.\n\n**7. [RNN-DBSCAN: A Density-Based Clustering Algorithm Using Reverse Nearest Neighbor Density Estimates](https://openalex.org/W2779640815)**\n\n> First, problem complexity is reduced to the use of a single parameter (choice of k nearest neighbors), and second, an improved ability for handling large variations in cluster density (heterogeneous density).\n\n**8. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> It provides the ability to handle outlier objects, detect clusters of different shapes, and disregard the need for prior knowledge about existing clusters in a dataset.\n\n**9. [Comparative Analysis Review of Pioneering DBSCAN and Successive Density-Based Clustering Algorithms](https://openalex.org/W3170382704)**\n\n> However, for all its accolades, the DBSCAN still has limitations in terms of performance, its ability to detect clusters of varying densities, and its dependence on user input parameters.\n\n**10. [Outlier detection using iterative adaptive mini-minimum spanning tree generation with applications on medical data](https://openalex.org/W4387638841)**\n\n> For datasets containing different densities and taking on different shapes, our method can identify outliers without prior knowledge of outlier percentages.\n\n**11. [Clustering Data Streams Based on Shared Density between Micro-Clusters](https://openalex.org/W2343620495)**\n\n> However, information about density in the area between micro-clusters is not preserved in the online process and reclustering is based on possibly inaccurate assumptions about the distribution of data within and between micro-clusters (e.g., uniform or Gaussian).\n\n**12. [Clustering Data Streams Based on Shared Density between Micro-Clusters](https://openalex.org/W2343620495)**\n\n> The density information in this graph is then exploited for reclustering based on actual density between adjacent micro-clusters.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“It can also be further postprocessed so that: (i) a normalized score of “outlierness” can be assigned to each data object, which unifies both the global and local perspectives of outliers into a single definition; and (ii) a “flat” (i.e., nonhierarchical) clustering solution composed of clusters extracted from local cuts through the cluster tree (possibly corresponding to different density thresholds) can be obtained, either in an unsupervised or in a semisupervised way.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Density‐based clusters are separated from each other by contiguous regions of low density of objects.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Data objects located in low‐density regions are typically considered noise or outliers.”",
+            "cited_evidence": [
+              3
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“The open research issues and challenges at the end will provide researchers with a clear path for the future of outlier detection methods.”",
+            "cited_evidence": [
+              4
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Global outliers fall outside the normal range for an entire dataset, whereas local outliers may fall within the normal range for the entire dataset, but outside the normal range for the surrounding data points.”",
+            "cited_evidence": [
+              5
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "density-clustering",
+        "query_index": 15,
+        "arm": "gnn",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ]
+  ],
+  [],
+  []
+]

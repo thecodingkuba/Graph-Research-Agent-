@@ -1,0 +1,376 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.",
+      "reason": "The excerpt directly supports the finding by stating that ensemble algorithms are useful for data stream learning and can be integrated with drift detection algorithms, which is relevant to detecting changes in the distribution of a data stream.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Ensemble algorithms",
+          "margin": 3.7005133628845215,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“However, most ensembles developed specifically for the dynamic data stream setting rely on only one type of base-level classifier, most often Hoeffding Trees . We study the use of heterogeneous ensembles for data streams.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"However, most ensembles developed specifically for the dynamic data stream setting rely on only one type of base-level classifier, most often Hoeffding Trees .\".",
+      "reason": "The excerpt directly supports the finding by stating that most ensembles for dynamic data streams use Hoeffding Trees as the base-level classifier, indicating a reliance on a single type of classifier.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This paper concerns the scenario where classes emerge or disappear gradually.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"This paper concerns the scenario where classes emerge or disappear gradually.\"",
+      "reason": "The excerpt directly supports the finding by stating that the scenario involves classes that emerge or disappear gradually, which is relevant to detecting changes in the distribution of a data stream in an online learning system.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.\"",
+      "reason": "The excerpt directly supports the finding by stating that in real-world scenarios, the data stream is nonstationary, which is a key requirement for detecting changes in the distribution of a data stream in an online learning system.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.\"",
+      "reason": "The excerpt directly supports the finding by explaining the consequences of using a non-adaptive model in nonstationary environments, which is precisely what the question asks about.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ensemble algorithms are useful for data stream learning and can be integrated with drift detection algorithms, which aligns with the claim about selective removal or addition of classifiers."
+      },
+      {
+        "text": "“However, most ensembles developed specifically for the dynamic data stream setting rely on only one type of base-level classifier, most often Hoeffding Trees . We study the use of heterogeneous ensembles for data streams.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that most ensembles for dynamic data streams rely on Hoeffding Trees, which is a type of base-level classifier. The excerpt also aligns with the claim by mentioning the study of heterogeneous ensembles for data streams, which is relevant to the question of detecting in"
+      },
+      {
+        "text": "“This paper concerns the scenario where classes emerge or disappear gradually.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the paper deals with scenarios where classes emerge or disappear gradually, which aligns with the question about detecting changes in the distribution of a data stream."
+      },
+      {
+        "text": "“In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that in many real-world scenarios, the underlying process generating the data stream is nonstationary, which is relevant to the question of detecting changes in the distribution of a data stream in an online learning system."
+      },
+      {
+        "text": "“In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a clear explanation of the consequences of using a non-adaptive model in nonstationary environments, where the data distribution changes over time."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare dynamic performance estimation framework with static model, measuring performance improvement under nonstationary conditions.",
+        "basis": "The proposal suggests comparing a dynamic performance estimation framework with a static model to measure performance improvement under nonstationary conditions. The sources indicate that in nonstationary environments, the underlying process of data,",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare ensemble learning with single classifier, measuring reduced vulnerability to concept drift.",
+        "basis": "The proposal draws on the strengths of ensemble learning and its integration with drift detection algorithms, which are discussed in the sources.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Online Learning Systems and Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online anomaly detection in evolving data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online anomaly detection in concept drift",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "ensemble learning and data stream classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "online learning systems and data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "ensemble learning for concept drift detection in data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine Learning and Deep Learning for Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Data Stream Analysis and Outlier Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Data Stream Analysis and Online Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Learning in Nonstationary Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Data Stream Analysis and Active Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Online Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Machine learning for streaming data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "online learning systems and concept drift detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Machine Learning for Streaming Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "concept drift detection in data streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "machine learning systems, data privacy",
+          "plausible": false
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Ensemble algorithms are especially useful for data stream learning as they can be integrated with drift detection algorithms and incorporate dynamic updates, such as selective removal or addition of classifiers.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What specific ensemble algorithms are most effective for detecting concept drift in data streams?",
+      "How does the dynamic performance estimation framework compare to other drift detection methods in terms of accuracy and efficiency?"
+    ]
+  },
+  "query": "How can an online learning system detect changes in the distribution of a data stream?",
+  "index": 8,
+  "family": "drift-detection",
+  "seed": 0,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "81cc542e6dfdc8ce43e0931febe6dfbc125d8d201ee2d27d0ae26bff4bb75adc"
+}

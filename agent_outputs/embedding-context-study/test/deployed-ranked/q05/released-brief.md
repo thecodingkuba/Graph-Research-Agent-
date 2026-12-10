@@ -1,0 +1,67 @@
+# Which assumptions and experiments separate aleatoric and epistemic uncertainty in predictions?
+
+## Open questions
+
+- The collected sources did not establish a direct answer.
+
+## Source excerpts
+
+**1. [Aleatoric and epistemic uncertainty in machine learning: an introduction to concepts and methods](https://openalex.org/W3014596384)**
+
+> In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.
+
+**2. [Aleatoric and epistemic uncertainty in machine learning: an introduction to concepts and methods](https://openalex.org/W3014596384)**
+
+> In this paper, we provide an introduction to the topic of uncertainty in machine learning as well as an overview of attempts so far at handling uncertainty in general and formalizing this distinction in particular.
+
+**3. [Multispecies Machine Learning Predictions of In Vitro Intrinsic Clearance with Uncertainty Quantification Analyses](https://openalex.org/W4310222865)**
+
+> Moreover, uncertainty estimation in predictions (epistemic uncertainty) enabled identifying predictions associated with lower and higher error.
+
+**4. [Multispecies Machine Learning Predictions of In Vitro Intrinsic Clearance with Uncertainty Quantification Analyses](https://openalex.org/W4310222865)**
+
+> Experimental variability (aleatoric uncertainty) of all historical Novartis in vitro clearance experiments was analyzed.
+
+**5. [Aleatoric uncertainty estimation with test-time augmentation for medical image segmentation with convolutional neural networks](https://openalex.org/W2887976372)**
+
+> Test-time augmentation has been previously used to improve segmentation accuracy, yet not been formulated in a consistent mathematical framework.
+
+**6. [Aleatoric uncertainty estimation with test-time augmentation for medical image segmentation with convolutional neural networks](https://openalex.org/W2887976372)**
+
+> We compare and combine our proposed aleatoric uncertainty with model uncertainty.
+
+**7. [Explainable uncertainty quantifications for deep learning-based molecular property prediction](https://openalex.org/W4319074048)**
+
+> This method can capture aleatoric and epistemic uncertainties separately and attribute the uncertainties to atoms present in the molecule.
+
+**8. [Explainable uncertainty quantifications for deep learning-based molecular property prediction](https://openalex.org/W4319074048)**
+
+> Our experiments suggest that atomic uncertainty can detect unseen chemical structures and identify chemical species whose data are potentially associated with significant noise.
+
+**9. [Understanding Softmax Confidence and Uncertainty](https://openalex.org/W3167724130)**
+
+> This paper investigates this contradiction, identifying two implicit biases that do encourage softmax confidence to correlate with epistemic uncertainty: 1) Approximately optimal decision boundary structure, and 2) Filtering effects of deep networks.
+
+**10. [Evaluating Scalable Uncertainty Estimation Methods for Deep Learning-Based Molecular Property Prediction](https://openalex.org/W3014339631)**
+
+> We introduce a set of quantitative criteria to capture different uncertainty aspects and then use these criteria to compare MC-dropout, Deep Ensembles, and bootstrapping, both theoretically in a unified framework that separates aleatoric/epistemic uncertainty and experimentally on public data sets.
+
+**11. [Evaluating Scalable Uncertainty Estimation Methods for Deep Learning-Based Molecular Property Prediction](https://openalex.org/W3014339631)**
+
+> Our analysis leads to a better understanding of the role of aleatoric/epistemic uncertainty, also in relation to the target data set features, and highlights the challenge posed by out-of-domain uncertainty.
+
+**12. [To Believe or Not to Believe Your LLM](https://openalex.org/W4399424882)**
+
+> We simultaneously consider both epistemic and aleatoric uncertainties, where the former comes from the lack of knowledge about the ground truth (such as about facts or the language), and the latter comes from irreducible randomness (such as multiple possible answers).
+
+**13. [Predictive Uncertainty Estimation via Prior Networks](https://openalex.org/W2788907134)**
+
+> Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.
+
+**14. [Predictive Uncertainty Estimation via Prior Networks](https://openalex.org/W2788907134)**
+
+> This work proposes a new framework for modeling predictive uncertainty called Prior Networks (PNs) which explicitly models distributional uncertainty.
+
+**15. [Minimal-uncertainty prediction of general drug-likeness based on Bayesian neural networks](https://openalex.org/W3048788615)**
+
+> Because total variance is comparable with its aleatoric contribution reflecting irreducible error inherent to the dataset (as opposed to the epistemic contribution due to the model itself), this level of accuracy is probably the upper limit achievable with the currently known collection of drugs.

@@ -1,0 +1,366 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The success of convolutional neural networks (CNNs) in various applications is accompanied by a significant increase in computation and parameter storage costs.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The success of convolutional neural networks (CNNs) in various applications is accompanied by a significant increase in computation and parameter storage costs.\"",
+      "reason": "The finding highlights the increased costs associated with CNNs, but does not specify pruning criteria or mention removing whole channels. The excerpt from the source text does not provide the specific pruning criteria that can remove whole channels from a CNN",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We present an acceleration method for CNNs, where we prune filters from CNNs that are identified as having a small effect on the output accuracy.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"We prune filters from CNNs that are identified as having a small effect on the output accuracy.\"",
+      "reason": "The excerpt directly supports the finding by stating that filters (which can be interpreted as channels) are pruned if they have a small effect on the output accuracy, thus removing whole channels while preserving accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“A widely-used practice in relevant work assumes that a smaller-norm parameter or feature plays a less informative role at the inference time.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"A widely-used practice in relevant work assumes that a smaller-norm parameter or feature plays a less informative role at the inference time.\"",
+      "reason": "The excerpt directly supports the finding by stating that smaller-norm parameters or features are considered less informative at inference time, which is relevant to pruning criteria that could remove whole channels while preserving accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we propose a channel pruning technique for accelerating the computations of deep convolutional neural networks (CNNs) that does not critically rely on this assumption.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we propose a channel pruning technique for accelerating the computations of deep convolutional neural networks (CNNs) that does not critically rely on this assumption.\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed channel pruning technique does not rely on the assumption of smaller-norm-less-informative channels, which is relevant to the question of pruning criteria that can remove whole channels.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we propose a simple-yet-effective method called discrimination-aware channel pruning (DCP) to choose the channels that actually contribute to the discriminative power.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "In this paper, we propose a simple-yet-effective method called discrimination-aware channel pruning (DCP) to choose the channels that actually contribute to the discriminative power.",
+      "reason": "The excerpt directly supports the finding by stating that the proposed method, DCP, selects channels that contribute to the discriminative power of the network.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "discrimination-aware channel pruning (DCP) to choose the channels that actually contribute to the discriminative power",
+          "margin": -4.362293243408203,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The success of convolutional neural networks (CNNs) in various applications is accompanied by a significant increase in computation and parameter storage costs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the success of CNNs is accompanied by a significant increase in computation and parameter storage costs. This supports the idea that there is a need for pruning techniques to reduce these costs."
+      },
+      {
+        "text": "“We present an acceleration method for CNNs, where we prune filters from CNNs that are identified as having a small effect on the output accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that filters (which can be interpreted as channels) are pruned from CNNs if they have a small effect on the output accuracy, thus supporting the idea of removing whole channels while preserving accuracy."
+      },
+      {
+        "text": "“A widely-used practice in relevant work assumes that a smaller-norm parameter or feature plays a less informative role at the inference time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that a widely-used practice in relevant work assumes smaller-norm parameters or features play a less informative role at inference time, which is relevant to the context of pruning whole channels from a convolutional network."
+      },
+      {
+        "text": "“In this paper, we propose a channel pruning technique for accelerating the computations of deep convolutional neural networks (CNNs) that does not critically rely on this assumption.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper directly supports the claim by stating that the proposed channel pruning technique does not critically rely on the assumption mentioned in the claim."
+      },
+      {
+        "text": "“In this paper, we propose a simple-yet-effective method called discrimination-aware channel pruning (DCP) to choose the channels that actually contribute to the discriminative power.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper proposes a method (DCP) to choose channels that contribute to discriminative power, which is relevant to the question of pruning criteria for removing whole channels while preserving accuracy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Discrimination-aware channel pruning (DCP) with MobileNetV1 and MobileNetV2, measuring Inference acceleration on the mobile device, with negligible performance degradation.",
+        "basis": "The excerpt provides a basis for the proposed method by mentioning Discrimination-aware channel pruning (DCP) and comparing it with MobileNetV1 and MobileNetV2.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Dynamic channel pruning (FBS-augmented networks) with Conventional stochastic gradient descent, measuring Feature boosting and suppression.",
+        "basis": "The source text provides a recognizable basis for the proposed method of Dynamic channel pruning, stating that it removes whole channels from a convolutional network while preserving the network structures and accelerating convolution.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Structured Pruning for Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "novel pruning criteria for deep neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Convolutional Neural Networks (CNN) and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "novel pruning criteria for deep convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Channel Pruning in Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "novel pruning criteria for deep convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Pruning Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "novel pruning criteria for deep convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Structured Pruning of Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Discrimination-aware Network Pruning for Deep Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Network Pruning and Model Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Deep Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Convolutional Neural Networks and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Deep Convolutional Networks and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Deep Neural Network Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Convolutional Neural Networks (CNNs) and pruning techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which pruning criteria can remove whole channels from a convolutional network while preserving accuracy?",
+  "index": 14,
+  "family": "model-pruning",
+  "seed": 1,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "b97f2bc39aa47aae407558fb9b3368af0767ada840ded291f2c6f50a005008b6"
+}

@@ -1,0 +1,153 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.2,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“A new density-based clustering algorithm, RNN-DBSCAN, is presented which uses reverse nearest neighbor counts as an estimate of observation density.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "A new density-based clustering algorithm, RNN-DBSCAN, is presented which uses reverse nearest neighbor counts as an estimate of observation density.",
+      "reason": "The excerpt directly supports the finding by stating that RNN-DBSCAN uses reverse nearest neighbor counts as a density estimate, which is relevant to recovering irregularly shaped groups in noisy data.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "reverse nearest neighbor counts as an estimate of observation density",
+          "margin": -0.7663099765777588,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“RNN-DBSCAN is preferable to the popular density-based clustering algorithm DBSCAN in two aspects.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions RNN-DBSCAN being preferable to DBSCAN in two aspects, but it does not specify how RNN-DBSCAN specifically recovers irregularly shaped groups in noisy data. The excerpt only provides information about RNN-DBSCAN being preferable to DBSCAN,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“A new density-based clustering algorithm, RNN-DBSCAN, is presented which uses reverse nearest neighbor counts as an estimate of observation density.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that RNN-DBSCAN uses reverse nearest neighbor counts as an estimate of observation density, which is relevant to how density-based clustering can recover irregularly shaped groups in noisy data."
+      },
+      {
+        "text": "“RNN-DBSCAN is preferable to the popular density-based clustering algorithm DBSCAN in two aspects.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses RNN-DBSCAN being preferable to DBSCAN in two aspects, but it does not provide any information about how density-based clustering, in general, can recover irregularly shaped groups in noisy data."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RNN-DBSCAN with DBSCAN, measuring clustering performance on noisy data.",
+        "basis": "The proposal compares RNN-DBSCAN with DBSCAN, which suggests an attempt to improve clustering performance on noisy data. However, the excerpt does not provide a recognizable basis for the proposed method or connection between RNN-DBSCAN and DBSCAN. R",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare RNN-DBSCAN with other density-based clustering algorithms, measuring clustering performance on irregularly shaped groups.",
+        "basis": "The proposal suggests comparing RNN-DBSCAN with other density-based clustering algorithms, which does not directly relate to the excerpt's content about emotion feature extraction, learning methods, and AICA applications. The excerpt does not provide",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Affective Image Content Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "density-based clustering and irregularly shaped groups in noisy data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "density-based clustering and irregularly shaped groups",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Density-based clustering and irregularly shaped groups in noisy data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-Based Clustering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "density-based clustering and noisy data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering and noise impact",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

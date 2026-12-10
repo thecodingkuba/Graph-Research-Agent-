@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We propose a novel quaternion recurrent neural network (QRNN), alongside with a quaternion long-short term memory neural network (QLSTM), that take into account both the external relations and these internal structural dependencies with the quaternion algebra.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We propose a novel quaternion recurrent neural network (QRNN), alongside with a quaternion long-short term memory neural network (QLSTM), that take into account both the external relations and these internal structural dependencies with the quaternion algebra.\"",
+      "reason": "\"QRNN\" and \"QLSTM\" are proposed to handle both external relations and internal structural dependencies using quaternion algebra.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Similarly to capsules, quaternions allow the QRNN to code internal dependencies by composing and processing multidimensional features as single entities, while the recurrent operation reveals correlations between the elements composing the sequence.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Similarly to capsules, quaternions allow the QRNN to code internal dependencies by composing and processing multidimensional features as single entities, while the recurrent operation reveals correlations between the elements composing the sequence.\"",
+      "reason": "The excerpt directly supports the finding by stating that quaternions enable QRNN to process multidimensional features as single entities and that the recurrent operation uncovers correlations between sequence elements.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We propose a novel quaternion recurrent neural network (QRNN), alongside with a quaternion long-short term memory neural network (QLSTM), that take into account both the external relations and these internal structural dependencies with the quaternion algebra.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the novel quaternion recurrent neural network (QRNN) and quaternion long-short term memory neural network (QLSTM) are proposed to take into account both external relations and internal structural dependencies using the quaternion algebra."
+      },
+      {
+        "text": "“Similarly to capsules, quaternions allow the QRNN to code internal dependencies by composing and processing multidimensional features as single entities, while the recurrent operation reveals correlations between the elements composing the sequence.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a similar statement about quaternion recurrent neural networks (QRNNs)."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Quaternion Long-short Term Memory Neural Network (QLSTM) with Standard Recurrent Neural Network, measuring Improved performance in sequence prediction tasks involving quaternion algebra operations.",
+        "basis": "The proposed experiment does not directly use the excerpt as a basis. The excerpt discusses a novel QRNN and QLSTM, but does not compare them to standard RNNs or measure performance in sequence prediction tasks involving quaternion algebra.",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Hierarchical Multiscale Recurrent Neural Networks with Single-scale Recurrent Neural Networks, measuring Enhanced ability to capture latent hierarchical structure in sequences.",
+        "basis": "The excerpt suggests a connection between quaternion recurrent neural networks (QRNN) and hierarchical multiscale recurrent neural networks (HM-RNN). It implies that quaternions, similar to capsules, can handle multidimensional features as single, co",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Quaternion Recurrent Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "representation learning in quaternion-valued recurrent neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "neural networks and deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "representation learning in quaternion-valued recurrent neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "neural networks and quaternion arithmetic",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quaternion-valued recurrent neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Hierarchical Multiscale Recurrent Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "quaternion recurrent neural network",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Photonic and Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quaternion-valued recurrent neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Recurrent Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quaternion-valued recurrent neural networks",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "quaternion recurrent neural network",
+  "index": 0,
+  "family": "Neural Networks and Applications",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

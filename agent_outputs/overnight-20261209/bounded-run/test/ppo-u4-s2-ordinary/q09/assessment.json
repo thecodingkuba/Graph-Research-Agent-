@@ -1,0 +1,333 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Instead, many models incorporate the cell cycle implicitly by assuming that dilution due to cell division can be described by an effective decay reaction with first-order kinetics.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Instead, many models incorporate the cell cycle implicitly by assuming that dilution due to cell division can be described by an effective decay reaction with first-order kinetics.",
+      "reason": "The excerpt directly supports the finding by stating that many models use an effective decay reaction with first-order kinetics to account for dilution due to cell division, which is a method to maintain cell identities through segmentation errors and cell div",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "first-order kinetics",
+          "margin": -9.257081031799316,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Moreover, as many mRNA/protein species are expressed at low-copy numbers, errors incurred in partitioning of molecules between two daughter cells are significant.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Moreover, as many mRNA/protein species are expressed at low-copy numbers, errors incurred in partitioning of molecules between two daughter cells are significant.",
+      "reason": "The excerpt directly supports the finding by stating that due to low mRNA/protein copy numbers, errors in partitioning molecules between daughter cells are significant, which implies that tracking methods must be robust to maintain cell identities.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "partitioning of molecules between two daughter cells",
+          "margin": -7.291180610656738,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“These formulas reveal that random cell-division times not only generate additional extrinsic noise, but also critically affect the mean protein copy numbers and intrinsic noise components.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"These formulas reveal that random cell-division times not only generate additional extrinsic noise, but also critically affect the mean protein copy numbers and intrinsic noise components.\"",
+      "reason": "The excerpt mentions that random cell-division times affect mean protein copy numbers and intrinsic noise components, but does not specify tracking methods that maintain cell identities through segmentation errors and cell division.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Instead, many models incorporate the cell cycle implicitly by assuming that dilution due to cell division can be described by an effective decay reaction with first-order kinetics.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that many models assume dilution due to cell division can be described by an effective decay reaction with first-order kinetics, which is relevant to tracking cell identities through segmentation errors and cell division."
+      },
+      {
+        "text": "“Moreover, as many mRNA/protein species are expressed at low-copy numbers, errors incurred in partitioning of molecules between two daughter cells are significant.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that errors in partitioning molecules between daughter cells are significant, especially when mRNA/protein species are expressed at low-copy numbers, which aligns with the claim about tracking methods maintaining cell identities through such errors"
+      },
+      {
+        "text": "“These formulas reveal that random cell-division times not only generate additional extrinsic noise, but also critically affect the mean protein copy numbers and intrinsic noise components.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that random cell-division times generate additional extrinsic noise and critically affect the mean protein copy numbers and intrinsic noise components, which aligns with the empirical claim."
+      }
+    ],
+    "proposals": [],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      6,
+      7,
+      15,
+      18
+    ],
+    "drifting_searches": [
+      9
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Cell tracking and cell identity maintenance",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell division and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "cell division and segmentation errors in biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell division and cell identity tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Cell division and segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Single-cell RNA sequencing and cell identity maintenance",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Cell division and segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "neuroscience and cell tracking methods",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Cell biology and gene expression",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "embryonic development and cell tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell division and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Cell Identity and Segmentation Errors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell cycle dynamics and gene expression",
+          "plausible": false
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "cellular growth and division",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Cellular Segmentation and Protein Expression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "cell tracking and segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell division and segmentation errors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Single-cell RNA-seq data and cell identity annotation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell division and segmentation errors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Organoid cell fate dynamics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "cell division and segmentation errors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Single-cell analysis and cell identity in plants",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Cell biology and gene expression",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Single-cell gene expression profiling and cell identity maintenance",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "cell tracking and segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Cell tracking and segmentation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "microscopy-tracking",
+  "query": "Which tracking methods maintain cell identities through segmentation errors and cell division?",
+  "index": 9,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

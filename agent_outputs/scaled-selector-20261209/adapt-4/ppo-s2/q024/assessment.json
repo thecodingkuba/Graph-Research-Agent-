@@ -1,0 +1,152 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.5,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, a noise-adjusted iterative low-rank matrix approximation (NAILRMA) method is proposed for HSI denoising.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this paper, a noise-adjusted iterative low-rank matrix approximation (NAILRMA) method is proposed for HSI denoising.\"",
+      "reason": "The excerpt directly supports the finding by stating that a NAILRMA method is proposed for hyperspectral image (HSI) denoising.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The denoising experiments have confirmed the advantages of the use of low-rank denoising techniques compared to the other denoising techniques in terms of signal to noise ratio and spectral angle distance.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"The denoising experiments have confirmed the advantages of the use of low-rank denoising techniques compared to the other denoising techniques in terms of signal to noise ratio and spectral angle distance.\"",
+      "reason": "This verbatim phrase directly supports the finding by stating that low-rank denoising techniques have advantages over other techniques in terms of signal to noise ratio and spectral angle distance.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, a noise-adjusted iterative low-rank matrix approximation (NAILRMA) method is proposed for HSI denoising.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a noise-adjusted iterative low-rank matrix approximation (NAILRMA) method is proposed for hyperspectral image (HSI) denoising in the paper."
+      },
+      {
+        "text": "“The denoising experiments have confirmed the advantages of the use of low-rank denoising techniques compared to the other denoising techniques in terms of signal to noise ratio and spectral angle distance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim about the advantages of low-rank denoising techniques in terms of signal to noise ratio and spectral angle distance."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Noise-Adjusted Iterative Low-Rank Matrix Approximation (NAILRMA) with Other denoising techniques, measuring Signal to noise ratio and spectral angle distance.",
+        "basis": "The proposed experiment has a recognizable basis in the source text, which mentions a noise-adjusted iterative low-rank matrix approximation (NAILRMA) method for HSI denoising.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      4,
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Processing and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "dataset evaluation metrics for real lowlight image noise reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Denoising and Noise Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for real lowlight image noise reduction datasets",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Hyperspectral Image Denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Real Lowlight Image Noise Reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Noise Reduction and Hyperspectral Imaging",
+          "plausible": false
+        },
+        "search": {
+          "topic": "image denoising and hyperspectral imaging",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Noise Reduction in Hyperspectral Imagery",
+          "plausible": false
+        },
+        "search": {
+          "topic": "image denoising and hyperspectral imaging",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image Denoising and Hyperspectral Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image denoising and hyperspectral imaging",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "A dataset for real lowlight image noise reduction",
+  "index": 24,
+  "family": "Image and Signal Denoising Methods",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "950ad45141f069dc6b71e656a0948a047913ba36b232b680fe7aeca86847e40d"
+}

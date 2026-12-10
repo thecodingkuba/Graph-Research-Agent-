@@ -1,0 +1,387 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.65,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“A new density-based clustering algorithm, RNN-DBSCAN, is presented which uses reverse nearest neighbor counts as an estimate of observation density.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "A new density-based clustering algorithm, RNN-DBSCAN, is presented which uses reverse nearest neighbor counts as an estimate of observation density.",
+      "reason": "The excerpt directly supports the finding by stating that RNN-DBSCAN uses reverse nearest neighbor counts as a density estimate, which is relevant to recovering irregularly shaped groups in noisy data.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "reverse nearest neighbor counts as an estimate of observation density",
+          "margin": -0.7663099765777588,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“RNN-DBSCAN is preferable to the popular density-based clustering algorithm DBSCAN in two aspects.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions RNN-DBSCAN being preferable to DBSCAN in two aspects, but it does not specify how RNN-DBSCAN specifically recovers irregularly shaped groups in noisy data. The excerpt only provides information about RNN-DBSCAN being preferable to DBSCAN,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We then summarize and compare the representative approaches on (1) emotion feature extraction, including both handcrafted and deep features, (2) learning methods on dominant emotion recognition, personalized emotion prediction, emotion distribution learning, and learning from noisy data or few labels, and (3) AICA based applications.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses a summary of approaches for emotion feature extraction, learning methods, and AICA based applications. It does not specifically address how density-based clustering recovers irregularly shaped groups in noisy data.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our technique, k-fingerprinting, performs better than current state-of-the-art attacks even against website fingerprinting defenses, and we show that it is possible to launch a website fingerprinting attack in the face of a large amount of noisy data.”",
+      "refs": [
+        18
+      ],
+      "direct": false,
+      "witness": "we show that it is possible to launch a website fingerprinting attack in the face of a large amount of noisy data.",
+      "reason": "The excerpt directly supports the finding by demonstrating that the technique can launch a website fingerprinting attack even in the presence of noisy data, which is relevant to the question of how density-based clustering can recover irregularly shaped groups",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "launch a website fingerprinting attack",
+          "margin": -11.038182258605957,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The proposed method, unlike our previous approach PhaseNet, does not require post-processing, highly robust to noise, accurately unwraps the phase even at the severe noise level of -5 dB, and can unwrap the phase maps even at relatively high dynamic ranges.”",
+      "refs": [
+        19
+      ],
+      "direct": false,
+      "witness": "The proposed method, unlike our previous approach PhaseNet, does not require post-processing, highly robust to noise, accurately unwraps the phase even at the severe noise level of -5 dB, and can unwrap the phase maps even at relatively high dynamic ranges.",
+      "reason": "The excerpt directly supports the finding by stating that the proposed method is highly robust to noise and can accurately unwrap the phase even at severe noise levels of -5 dB, which is relevant to the question of how density-based clustering can recover non-",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "unwrap the phase maps even at relatively high dynamic ranges",
+          "margin": -2.87408447265625,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“A new density-based clustering algorithm, RNN-DBSCAN, is presented which uses reverse nearest neighbor counts as an estimate of observation density.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that RNN-DBSCAN uses reverse nearest neighbor counts as an estimate of observation density, which is relevant to how density-based clustering can recover irregularly shaped groups in noisy data."
+      },
+      {
+        "text": "“RNN-DBSCAN is preferable to the popular density-based clustering algorithm DBSCAN in two aspects.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses RNN-DBSCAN being preferable to DBSCAN in two aspects, but it does not provide any information about how density-based clustering, in general, can recover irregularly shaped groups in noisy data."
+      },
+      {
+        "text": "“We then summarize and compare the representative approaches on (1) emotion feature extraction, including both handcrafted and deep features, (2) learning methods on dominant emotion recognition, personalized emotion prediction, emotion distribution learning, and learning from noisy data or few labels, and (3) AICA based applications.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses emotion feature extraction, learning methods on emotion recognition, and AICA based applications, but does not mention density-based clustering or its application to irregularly shaped groups in noisy data."
+      },
+      {
+        "text": "“Our technique, k-fingerprinting, performs better than current state-of-the-art attacks even against website fingerprinting defenses, and we show that it is possible to launch a website fingerprinting attack in the face of a large amount of noisy data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the technique, k-fingerprinting, can launch a website fingerprinting attack in the face of noisy data, which is relevant to the question of how density-based clustering can recover irregularly shaped groups in noisy data."
+      },
+      {
+        "text": "“The proposed method, unlike our previous approach PhaseNet, does not require post-processing, highly robust to noise, accurately unwraps the phase even at the severe noise level of -5 dB, and can unwrap the phase maps even at relatively high dynamic ranges.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses PhaseNet 2.0 and its robustness to noise and ability to unwrap phase maps at high dynamic ranges, but it does not mention density-based clustering or its ability to recover irregularly shaped groups in noisy data."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RNN-DBSCAN with DBSCAN, measuring performance improvement in noisy data scenarios.",
+        "basis": "The proposal compares RNN-DBSCAN with DBSCAN, suggesting a methodological approach to evaluate the performance of density-based clustering in noisy data scenarios.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare k-fingerprinting with current state-of-the-art attacks, measuring performance improvement in noisy data scenarios.",
+        "basis": "The proposal does not directly relate to the question about density-based clustering and irregularly shaped groups in noisy data. The sources provided discuss website fingerprinting and attacks, which are not directly connected to clustering methods.",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      4,
+      12,
+      13,
+      14,
+      15,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Clustering and Data Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Data Clustering and Image Classification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "clustering and anomaly detection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Data Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-Based Clustering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Density-Based Clustering and Text Spotting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-Based Clustering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Density-based clustering and irregularly shaped groups in noisy data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-Based Clustering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Density-based clustering and irregularly shaped groups",
+          "plausible": true
+        },
+        "search": {
+          "topic": "density-based clustering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Density-based clustering and irregularly shaped groups in noisy data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "density-based clustering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Learning and Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-based clustering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Data Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Machine Learning and Data Clustering",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Fuzzy System Based Medical Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Affective Image Content Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Brain Tumors",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "density-based clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Density-based clustering and noise reduction in data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "density-based clustering and irregularly shaped groups in noisy data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Density-based clustering and irregularly shaped groups in noisy data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "One-class classification and density-based clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-based clustering and noisy data",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

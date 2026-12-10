@@ -1,0 +1,384 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“We demonstrate that this instability arises from the bias of language models towards predicting certain answers, e.g., those that are placed near the end of the prompt or are common in the pre-training data.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"We demonstrate that this instability arises from the bias of language models towards predicting certain answers, e.g., those that are placed near the end of the prompt or are common in the pre-training data.\"",
+      "reason": "The excerpt directly supports the finding by identifying the cause of the instability in language models, which is related to the bias towards certain answers, including those near the end of the prompt or common in the pre-training data. This insight is key,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we ask the question, “How can we know when language models know, with confidence, the answer to a particular query?” We examine this question from the point of view of calibration, the property of a probabilistic model’s predicted probabilities actually being well correlated with the probabilities of correctness.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "We examine this question from the point of view of calibration, the property of a probabilistic model’s predicted probabilities actually being well correlated with the probabilities of correctness.",
+      "reason": "The excerpt directly supports the finding by connecting the question of knowing when language models know with the concept of calibration, which is the property of a probabilistic model's predicted probabilities being well correlated with the probabilities of",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "calibration",
+          "margin": -3.916285991668701,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We then examine methods to calibrate such models to make their confidence scores correlate better with the likelihood of correctness through fine-tuning, post-hoc probability modification, or adjustment of the predicted outputs or inputs.”",
+      "refs": [
+        12
+      ],
+      "direct": true,
+      "witness": "We then examine methods to calibrate such models to make their confidence scores correlate better with the likelihood of correctness through fine-tuning, post-hoc probability modification, or adjustment of the predicted outputs or inputs.",
+      "reason": "The excerpt directly supports the finding by providing methods to evaluate and improve the calibration of models when confidence bins contain few examples.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "fine-tuning, post-hoc probability modification, or adjustment of the predicted outputs or inputs",
+          "margin": 1.841176986694336,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Additionally, we address the problem of calibrating out-of-distribution detectors, where we demonstrate that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"Additionally, we address the problem of calibrating out-of-distribution detectors, where we demonstrate that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples.\"",
+      "reason": "The excerpt directly supports the finding by explaining how misclassified in-distribution examples can serve as a proxy for out-of-distribution examples in the context of calibrating out-of-distribution detectors.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "\"We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.\"",
+      "reason": "The excerpt directly supports the finding by stating that the existing definition for calibration of regression uncertainty has limitations in distinguishing between informative and non-informative predictions, which is relevant to evaluating and calibrating a",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We demonstrate that this instability arises from the bias of language models towards predicting certain answers, e.g., those that are placed near the end of the prompt or are common in the pre-training data.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses instability in language models due to bias towards certain answers, but it does not specifically address how to evaluate probability calibration when confidence bins contain few examples. The claim and the excerpt are not directly related."
+      },
+      {
+        "text": "“In this paper, we ask the question, “How can we know when language models know, with confidence, the answer to a particular query?” We examine this question from the point of view of calibration, the property of a probabilistic model’s predicted probabilities actually being well correlated with the probabilities of correctness.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the examination of the question from the point of view of calibration, which is relevant to evaluating probability calibration in language models."
+      },
+      {
+        "text": "“We then examine methods to calibrate such models to make their confidence scores correlate better with the likelihood of correctness through fine-tuning, post-hoc probability modification, or adjustment of the predicted outputs or inputs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing methods to calibrate models, which is relevant to evaluating probability calibration in settings where confidence bins contain few examples."
+      },
+      {
+        "text": "“Additionally, we address the problem of calibrating out-of-distribution detectors, where we demonstrate that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by demonstrating that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples, which is relevant to evaluating probability calibration in settings where confidence bins contain few examples."
+      },
+      {
+        "text": "“We show that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the existing definition for the calibration of regression uncertainty has severe limitations in distinguishing informative from non-informative uncertainty predictions, which aligns with the claim about the limitations of the definition for evaluating model'"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare fine-tuning with no fine-tuning, measuring improved calibration of confidence scores correlating with correctness of answers to queries.",
+        "basis": "The proposal draws on the sources' discussion of calibration and methods to improve it, suggesting a comparison between fine-tuning and no fine-tuning to evaluate model calibration.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare post-hoc probability modification with no post-hoc modification, measuring improved calibration of uncertainty predictions.",
+        "basis": "The sources suggest evaluating probability calibration by comparing post-hoc modifications, indicating the proposed experiment draws from the idea of comparing modified and unmodified predictions.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      8,
+      10,
+      12
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Classifier calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Measuring Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Metagenomics and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Probability Calibration and Calibration Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Model Calibration and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Few-Shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Model Calibration and Few-Shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Few-shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Model Calibration and Confidence Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Neural Networks and Out-of-Distribution Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Deep Neural Networks and Class Imbalanced Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Evaluating and Calibrating Uncertainty Prediction in Regression Tasks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Deep Neural Networks and Calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Model Calibration and Confidence Intervals",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Evaluation of Probability Calibration in Machine Learning Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“We then examine methods to calibrate such models to make their confidence scores correlate better with the likelihood of correctness through fine-tuning, post-hoc probability modification, or adjustment of the predicted outputs or inputs.”",
+        "refs": [
+          12
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the effect of prompt format and training examples on the calibration of language models?",
+      "How does the order of training examples influence the calibration of language models?"
+    ]
+  },
+  "query": "How can a model's probability calibration be evaluated when some confidence bins contain few examples?",
+  "index": 7,
+  "family": "probabilistic-calibration",
+  "seed": 0,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "81cc542e6dfdc8ce43e0931febe6dfbc125d8d201ee2d27d0ae26bff4bb75adc"
+}

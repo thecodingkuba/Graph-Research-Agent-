@@ -1,0 +1,356 @@
+{
+  "passed": false,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.6,
+  "raw_findings": 3,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.",
+      "reason": "The excerpt directly supports the finding by demonstrating that Prior Networks (PNs) can distinguish between data uncertainty and distributional uncertainty in experiments on synthetic and MNIST and CIFAR-10 data sets.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "PNs are able to distinguish between data and distributional uncertainty",
+          "margin": 1.6485227346420288,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The predictions as well as the measures used to quantify the degree of uncertainty, such as entropy, are traditionally of a probabilistic nature.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"The predictions as well as the measures used to quantify the degree of uncertainty, such as entropy, are traditionally of a probabilistic nature.\"",
+      "reason": "The excerpt directly supports the finding by stating that measures of uncertainty, including entropy, are traditionally probabilistic.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In particular, some of these measures seek to distinguish different sources and to separate different types of uncertainty, such as the reducible (epistemic) and the irreducible (aleatoric) part of the total uncertainty in a prediction.”",
+      "refs": [
+        9
+      ],
+      "direct": true,
+      "witness": "In particular, some of these measures seek to distinguish different sources and to separate different types of uncertainty, such as the reducible (epistemic) and the irreducible (aleatoric) part of the total uncertainty in a prediction.",
+      "reason": "The excerpt directly supports the finding by identifying and distinguishing between reducible (epistemic) and irreducible (aleatoric) types of uncertainty in a prediction.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "some of these measures seek to distinguish different sources and to separate different types of uncertainty",
+          "margin": 0.7917649745941162,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing experimental evidence that Prior Networks (PNs) can distinguish between data and distributional uncertainty, which is relevant to the question of how predictive models can distinguish uncertainty due to noisy observations from uncertainty about their parameters"
+      },
+      {
+        "text": "“The predictions as well as the measures used to quantify the degree of uncertainty, such as entropy, are traditionally of a probabilistic nature.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that predictions and measures of uncertainty, such as entropy, are traditionally of a probabilistic nature. This directly addresses how uncertainty can be quantified in predictive models."
+      },
+      {
+        "text": "“In particular, some of these measures seek to distinguish different sources and to separate different types of uncertainty, such as the reducible (epistemic) and the irreducible (aleatoric) part of the total uncertainty in a prediction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that some measures seek to distinguish different sources of uncertainty, including reducible (epistemic) and irreducible (aleatoric) parts of total uncertainty in a prediction."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Prior Networks (PNs) with non-Bayesian methods, measuring ability to distinguish between data and distributional uncertainty.",
+        "basis": "The proposal uses Prior Networks (PNs) as a basis, which is mentioned in the sources.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare How to measure uncertainty in uncertainty sampling for active learning with traditional measures, measuring ability to distinguish between reducible (epistemic) and irreducible (aleatoric) uncertainty.",
+        "basis": "The proposal draws on the sources' discussion of measuring uncertainty, specifically distinguishing between reducible (epistemic) and irreducible (aleatoric) uncertainty.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      6,
+      9,
+      10,
+      13,
+      17,
+      18,
+      19,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Predictive Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observational data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Uncertainty Quantification in Machine Learning and Predictive Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "aleatoric and epistemic uncertainty in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Model Uncertainty and Predictive Distinguishability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "aleatoric and epistemic uncertainty in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "aleatoric and epistemic uncertainty in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "aleatoric and epistemic uncertainty in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Machine Learning and Predictive Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "aleatoric and epistemic uncertainty in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Predictive Models",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Modeling and Uncertainty in Predictive Systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainty in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainty in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Predictive modeling and uncertainty quantification in molecular properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Probabilistic Modeling and Noise Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "uncertainty quantification in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Machine Learning and Image Steganalysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainty in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainty in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Machine Learning and Model Uncertainty",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "single-cell biology and data analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“In particular, some of these measures seek to distinguish different sources and to separate different types of uncertainty, such as the reducible (epistemic) and the irreducible (aleatoric) part of the total uncertainty in a prediction.”",
+        "refs": [
+          9
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the use of Prior Networks (PNs) specifically distinguish between data and distributional uncertainty?",
+      "What are the specific measures used in 'How to measure uncertainty in uncertainty sampling for active learning' to distinguish between reducible and irreducible uncertainty?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "uncertainty-decomposition",
+  "query": "How can a predictive model distinguish uncertainty due to noisy observations from uncertainty about its parameters?",
+  "index": 4,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

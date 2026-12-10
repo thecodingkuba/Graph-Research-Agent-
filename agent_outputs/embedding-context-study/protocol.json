@@ -1,0 +1,37 @@
+{
+  "corpus": 50000,
+  "cutoff": 2024,
+  "test_questions": 20,
+  "families": 10,
+  "read_budgets": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "run_seed": 0,
+  "embeddings": [
+    "scibert",
+    "mlp",
+    "sage",
+    "gat",
+    "deepwalk"
+  ],
+  "design": "Use the frozen held-out overnight manifest and independent live trajectories for each arm. Common candidate generation uses grounded-v7 lexical and SciBERT retrieval and direct citation anchors; use its native first four direct or two bridge titles. Each context decision sees a stable hash-ordered list of titles, prior verified evidence, the search gap, the budget, and per-candidate cosine/rank, closest anchor title and similarity to prior evidence. No abstract is opened before the decision. Copy controls choose the best embedding score in the same feasible slate. Joint copy sums the five within-slate ranks. Titles-only sees the same state with all embedding advice removed. Once policies diverge, they reretrieve from their own real histories. No selector is refit on held-out queries. The separate deployed PPO comparison uses frozen raw paper and GraphSAGE vectors and the original fused GNN candidate pipeline.",
+  "methods": "SciBERT scores question gap to document in text space. MLP, SAGE, GAT and DeepWalk score nearest non-self anchor in their own normalized space. Null graph-neighbor scores rank last; ties use paper ID. All 50k encoders are corpus-matched.",
+  "primary": "Automated direct-supported-answer and at least 75% plausible reads plus intact source provenance, at 20 reads. Secondary prefix results 5/10/15/20, automated released-finding facet coverage, citation support, integrity, and top-advice override among decisions with alternatives. Resample paired topic families 10000 times for 95% intervals; one frozen model realization, no claim of independent human adjudication.",
+  "data_status": "Previously used held-out questions, unchanged for this study. One model/seed, first attempts, no quality-based retries.",
+  "sources": {
+    "src/research/embedding_context.py": "50b5b3ef5a1337bd00a26193f7e46b414e72338ba7a7ff660806617c00154188",
+    "scripts/run_embedding_context.py": "3e705835373abf99d7b601a9072e2e03845e096d4a2d367e8dd6d2d6f7cca4aa",
+    "src/research/session.py": "c1a3a75fe2314224d8bd5086a8c35e1ccf26ca05c6de063acc8fd13c048c4a6e",
+    "src/research/language.py": "70ffa5ad76f25c75700f7cc4cb3644b6828eabeca028185a25a4fa87d6d70f13",
+    "src/research/retrieval.py": "e939ea84e1391613eab6483dfaf8106cf434f9a8099f3175acfb7d1172ce8c43",
+    "src/research/trajectory_assessment.py": "037f55ca137e09149da5d005313f7cd11d1ee29a0503c2a0a2511208f8317fa7",
+    "src/research/review_navigation.py": "67c0b8e6dec306af28554a42c521fb2a73be30cba3716377227c503e21aef142",
+    "src/research/quality.py": "6dfcee0ec2a33c9e94baafd90c1162f41d9c08ac470bdc7f056ca9b5bcb496fb",
+    "checkpoints/paper-graph-selector.pt": "a1be17884800a9817d2364224cd348af8274e0daccae3e52677c40f5dcf9f21f",
+    "data_examples/research_overnight_20261209.json": "142e61f2b19d84478dc39725b2ad7eab394ce88bfd5e28a51488d4d35ab23e10",
+    "runs/embedding-context-vectors/manifest.json": "97e306d40eca06e512c9ad280dddae4f19f128783996a43250fc1a8b28411351"
+  }
+}

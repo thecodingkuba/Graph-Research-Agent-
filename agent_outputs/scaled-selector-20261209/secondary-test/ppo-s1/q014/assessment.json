@@ -1,0 +1,362 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“A widely-used practice in relevant work assumes that a smaller-norm parameter or feature plays a less informative role at the inference time.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"A widely-used practice in relevant work assumes that a smaller-norm parameter or feature plays a less informative role at the inference time.\"",
+      "reason": "The excerpt directly supports the finding by stating that smaller-norm parameters or features are considered less informative at inference time, which is a key aspect of pruning criteria that can remove whole channels while preserving accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“weights or filters, are automatically found using their relevance scores obtained from concepts of explainable AI (XAI).”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"weights or filters, are automatically found using their relevance scores obtained from concepts of explainable AI (XAI).\"",
+      "reason": "The excerpt directly supports the finding by stating that weights or filters are automatically identified using relevance scores derived from explainable AI (XAI). This implies a pruning criterion that uses XAI for identifying and removing whole channels, thus",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“By removing whole filters in the network together with their connecting feature maps, the computation costs are reduced significantly.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"By removing whole filters in the network together with their connecting feature maps, the computation costs are reduced significantly.\"",
+      "reason": "The excerpt directly supports the finding by stating that removing whole filters and their feature maps reduces computation costs.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We focus on filter level pruning, i.e., the whole filter will be discarded if it is less important.”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "\"We focus on filter level pruning, i.e., the whole filter will be discarded if it is less important.\"",
+      "reason": "The excerpt directly supports the finding by stating that filter level pruning involves discarding entire filters if they are less important.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We formally establish filter pruning as an optimization problem, and reveal that we need to prune filters based on statistics computed from its next layer, not the current layer, which differentiates ThiNet from existing methods.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"We formally establish filter pruning as an optimization problem, and reveal that we need to prune filters based on statistics computed from its next layer, not the current layer, which differentiates ThiNet from existing methods.\"",
+      "reason": "This excerpt directly supports the finding by stating that filter pruning should be based on statistics from the next layer, not the current layer, which is a key criterion for pruning filters in ThiNet.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“A widely-used practice in relevant work assumes that a smaller-norm parameter or feature plays a less informative role at the inference time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a widely-used practice in relevant work assumes smaller-norm parameters or features play a less informative role at inference time, which is relevant to the context of pruning whole channels from a convolutional network."
+      },
+      {
+        "text": "“weights or filters, are automatically found using their relevance scores obtained from concepts of explainable AI (XAI).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that weights or filters are automatically found using their relevance scores obtained from explainable AI (XAI)."
+      },
+      {
+        "text": "“By removing whole filters in the network together with their connecting feature maps, the computation costs are reduced significantly.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that removing whole filters together with their feature maps reduces computation costs significantly."
+      },
+      {
+        "text": "“We focus on filter level pruning, i.e., the whole filter will be discarded if it is less important.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that filter level pruning involves discarding whole filters if they are less important."
+      },
+      {
+        "text": "“We formally establish filter pruning as an optimization problem, and reveal that we need to prune filters based on statistics computed from its next layer, not the current layer, which differentiates ThiNet from existing methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that filter pruning based on statistics from the next layer, not the current layer, is a key difference that distinguishes ThiNet from existing methods."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Dynamic Channel Pruning: Feature Boosting and Suppression (FBS) with Conventional Stochastic Gradient Descent, measuring Improved filter pruning efficiency and accuracy through feature boosting and suppression mechanisms.",
+        "basis": "The proposal does not directly provide a recognizable basis for the proposed method or connection from the given excerpt. It mentions Dynamic Channel Pruning: Feature Boosting and Suppression (FBS) and Conventional Stochastic Gradient Descent, but it",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Structured Pruning of Deep Convolutional Neural Networks with Weight Pruning, measuring Achieves acceleration by producing models friendly to hardware implementation.",
+        "basis": "The proposal draws on the comparison between structured pruning and weight pruning provided in the source text.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Channel Pruning in Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "whole channel pruning in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Pruning Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Structured Pruning of Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Structured Pruning for Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Deep Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Convolutional Neural Networks and Image Transformation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "CNN Pruning and Filter Removal",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Discrimination-aware Network Pruning for Deep Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Sparsity in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Convolutional Neural Networks and Their Applications in Image Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "dynamic channel pruning for efficient convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sparse Representations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Deep Convolutional Networks and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Convolutional Neural Networks and Pruning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which pruning criteria can remove whole channels from a convolutional network while preserving accuracy?",
+  "index": 14,
+  "family": "model-pruning",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

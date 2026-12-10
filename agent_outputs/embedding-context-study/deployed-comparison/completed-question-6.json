@@ -1,0 +1,430 @@
+[
+  [
+    {
+      "family": "similarity-search",
+      "arm": "ppo",
+      "query_index": 6,
+      "reads": 20,
+      "seconds": 506.37648158392403,
+      "tokens": 68094,
+      "stop": "read budget"
+    },
+    {
+      "family": "similarity-search",
+      "arm": "gnn",
+      "query_index": 6,
+      "reads": 20,
+      "seconds": 574.9053093750263,
+      "tokens": 68783,
+      "stop": "read budget"
+    }
+  ],
+  [
+    [
+      {
+        "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+        "facets": [
+          "Identify an index structure",
+          "Explain how it reduces query work",
+          "Give an evidenced recall, latency or memory tradeoff"
+        ],
+        "brief": "# How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?\n\n## Findings\n\n“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).” [W2963469388](https://openalex.org/W2963469388)\n\n“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.” [W2963469388](https://openalex.org/W2963469388)\n\n## Research directions\n\nCompare Approximate Nearest Neighbor Search with NSW (Navigable Small World) search, measuring Query time and search accuracy. [W2963469388](https://openalex.org/W2963469388)\n\n## Open questions\n\n- How does the use of scale separation affect the logarithmic complexity scaling?\n- What is the impact of using a $k$-nearest neighbor ($k$NN) graph offline on the search accuracy?\n\n## Source excerpts\n\n**1. [Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs](https://openalex.org/W2963469388)**\n\n> The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).\n\n**2. [Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs](https://openalex.org/W2963469388)**\n\n> Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.\n\n**3. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> Recently, the graph based methods have drawn considerable attention.\n\n**4. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> These methods construct a $k$-nearest neighbor ($k$NN) graph offline.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "similarity-search",
+        "query_index": 6,
+        "arm": "ppo",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+        "facets": [
+          "Identify an index structure",
+          "Explain how it reduces query work",
+          "Give an evidenced recall, latency or memory tradeoff"
+        ],
+        "brief": "# How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?\n\n## Findings\n\n“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).” [W2963469388](https://openalex.org/W2963469388)\n\n“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.” [W2963469388](https://openalex.org/W2963469388)\n\n“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.” [W2963284996](https://openalex.org/W2963284996)\n\n“In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.” [W2963265099](https://openalex.org/W2963265099)\n\n“Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.” [W2963265099](https://openalex.org/W2963265099)\n\n## Research directions\n\nCompare NSG with NSW, measuring query time. [W2963284996](https://openalex.org/W2963284996) [W2963265099](https://openalex.org/W2963265099)\n\nCompare ADSampling with DCOs, measuring query time. [W4381329139](https://openalex.org/W4381329139)\n\n## Open questions\n\n- How does the scale separation in NSG affect the logarithmic complexity scaling?\n- What is the impact of ADSampling on the majority of distance comparison operations (DCOs)?\n\n## Source excerpts\n\n**1. [Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs](https://openalex.org/W2963469388)**\n\n> The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).\n\n**2. [Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs](https://openalex.org/W2963469388)**\n\n> Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.\n\n**3. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> Recently, the graph based methods have drawn considerable attention.\n\n**4. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> These methods construct a $k$-nearest neighbor ($k$NN) graph offline.\n\n**5. [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://openalex.org/W4381329139)**\n\n> We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).\n\n**6. [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://openalex.org/W4381329139)**\n\n> To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.\n\n**7. [Fast approximate nearest neighbor search with the navigating spreading-out graph](https://openalex.org/W2963284996)**\n\n> In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.\n\n**8. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.\n\n**9. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.\n\n**10. [Cache locality is not enough: high-performance nearest neighbor search with product quantization fast scan](https://openalex.org/W2204555070)**\n\n> PQ computes distances to neighbors using cache-resident lookup tables, thus its performance remains limited by (i) the many cache accesses that the algorithm requires, and (ii) its inability to leverage SIMD instructions available on modern CPUs.\n\n**11. [Cache locality is not enough: high-performance nearest neighbor search with product quantization fast scan](https://openalex.org/W2204555070)**\n\n> PQ Fast Scan has the exact same accuracy as PQ, while having 4 to 6 times lower response time (e.g., for 25 million vectors, scan time is reduced from 74ms to 13ms).\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.”",
+            "cited_evidence": [
+              8
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.”",
+            "cited_evidence": [
+              9
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "similarity-search",
+        "query_index": 6,
+        "arm": "ppo",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+        "facets": [
+          "Identify an index structure",
+          "Explain how it reduces query work",
+          "Give an evidenced recall, latency or memory tradeoff"
+        ],
+        "brief": "# How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?\n\n## Findings\n\n“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).” [W2963469388](https://openalex.org/W2963469388)\n\n“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.” [W2963469388](https://openalex.org/W2963469388)\n\n“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.” [W2963284996](https://openalex.org/W2963284996)\n\n“In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.” [W2963265099](https://openalex.org/W2963265099)\n\n“Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.” [W2963265099](https://openalex.org/W2963265099)\n\n## Research directions\n\nCompare Query-aware locality-sensitive hashing for approximate nearest neighbor search with Query-aware bucket partition, measuring Query performance improvement. [W2294518132](https://openalex.org/W2294518132)\n\nCompare Fast approximate nearest neighbor search with the navigating spreading-out graph with NSG, measuring Performance improvement in E-commercial scenario. [W2963284996](https://openalex.org/W2963284996)\n\n## Open questions\n\n- How does the choice of the upper layer in the search affect the performance of the proposed solution?\n- What is the impact of the randomized algorithm ADSampling on the logarithmic time complexity of distance comparison operations?\n\n## Source excerpts\n\n**1. [Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs](https://openalex.org/W2963469388)**\n\n> The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).\n\n**2. [Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs](https://openalex.org/W2963469388)**\n\n> Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.\n\n**3. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> Recently, the graph based methods have drawn considerable attention.\n\n**4. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> These methods construct a $k$-nearest neighbor ($k$NN) graph offline.\n\n**5. [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://openalex.org/W4381329139)**\n\n> We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).\n\n**6. [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://openalex.org/W4381329139)**\n\n> To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.\n\n**7. [Fast approximate nearest neighbor search with the navigating spreading-out graph](https://openalex.org/W2963284996)**\n\n> In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.\n\n**8. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.\n\n**9. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.\n\n**10. [Cache locality is not enough: high-performance nearest neighbor search with product quantization fast scan](https://openalex.org/W2204555070)**\n\n> PQ computes distances to neighbors using cache-resident lookup tables, thus its performance remains limited by (i) the many cache accesses that the algorithm requires, and (ii) its inability to leverage SIMD instructions available on modern CPUs.\n\n**11. [Cache locality is not enough: high-performance nearest neighbor search with product quantization fast scan](https://openalex.org/W2204555070)**\n\n> PQ Fast Scan has the exact same accuracy as PQ, while having 4 to 6 times lower response time (e.g., for 25 million vectors, scan time is reduced from 74ms to 13ms).\n\n**12. [Query-aware locality-sensitive hashing for approximate nearest neighbor search](https://openalex.org/W2294518132)**\n\n> Notably, query-aware bucket partition can be easily implemented so that query performance is guaranteed.\n\n**13. [Query-aware locality-sensitive hashing for approximate nearest neighbor search](https://openalex.org/W2294518132)**\n\n> Our theoretical studies show that QALSH enjoys a guarantee on query quality.\n\n**14. [SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search](https://openalex.org/W4393183654)**\n\n> The query performance can be optimized by a solution that builds an ANNS index for every possible query range; however, the index time and index size become prohibitive -- the number of query ranges is quadratic to the number n of data vectors.\n\n**15. [SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search](https://openalex.org/W4393183654)**\n\n> To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).\n\n**16. [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](https://openalex.org/W4381610063)**\n\n> In this paper, we propose a novel approach named LSH-APG to build APGs and facilitate fast ANN search using a lightweight LSH framework.\n\n**17. [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](https://openalex.org/W4381610063)**\n\n> A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.”",
+            "cited_evidence": [
+              8
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.”",
+            "cited_evidence": [
+              9
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "similarity-search",
+        "query_index": 6,
+        "arm": "ppo",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+        "facets": [
+          "Identify an index structure",
+          "Explain how it reduces query work",
+          "Give an evidenced recall, latency or memory tradeoff"
+        ],
+        "brief": "# How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?\n\n## Findings\n\n“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).” [W2963469388](https://openalex.org/W2963469388)\n\n“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.” [W2963469388](https://openalex.org/W2963469388)\n\n“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.” [W2963284996](https://openalex.org/W2963284996)\n\n“In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.” [W2963265099](https://openalex.org/W2963265099)\n\n“Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.” [W2963265099](https://openalex.org/W2963265099)\n\n## Research directions\n\nCompare Query-aware locality-sensitive hashing for approximate nearest neighbor search with Query-aware bucket partition, measuring Query performance improvement. [W2294518132](https://openalex.org/W2294518132)\n\nCompare Fast approximate nearest neighbor search with the navigating spreading-out graph with NSG, measuring Superior performance in E-commercial scenario. [W2963284996](https://openalex.org/W2963284996)\n\n## Open questions\n\n- What is the impact of query-aware bucket partition on the overall search accuracy?\n- How does the theoretical error bound of RaBitQ affect its practical performance in high-dimensional vector search?\n\n## Source excerpts\n\n**1. [Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs](https://openalex.org/W2963469388)**\n\n> The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).\n\n**2. [Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs](https://openalex.org/W2963469388)**\n\n> Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.\n\n**3. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> Recently, the graph based methods have drawn considerable attention.\n\n**4. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> These methods construct a $k$-nearest neighbor ($k$NN) graph offline.\n\n**5. [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://openalex.org/W4381329139)**\n\n> We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).\n\n**6. [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://openalex.org/W4381329139)**\n\n> To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.\n\n**7. [Fast approximate nearest neighbor search with the navigating spreading-out graph](https://openalex.org/W2963284996)**\n\n> In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.\n\n**8. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.\n\n**9. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.\n\n**10. [Cache locality is not enough: high-performance nearest neighbor search with product quantization fast scan](https://openalex.org/W2204555070)**\n\n> PQ computes distances to neighbors using cache-resident lookup tables, thus its performance remains limited by (i) the many cache accesses that the algorithm requires, and (ii) its inability to leverage SIMD instructions available on modern CPUs.\n\n**11. [Cache locality is not enough: high-performance nearest neighbor search with product quantization fast scan](https://openalex.org/W2204555070)**\n\n> PQ Fast Scan has the exact same accuracy as PQ, while having 4 to 6 times lower response time (e.g., for 25 million vectors, scan time is reduced from 74ms to 13ms).\n\n**12. [Query-aware locality-sensitive hashing for approximate nearest neighbor search](https://openalex.org/W2294518132)**\n\n> Notably, query-aware bucket partition can be easily implemented so that query performance is guaranteed.\n\n**13. [Query-aware locality-sensitive hashing for approximate nearest neighbor search](https://openalex.org/W2294518132)**\n\n> Our theoretical studies show that QALSH enjoys a guarantee on query quality.\n\n**14. [SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search](https://openalex.org/W4393183654)**\n\n> The query performance can be optimized by a solution that builds an ANNS index for every possible query range; however, the index time and index size become prohibitive -- the number of query ranges is quadratic to the number n of data vectors.\n\n**15. [SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search](https://openalex.org/W4393183654)**\n\n> To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).\n\n**16. [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](https://openalex.org/W4381610063)**\n\n> In this paper, we propose a novel approach named LSH-APG to build APGs and facilitate fast ANN search using a lightweight LSH framework.\n\n**17. [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](https://openalex.org/W4381610063)**\n\n> A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.\n\n**18. [Yottixel – An Image Search Engine for Large Archives of Histopathology Whole Slide Images](https://openalex.org/W3037731665)**\n\n> Yottixel can perform millions of searches in real-time with a high search accuracy and low storage profile.\n\n**19. [Yottixel – An Image Search Engine for Large Archives of Histopathology Whole Slide Images](https://openalex.org/W3037731665)**\n\n> Yottixel uses an intelligent indexing algorithm capable of representing WSIs with a mosaic of patches which are then converted into barcodes, called \"Bunch of Barcodes\" (BoB), the most prominent performance enabler of Yottixel.\n\n**20. [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://openalex.org/W4399175194)**\n\n> RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.\n\n**21. [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://openalex.org/W4399175194)**\n\n> Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.”",
+            "cited_evidence": [
+              8
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.”",
+            "cited_evidence": [
+              9
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "similarity-search",
+        "query_index": 6,
+        "arm": "ppo",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ],
+    [
+      {
+        "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+        "facets": [
+          "Identify an index structure",
+          "Explain how it reduces query work",
+          "Give an evidenced recall, latency or memory tradeoff"
+        ],
+        "brief": "# How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?\n\n## Findings\n\n“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.” [W4399175194](https://openalex.org/W4399175194)\n\n“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.” [W4399175194](https://openalex.org/W4399175194)\n\n## Research directions\n\nCompare SeRF with n ANNS indexes, measuring reducing the indexing cost by a factor of Ω(n). [W4393183654](https://openalex.org/W4393183654)\n\n## Open questions\n\n- How does the segment graph structure in SeRF improve the indexing cost?\n- What is the theoretical error bound provided by RaBitQ for approximate nearest neighbor search?\n\n## Source excerpts\n\n**1. [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://openalex.org/W4399175194)**\n\n> RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.\n\n**2. [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://openalex.org/W4399175194)**\n\n> Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.\n\n**3. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> Because exact searching results are not efficient for a high-dimensional space, a lot of efforts have turned to approximate nearest neighbor search.\n\n**4. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.\n\n**5. [SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search](https://openalex.org/W4393183654)**\n\n> To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "similarity-search",
+        "query_index": 6,
+        "arm": "gnn",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+        "facets": [
+          "Identify an index structure",
+          "Explain how it reduces query work",
+          "Give an evidenced recall, latency or memory tradeoff"
+        ],
+        "brief": "# How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?\n\n## Findings\n\n“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.” [W4399175194](https://openalex.org/W4399175194)\n\n“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.” [W4399175194](https://openalex.org/W4399175194)\n\n## Research directions\n\nCompare RaBitQ with PQ and its variants, measuring outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin. [W4399175194](https://openalex.org/W4399175194)\n\n## Open questions\n\n- What is the theoretical error bound of RaBitQ?\n- How does the segment graph in SeRF index time and size compare to a single ANNS index?\n\n## Source excerpts\n\n**1. [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://openalex.org/W4399175194)**\n\n> RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.\n\n**2. [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://openalex.org/W4399175194)**\n\n> Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.\n\n**3. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> Because exact searching results are not efficient for a high-dimensional space, a lot of efforts have turned to approximate nearest neighbor search.\n\n**4. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.\n\n**5. [SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search](https://openalex.org/W4393183654)**\n\n> To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).\n\n**6. [Fast approximate nearest neighbor search with the navigating spreading-out graph](https://openalex.org/W2963284996)**\n\n> A scalable ANNS algorithm should be both memory-efficient and fast.\n\n**7. [Fast approximate nearest neighbor search with the navigating spreading-out graph](https://openalex.org/W2963284996)**\n\n> Recently, some graph-based methods have been proposed to reduce indexing complexity by approximating the traditional graphs; these methods have achieved revolutionary performance on million-scale datasets.\n\n**8. [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](https://openalex.org/W4381610063)**\n\n> The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).\n\n**9. [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](https://openalex.org/W4381610063)**\n\n> A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.\n\n**10. [ACORN: Performant and Predicate-Agnostic Search Over Vector Embeddings and Structured Data](https://openalex.org/W4399174383)**\n\n> We show that ACORN achieves state-of-the-art performance on all datasets, outperforming prior methods with 2--1,000× higher throughput at a fixed recall.\n\n**11. [ACORN: Performant and Predicate-Agnostic Search Over Vector Embeddings and Structured Data](https://openalex.org/W4399174383)**\n\n> ACORN builds on Hierarchical Navigable Small Worlds (HNSW), a state-of-the-art graph-based approximate nearest neighbor index, and can be implemented efficiently by extending existing HNSW libraries.\n\n**12. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> Recently, the graph based methods have drawn considerable attention.\n\n**13. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> 2) Constructing a $k$NN graph is time consuming.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "similarity-search",
+        "query_index": 6,
+        "arm": "gnn",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+        "facets": [
+          "Identify an index structure",
+          "Explain how it reduces query work",
+          "Give an evidenced recall, latency or memory tradeoff"
+        ],
+        "brief": "# How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?\n\n## Findings\n\n“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.” [W4399175194](https://openalex.org/W4399175194)\n\n“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.” [W4399175194](https://openalex.org/W4399175194)\n\n## Research directions\n\nCompare RaBitQ with PQ and its variants, measuring outperforms in terms of accuracy-efficiency trade-off by a clear margin. [W4399175194](https://openalex.org/W4399175194)\n\nCompare EFANNA with AKNN algorithms, measuring significantly faster for the majority of DCOs. [W4381329139](https://openalex.org/W4381329139)\n\n## Open questions\n\n- What is the impact of the segment graph structure in SeRF on the indexing cost and query performance?\n- How does the randomized algorithm ADSampling improve the efficiency of distance comparison operations in high-dimensional space?\n\n## Source excerpts\n\n**1. [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://openalex.org/W4399175194)**\n\n> RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.\n\n**2. [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://openalex.org/W4399175194)**\n\n> Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.\n\n**3. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> Because exact searching results are not efficient for a high-dimensional space, a lot of efforts have turned to approximate nearest neighbor search.\n\n**4. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.\n\n**5. [SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search](https://openalex.org/W4393183654)**\n\n> To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).\n\n**6. [Fast approximate nearest neighbor search with the navigating spreading-out graph](https://openalex.org/W2963284996)**\n\n> A scalable ANNS algorithm should be both memory-efficient and fast.\n\n**7. [Fast approximate nearest neighbor search with the navigating spreading-out graph](https://openalex.org/W2963284996)**\n\n> Recently, some graph-based methods have been proposed to reduce indexing complexity by approximating the traditional graphs; these methods have achieved revolutionary performance on million-scale datasets.\n\n**8. [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](https://openalex.org/W4381610063)**\n\n> The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).\n\n**9. [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](https://openalex.org/W4381610063)**\n\n> A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.\n\n**10. [ACORN: Performant and Predicate-Agnostic Search Over Vector Embeddings and Structured Data](https://openalex.org/W4399174383)**\n\n> We show that ACORN achieves state-of-the-art performance on all datasets, outperforming prior methods with 2--1,000× higher throughput at a fixed recall.\n\n**11. [ACORN: Performant and Predicate-Agnostic Search Over Vector Embeddings and Structured Data](https://openalex.org/W4399174383)**\n\n> ACORN builds on Hierarchical Navigable Small Worlds (HNSW), a state-of-the-art graph-based approximate nearest neighbor index, and can be implemented efficiently by extending existing HNSW libraries.\n\n**12. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> Recently, the graph based methods have drawn considerable attention.\n\n**13. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> 2) Constructing a $k$NN graph is time consuming.\n\n**14. [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://openalex.org/W4381329139)**\n\n> We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).\n\n**15. [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://openalex.org/W4381329139)**\n\n> To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.\n\n**16. [GGNN: Graph-Based GPU Nearest Neighbor Search](https://openalex.org/W2992678377)**\n\n> Since PQT (Wiescholleket al., 2016), FAISS (Johnsonet al., 2021), and SONG (Zhaoet al., 2020) started to leverage the massive parallelism offered by GPUs, GPU-based implementations are a crucial resource for today’s state-of-the-art ANN methods.\n\n**17. [GGNN: Graph-Based GPU Nearest Neighbor Search](https://openalex.org/W2992678377)**\n\n> Our method is designed to take advantage of GPU architectures to accelerate the hierarchical construction of the index structure and for performing the query.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "similarity-search",
+        "query_index": 6,
+        "arm": "gnn",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?",
+        "facets": [
+          "Identify an index structure",
+          "Explain how it reduces query work",
+          "Give an evidenced recall, latency or memory tradeoff"
+        ],
+        "brief": "# How do approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings?\n\n## Findings\n\n“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.” [W4399175194](https://openalex.org/W4399175194)\n\n“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.” [W4399175194](https://openalex.org/W4399175194)\n\n“Recently, some graph-based methods have been proposed to reduce indexing complexity by approximating the traditional graphs; these methods have achieved revolutionary performance on million-scale datasets.” [W2963284996](https://openalex.org/W2963284996)\n\n“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).” [W4381610063](https://openalex.org/W4381610063)\n\n“ACORN builds on Hierarchical Navigable Small Worlds (HNSW), a state-of-the-art graph-based approximate nearest neighbor index, and can be implemented efficiently by extending existing HNSW libraries.” [W4399174383](https://openalex.org/W4399174383)\n\n## Research directions\n\nCompare Segment Graph with Single ANNS index, measuring Reducing indexing cost by a factor of Ω(n) for queries containing all attribute values smaller than a user-provided threshold. [W4393183654](https://openalex.org/W4393183654) [W4381610063](https://openalex.org/W4381610063)\n\nCompare Hierarchical Navigable Small Worlds (HNSW) with ACORN, measuring Achieving state-of-the-art performance on all datasets, outperforming prior methods with 2--1,000× higher throughput at a fixed recall. [W4399174383](https://openalex.org/W4399174383) [W2526367648](https://openalex.org/W2526367648)\n\n## Open questions\n\n- What is the theoretical guarantee of the segment graph for queries not indexed in the database?\n- How does the ADSampling algorithm improve the efficiency of distance comparison operations in high-dimensional space?\n\n## Source excerpts\n\n**1. [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://openalex.org/W4399175194)**\n\n> RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.\n\n**2. [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://openalex.org/W4399175194)**\n\n> Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.\n\n**3. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> Because exact searching results are not efficient for a high-dimensional space, a lot of efforts have turned to approximate nearest neighbor search.\n\n**4. [Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement](https://openalex.org/W2963265099)**\n\n> In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.\n\n**5. [SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search](https://openalex.org/W4393183654)**\n\n> To overcome these challenges, for the query range contains all attribute values smaller than a user-provided threshold, we design a structure called the segment graph whose index time and size are the same as a single ANNS index, yet can losslessly compress the n ANNS indexes, reducing the indexing cost by a factor of Ω(n).\n\n**6. [Fast approximate nearest neighbor search with the navigating spreading-out graph](https://openalex.org/W2963284996)**\n\n> A scalable ANNS algorithm should be both memory-efficient and fast.\n\n**7. [Fast approximate nearest neighbor search with the navigating spreading-out graph](https://openalex.org/W2963284996)**\n\n> Recently, some graph-based methods have been proposed to reduce indexing complexity by approximating the traditional graphs; these methods have achieved revolutionary performance on million-scale datasets.\n\n**8. [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](https://openalex.org/W4381610063)**\n\n> The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).\n\n**9. [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](https://openalex.org/W4381610063)**\n\n> A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.\n\n**10. [ACORN: Performant and Predicate-Agnostic Search Over Vector Embeddings and Structured Data](https://openalex.org/W4399174383)**\n\n> We show that ACORN achieves state-of-the-art performance on all datasets, outperforming prior methods with 2--1,000× higher throughput at a fixed recall.\n\n**11. [ACORN: Performant and Predicate-Agnostic Search Over Vector Embeddings and Structured Data](https://openalex.org/W4399174383)**\n\n> ACORN builds on Hierarchical Navigable Small Worlds (HNSW), a state-of-the-art graph-based approximate nearest neighbor index, and can be implemented efficiently by extending existing HNSW libraries.\n\n**12. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> Recently, the graph based methods have drawn considerable attention.\n\n**13. [EFANNA : An Extremely Fast Approximate Nearest Neighbor Search Algorithm Based on kNN Graph](https://openalex.org/W2526367648)**\n\n> 2) Constructing a $k$NN graph is time consuming.\n\n**14. [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://openalex.org/W4381329139)**\n\n> We observe that in high-dimensional space, the time consumption of nearly all AKNN algorithms is dominated by that of the distance comparison operations (DCOs).\n\n**15. [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://openalex.org/W4381329139)**\n\n> To speed it up, we propose a randomized algorithm named ADSampling which runs in logarithmic time wrt the dimensionality for the majority of DCOs and succeeds with high probability.\n\n**16. [GGNN: Graph-Based GPU Nearest Neighbor Search](https://openalex.org/W2992678377)**\n\n> Since PQT (Wiescholleket al., 2016), FAISS (Johnsonet al., 2021), and SONG (Zhaoet al., 2020) started to leverage the massive parallelism offered by GPUs, GPU-based implementations are a crucial resource for today’s state-of-the-art ANN methods.\n\n**17. [GGNN: Graph-Based GPU Nearest Neighbor Search](https://openalex.org/W2992678377)**\n\n> Our method is designed to take advantage of GPU architectures to accelerate the hierarchical construction of the index structure and for performing the query.\n\n**18. [A Survey on Locality Sensitive Hashing Algorithms and their Applications](https://openalex.org/W3131198547)**\n\n> Locality Sensitive Hashing (LSH) is one of the most popular techniques for finding approximate nearest neighbor searches in high-dimensional spaces.\n\n**19. [A Survey on Locality Sensitive Hashing Algorithms and their Applications](https://openalex.org/W3131198547)**\n\n> The main benefits of LSH are its sub-linear query performance and theoretical guarantees on the query accuracy.\n\n**20. [FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search](https://openalex.org/W3160873191)**\n\n> Recent advances in graph-based indices have made it possible to index and search billion-point datasets with high recall and millisecond-level latency on a single commodity machine with an SSD.\n\n**21. [FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search](https://openalex.org/W3160873191)**\n\n> To overcome this drawback, the current industry practice for manifesting updates into such indices is to periodically re-build these indices, which can be prohibitively expensive.\n\n**22. [High Dimensional Similarity Search with Satellite System Graph: Efficiency, Scalability, and Unindexed Query Compatibility](https://openalex.org/W3136183693)**\n\n> Specifically, we propose a novel pruning strategy to produce SSGs from the complete graph.\n\n**23. [High Dimensional Similarity Search with Satellite System Graph: Efficiency, Scalability, and Unindexed Query Compatibility](https://openalex.org/W3136183693)**\n\n> However, we find there are several limitations with NSG: 1) NSG has no theoretical guarantee on nearest neighbor search when the query is not indexed in the database; and 2) NSG is too sparse which harms the search performance.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“RaBitQ guarantees a sharp theoretical error bound and provides good empirical accuracy at the same time.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Extensive experiments on real-world datasets confirm that (1) our method outperforms PQ and its variants in terms of accuracy-efficiency trade-off by a clear margin and (2) its empirical performance is well-aligned with our theoretical analysis.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“Recently, some graph-based methods have been proposed to reduce indexing complexity by approximating the traditional graphs; these methods have achieved revolutionary performance on million-scale datasets.”",
+            "cited_evidence": [
+              7
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+            "cited_evidence": [
+              8
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“ACORN builds on Hierarchical Navigable Small Worlds (HNSW), a state-of-the-art graph-based approximate nearest neighbor index, and can be implemented efficiently by extending existing HNSW libraries.”",
+            "cited_evidence": [
+              11
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "similarity-search",
+        "query_index": 6,
+        "arm": "gnn",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ]
+  ],
+  [],
+  []
+]

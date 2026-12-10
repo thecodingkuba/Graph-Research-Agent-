@@ -1,0 +1,370 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In fact, this problem involves a number of relevant challenges, namely: concept drift (customers' habits evolve and fraudsters change their strategies over time), class imbalance (genuine transactions far outnumber frauds), and verification latency (only a small set of transactions are timely checked by investigators).”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"In fact, this problem involves a number of relevant challenges, namely: concept drift (customers' habits evolve and fraudsters change their strategies over time), class imbalance (genuine transactions far outnumber frauds), and verification latency (only a small set of transactions are timely checked by investigators).\"",
+      "reason": "The excerpt mentions concept drift, class imbalance, and verification latency as challenges, but does not specify which statistics trigger concept drift alarms or how methods trade off false alarms and delay. The finding is not supported by the excerpt.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“However, the vast majority of learning algorithms that have been proposed for fraud detection rely on assumptions that hardly hold in a real-world fraud-detection system (FDS).”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"However, the vast majority of learning algorithms that have been proposed for fraud detection rely on assumptions that hardly hold in a real-world fraud-detection system (FDS).\"",
+      "reason": "The excerpt directly addresses the finding by stating that most fraud detection algorithms rely on assumptions that do not hold in a real-world setting, which implies that these algorithms may not be suitable for real-world fraud detection systems. However, it",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Concept drift techniques aim at learning patterns from data streams that may change over time.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding states that concept drift techniques aim at learning patterns from data streams that may change over time. However, the excerpt only mentions that concept drift techniques aim at learning patterns from data streams that may change over time, but it",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we surveyed several works that deal with concept drift, as well as we presented a comprehensive study of public synthetic and real datasets that can be used to cope with such a problem.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions that the paper surveyed works on concept drift and presented studies on datasets, but it does not specify which statistics trigger concept drift alarms or how methods trade off false alarms and delay.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“According to this paper, imbalanced classification approaches are ineffective, especially when the data are highly imbalanced.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"According to this paper, imbalanced classification approaches are ineffective, especially when the data are highly imbalanced.\"",
+      "reason": "The excerpt directly supports the finding by stating that imbalanced classification approaches are ineffective, especially in highly imbalanced data conditions.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In fact, this problem involves a number of relevant challenges, namely: concept drift (customers' habits evolve and fraudsters change their strategies over time), class imbalance (genuine transactions far outnumber frauds), and verification latency (only a small set of transactions are timely checked by investigators).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning concept drift, class imbalance, and verification latency as relevant challenges in credit card fraud detection, which are explicitly stated in the claim."
+      },
+      {
+        "text": "“However, the vast majority of learning algorithms that have been proposed for fraud detection rely on assumptions that hardly hold in a real-world fraud-detection system (FDS).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the majority of learning algorithms for fraud detection rely on assumptions that do not hold in a real-world fraud-detection system (FDS)."
+      },
+      {
+        "text": "“Concept drift techniques aim at learning patterns from data streams that may change over time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that concept drift techniques aim at learning patterns from data streams that may change over time, which aligns with the claim provided."
+      },
+      {
+        "text": "“In this paper, we surveyed several works that deal with concept drift, as well as we presented a comprehensive study of public synthetic and real datasets that can be used to cope with such a problem.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the paper surveyed works related to concept drift and presented a study of public datasets for dealing with concept drift."
+      },
+      {
+        "text": "“According to this paper, imbalanced classification approaches are ineffective, especially when the data are highly imbalanced.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim from the source text, stating that imbalanced classification approaches are ineffective, especially when the data are highly imbalanced."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Support Vector Machine (SVM) with Random Forest (RF), measuring false alarms and delay in fraud detection.",
+        "basis": "The sources mention concept drift and class imbalance, which are relevant to the proposed experiment on fraud detection.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare ensemble model with individual classifiers, measuring imbalanced data and concept drift.",
+        "basis": "The sources provide a foundation for the proposed experiment, but they do not explicitly supply a recognizable basis for the proposed method or connection.",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      9,
+      12,
+      13,
+      14,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Learning under Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Fraud Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Sensor Anomaly Detection in Wireless Sensor Networks for Healthcare",
+          "plausible": false
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Feature Extraction and Pattern Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "statistics and machine learning, particularly in the context of detecting concept drift and false alarms in real-time systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Temporal quality degradation in AI models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Anomaly Detection and Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "concept drift and anomaly detection in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "statistics and machine learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Concept Drift Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "concept drift in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Machine Learning and Statistics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "statistics and machine learning, specifically focusing on concept drift detection in credit card fraud",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "concept drift and anomaly detection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "statistics and machine learning, specifically focusing on concept drift detection in credit card fraud",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Fall Detection Using Deep Learning in Range-Doppler Radars",
+          "plausible": false
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Anomaly Detection and Risk Management in Financial Systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "statistics and machine learning, specifically focusing on concept drift detection and classification methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistics and machine learning, specifically focusing on concept drift detection in credit card fraud",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "concept drift detection and anomaly detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistics and machine learning, specifically focusing on concept drift detection in credit card fraud",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "concept drift and model degradation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistics and machine learning, specifically focusing on concept drift detection in credit card fraud",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Data Monitoring and Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "statistics and machine learning, specifically focusing on concept drift detection in credit card fraud",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "concept drift and anomaly detection in machine learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "drift-detection",
+  "query": "Which statistics trigger concept drift alarms, and how do methods trade off false alarms and delay?",
+  "index": 9,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 3,
+  "weight_sha256": "37f304a48901bb7897a728353a7b27d24c9caac9ec6b404ba0f463b5d8965a94"
+}

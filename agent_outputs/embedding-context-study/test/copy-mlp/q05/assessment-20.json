@@ -1,0 +1,379 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Different actions might be taken depending on the source of the uncertainty so it is important to be able to distinguish between them.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Different actions might be taken depending on the source of the uncertainty so it is important to be able to distinguish between them.\"'}ocatorínínipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipinipin",
+      "reason": "The excerpt directly supports the finding by stating that different actions might be taken based on the source of uncertainty, which implies the need to distinguish between aleatoric and epistemic uncertainty.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.\"",
+      "reason": "The excerpt directly supports the finding by stating the importance of distinguishing between aleatoric and epistemic uncertainty.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We additionally propose a test-time augmentation-based aleatoric uncertainty to analyze the effect of different transformations of the input image on the segmentation output.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "We additionally propose a test-time augmentation-based aleatoric uncertainty to analyze the effect of different transformations of the input image on the segmentation output.",
+      "reason": "The excerpt directly supports the finding by proposing a method to estimate aleatoric uncertainty using test-time augmentation, which is relevant to separating aleatoric and epistemic uncertainty in predictions.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "test-time augmentation-based",
+          "margin": -7.214724540710449,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This paper investigates this contradiction, identifying two implicit biases that do encourage softmax confidence to correlate with epistemic uncertainty: 1) Approximately optimal decision boundary structure, and 2) Filtering effects of deep networks.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "This paper investigates this contradiction, identifying two implicit biases that do encourage softmax confidence to correlate with epistemic uncertainty: 1) Approximately optimal decision boundary structure, and 2) Filtering effects of deep networks.",
+      "reason": "The excerpt directly supports the finding by identifying two biases that encourage softmax confidence to correlate with epistemic uncertainty, which is the core of the finding.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Approximately optimal decision boundary structure, and 2) Filtering effects of deep networks",
+          "margin": -1.0606017112731934,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The degree of salt concentration variability and average deviation from the macroscopic concentration remains, as yet, unknown.”",
+      "refs": [
+        18
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt discusses the unknown degree of salt concentration variability and average deviation from the macroscopic concentration, but does not provide specific assumptions or experiments separating aleatoric and epistemic uncertainty in predictions.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Different actions might be taken depending on the source of the uncertainty so it is important to be able to distinguish between them.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that different actions might be taken depending on the source of uncertainty, which aligns with the claim that distinguishing between aleatoric and epistemic uncertainty is important."
+      },
+      {
+        "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by emphasizing the importance of distinguishing between aleatoric and epistemic uncertainty, which is precisely what the claim asserts."
+      },
+      {
+        "text": "“We additionally propose a test-time augmentation-based aleatoric uncertainty to analyze the effect of different transformations of the input image on the segmentation output.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a method (test-time augmentation-based aleatoric uncertainty) to analyze the effect of different transformations on segmentation outputs, which is relevant to separating aleatoric and epistemic uncertainties in predictions."
+      },
+      {
+        "text": "“This paper investigates this contradiction, identifying two implicit biases that do encourage softmax confidence to correlate with epistemic uncertainty: 1) Approximately optimal decision boundary structure, and 2) Filtering effects of deep networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by identifying the same two implicit biases (approximately optimal decision boundary structure and filtering effects of deep networks) that encourage softmax confidence to correlate with epistemic uncertainty."
+      },
+      {
+        "text": "“The degree of salt concentration variability and average deviation from the macroscopic concentration remains, as yet, unknown.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the degree of salt concentration variability and average deviation from the macroscopic concentration are unknown, which is relevant to understanding aleatoric and epistemic uncertainty in predictions."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare test-time augmentation with no test-time augmentation, measuring analysis of the effect of different transformations of the input image on the segmentation output and theoretical formulation of test-time.",
+        "basis": "The proposal draws on the sources for comparing test-time augmentation with no test-time augmentation, which is a methodological approach to analyze the effect of different transformations on segmentation outputs. However, the sources do not directly",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare decomposition of predictive uncertainty with no decomposition, measuring elucidation of the source of errors for further improvements.",
+        "basis": "The sources provide a basis for the proposed method by discussing the decomposition of predictive uncertainty into model- and data-driven uncertainties.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      8,
+      10,
+      11,
+      17,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Uncertainty Quantification in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Uncertainty Quantification in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "protein docking and uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Modeling and Simulations in Proteomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Aleatoric and Epistemic Uncertainty in Predictions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Uncertainty in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning, Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Monte Carlo simulations and uncertainty in biological systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Explainable uncertainty quantifications in deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Bayesian statistics and uncertainty quantification in molecular properties prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Human Pharmacokinetics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Biomolecular Simulations",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Uncertainty Quantification in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictive models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing aleatoric and epistemic uncertainties in predictions",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

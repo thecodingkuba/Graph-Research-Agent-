@@ -1,0 +1,122 @@
+{
+  "reviewer_sha256": "b4ab555ffbff5aef662351ef3998f07adeb7e9f494a3177609c4a70ba1c7a89c",
+  "source_audit": {
+    "reads": [
+      {
+        "paper": "W2201581102",
+        "title": "Prioritized Experience Replay",
+        "gap": "selection criteria for experience replay in constrained memory systems",
+        "excerpts": 2,
+        "relevance": "direct",
+        "reason": "replay buffers in reinforcement learning"
+      },
+      {
+        "paper": "W3198317271",
+        "title": "Replay in Deep Learning: Current Approaches and Missing Biological Elements",
+        "gap": "selection criteria for prioritized experience replay in constrained memory systems",
+        "excerpts": 0,
+        "relevance": "direct",
+        "reason": "replay in deep learning"
+      },
+      {
+        "paper": "W2772721022",
+        "title": "A Deeper Look at Experience Replay",
+        "gap": "selection criteria for prioritized experience replay in constrained memory systems",
+        "excerpts": 2,
+        "relevance": "direct",
+        "reason": "replay buffers in deep reinforcement learning"
+      },
+      {
+        "paper": "W4282944694",
+        "title": "Prioritized Experience-Based Reinforcement Learning With Human Guidance for Autonomous Driving",
+        "gap": "selection criteria for prioritized experience replay in constrained memory systems",
+        "excerpts": 0,
+        "relevance": "direct",
+        "reason": "prioritized experience replay in reinforcement learning"
+      }
+    ],
+    "claims": [
+      {
+        "text": "“In prior work, experience transitions were uniformly sampled from a replay memory.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that in prior work, experience transitions were uniformly sampled from a replay memory, which is relevant to how replay buffers decide which old experiences to retain under a fixed memory budget."
+      },
+      {
+        "text": "“Moreover, we propose a simple O(1) method to remedy the negative influence of a large replay buffer.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a simple O(1) method to address the negative influence of a large replay buffer, which is relevant to the question of how replay buffers decide which old experiences to retain under a fixed memory budget."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Prioritized Experience Replay with Uniform Sampling, measuring Performance Improvement.",
+        "basis": "The proposal draws on the use of prioritized experience replay in Deep Q-Networks (DQN), which is mentioned in the source text. However, the source does not provide details on how replay buffers decide which old experiences to retain under a fixed, a",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Simple O(1) Method with Large Replay Buffer, measuring Negative Influence Reduction.",
+        "basis": "The source text suggests that a large replay buffer can significantly hurt performance, which provides a recognizable basis for comparing a simple O(1) method with a large replay buffer.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Prioritized Experience Replay",
+          "plausible": true
+        },
+        "search": {
+          "topic": "experience replay in constrained memory systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Replay mechanisms in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "selection criteria for prioritized experience replay in constrained memory systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Replay Buffers and Experience Replay",
+          "plausible": true
+        },
+        "search": {
+          "topic": "selection criteria for prioritized experience replay in constrained memory systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "selection criteria for prioritized experience replay in constrained memory systems",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "issues": [
+    "A proposed direction lacks a source-backed motivation or overstates its status"
+  ]
+}

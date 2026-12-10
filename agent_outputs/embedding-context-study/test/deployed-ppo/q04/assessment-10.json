@@ -1,0 +1,277 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Traditional state-estimation techniques rely on strong assumptions about the form of uncertainty in mathematical models, typically that it manifests as an additive stochastic perturbation or is parametric in nature3.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Traditional state-estimation techniques rely on strong assumptions about the form of uncertainty in mathematical models, typically that it manifests as an additive stochastic perturbation or is parametric in nature3.\"",
+      "reason": "\"Traditional state-estimation techniques rely on strong assumptions about the form of uncertainty in mathematical models, typically that it manifests as an additive stochastic perturbation or is parametric in nature3.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our analysis shows that SDE models can often extract more information about parameters than deterministic descriptions.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Our analysis shows that SDE models can often extract more information about parameters than deterministic descriptions.\"",
+      "reason": "The excerpt directly supports the finding by stating that SDE models can extract more information about parameters than deterministic models, which addresses the need to distinguish uncertainty due to noisy observations from uncertainty about parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Systematic analysis of these dynamical systems showed that parameter estimation depends on data sparsity, noise level, and model structure, including the existence of multiple steady states.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Systematic analysis of these dynamical systems showed that parameter estimation depends on data sparsity, noise level, and model structure, including the existence of multiple steady states.",
+      "reason": "The excerpt directly supports the finding by explaining that parameter estimation is influenced by data sparsity, noise level, and model structure, including the presence of multiple steady states. This provides insight into how a predictive model might need a",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "data sparsity, noise level, and model structure",
+          "margin": 1.2015211582183838,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We present results about models whose identifiability had not been previously determined, report unidentifiabilities that had not been found before, and show how to modify those unidentifiable models to make them identifiable.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "We present results about models whose identifiability had not been previously determined, report unidentifiabilities that had not been found before, and show how to modify those unidentifiable models to make them identifiable.",
+      "reason": "The excerpt directly addresses the finding by explaining how to modify unidentifiable models to make them identifiable, which is relevant to distinguishing uncertainty due to noisy observations from uncertainty about parameters in a predictive model setting.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "modify those unidentifiable models to make them identifiable",
+          "margin": -5.126717567443848,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Unfortunately, estimating prediction uncertainties accurately is nontrivial, due to the nonlinear dependence of model characteristics on parameters.”",
+      "refs": [
+        8
+      ],
+      "direct": true,
+      "witness": "Unfortunately, estimating prediction uncertainties accurately is nontrivial, due to the nonlinear dependence of model characteristics on parameters.",
+      "reason": "The excerpt directly supports the finding by explaining that estimating prediction uncertainties is difficult because the characteristics of the model depend nonlinearly on its parameters.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "nonlinear dependence of model characteristics on parameters",
+          "margin": 3.3790690898895264,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Traditional state-estimation techniques rely on strong assumptions about the form of uncertainty in mathematical models, typically that it manifests as an additive stochastic perturbation or is parametric in nature3.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that traditional state-estimation techniques rely on strong assumptions about the form of uncertainty in mathematical models, typically manifesting as an additive stochastic perturbation or being parametric in nature. This directly addresses how uncertainty in models, "
+      },
+      {
+        "text": "“Our analysis shows that SDE models can often extract more information about parameters than deterministic descriptions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that SDE models can extract more information about parameters than deterministic descriptions, which addresses the question of distinguishing uncertainty due to noisy observations from uncertainty about parameters in a predictive model setting."
+      },
+      {
+        "text": "“Systematic analysis of these dynamical systems showed that parameter estimation depends on data sparsity, noise level, and model structure, including the existence of multiple steady states.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning that parameter estimation depends on data sparsity, noise level, and model structure, which are relevant factors for distinguishing uncertainty due to noisy observations from uncertainty about parameters."
+      },
+      {
+        "text": "“We present results about models whose identifiability had not been previously determined, report unidentifiabilities that had not been found before, and show how to modify those unidentifiable models to make them identifiable.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that results about models whose identifiability had not been previously determined are presented, unidentifiabilities are reported, and methods to modify unidentifiable models to make them identifiable are shown."
+      },
+      {
+        "text": "“Unfortunately, estimating prediction uncertainties accurately is nontrivial, due to the nonlinear dependence of model characteristics on parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that estimating prediction uncertainties is nontrivial due to the nonlinear dependence of model characteristics on parameters, which is relevant to the question of distinguishing uncertainty due to noisy observations from uncertainty about parameters."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Tensor methods for parameter estimation and bifurcation analysis of stochastic reaction networks with Deterministic descriptions, measuring Improved parameter estimation and bifurcation analysis of stochastic models.",
+        "basis": "The proposal draws on the sources' discussion of the challenges in calibrating stochastic models and quantifying parameter uncertainties and prediction uncertainties.",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Bayesian parameter estimation for dynamical models in systems biology with Data sparsity, noise level, and model structure, measuring Enhanced systematic analysis of dynamical systems.",
+        "basis": "The sources provide context on how parameter estimation in dynamical models depends on data sparsity, noise level, and model structure. This aligns with the proposed experiment's focus on comparing Bayesian parameter estimation with data sparsity, as",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "State estimation of a physical system with unknown governing equations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Explainable uncertainty quantifications for deep learning-based molecular property prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Uncertainty in Predictive Models and Human-AI Interaction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "stochastic reaction networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine Learning and Model Uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Identifiability analysis for stochastic differential equation models in systems biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Bayesian parameter estimation for dynamical models in systems biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing noise from parameter uncertainty in stochastic models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Structural Identifiability of Dynamic Systems Biology Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing noise from parameter uncertainty in stochastic models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Prediction Uncertainty Quantification in Systems Biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "distinguishing noise from parameter uncertainty in stochastic models",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Unfortunately, estimating prediction uncertainties accurately is nontrivial, due to the nonlinear dependence of model characteristics on parameters.”",
+        "refs": [
+          8
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the presence of multiple steady states affect the identifiability of SDE models?",
+      "What is the impact of model sparsity and noise level on the accuracy of prediction uncertainty quantification methods?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

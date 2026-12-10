@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this work, we investigate how to leverage abundant monolingual corpora for neural machine translation.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this work, we investigate how to leverage abundant monolingual corpora for neural machine translation.\"",
+      "reason": "This excerpt directly supports the finding by stating the investigation of leveraging monolingual corpora for neural machine translation.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“By learning to reconstruct in both languages from this shared feature space, the model effectively learns to translate without using any labeled data.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"By learning to reconstruct in both languages from this shared feature space, the model effectively learns to translate without using any labeled data.\"",
+      "reason": "The excerpt directly supports the finding by stating that the model learns to translate without labeled data by reconstructing in both languages from a shared feature space.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this work, we investigate how to leverage abundant monolingual corpora for neural machine translation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the work investigates how to leverage abundant monolingual corpora for neural machine translation, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“By learning to reconstruct in both languages from this shared feature space, the model effectively learns to translate without using any labeled data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the model effectively learns to translate without using any labeled data by learning to reconstruct in both languages from a shared feature space."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare character-level representation with word-level translation, measuring improved translation accuracy without labeled data.",
+        "basis": "The excerpt suggests the use of monolingual corpora and neural machine translation, providing a recognizable basis for the proposed experiment.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare knowledge distillation with individual model training, measuring enhanced multilingual machine translation.",
+        "basis": "The excerpt from the source text provides a recognizable basis for the proposed method of knowledge distillation. It mentions a distillation-based approach to boost the accuracy of multilingual machine translation, which aligns with the proposed idea",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Neural Machine Translation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "monolingual corpora in neural machine translation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Neural Machine Translation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "monolingual corpora and neural machine translation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Neural Machine Translation and Monolingual Corpora",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural machine translation and monolingual corpora",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Unsupervised Machine Translation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural machine translation and monolingual corpora",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Multilingual Neural Machine Translation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural machine translation and monolingual corpora",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Neural Machine Translation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural machine translation and monolingual corpora",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "On us-ing monolingual corpora in neural machine transla-tion.",
+  "index": 9,
+  "family": "Natural Language Processing Techniques",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "0fd0aa054ca74c9ba4b35bdf5a411029f1cadc2de735ba04e45e33898b90a7a1"
+}

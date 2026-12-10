@@ -1,0 +1,166 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The model is trained to predict the probability that a new transaction should be reported, using information such as background information about the sender/receiver, their earlier behaviour and their transaction history.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "The model is trained to predict the probability that a new transaction should be reported, using information such as background information about the sender/receiver, their earlier behaviour and their transaction history.",
+      "reason": "The excerpt directly supports the finding by stating that the model is trained to predict the probability of reporting a new transaction based on specific transactional and behavioral information.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "The model is trained to predict the probability that a new transaction should be reported",
+          "margin": -8.673009872436523,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“On transaction evaluation, XGBoost achieved the best balance (Precision 0.84, Recall 0.79, F1 0.81, ROC AUC 0.93) and remained stable (F1 0.80 ± 0.03).”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "On transaction evaluation, XGBoost achieved the best balance (Precision 0.84, Recall 0.79, F1 0.81, ROC AUC 0.93) and remained stable (F1 0.80 ± 0.03).",
+      "reason": "The excerpt directly supports the finding by providing the specific precision, recall, F1 score, and ROC AUC values for XGBoost on transaction evaluation, which matches the claim in the research question.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "XGBoost",
+          "margin": -15.558143615722656,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The model is trained to predict the probability that a new transaction should be reported, using information such as background information about the sender/receiver, their earlier behaviour and their transaction history.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the model is trained to predict the probability of reporting a new transaction based on the provided information."
+      },
+      {
+        "text": "“On transaction evaluation, XGBoost achieved the best balance (Precision 0.84, Recall 0.79, F1 0.81, ROC AUC 0.93) and remained stable (F1 0.80 ± 0.03).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same metrics (Precision 0.84, Recall 0.79, F1 0.81, ROC AUC 0.93) and stability (F1 0.80 ± 0.03) mentioned in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare XGBoost with traditional static models, measuring best balance (Precision 0.84, Recall 0.79, F1 0.81, ROC AUC 0.93) and remained stable (F1 0.80 ± 0.03).",
+        "basis": "The sources suggest that machine learning, particularly XGBoost, can improve upon traditional static models in terms of precision, recall, F1 score, and ROC AUC, which are important metrics for anti-money laundering solutions. The sources also imply,",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare adaptive machine learning models with traditional static models, measuring evolve continuously by learning from new data and adjusting to emerging fraud patterns.",
+        "basis": "The sources provide a recognizable basis for the proposed method by stating that traditional static models are inadequate for addressing rapidly shifting threats and that adaptive machine learning models are designed to evolve continuously by using a",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning in Financial Crime Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in finance",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "machine learning in financial fraud detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in financial fraud detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "machine learning and financial fraud prevention",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in financial fraud detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "machine learning and financial crime",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in financial fraud detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "machine learning and financial fraud detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in financial fraud detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Internet Financial Fraud Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in financial fraud detection",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "machine learning technology for anti-money laundering solutions",
+  "index": 4,
+  "family": "Anomaly Detection Techniques and Applications",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

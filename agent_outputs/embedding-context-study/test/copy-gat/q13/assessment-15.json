@@ -1,0 +1,318 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classifier-level sensor fusion technique",
+          "margin": -9.509988784790039,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The proposed strategy preserves the original information for one modality and also absorbs complementary information from the other through learning the adaptive gating weights.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"The proposed strategy preserves the original information for one modality and also absorbs complementary information from the other through learning the adaptive gating weights.\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed strategy preserves original information for one modality and absorbs complementary information from the other through adaptive gating weights.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity between irrelevant instances.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity",
+      "reason": "The excerpt directly supports the finding by stating that COCOA is a self-supervised model designed to learn quality representations from multisensor data by computing cross-correlation and minimizing similarity between irrelevant instances. This aligns with a",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Cross mOdality COntrastive leArning",
+          "margin": -8.722023010253906,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We evaluate the effectiveness of COCOA against eight recently introduced state-of-the-art self-supervised models, and two supervised baselines across five public datasets.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt mentions evaluating COCOA against various models but does not specify which fusion strategies preserve prediction quality under incomplete sensor modalities. It only states that COCOA is evaluated against other models, not detailing the specific CO",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The data collected in this work are continuous activity streams from FMCW radar and three wearable inertial sensors on the wrist, waist, and ankle.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"The data collected in this work are continuous activity streams from FMCW radar and three wearable inertial sensors on the wrist, waist, and ankle.\"",
+      "reason": "The excerpt mentions the use of FMCW radar and three wearable inertial sensors, which are modalities that are incomplete in the setting of the research question. This supports the finding that the data collected are from multiple modalities, including the FMCW",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model combining class-probabilities from multiple sensor modalities can improve classification performance, which is equivalent to preserving prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“The proposed strategy preserves the original information for one modality and also absorbs complementary information from the other through learning the adaptive gating weights.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed strategy preserves the original information for one modality and absorbs complementary information from the other through learning adaptive gating weights."
+      },
+      {
+        "text": "“While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity between irrelevant instances.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing COCOA as a self-supervised model that learns quality representations from multisensor data using a novel objective function based on cross-correlation and minimizing similarity between irrelevant instances."
+      },
+      {
+        "text": "“We evaluate the effectiveness of COCOA against eight recently introduced state-of-the-art self-supervised models, and two supervised baselines across five public datasets.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning COCOA's evaluation against eight state-of-the-art self-supervised models and two supervised baselines across five public datasets, which aligns with the claim about COCOA's effectiveness evaluation."
+      },
+      {
+        "text": "“The data collected in this work are continuous activity streams from FMCW radar and three wearable inertial sensors on the wrist, waist, and ankle.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the data collected in the work are from FMCW radar and three wearable inertial sensors (wrist, waist, and ankle), which matches the description in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare sensor fusion with individual sensor data, measuring improved classification performance and robustness.",
+        "basis": "The sources provide a basis for the proposed method, but the suggestion is not clearly tentative in its stated setting.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare self-supervised learning with supervised learning, measuring quality representations from multisensor data.",
+        "basis": "The source text provides a basis for comparing self-supervised learning with supervised learning, suggesting a methodological approach.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Neural Networks and Multimodal Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "fusion strategies and sensor modalities in autonomous driving",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Cross-modality learning and sensor data fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Human Activity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Visual SLAM in Dynamic Environment",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Fusion strategies in sensor modalities for 3D mapping",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Deep Learning and Data Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Human Activity Recognition using Wearable Sensors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "multi-sensor fusion and underwater SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

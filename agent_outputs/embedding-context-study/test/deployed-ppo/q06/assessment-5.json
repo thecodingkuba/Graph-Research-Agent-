@@ -1,0 +1,145 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.4,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed solution is fully graph-based and does not require additional search structures, which trades off search accuracy for query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.\"",
+      "reason": "The excerpt directly supports the finding by stating that starting the search from the upper layer and utilizing scale separation improves performance and allows logarithmic complexity scaling, which is a key aspect of trade-off between search accuracy and the",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed solution is fully graph-based and does not require additional search structures, which is relevant to the question about trade-offs in high-dimensional embeddings."
+      },
+      {
+        "text": "“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that starting the search from the upper layer and utilizing scale separation improves performance compared to NSW and allows for logarithmic complexity scaling."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Approximate Nearest Neighbor Search with NSW (Navigable Small World) search, measuring Query time and search accuracy.",
+        "basis": "The proposal suggests comparing Approximate Nearest Neighbor Search with NSW (Navigable Small World) search, which aligns with the excerpt's mention of graph-based methods. However, the excerpt does not provide a detailed basis for the NSW method or ",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      4,
+      5
+    ],
+    "drifting_searches": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search Algorithms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Learning to Hash",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

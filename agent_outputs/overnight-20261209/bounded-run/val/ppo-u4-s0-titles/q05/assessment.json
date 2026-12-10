@@ -1,0 +1,338 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Furthermore, a plug-and-play feature-wise attention block is first designed in HiGNN architecture to adaptively recalibrate atomic features after the message passing phase.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Furthermore, a plug-and-play feature-wise attention block is first designed in HiGNN architecture to adaptively recalibrate atomic features after the message passing phase.",
+      "reason": "The excerpt directly supports the finding by describing a mechanism (feature-wise attention block) that recalibrates atomic features after the message passing phase, which addresses the selection or coarsening of nodes before predicting a whole-graph property.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "plug-and-play feature-wise attention block",
+          "margin": -7.3749518394470215,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Equivariant Graph Neural Networks (GNNs) can simultaneously leverage the geometric and relational detail of the problem domain and are known to learn expressive representations through the propagation of information between nodes leveraging higher-order representations to faithfully express the geometry of the data, such as directionality in their intermediate layers.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Equivariant Graph Neural Networks (GNNs) can simultaneously leverage the geometric and relational detail of the problem domain and are known to learn expressive representations through the propagation of information between nodes leveraging higher-order representations to faithfully express the geometry of the data, such as directionality in their intermedi",
+      "reason": "The excerpt directly supports the finding by explaining how GNNs learn through the propagation of information between nodes, which inherently involves selecting or coarsening nodes to express the geometry of the data, including directionality in their layers.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this work, we propose an equivariant GNN that operates with Cartesian coordinates to incorporate directionality and we implement a novel attention mechanism, acting as a content and spatial dependent filter when propagating information between nodes.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"In this work, we propose an equivariant GNN that operates with Cartesian coordinates to incorporate directionality and we implement a novel attention mechanism, acting as a content and spatial dependent filter when propagating information between nodes.\"",
+      "reason": "The excerpt directly supports the finding by stating the implementation of a novel attention mechanism that acts as a content and spatial dependent filter for propagating information between nodes, which addresses the mechanisms of selecting or coarsening node",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Furthermore, a plug-and-play feature-wise attention block is first designed in HiGNN architecture to adaptively recalibrate atomic features after the message passing phase.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing a feature-wise attention block in the HiGNN architecture that recalibrates atomic features after the message passing phase, which is relevant to mechanisms that select or coarsen nodes before predicting a whole-graph property."
+      },
+      {
+        "text": "“Equivariant Graph Neural Networks (GNNs) can simultaneously leverage the geometric and relational detail of the problem domain and are known to learn expressive representations through the propagation of information between nodes leveraging higher-order representations to faithfully express the geometry of the data, such as directionality in their intermediate layers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by describing how Equivariant Graph Neural Networks (GNNs) learn expressive representations through the propagation of information between nodes, which is consistent with the idea of selecting or coarsening nodes to predict a whole-graph property."
+      },
+      {
+        "text": "“In this work, we propose an equivariant GNN that operates with Cartesian coordinates to incorporate directionality and we implement a novel attention mechanism, acting as a content and spatial dependent filter when propagating information between nodes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning the implementation of a novel attention mechanism that acts as a content and spatial dependent filter when propagating information between nodes, which is relevant to mechanisms selecting or coarsening nodes before predicting a whole-graph."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Introducing a novel attention mechanism with Current models in industrial workflows, measuring Significant improvements in property prediction.",
+        "basis": "The excerpt suggests a focus on attention mechanisms and their application in predicting ADMET properties using GNNs, which aligns with the proposed experiment's aim to introduce a novel attention mechanism.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Equivariant Graph Attention Networks with Current models in industrial workflows, measuring Significant improvements in property prediction.",
+        "basis": "The proposal draws on the concept of Equivariant Graph Attention Networks (EGANs) and their potential to improve property prediction in industrial workflows. The sources suggest that EGANs can offer significant improvements over current models, but a",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      7,
+      15,
+      18,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Learning and Node Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening in graph property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Property Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Neural Networks and Node Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Convolutional Autoencoder and Fully-Connected Autoencoder with Attention Mechanism",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and node selection mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and node selection mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Molecular Representations and Graph Properties",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Molecular Property Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and node selection mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Molecular Graphs and Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and node selection mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Molecular Graphs and Drug Property Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and node selection mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Federated Learning and Graph Algorithms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and node selection mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Molecular Representation Learning and Graph Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Molecular Structure and Properties",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Neural Networks and Link Prediction in Biomedical Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "graph neural networks and molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Molecular Property Prediction and Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "graph neural networks and molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph neural networks and molecular property prediction",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "graph-pooling",
+  "query": "Which mechanisms select or coarsen nodes before predicting a whole-graph property?",
+  "index": 5,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

@@ -1,0 +1,156 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8333333333333334,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“IBR methods combine warped versions of input photos to synthesize a novel view.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"IBR methods combine warped versions of input photos to synthesize a novel view.\"",
+      "reason": "The excerpt directly supports the finding by stating that IBR methods use warped versions of input photos to create a new view.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We present a new deep learning approach to blending for IBR, in which we use held-out real image data to learn blending weights to combine input photo contributions.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We present a new deep learning approach to blending for IBR, in which we use held-out real image data to learn blending weights to combine input photo contributions.\"",
+      "reason": "The excerpt directly supports the finding by stating that the approach uses real image data to learn blending weights for combining photo contributions in image-based rendering.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“IBR methods combine warped versions of input photos to synthesize a novel view.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that IBR methods combine warped versions of input photos to synthesize a novel view."
+      },
+      {
+        "text": "“We present a new deep learning approach to blending for IBR, in which we use held-out real image data to learn blending weights to combine input photo contributions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a new deep learning approach to blending for image-based rendering (IBR) is presented, using held-out real image data to learn blending weights to combine input photo contributions."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare IBR methods with IBR methods using held-out real image data, measuring improved blending weights for synthesizing novel views.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method by mentioning IBR methods and blending weights, which aligns with the proposal's focus on improving blending weights for synthesizing novel views.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Aerial multi-view stereo reconstruction with sparsely sampled viewpoints, measuring maximized information gain while limiting travel distance.",
+        "basis": "The proposal draws inspiration from the source text, which mentions a novel optimization strategy for maximizing information gain from sparsely sampled viewpoints while limiting travel distance. This aligns with the proposed experiment comparing AERI",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image-based rendering and free-viewpoint technology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image-based rendering and multi-view geometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Based Rendering and Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-view geometry optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image and Video Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "multi-view geometry optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "3D Photography and Rendering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-view geometry optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image-based rendering and human gaze behavior",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Based Rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-view geometry optimization",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "free view for image based rendering",
+  "index": 28,
+  "family": "Advanced Vision and Imaging",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "5ea9806571482b8a0950a239dc604e3f8a7cd274870640cb6999f9154bf83ffb"
+}

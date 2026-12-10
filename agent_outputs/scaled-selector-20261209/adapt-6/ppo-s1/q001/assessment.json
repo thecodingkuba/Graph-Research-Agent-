@@ -1,0 +1,156 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8333333333333334,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In particular, we transport a DGP’s automatic warping of the input space and full uncertainty quantification, via a novel elliptical slice sampling Bayesian posterior inferential scheme, through to active learning strategies that distribute runs nonuniformly in the input space—something an ordinary (stationary) GP could not do.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In particular, we transport a DGP’s automatic warping of the input space and full uncertainty quantification, via a novel elliptical slice sampling Bayesian posterior inferential scheme, through to active learning strategies that distribute runs nonuniformly in the input space—something an ordinary (stationary) GP could not do.\"",
+      "reason": "The excerpt directly supports the finding by stating that a Deep Gaussian Process (DGP) can transport its automatic warping of the input space and full uncertainty quantification to active learning strategies that distribute runs nonuniformly, which is a key '",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our methods are illustrated on simulation data and two real computer experiments of varying input dimensionality.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Our methods are illustrated on simulation data and two real computer experiments of varying input dimensionality.\"",
+      "reason": "The excerpt directly supports the finding by stating that the methods are illustrated on both simulation data and real computer experiments, which matches the finding's claim about real experiments.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In particular, we transport a DGP’s automatic warping of the input space and full uncertainty quantification, via a novel elliptical slice sampling Bayesian posterior inferential scheme, through to active learning strategies that distribute runs nonuniformly in the input space—something an ordinary (stationary) GP could not do.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a Deep Gaussian Process (DGP) can transport its automatic warping of the input space and full uncertainty quantification through to active learning strategies that distribute runs nonuniformly in the input space, which is something an ordinary (stationary) GP can'"
+      },
+      {
+        "text": "“Our methods are illustrated on simulation data and two real computer experiments of varying input dimensionality.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the methods are illustrated on simulation data and two real computer experiments of varying input dimensionality, which matches the claim provided."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare active learning with nonuniform distribution of runs, measuring improved uncertainty quantification and distribution of runs in the input space.",
+        "basis": "The sources suggest that the proposed experiment uses deep Gaussian processes (DGPs) for active learning with nonuniform distribution of runs, focusing on improved uncertainty quantification and distribution of runs in the input space. The sources do",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare unsupervised inductive learning with additional training, measuring generalization to unseen nodes.",
+        "basis": "The proposal draws on the idea of representing nodes as Gaussian distributions, which is mentioned in the source text. However, the sources do not explicitly compare unsupervised inductive learning with additional training or measure generalization. ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deep Gaussian Processes and Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Gaussian Process Reinforcement Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Embedding and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "latent variable identification in deep gaussian process reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Gaussian Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "latent variable identification in deep gaussian process reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Deep Gaussian Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "latent variable identification in deep gaussian process reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Gaussian Processes and Reinforcement Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "latent variable identification in deep gaussian process reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deep Gaussian Processes in Reinforcement Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "deep gaussian process reinforcment learning",
+  "index": 1,
+  "family": "Gaussian Processes and Bayesian Inference",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "4a6d7c9e2132c03cba9b25e00af62ab09ae5c13228b64649687abb2df909a122"
+}

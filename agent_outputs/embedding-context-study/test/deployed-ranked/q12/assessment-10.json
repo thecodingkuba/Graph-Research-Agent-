@@ -1,0 +1,274 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.",
+      "reason": "The excerpt directly supports the finding by explaining why multi-sensor fusion is becoming common in SLAM, mentioning the complementary sensing capabilities and the shortages of stand-alone sensors, which aligns with the need for multimodal models when one is",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Multi-sensor fusion",
+          "margin": 1.4705017805099487,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Taking advantage of measurements from all individual sensors, our algorithm is robust enough to various visual failure, LiDAR-degenerated scenarios, and is able to run in real time on an on-board computation platform, as shown by extensive experiments conducted in indoor, outdoor, and mixed environments of different scale (see attached video).”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "Taking advantage of measurements from all individual sensors, our algorithm is robust enough to various visual failure, LiDAR-degenerated scenarios, and is able to run in real time on an on-board computation platform, as shown by extensive experiments conducted in indoor, outdoor, and mixed environments of different scale (see attached video).",
+      "reason": "The excerpt directly supports the finding by stating that the multimodal model's robustness is due to combining measurements from all individual sensors, even when one sensor is unreliable or missing.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Taking advantage of measurements from all individual sensors, our algorithm",
+          "margin": -7.455735206604004,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The feature-level fusion of RGB and inertial sensors provides the overall best performance for the proposed system, with an accuracy rate of 97.6%.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"The feature-level fusion of RGB and inertial sensors provides the overall best performance for the proposed system, with an accuracy rate of 97.6%.",
+      "reason": "The excerpt directly supports the finding by stating that the feature-level fusion of RGB and inertial sensors achieves the highest performance, with an accuracy rate of 97.6%.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Due to the complementary trait of the data obtained from the camera and inertial sensors, the utilization of multiple sensing modalities for accurate recognition of human actions is gradually increasing.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "“Due to the complementary trait of the data obtained from the camera and inertial sensors, the utilization of multiple sensing modalities for accurate recognition of human actions is gradually increasing.”",
+      "reason": "The excerpt directly supports the finding by explaining how the complementary data from camera and inertial sensors can be used together to improve the accuracy of recognizing human actions.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To deal with these multiple-location measurements, we propose a modified track-to-track fusion scheme.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"To deal with these multiple-location measurements, we propose a modified track-to-track fusion scheme.\"",
+      "reason": "The excerpt directly supports the finding by stating that a modified track-to-track fusion scheme is proposed to handle multiple-location measurements, which includes dealing with unreliable or missing sensor data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of visual sensor, LiDAR sensor, and IMU as popular types of sensors, and it explains the necessity of multi-sensor fusion due to the complementary sensing capabilities and the inevitable shortages of stand-alone sensors in challenging environments."
+      },
+      {
+        "text": "“Taking advantage of measurements from all individual sensors, our algorithm is robust enough to various visual failure, LiDAR-degenerated scenarios, and is able to run in real time on an on-board computation platform, as shown by extensive experiments conducted in indoor, outdoor, and mixed environments of different scale (see attached video).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence of a robust algorithm that combines measurements from multiple sensors (visual and LiDAR) to handle failures and run in real-time, as demonstrated in various environments."
+      },
+      {
+        "text": "“The feature-level fusion of RGB and inertial sensors provides the overall best performance for the proposed system, with an accuracy rate of 97.6%.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the feature-level fusion of RGB and inertial sensors provides the best performance with an accuracy rate of 97.6%."
+      },
+      {
+        "text": "“Due to the complementary trait of the data obtained from the camera and inertial sensors, the utilization of multiple sensing modalities for accurate recognition of human actions is gradually increasing.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the utilization of multiple sensing modalities, such as camera and inertial sensors, leads to accurate recognition of human actions due to their complementary traits."
+      },
+      {
+        "text": "“To deal with these multiple-location measurements, we propose a modified track-to-track fusion scheme.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a modified track-to-track fusion scheme is proposed to deal with multiple-location measurements, which aligns with the claim about multimodal models combining measurements."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare a modified track-to-track fusion scheme with a single sensor, measuring robust localization results.",
+        "basis": "The proposal is based on the source text which suggests using a modified track-to-track fusion scheme for dealing with multiple-location measurements.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare a previously developed sensor fusion method with a single sensor, measuring overall classification rate of the developed real-time system is shown to be >97%.",
+        "basis": "The proposal draws on the premise that the overall classification rate of a real-time system is >97%, which is higher than when each modality is used individually. This suggests a comparison between a multimodal model and a single sensor method.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      9
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "multi-sensor fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Simultaneous State Initialization and Gyroscope Bias Calibration in Visual Inertial Aided Navigation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "LiDAR, Inertial Measurement, and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Human Action Recognition and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Robust Human Activity Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Robust Vision-Based Relative-Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Simultaneous Localization and Mapping (SLAM) in Agriculture",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Simultaneous Localization and Mapping (SLAM) with Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the proposed track-to-track fusion scheme handle multiple-location measurements?",
+      "What is the effect of using multiple sensing modalities on the accuracy of human activity recognition?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

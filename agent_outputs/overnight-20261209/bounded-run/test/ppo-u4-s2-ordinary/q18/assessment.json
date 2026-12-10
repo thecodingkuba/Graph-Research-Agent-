@@ -1,0 +1,389 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 2,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.\"",
+      "reason": "The excerpt directly states the proposed method, which is a low-light image enhancement method, answering the question about approaches to infer material and illumination properties from observed images.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.\"",
+      "reason": "This excerpt directly supports the finding by describing the process of estimating the illumination of each pixel by finding the maximum value in the R, G, and B channels.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we pioneer an anti-illumination approach toward SISR named Light-guided and Cross-fusion U-Net (LCUN), which can simultaneously improve the texture details and lighting of low-resolution images.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we pioneer an anti-illumination approach toward SISR named Light-guided and Cross-fusion U-Net (LCUN), which can simultaneously improve the texture details and lighting of low-resolution images.\"",
+      "reason": "The excerpt directly states that the paper introduces a new approach, LCUN, which is an anti-illumination approach for Super-Resolution Image Super-Resolution (SISR) that improves both texture details and lighting of low-resolution images.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In particular, the proposed Intensity Estimation Unit (IEU) generates the light intensity map and innovatively guides SRU to adaptively brighten inconsistent illumination.”",
+      "refs": [
+        8
+      ],
+      "direct": true,
+      "witness": "In particular, the proposed Intensity Estimation Unit (IEU) generates the light intensity map and innovatively guides SRU to adaptively brighten inconsistent illumination.",
+      "reason": "The excerpt directly supports the finding by describing how the IEU generates a light intensity map and guides SRU to adaptively brighten inconsistent illumination, which is a key approach for inferring material and illumination properties from observed images",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Intensity Estimation Unit",
+          "margin": 1.2070951461791992,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“A Sparse Gradient Minimization sub-Network (SGM-Net) is constructed to remove the low-amplitude structures and preserve major edge information, which facilitates extracting paired illumination maps of low/normal-light images.”",
+      "refs": [
+        11
+      ],
+      "direct": true,
+      "witness": "A Sparse Gradient Minimization sub-Network (SGM-Net) is constructed to remove the low-amplitude structures and preserve major edge information, which facilitates extracting paired illumination maps of low/normal-light images.",
+      "reason": "The excerpt directly supports the finding by describing how SGM-Net removes low-amplitude structures and preserves major edge information, which is stated to facilitate the extraction of paired illumination maps from low/normal-light images.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Sparse Gradient Minimization",
+          "margin": 1.1123136281967163,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we propose a simple yet effective low-light image enhancement (LIME) method.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a method (LIME) for low-light image enhancement, which is related to inferring material and illumination properties from observed images."
+      },
+      {
+        "text": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a concrete method for estimating the illumination of each pixel using the maximum value from the R, G, and B channels."
+      },
+      {
+        "text": "“In this paper, we pioneer an anti-illumination approach toward SISR named Light-guided and Cross-fusion U-Net (LCUN), which can simultaneously improve the texture details and lighting of low-resolution images.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by introducing the Light-guided and Cross-fusion U-Net (LCUN) approach, which is described as pioneering an anti-illumination approach for SISR (Super-Resolution Image Super-Resolution) that improves both texture details and lighting of low-resolution images."
+      },
+      {
+        "text": "“In particular, the proposed Intensity Estimation Unit (IEU) generates the light intensity map and innovatively guides SRU to adaptively brighten inconsistent illumination.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed Intensity Estimation Unit (IEU) generates a light intensity map and innovatively guides the Super-Resolution Unit (SRU) to adaptively brighten inconsistent illumination, which is consistent with the claim."
+      },
+      {
+        "text": "“A Sparse Gradient Minimization sub-Network (SGM-Net) is constructed to remove the low-amplitude structures and preserve major edge information, which facilitates extracting paired illumination maps of low/normal-light images.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing how a Sparse Gradient Minimization sub-Network (SGM-Net) is used to extract paired illumination maps from low/normal-light images."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Dual Illumination Estimation with Single illumination estimation, measuring Improved robustness and quality of exposure correction for images of various conditions (underexposed, overexposed, partially under- and/or-.",
+        "basis": "The proposal suggests comparing Dual Illumination Estimation with Single Illumination Estimation, which is directly supported by the source text. The source text mentions 'proposed dual illumination estimation' and contrasts it with 'trivial' single-",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Retinex Decomposition with Non-retinex decomposition, measuring Enhanced contrast and reduced noise in low-light images.",
+        "basis": "The proposal draws on the Retinex model, which is mentioned in the sources as an effective tool for low-light image enhancement. However, it does not explicitly compare Retinex Decomposition with Non-retinex Decomposition, nor does it measure the 're",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Enhancement and Lighting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "material and illumination property inference from scene images",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Restoration and Illumination Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Super-Resolution and Illumination Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image Enhancement and Scene Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Image Processing and Enhancement",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Image Enhancement and Scene Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Image Processing and Enhancement",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Image Forensics and Lighting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Image Enhancement and Scene Understanding",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Image and Video Enhancement",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Image Enhancement and Scene Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Medical Image Enhancement and Material/Illumination Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“In particular, the proposed Intensity Estimation Unit (IEU) generates the light intensity map and innovatively guides SRU to adaptively brighten inconsistent illumination.”",
+        "refs": [
+          8
+        ]
+      },
+      {
+        "text": "“A Sparse Gradient Minimization sub-Network (SGM-Net) is constructed to remove the low-amplitude structures and preserve major edge information, which facilitates extracting paired illumination maps of low/normal-light images.”",
+        "refs": [
+          11
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the effect of multi-scale attention and frequency-domain optimization on low-light image enhancement?",
+      "How does the proposed UWCNN model compare to existing methods in terms of efficiency and applicability to specific scenes?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "inverse-rendering",
+  "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+  "index": 18,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

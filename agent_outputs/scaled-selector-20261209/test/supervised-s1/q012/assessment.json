@@ -1,0 +1,324 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"but relies on proven feature-based methods for joint optimization of structure and motion.\"",
+      "reason": "The excerpt directly supports the finding by stating that the semidirect VO (SVO) uses direct methods for tracking and triangulating pixels with high image gradients, while relying on feature-based methods for joint optimization of structure and motion. This,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“DM-VIO performs photometric bundle adjustment with a dynamic weight for visual residuals.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"DM-VIO performs photometric bundle adjustment with a dynamic weight for visual residuals.\"",
+      "reason": "The excerpt directly supports the finding by stating that DM-VIO uses a dynamic weight for visual residuals in photometric bundle adjustment, which is a method to reduce accumulated pose error by recognizing revisited locations.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This allows us to later readvance this delayed graph, yielding an updated marginalization prior with new and consistent linearization points.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"This allows us to later readvance this delayed graph, yielding an updated marginalization prior with new and consistent linearization points.\"",
+      "reason": "The excerpt directly supports the finding by explaining how visual odometry can update a delayed graph to yield a new and consistent linearization points, effectively reducing accumulated pose error by recognizing revisited locations.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Based on these considerations, we propose a semidirect VO (SVO) that uses direct methods to track and triangulate pixels that are characterized by high image gradients, but relies on proven feature-based methods for joint optimization of structure and motion.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a semidirect VO (SVO) that uses direct methods for tracking and triangulating pixels with high image gradients, which is a method that can help reduce accumulated pose error by recognizing revisited locations."
+      },
+      {
+        "text": "“DM-VIO performs photometric bundle adjustment with a dynamic weight for visual residuals.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that DM-VIO performs photometric bundle adjustment with a dynamic weight for visual residuals, which is relevant to how visual odometry can reduce accumulated pose error by recognizing revisited locations."
+      },
+      {
+        "text": "“This allows us to later readvance this delayed graph, yielding an updated marginalization prior with new and consistent linearization points.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by explaining how delayed marginalization can be used to update a marginalization prior with new and consistent linearization points, which is a method to reduce accumulated pose error by recognizing revisited locations."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Visual-Inertial Monocular SLAM With Map Reuse with state-of-the-art VIO, VO, and visual simultaneous localization and mapping (VSLAM) approaches, measuring trajectory estimation accumulates drift even if the sensor is continually revisiting the same place.",
+        "basis": "The proposal suggests comparing Visual-Inertial Monocular SLAM with other methods, which does not directly use the excerpt's content. The excerpt discusses photometric calibration, motion bias, and rolling shutter effect, which are not directly tied.",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare PL-VIO: Tightly-Coupled Monocular Visual–Inertial Odometry Using Point and Line Features with point features, measuring significantly more geometrical structure information on the environment.",
+        "basis": "The proposal suggests comparing PL-VIO with point features, which is based on the source text that lines provide more geometrical structure information than points. This aligns with the idea that recognizing revisited locations can reduce pose error.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Monocular Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "RGB-D Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Event-Based Stereo Visual Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Visual Odometry and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and pose estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Long-Term Visual Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "visual odometry and pose estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "long-term visual localization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "long-term visual localization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation in Robotics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "long-term visual localization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Monocular Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "long-term visual localization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Robot Navigation and Mapping",
+          "plausible": true
+        },
+        "search": {
+          "topic": "long-term visual localization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Event-Based Stereo Visual Inertial Odometry (ESVIO)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Robotics and Navigation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Direct Sparse Odometry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Visual Odometry and Pose Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "revisiting locations in monocular visual odometry",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How can visual odometry reduce accumulated pose error by recognizing that a camera revisited a location?",
+  "index": 12,
+  "family": "visual-odometry",
+  "seed": 1,
+  "arm": "supervised",
+  "checkpoint_sha256": "fcf3b9ce33b319406e3a5d39db6d9ac9fd662c470484f339d238a0e15e1d8466"
+}

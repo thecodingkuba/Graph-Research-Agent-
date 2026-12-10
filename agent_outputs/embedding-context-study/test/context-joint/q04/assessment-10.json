@@ -1,0 +1,227 @@
+{
+  "passed": false,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 2,
+  "released_findings": 2,
+  "finding_grades": [
+    {
+      "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.",
+      "reason": "The excerpt directly supports the finding by demonstrating that Prior Networks (PNs) can distinguish between data uncertainty and distributional uncertainty in experiments on synthetic and MNIST and CIFAR-10 data sets.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "PNs are able to distinguish between data and distributional uncertainty",
+          "margin": 1.6485298871994019,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“These models have the advantage of learning latent structure both from noisy observations and from the temporal ordering in the data, where it is assumed that meaningful correlation structure exists across time.”",
+      "refs": [
+        4
+      ],
+      "direct": true,
+      "witness": "These models have the advantage of learning latent structure both from noisy observations and from the temporal ordering in the data, where it is assumed that meaningful correlation structure exists across time.",
+      "reason": "The excerpt directly supports the finding by stating that these models can learn latent structure from both noisy observations and temporal ordering, implying they can distinguish uncertainty due to noise from uncertainty about parameters.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "learning latent structure",
+          "margin": 4.563793659210205,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing experimental evidence that prior networks (PNs) can distinguish between data and distributional uncertainty, which is relevant to the question of how predictive models can distinguish uncertainty due to noisy observations from uncertainty about their parameters"
+      },
+      {
+        "text": "“These models have the advantage of learning latent structure both from noisy observations and from the temporal ordering in the data, where it is assumed that meaningful correlation structure exists across time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that models can learn latent structure from both noisy observations and temporal ordering, which is relevant to distinguishing uncertainty due to noisy observations from uncertainty about parameters."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Prior Networks with Non-Bayesian methods, measuring ability to distinguish between data and distributional uncertainty.",
+        "basis": "The proposed experiment draws on the experimental results provided in the sources, which show that Prior Networks (PNs) are effective in distinguishing between data and distributional uncertainty compared to non-Bayesian methods.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Black box variational inference for state space models with Approximate inference procedures for state space models, measuring learning latent structure from noisy observations and temporal ordering.",
+        "basis": "The source text suggests that state space models can learn latent structure from noisy observations and temporal ordering, which aligns with the proposed experiment's aim to compare inference methods for state space models.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      4,
+      6
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine Learning and Predictive Models",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Model Uncertainty and Predictive Distinguishability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Bayesian inference and probabilistic modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“These models have the advantage of learning latent structure both from noisy observations and from the temporal ordering in the data, where it is assumed that meaningful correlation structure exists across time.”",
+        "refs": [
+          4
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What specific characteristics of noisy observations and temporal ordering in data enable Prior Networks to distinguish between data and distributional uncertainty?",
+      "How does the ability to learn latent structure from noisy observations and temporal ordering in data impact the performance of black box variational inference for state space models?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    1
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

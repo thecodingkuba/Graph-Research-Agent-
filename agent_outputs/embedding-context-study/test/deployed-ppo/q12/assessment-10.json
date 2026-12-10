@@ -1,0 +1,219 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.",
+      "reason": "The excerpt directly supports the finding by stating that MultiVI creates a joint representation that enables analysis of all modalities, even when some are missing or unreliable.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "joint representation",
+          "margin": 2.644637107849121,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "two-level ensemble model",
+          "margin": -2.8400747776031494,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that MultiVI creates a joint representation that allows analysis of all modalities, including for cells with missing data."
+      },
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model is used to combine class-probabilities from multiple sensor modalities, which improves classification performance. This directly addresses how multimodal models can handle unreliable or missing sensor data."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare sensor fusion with single modality, measuring improved classification performance.",
+        "basis": "The sources suggest the use of LSTM networks and sensor fusion techniques for multimodal data, but do not explicitly compare sensor fusion with single modality.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare ensemble model with single modality, measuring improved classification performance.",
+        "basis": "The proposal draws from the source text which discusses using a two-level ensemble model to combine class-probabilities from multiple sensor modalities, thereby improving classification performance.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "multi-modal data integration and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Bayesian estimation of gene expression",
+          "plausible": false
+        },
+        "search": {
+          "topic": "integration of multimodal data with missing or unreliable sensors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Multimodal Sensor Integration and Fall Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "integration of multimodal data with missing or unreliable sensors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Feature Selection and Data Imputation in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "integration of multimodal data with missing or unreliable sensors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Single-cell analysis and multimodal data integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "integration of multimodal data with missing or unreliable sensors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "AI and multimodal sensor fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "integration of multimodal data with missing or unreliable sensors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "multi-omics and single-cell analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "integration of multimodal data with missing or unreliable sensors",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Multimodal Data Integration and Contaminant Removal in PCR",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multimodal Data Integration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Robust Vision-Based Relative-Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "integration of multimodal data with missing or unreliable sensors",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“MultiVI creates a joint representation that allows an analysis of all modalities included in the multiomic input data, even for cells for which one or more modalities are missing.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the joint representation in MultiVI handle missing data?",
+      "What is the impact of enzymatic removal of PCR contamination on low-biomass microbiome studies?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

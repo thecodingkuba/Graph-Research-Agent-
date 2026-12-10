@@ -1,0 +1,346 @@
+[
+  [
+    {
+      "family": "offline-policy-evaluation",
+      "arm": "ppo",
+      "query_index": 10,
+      "reads": 20,
+      "seconds": 373.33389145799447,
+      "tokens": 57396,
+      "stop": "read budget"
+    },
+    {
+      "family": "offline-policy-evaluation",
+      "arm": "gnn",
+      "query_index": 10,
+      "reads": 20,
+      "seconds": 260.81188637495507,
+      "tokens": 40246,
+      "stop": "read budget"
+    }
+  ],
+  [
+    [
+      {
+        "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# How can logged decisions estimate the value of an untried policy without deploying it?\n\n## Findings\n\n“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.” [W2900677074](https://openalex.org/W2900677074)\n\n“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.” [W2900677074](https://openalex.org/W2900677074)\n\n## Research directions\n\nCompare log the decisions with synthesis of data, measuring estimate the value of an untried policy without deploying it. [W2900677074](https://openalex.org/W2900677074)\n\nCompare use structural causal models with de novo synthesis of data, measuring evaluate arbitrary policies on individual off-policy episodes. [W2900677074](https://openalex.org/W2900677074)\n\n## Open questions\n\n- How can we ensure the logged decisions are representative of the policy space?\n- What are the limitations of using structural causal models for counterfactual evaluation?\n\n## Source excerpts\n\n**1. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.\n\n**2. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 10,
+        "arm": "ppo",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# How can logged decisions estimate the value of an untried policy without deploying it?\n\n## Findings\n\n“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.” [W2900677074](https://openalex.org/W2900677074)\n\n“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.” [W2900677074](https://openalex.org/W2900677074)\n\n## Research directions\n\nCompare counterfactual evaluation with other policies, measuring estimated value of untried policy. [W4287714048](https://openalex.org/W4287714048)\n\nCompare hyperparameter selection with different hyperparameters, measuring best policy ranking. [W4287714048](https://openalex.org/W4287714048)\n\n## Open questions\n\n- How does the choice of hyperparameters affect the performance of offline RL algorithms?\n- What is the impact of the offline RL algorithm on hyperparameter selection?\n\n## Source excerpts\n\n**1. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.\n\n**2. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**3. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.\n\n**4. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.\n\n**5. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> Demystifying the Curse of Horizon in Offline Reinforcement Learning in Order to Break It Offline reinforcement learning (RL), where we evaluate and learn new policies using existing off-policy data, is crucial in applications where experimentation is challenging and simulation unreliable, such as medicine.\n\n**6. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> In “Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning,” Kallus and Uehara set out to understand these limits and when they can be broken.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 10,
+        "arm": "ppo",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# How can logged decisions estimate the value of an untried policy without deploying it?\n\n## Findings\n\n“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.” [W2900677074](https://openalex.org/W2900677074)\n\n“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.” [W2900677074](https://openalex.org/W2900677074)\n\n## Research directions\n\nCompare counterfactual evaluation with no logged experience, measuring evaluation of alternative outcomes under counterfactual actions. [W4287714048](https://openalex.org/W4287714048)\n\nCompare efficiently breaking the curse of horizon with existing off-policy data, measuring evaluation and learning of new policies. [W2994709386](https://openalex.org/W2994709386)\n\n## Open questions\n\n- How can we ensure the robustness of hyperparameter selection in offline reinforcement learning?\n- What are the limitations of off-policy evaluation in reinforcement learning, and how can they be overcome?\n\n## Source excerpts\n\n**1. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.\n\n**2. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**3. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.\n\n**4. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.\n\n**5. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> Demystifying the Curse of Horizon in Offline Reinforcement Learning in Order to Break It Offline reinforcement learning (RL), where we evaluate and learn new policies using existing off-policy data, is crucial in applications where experimentation is challenging and simulation unreliable, such as medicine.\n\n**6. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> In “Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning,” Kallus and Uehara set out to understand these limits and when they can be broken.\n\n**7. [Distributional Soft Actor-Critic: Off-Policy Reinforcement Learning for Addressing Value Estimation Errors](https://openalex.org/W3015082424)**\n\n> We first discover in theory that learning a distribution function of state-action returns can effectively mitigate Q -value overestimations because it is capable of adaptively adjusting the update step size of the Q -value function.\n\n**8. [Distributional Soft Actor-Critic: Off-Policy Reinforcement Learning for Addressing Value Estimation Errors](https://openalex.org/W3015082424)**\n\n> Then, a distributional soft policy iteration (DSPI) framework is developed by embedding the return distribution function into maximum entropy RL.\n\n**9. [AI, Opacity, and Personal Autonomy](https://openalex.org/W4296638419)**\n\n> Building on a causal account of transparency and opacity as well as recent work on the value of causal explanation, I formulate a moral concern for opaque algorithms that is yet to receive a systematic treatment in the literature: when such algorithms are used in life-changing decisions, they can obstruct us from effectively shaping our lives according to our goals and preferences, thus undermining our autonomy.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 10,
+        "arm": "ppo",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# How can logged decisions estimate the value of an untried policy without deploying it?\n\n## Findings\n\n“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.” [W2900677074](https://openalex.org/W2900677074)\n\n“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.” [W2900677074](https://openalex.org/W2900677074)\n\n## Research directions\n\nCompare counterfactual evaluation with actual policy outcomes, measuring estimated value of untried policies. [W2900677074](https://openalex.org/W2900677074)\n\nCompare distributional soft policy iteration with Q-value function, measuring mitigated Q-value overestimations. [W3015082424](https://openalex.org/W3015082424)\n\n## Open questions\n\n- How can we ensure the robustness of hyperparameter choices in offline reinforcement learning?\n- What are the limitations of using generative models in solving Markov Decision Processes?\n\n## Source excerpts\n\n**1. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.\n\n**2. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**3. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.\n\n**4. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.\n\n**5. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> Demystifying the Curse of Horizon in Offline Reinforcement Learning in Order to Break It Offline reinforcement learning (RL), where we evaluate and learn new policies using existing off-policy data, is crucial in applications where experimentation is challenging and simulation unreliable, such as medicine.\n\n**6. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> In “Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning,” Kallus and Uehara set out to understand these limits and when they can be broken.\n\n**7. [Distributional Soft Actor-Critic: Off-Policy Reinforcement Learning for Addressing Value Estimation Errors](https://openalex.org/W3015082424)**\n\n> We first discover in theory that learning a distribution function of state-action returns can effectively mitigate Q -value overestimations because it is capable of adaptively adjusting the update step size of the Q -value function.\n\n**8. [Distributional Soft Actor-Critic: Off-Policy Reinforcement Learning for Addressing Value Estimation Errors](https://openalex.org/W3015082424)**\n\n> Then, a distributional soft policy iteration (DSPI) framework is developed by embedding the return distribution function into maximum entropy RL.\n\n**9. [AI, Opacity, and Personal Autonomy](https://openalex.org/W4296638419)**\n\n> Building on a causal account of transparency and opacity as well as recent work on the value of causal explanation, I formulate a moral concern for opaque algorithms that is yet to receive a systematic treatment in the literature: when such algorithms are used in life-changing decisions, they can obstruct us from effectively shaping our lives according to our goals and preferences, thus undermining our autonomy.\n\n**10. [From Data to Optimal Decision Making: A Data-Driven, Probabilistic Machine Learning Approach to Decision Support for Patients With Sepsis](https://openalex.org/W2000658385)**\n\n> The emergence of large-scale data integration in electronic health records (EHR) presents tremendous opportunities.\n\n**11. [From Data to Optimal Decision Making: A Data-Driven, Probabilistic Machine Learning Approach to Decision Support for Patients With Sepsis](https://openalex.org/W2000658385)**\n\n> We then use Partially Observable Markov Decision Process (POMDP) model to derive the optimal policy based on individual patient trajectories and we evaluate the performance of the model-derived policies in a separate test set.\n\n**12. [Near-Optimal Time and Sample Complexities for Solving Markov Decision Processes with a Generative Model](https://openalex.org/W2890347272)**\n\n> In this paper we consider the problem of computing an $\\epsilon$-optimal policy of a discounted Markov Decision Process (DMDP) provided we can only access its transition function through a generative sampling model that given any state-action pair samples from the transition function in $O(1)$ time.\n\n**13. [Near-Optimal Time and Sample Complexities for Solving Markov Decision Processes with a Generative Model](https://openalex.org/W2890347272)**\n\n> Given such a DMDP with states $\\states$, actions $\\actions$, discount factor $\\gamma\\in(0,1)$, and rewards in range $[0, 1]$ we provide an algorithm which computes an $\\epsilon$-optimal policy with probability $1 - \\delta$ where {\\it both} the run time spent and number of sample taken is upper bounded by \\[ O\\left[\\frac{|\\cS||\\cA|}{(1-\\gamma)^3 \\epsilon^2} \\log \\left(\\frac{|\\cS||\\cA|}{(1-\\gamma)\\delta \\epsilon} \\right) \\log\\left(\\frac{1}{(1-\\gamma)\\epsilon}\\right)\\right] ~.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 10,
+        "arm": "ppo",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ],
+    [
+      {
+        "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# How can logged decisions estimate the value of an untried policy without deploying it?\n\n## Findings\n\n“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.” [W2900677074](https://openalex.org/W2900677074)\n\n“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.” [W2900677074](https://openalex.org/W2900677074)\n\n## Research directions\n\nCompare log the decisions with synthesis of data, measuring estimate the value of an untried policy without deploying it. [W2900677074](https://openalex.org/W2900677074)\n\nCompare use structural causal models with de novo synthesis of data, measuring evaluate arbitrary policies on individual off-policy episodes. [W2900677074](https://openalex.org/W2900677074)\n\n## Open questions\n\n- How can we ensure the logged decisions are representative of the policy space?\n- What are the limitations of using structural causal models for counterfactual evaluation?\n\n## Source excerpts\n\n**1. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.\n\n**2. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 10,
+        "arm": "gnn",
+        "budget": 5,
+        "actual_reads": 5
+      }
+    ],
+    [
+      {
+        "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# How can logged decisions estimate the value of an untried policy without deploying it?\n\n## Findings\n\n“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.” [W2900677074](https://openalex.org/W2900677074)\n\n“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.” [W2900677074](https://openalex.org/W2900677074)\n\n## Research directions\n\nCompare counterfactual evaluation with de novo synthesis of data, measuring alternative outcomes of logged experience under counterfactual actions. [W2900677074](https://openalex.org/W2900677074)\n\nCompare structural causal models with no use of logged experience, measuring evaluation of alternative outcomes. [W2900677074](https://openalex.org/W2900677074)\n\n## Open questions\n\n- How can we ensure the robustness of hyperparameter choices in offline reinforcement learning?\n- What is the impact of different offline RL algorithms on hyperparameter selection?\n\n## Source excerpts\n\n**1. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.\n\n**2. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**3. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.\n\n**4. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.\n\n**5. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> Offline REM trained on the DQN replay dataset surpasses strong RL baselines.\n\n**6. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> We demonstrate that recent off-policy deep RL algorithms, even when trained solely on this fixed dataset, outperform the fully trained DQN agent.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 10,
+        "arm": "gnn",
+        "budget": 10,
+        "actual_reads": 10
+      }
+    ],
+    [
+      {
+        "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# How can logged decisions estimate the value of an untried policy without deploying it?\n\n## Findings\n\n“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.” [W2900677074](https://openalex.org/W2900677074)\n\n“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.” [W2900677074](https://openalex.org/W2900677074)\n\n## Research directions\n\nCompare counterfactual evaluation with de novo synthesis of data, measuring alternative outcomes of experience under counterfactual actions. [W2900677074](https://openalex.org/W2900677074)\n\nCompare structural causal models with no counterfactual evaluation, measuring evaluation of alternative outcomes. [W2900677074](https://openalex.org/W2900677074)\n\n## Open questions\n\n- How does the quality of the logged data affect the effectiveness of counterfactual evaluation?\n- What are the limitations of using a shorter planning horizon in offline reinforcement learning compared to the true horizon?\n\n## Source excerpts\n\n**1. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.\n\n**2. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**3. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.\n\n**4. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.\n\n**5. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> Offline REM trained on the DQN replay dataset surpasses strong RL baselines.\n\n**6. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> We demonstrate that recent off-policy deep RL algorithms, even when trained solely on this fixed dataset, outperform the fully trained DQN agent.\n\n**7. [The Dependence of Effective Planning Horizon on Model Accuracy](https://openalex.org/W2115008305)**\n\n> However, perhaps surprisingly, when the model available to the agent is estimated from data, as will be the case in most real-world problems, the policy found using a shorter planning horizon can actually be better than a policy learned with the true horizon.\n\n**8. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> Demystifying the Curse of Horizon in Offline Reinforcement Learning in Order to Break It Offline reinforcement learning (RL), where we evaluate and learn new policies using existing off-policy data, is crucial in applications where experimentation is challenging and simulation unreliable, such as medicine.\n\n**9. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> In “Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning,” Kallus and Uehara set out to understand these limits and when they can be broken.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 10,
+        "arm": "gnn",
+        "budget": 15,
+        "actual_reads": 15
+      }
+    ],
+    [
+      {
+        "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+        "facets": [
+          "Name an estimator",
+          "Explain its assumptions about action coverage or confounding",
+          "State a variance or bias limitation"
+        ],
+        "brief": "# How can logged decisions estimate the value of an untried policy without deploying it?\n\n## Findings\n\n“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.” [W2900677074](https://openalex.org/W2900677074)\n\n“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.” [W2900677074](https://openalex.org/W2900677074)\n\n## Research directions\n\nCompare counterfactual evaluation with de novo synthesis of data, measuring alternative outcomes of logged experience under counterfactual actions. [W2900677074](https://openalex.org/W2900677074)\n\nCompare hyperparameter selection with different hyperparameters, measuring best policy from a set of many policies trained using different hyperparameters. [W4287714048](https://openalex.org/W4287714048)\n\n## Open questions\n\n- How can we ensure that the counterfactual evaluation method provides reliable estimates of policy value?\n- What are the limitations of hyperparameter selection methods when applied to offline reinforcement learning?\n\n## Source excerpts\n\n**1. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.\n\n**2. [Woulda, Coulda, Shoulda: Counterfactually-Guided Policy Search](https://openalex.org/W2900677074)**\n\n> It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\n\n**3. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.\n\n**4. [Hyperparameter Selection for Offline Reinforcement Learning](https://openalex.org/W4287714048)**\n\n> Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.\n\n**5. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> Offline REM trained on the DQN replay dataset surpasses strong RL baselines.\n\n**6. [An Optimistic Perspective on Offline Reinforcement Learning](https://openalex.org/W3009584650)**\n\n> We demonstrate that recent off-policy deep RL algorithms, even when trained solely on this fixed dataset, outperform the fully trained DQN agent.\n\n**7. [The Dependence of Effective Planning Horizon on Model Accuracy](https://openalex.org/W2115008305)**\n\n> However, perhaps surprisingly, when the model available to the agent is estimated from data, as will be the case in most real-world problems, the policy found using a shorter planning horizon can actually be better than a policy learned with the true horizon.\n\n**8. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> Demystifying the Curse of Horizon in Offline Reinforcement Learning in Order to Break It Offline reinforcement learning (RL), where we evaluate and learn new policies using existing off-policy data, is crucial in applications where experimentation is challenging and simulation unreliable, such as medicine.\n\n**9. [Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning](https://openalex.org/W2994709386)**\n\n> In “Efficiently Breaking the Curse of Horizon in Off-Policy Evaluation with Double Reinforcement Learning,” Kallus and Uehara set out to understand these limits and when they can be broken.\n\n**10. [Taming the Noise in Reinforcement Learning via Soft Updates](https://openalex.org/W2402108766)**\n\n> Moreover, G-learning enables the natural incorporation of prior domain knowledge, when available.\n\n**11. [Taming the Noise in Reinforcement Learning via Soft Updates](https://openalex.org/W2402108766)**\n\n> The stochastic nature of G-learning also makes it avoid some exploration costs, a property usually attributed only to on-policy algorithms.\n\n**12. [AI, Opacity, and Personal Autonomy](https://openalex.org/W4296638419)**\n\n> Building on a causal account of transparency and opacity as well as recent work on the value of causal explanation, I formulate a moral concern for opaque algorithms that is yet to receive a systematic treatment in the literature: when such algorithms are used in life-changing decisions, they can obstruct us from effectively shaping our lives according to our goals and preferences, thus undermining our autonomy.\n",
+        "grades": [
+          null,
+          null,
+          null
+        ],
+        "claim_review": [
+          {
+            "claim": "“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.”",
+            "cited_evidence": [
+              1
+            ],
+            "supported": null
+          },
+          {
+            "claim": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+            "cited_evidence": [
+              2
+            ],
+            "supported": null
+          }
+        ],
+        "constraint_review": []
+      },
+      {
+        "family": "offline-policy-evaluation",
+        "query_index": 10,
+        "arm": "gnn",
+        "budget": 20,
+        "actual_reads": 20
+      }
+    ]
+  ],
+  [],
+  []
+]

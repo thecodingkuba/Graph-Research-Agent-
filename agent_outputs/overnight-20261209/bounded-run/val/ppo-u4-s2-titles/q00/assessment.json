@@ -1,0 +1,383 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We present three findings across 4 NLP benchmarks: First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.",
+      "reason": "The excerpt directly supports the finding by stating that the mechanism achieves better performance with fewer training examples compared to both finetuning and distillation, which answers the question about reducing inference cost while retaining prediction.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "much fewer labeled/unlabeled training examples",
+          "margin": -0.40459394454956055,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Second, compared to few-shot prompted LLMs, we achieve better performance using substantially smaller model sizes.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Second, compared to few-shot prompted LLMs, we achieve better performance using substantially smaller model sizes.",
+      "reason": "The excerpt directly supports the finding by stating that the model distillation method achieves better performance with smaller model sizes compared to few-shot prompted LLMs, thus reducing inference cost while retaining prediction quality.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "substantially smaller model sizes",
+          "margin": -2.82319974899292,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Moreover, extensive experiments show that DS-FL reduces communication costs up to 99 percent relative to those of the FL benchmark while achieving similar or higher classification accuracy.”",
+      "refs": [
+        18
+      ],
+      "direct": false,
+      "witness": "Moreover, extensive experiments show that DS-FL reduces communication costs up to 99 percent relative to those of the FL benchmark while achieving similar or higher classification accuracy.",
+      "reason": "The excerpt directly supports the finding by stating that extensive experiments have shown DS-FL reduces communication costs by up to 99 percent compared to the FL benchmark, while maintaining or improving classification accuracy.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "DS-FL",
+          "margin": -4.278861999511719,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“GPT-4) with up to 98% cost reduction or improve the accuracy over GPT-4 by 4% with the same cost.”",
+      "refs": [
+        22
+      ],
+      "direct": false,
+      "witness": "\"GPT-4) with up to 98% cost reduction or improve the accuracy over GPT-4 by 4% with the same cost.\"",
+      "reason": "The excerpt directly supports the finding by stating that GPT-4 can have up to 98% cost reduction or an improvement of 4% in accuracy with the same cost.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Knowledge Distillation (KD) is a model-agnostic technique to improve model quality while having a fixed capacity budget.”",
+      "refs": [
+        25
+      ],
+      "direct": false,
+      "witness": "\"Knowledge Distillation (KD) is a model-agnostic technique to improve model quality while having a fixed capacity budget.\"",
+      "reason": "The excerpt directly supports the finding by stating that Knowledge Distillation improves model quality while maintaining a fixed capacity budget, which is relevant to reducing inference cost while retaining prediction quality.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We present three findings across 4 NLP benchmarks: First, compared to both finetuning and distillation, our mechanism achieves better performance with much fewer labeled/unlabeled training examples.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the mechanism achieves better performance with fewer labeled/unlabeled training examples compared to both finetuning and distillation, which is consistent with the claim."
+      },
+      {
+        "text": "“Second, compared to few-shot prompted LLMs, we achieve better performance using substantially smaller model sizes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the model achieves better performance using smaller model sizes compared to few-shot prompted LLMs."
+      },
+      {
+        "text": "“Moreover, extensive experiments show that DS-FL reduces communication costs up to 99 percent relative to those of the FL benchmark while achieving similar or higher classification accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing experimental evidence that DS-FL reduces communication costs up to 99 percent relative to the FL benchmark while maintaining similar or higher classification accuracy."
+      },
+      {
+        "text": "“GPT-4) with up to 98% cost reduction or improve the accuracy over GPT-4 by 4% with the same cost.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that GPT-4 can have up to 98% cost reduction or a 4% improvement in accuracy with the same cost."
+      },
+      {
+        "text": "“Knowledge Distillation (KD) is a model-agnostic technique to improve model quality while having a fixed capacity budget.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that Knowledge Distillation (KD) is a model-agnostic technique to improve model quality while having a fixed capacity budget, which aligns with the claim provided."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Distilled One-Shot Federated Learning with Federated Averaging, measuring reduced communication cost while achieving comparable performance.",
+        "basis": "The proposal draws inspiration from recent work on dataset distillation and distributed one-shot learning, suggesting a connection to the proposed method.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare FedMD: Heterogenous Federated Learning via Model Distillation with Federated Averaging, measuring 20% gain in final test accuracy on average.",
+        "basis": "The excerpt suggests that model distillation can reduce inference cost while retaining prediction quality, which aligns with the proposed experiment's aim to compare two methods and measure their performance.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      9
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Large Language Models and Inference Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Federated Learning and Model Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Model distillation and compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Model Compression and Efficient Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Federated Learning and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Knowledge Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning and Deep Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Natural Language Processing (NLP) and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Model Distillation and Inference Optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Efficient Language Model Inference and Model Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Distillation-Based Semi-Supervised Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Machine Learning and Nanomaterials",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Variational Autoencoders and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Model Distillation and Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Large Language Models and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Knowledge Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Knowledge Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Knowledge Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Model Distillation and Inference Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "model-compression",
+  "query": "How does model distillation reduce inference cost while retaining prediction quality?",
+  "index": 0,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

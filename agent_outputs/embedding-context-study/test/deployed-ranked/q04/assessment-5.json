@@ -1,0 +1,168 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we provide an introduction to the topic of uncertainty in machine learning as well as an overview of attempts so far at handling uncertainty in general and formalizing this distinction in particular.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding states that the paper provides an introduction to uncertainty in machine learning and an overview of attempts to handle uncertainty, but it does not specify how to distinguish uncertainty due to noisy observations from uncertainty about parameters.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“It is often remarked that neural networks fail to increase their uncertainty when predicting on data far from the training distribution.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"It is often remarked that neural networks fail to increase their uncertainty when predicting on data far from the training distribution.\"",
+      "reason": "The excerpt directly supports the finding by stating that neural networks do not increase their uncertainty when predicting on data far from the training distribution, which is relevant to distinguishing uncertainty due to noisy observations from uncertainty's",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This paper investigates this contradiction, identifying two implicit biases that do encourage softmax confidence to correlate with epistemic uncertainty: 1) Approximately optimal decision boundary structure, and 2) Filtering effects of deep networks.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "This paper investigates this contradiction, identifying two implicit biases that do encourage softmax confidence to correlate with epistemic uncertainty: 1) Approximately optimal decision boundary structure, and 2) Filtering effects of deep networks.",
+      "reason": "The excerpt directly supports the finding by identifying two biases that encourage softmax confidence to correlate with epistemic uncertainty, which is the core of the research question.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "implicit biases",
+          "margin": -0.13071560859680176,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we provide an introduction to the topic of uncertainty in machine learning as well as an overview of attempts so far at handling uncertainty in general and formalizing this distinction in particular.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the paper provides an introduction to uncertainty in machine learning and an overview of attempts to handle uncertainty, including formalizing the distinction between aleatoric and epistemic uncertainty."
+      },
+      {
+        "text": "“It is often remarked that neural networks fail to increase their uncertainty when predicting on data far from the training distribution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that neural networks fail to increase their uncertainty when predicting on data far from the training distribution, which is relevant to the question of distinguishing uncertainty due to noisy observations from uncertainty about its parameters."
+      },
+      {
+        "text": "“This paper investigates this contradiction, identifying two implicit biases that do encourage softmax confidence to correlate with epistemic uncertainty: 1) Approximately optimal decision boundary structure, and 2) Filtering effects of deep networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by identifying two implicit biases (1) approximately optimal decision boundary structure and (2) filtering effects of deep networks that encourage softmax confidence to correlate with epistemic uncertainty, which is relevant to the question of how a model can"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Introduce a method to distinguish between model uncertainty and data uncertainty with Current methods, measuring Improved ability to distinguish between model uncertainty and data uncertainty in predictions.",
+        "basis": "The sources provided offer an introduction to the topic of uncertainty in machine learning and the separation of model uncertainty and data uncertainty.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Investigate the role of decision boundary structure and deep network filtering effects with Current understanding, measuring Clarification of the mechanisms behind the correlation between softmax confidence and epistemic uncertainty.",
+        "basis": "The proposed experiment draws on the sources to clarify the mechanisms behind the correlation between softmax confidence and epistemic uncertainty, suggesting a comparison of decision boundary structure and deep network filtering effects with current",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Natural Language Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Model Uncertainty and Predictive Distinguishability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "aleatoric vs epistemic uncertainty in machine learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

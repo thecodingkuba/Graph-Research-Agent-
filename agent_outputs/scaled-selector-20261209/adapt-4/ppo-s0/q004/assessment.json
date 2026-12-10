@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this work, we propose a flexible deep CNN infrastructure, called Hypotheses-CNN-Pooling (HCP), where an arbitrary number of object segment hypotheses are taken as the inputs, then a shared CNN is connected with each hypothesis, and finally the CNN output results from different hypotheses are aggregated with max pooling to produce the ultimate multi-label predictions.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "In this work, we propose a flexible deep CNN infrastructure, called Hypotheses-CNN-Pooling (HCP), where an arbitrary number of object segment hypotheses are taken as the inputs, then a shared CNN is connected with each hypothesis, and finally the CNN output results from different hypotheses are aggregated with max pooling to produce the ultimate multi-label",
+      "reason": "The excerpt directly supports the finding by describing the Hypotheses-CNN-Pooling (HCP) framework, including the input of object segment hypotheses, the shared CNN connected to each hypothesis, and the aggregation of CNN outputs using max pooling to produce a",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "CNN output results from different hypotheses are aggregated with max pooling",
+          "margin": -2.222665786743164,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Further analysis of experimental results demonstrates that the proposed methods not only capture the correlations between labels, but also select the most informative words automatically when predicting different labels.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Further analysis of experimental results demonstrates that the proposed methods not only capture the correlations between labels, but also select the most informative words automatically when predicting different labels.",
+      "reason": "The excerpt directly supports the finding by stating that the proposed methods select the most informative words automatically for different labels.",
+      "source_judge_direct": false,
+      "witness_verified": true,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this work, we propose a flexible deep CNN infrastructure, called Hypotheses-CNN-Pooling (HCP), where an arbitrary number of object segment hypotheses are taken as the inputs, then a shared CNN is connected with each hypothesis, and finally the CNN output results from different hypotheses are aggregated with max pooling to produce the ultimate multi-label predictions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a precise description of the Hypotheses-CNN-Pooling (HCP) framework as proposed in the work, including the use of an arbitrary number of object segment hypotheses, a shared CNN for each hypothesis, and max pooling to aggregate the results."
+      },
+      {
+        "text": "“Further analysis of experimental results demonstrates that the proposed methods not only capture the correlations between labels, but also select the most informative words automatically when predicting different labels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed methods capture correlations between labels and select the most informative words automatically for different labels."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Sequence Generation Model (SGM) with Existing methods, measuring Improved multi-label classification performance by capturing label correlations and selecting informative words automatically.",
+        "basis": "The sources suggest that existing multi-label classification methods ignore label correlations, which aligns with the proposed method's aim to capture these correlations.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare ML-FOREST with Existing methods, measuring Improved multi-label classification performance by exploiting label dependencies and identifying multiple relevant labels hierarchically.",
+        "basis": "The proposal suggests comparing ML-FOREST with existing methods to measure improved multi-label classification performance by exploiting label dependencies and identifying multiple relevant labels hierarchically. The sources provide a rationale for a",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Multi-Label Classification in Image Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sequence Transformation for Multi-Label Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-Label Classification in Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Multi-Label Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-Label Classification in Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sequence Generation for Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-Label Classification in Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-Label Classification in Image Recognition",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Multi-Label Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multi-Label Classification in Image Recognition",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "Sequence  for Multi-Label Classification",
+  "index": 4,
+  "family": "Text and Document Classification Technologies",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "2e2527eadb45157b501aac033a1718429c36505b9036cdda6f2ac9be3c5b677c"
+}

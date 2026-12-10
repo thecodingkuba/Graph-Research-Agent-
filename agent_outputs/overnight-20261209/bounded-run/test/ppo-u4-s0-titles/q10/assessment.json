@@ -1,0 +1,372 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“A DESPOT focuses online planning on a set of randomly sampled scenarios and compactly captures the \"execution\" of all policies under these scenarios.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"A DESPOT focuses online planning on a set of randomly sampled scenarios and compactly captures the \"execution\" of all policies under these scenarios.\"",
+      "reason": "The excerpt directly supports the finding by stating that DESPOT focuses online planning on randomly sampled scenarios and captures the execution of all policies under these scenarios, which aligns with the idea of estimating the value of an untried policy.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Regularization balances the estimated value of a policy under the sampled scenarios and the policy size, thus avoiding overfitting.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"Regularization balances the estimated value of a policy under the sampled scenarios and the policy size, thus avoiding overfitting.\"",
+      "reason": "The excerpt directly supports the finding by explaining how regularization helps in balancing the estimated value of a policy with its size, thereby preventing overfitting. This directly answers the question of how to estimate the value of an untried policy by",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“A partial explanation may be that $Q$-learning methods are secretly implementing policy gradient updates: we show that there is a precise equivalence between $Q$-learning and policy gradient methods in the setting of entropy-regularized reinforcement learning, that \"soft\" (entropy-regularized) $Q$-learning is exactly equivalent to a policy gradient method.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"soft\" (entropy-regularized) $Q$-learning is exactly equivalent to a policy gradient method.",
+      "reason": "\"soft\" (entropy-regularized) $Q$-learning is shown to be equivalent to a policy gradient method, which allows for estimating the value of an untried policy without deploying it.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "policy gradient updates",
+          "margin": -5.811715126037598,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Assuming access to exact policy evaluation, the authors demonstrate that the algorithm converges linearly at an astonishing rate that is independent of the dimension of the state-action space.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"Assuming access to exact policy evaluation, the authors demonstrate that the algorithm converges linearly at an astonishing rate that is independent of the dimension of the state-action space.\"",
+      "reason": "The excerpt directly supports the finding by stating that the algorithm converges linearly and that this rate is independent of the state-action space dimension, which is relevant to estimating the value of an untried policy without deploying it.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Moreover, the algorithm is provably stable vis-à-vis inexactness of policy evaluation.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "\"Moreover, the algorithm is provably stable vis-à-vis inexactness of policy evaluation.\"",
+      "reason": "The excerpt directly supports the finding by stating that the algorithm is stable despite inexactness in policy evaluation, which is relevant to estimating the value of an untried policy without deploying it.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“A DESPOT focuses online planning on a set of randomly sampled scenarios and compactly captures the \"execution\" of all policies under these scenarios.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a DESPOT focuses online planning on randomly sampled scenarios and compactly captures the execution of all policies under these scenarios, which aligns with the idea of estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“Regularization balances the estimated value of a policy under the sampled scenarios and the policy size, thus avoiding overfitting.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by explaining how regularization balances the estimated value of a policy under sampled scenarios and the policy size, thereby avoiding overfitting. This directly addresses the question of estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“A partial explanation may be that $Q$-learning methods are secretly implementing policy gradient updates: we show that there is a precise equivalence between $Q$-learning and policy gradient methods in the setting of entropy-regularized reinforcement learning, that \"soft\" (entropy-regularized) $Q$-learning is exactly equivalent to a policy gradient method.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that there is a precise equivalence between $Q$-learning and policy gradient methods in the setting of entropy-regularized reinforcement learning, which is equivalent to saying that soft $Q$-learning is exactly equivalent to a policy gradient method."
+      },
+      {
+        "text": "“Assuming access to exact policy evaluation, the authors demonstrate that the algorithm converges linearly at an astonishing rate that is independent of the dimension of the state-action space.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by demonstrating that the algorithm converges linearly at an astonishing rate that is independent of the dimension of the state-action space, which is relevant to estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“Moreover, the algorithm is provably stable vis-à-vis inexactness of policy evaluation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the algorithm is provably stable in the face of inexactness of policy evaluation, which is relevant to estimating the value of an untried policy without deploying it."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare DESPOT with other policy planning methods, measuring improved online planning efficiency and regularization effectiveness.",
+        "basis": "The excerpt suggests that DESPOT focuses on a set of randomly sampled scenarios and compactly captures the execution of all policies under these scenarios, which aligns with the proposed experiment of comparing DESPOT with other methods for online, ",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Natural Policy Gradient Methods with Entropy Regularization with non-regularized methods, measuring faster global convergence and stability.",
+        "basis": "The excerpt suggests that the logged decisions can estimate the value of an untried policy by comparing different methods, which aligns with the proposed experiment's aim to compare Natural Policy Gradient Methods with and without entropy regularzait",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      11,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy evaluation and decision-making",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Policy Optimization and Decision Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Policy Evaluation and Decision Making",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "policy optimization and reinforcement learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy optimization and decision value estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy optimization and decision value estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Policy Optimization and Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy optimization and decision value estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Policy Gradient Methods in Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy feedback in off-policy reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy feedback in off-policy reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "High-Dimensional Continuous Control",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Policy Evaluation and Decision Making",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Planning and Decision Making in Dynamic Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Policy Evaluation and Decision Making",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Reinforcement Learning (RL) and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy feedback in off-policy reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Policy Optimization and Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy feedback in off-policy reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Policy Evaluation and Decision Making",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Policy Optimization and Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy feedback in off-policy reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Decision Making and Value Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy feedback in off-policy reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Machine Learning and Decision Making",
+          "plausible": false
+        },
+        "search": {
+          "topic": "policy feedback in off-policy reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Reinforcement Learning and Decision Making",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Policy Evaluation and Decision Making",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Monte Carlo Tree Search and Value Estimation in Decision Making",
+          "plausible": true
+        },
+        "search": {
+          "topic": "policy feedback in off-policy reinforcement learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "offline-policy-evaluation",
+  "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+  "index": 10,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}

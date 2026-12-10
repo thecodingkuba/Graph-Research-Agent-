@@ -1,0 +1,370 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“So, it should be helpful to represent molecular graphs by fragments that contain functional groups for molecular property prediction.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt discusses representing molecular graphs using fragments that contain functional groups for molecular property prediction. It does not specifically mention mechanisms for selecting or coarsening nodes or how these fragments are used to predict whole",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Furthermore, our case studies show that when the fragments used to represent the molecule graphs contain functional groups, the model can make better predictions.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Furthermore, our case studies show that when the fragments used to represent the molecule graphs contain functional groups, the model can make better predictions.",
+      "reason": "The excerpt directly supports the finding by demonstrating that the presence of functional groups in the fragments used to represent molecule graphs improves the model's predictions.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "fragments",
+          "margin": -6.642477035522461,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Equivariant Graph Neural Networks (GNNs) can simultaneously leverage the geometric and relational detail of the problem domain and are known to learn expressive representations through the propagation of information between nodes leveraging higher-order representations to faithfully express the geometry of the data, such as directionality in their intermediate layers.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Equivariant Graph Neural Networks (GNNs) can simultaneously leverage the geometric and relational detail of the problem domain and are known to learn expressive representations through the propagation of information between nodes leveraging higher-order representations to faithfully express the geometry of the data, such as directionality in their intermedi",
+      "reason": "The excerpt directly supports the finding by explaining how GNNs learn through the propagation of information between nodes, which inherently involves selecting or coarsening nodes to express the geometry of the data, including directionality in their layers.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“FedPNScan preferentially select nodes that propel faster model convergence.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"FedPNScan preferentially select nodes that propel faster model convergence.\"",
+      "reason": "The excerpt directly supports the finding by stating that FedPNScan selects nodes that lead to faster model convergence, which is a mechanism for selecting nodes that could be related to the selection or coarsening of nodes before predicting a whole-graph.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The convergence rate improvement ofFedPNSover the commonly adopted Federated Averaging (FedAvg) algorithm is analyzed theoretically.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"The convergence rate improvement ofFedPNSover the commonly adopted Federated Averaging (FedAvg) algorithm is analyzed theoretically.\"",
+      "reason": "The excerpt directly supports the finding by stating that the convergence rate of FedPNS is improved over FedAvg, which implies mechanisms that select or coarsen nodes to achieve this improvement.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“So, it should be helpful to represent molecular graphs by fragments that contain functional groups for molecular property prediction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by suggesting that representing molecular graphs using fragments containing functional groups is beneficial for molecular property prediction."
+      },
+      {
+        "text": "“Furthermore, our case studies show that when the fragments used to represent the molecule graphs contain functional groups, the model can make better predictions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing an example where the presence of functional groups in the fragments used to represent molecule graphs leads to better predictions."
+      },
+      {
+        "text": "“Equivariant Graph Neural Networks (GNNs) can simultaneously leverage the geometric and relational detail of the problem domain and are known to learn expressive representations through the propagation of information between nodes leveraging higher-order representations to faithfully express the geometry of the data, such as directionality in their intermediate layers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by describing how Equivariant Graph Neural Networks (GNNs) learn expressive representations through the propagation of information between nodes, which is consistent with the idea of selecting or coarsening nodes to predict a whole-graph property."
+      },
+      {
+        "text": "“FedPNScan preferentially select nodes that propel faster model convergence.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that FedPNScan preferentially selects nodes that lead to faster model convergence, which aligns with the claim that it preferentially selects nodes that propel faster model convergence."
+      },
+      {
+        "text": "“The convergence rate improvement ofFedPNSover the commonly adopted Federated Averaging (FedAvg) algorithm is analyzed theoretically.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a theoretical analysis of the convergence rate improvement of FedPNS over FedAvg, which is relevant to the question about mechanisms selecting or coarsening nodes in federated learning."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare FedPNScan with Federated Averaging (FedAvg), measuring faster model convergence.",
+        "basis": "The excerpt suggests that FedPNScan preferentially selects nodes that lead to faster model convergence, which aligns with the proposed experiment's idea of comparing FedPNScan with Federated Averaging (FedAvg) to measure convergence speed.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare FraGAT with other graph attention models, measuring better predictions.",
+        "basis": "The excerpt suggests that representing molecular graphs by fragments containing functional groups can lead to better predictions, which aligns with the proposed method of comparing FraGAT with other graph attention models to measure better prediction",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12,
+      15,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph representation learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening in graph property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Theory and Machine Learning in Chemistry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Molecular Graphs and Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Theory and Machine Learning in Molecular Biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening in graph property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Molecular Property Prediction and Node Selection Mechanisms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening in molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening in molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Neural Networks and Node Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening in molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Molecular Property Prediction and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "node selection and coarsening in molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Molecular Property Prediction and Multi-Modal Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Molecular Representation Learning and Graph Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Federated Learning and Graph Properties",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Neural Networks in Chemistry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Molecular Graphs and Drug Property Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Property Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Molecule Property Prediction",
+          "plausible": false
+        },
+        "search": {
+          "topic": "molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "molecular property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Neural Networks and Node Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "molecular property prediction",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which mechanisms select or coarsen nodes before predicting a whole-graph property?",
+  "index": 5,
+  "family": "graph-pooling",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "73653aa1ced96b04d4b8ea67d0608b387489ec44da69bad3e1fac126db6de569"
+}

@@ -1,0 +1,214 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we use deep learning to detect physical-layer attributes for the identification of cognitive radio devices, and demonstrate the performance of our method on a set of IEEE 802.15.4 devices.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we use deep learning to detect physical-layer attributes for the identification of cognitive radio devices, and demonstrate the performance of our method on a set of IEEE 802.15.4 devices.\"",
+      "reason": "The excerpt directly supports the finding by stating that the paper uses deep learning to detect physical-layer attributes for identifying cognitive radio devices, and specifically mentions IEEE 802.15.4 devices.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Firstly, the instantaneous carrier frequency offset (CFO) is found to drift, which could result in misclassification and significantly compromise the stability of the deep learning-based RFFI system.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "Firstly, the instantaneous carrier frequency offset (CFO) is found to drift, which could result in misclassification and significantly compromise the stability of the deep learning-based RFFI system.",
+      "reason": "The excerpt directly supports the finding by stating that the CFO drifts, leading to misclassification and compromising the stability of the deep learning-based RFFI system.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "RFFI system",
+          "margin": -14.734408378601074,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The spectrogram-CNN model is found to be optimal for classifying LoRa devices which can reach an accuracy of 96.40% with the least complexity and training time.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"The spectrogram-CNN model is found to be optimal for classifying LoRa devices which can reach an accuracy of 96.40% with the least complexity and training time.\"",
+      "reason": "This excerpt directly supports the finding by stating that the spectrogram-CNN model achieves an accuracy of 96.40% for classifying LoRa devices, which matches the claim in the research question.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“First, we show how hardware-specific imperfections are learned by the CNN framework.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"First, we show how hardware-specific imperfections are learned by the CNN framework.\"",
+      "reason": "The excerpt directly supports the finding by stating that hardware-specific imperfections are learned by the CNN framework.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Then, we extensively evaluate the performance of ORACLE on several first-of-its-kind large-scale datasets of WiFi-transmissions collected “in the wild”, as well as a dataset of nominally-identical (i.e., equal baseband signals) WiFi devices, reaching 80-90% accuracy is many cases with the error gap arising due to channel-induced effects.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"reaching 80-90% accuracy is many cases\".",
+      "reason": "The excerpt directly supports the finding by stating that ORACLE reaches 80-90% accuracy on many cases of the datasets evaluated.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we use deep learning to detect physical-layer attributes for the identification of cognitive radio devices, and demonstrate the performance of our method on a set of IEEE 802.15.4 devices.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper uses deep learning to detect physical-layer attributes for the identification of cognitive radio devices and demonstrates the method on IEEE 802.15.4 devices, which matches the claim."
+      },
+      {
+        "text": "“Firstly, the instantaneous carrier frequency offset (CFO) is found to drift, which could result in misclassification and significantly compromise the stability of the deep learning-based RFFI system.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the instantaneous carrier frequency offset (CFO) drifts, leading to misclassification and compromising the stability of the deep learning-based RFFI system."
+      },
+      {
+        "text": "“The spectrogram-CNN model is found to be optimal for classifying LoRa devices which can reach an accuracy of 96.40% with the least complexity and training time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the spectrogram-CNN model is optimal for classifying LoRa devices and achieving an accuracy of 96.40% with the least complexity and training time."
+      },
+      {
+        "text": "“First, we show how hardware-specific imperfections are learned by the CNN framework.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that hardware-specific imperfections are learned by the CNN framework, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“Then, we extensively evaluate the performance of ORACLE on several first-of-its-kind large-scale datasets of WiFi-transmissions collected “in the wild”, as well as a dataset of nominally-identical (i.e., equal baseband signals) WiFi devices, reaching 80-90% accuracy is many cases with the error gap arising due to channel-induced effects.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing evidence of ORACLE's performance on datasets of WiFi transmissions and nominally-identical WiFi devices, achieving 80-90% accuracy with error gaps due to channel-induced effects."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Deep learning model with No deep learning model, measuring Accuracy of fingerprinting.",
+        "basis": "The sources provide a basis for the proposed experiment, as they discuss the use of deep learning for detecting physical-layer attributes and fingerprinting cognitive radio devices.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Spectrogram-CNN model with Other models, measuring Accuracy of LoRa device classification.",
+        "basis": "The spectrogram-CNN model is found to be optimal for classifying LoRa devices which can reach an accuracy of 96.40% with the least complexity and training time.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deep Learning for RF Device Fingerprinting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and fingerprinting of RF devices",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Deep Learning and RF Fingerprinting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and cognitive radio fingerprinting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Radio Frequency Fingerprint Identification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and fingerprinting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Radio Fingerprinting and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "RF fingerprinting and carrier frequency offset",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Deep Learning and Molecular Fingerprinting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "RF fingerprinting and carrier frequency offset",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "RF fingerprinting and device classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "RF fingerprinting and carrier frequency offset",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "deep learning rf device specific fingerprinting",
+  "index": 11,
+  "family": "Wireless Signal Modulation Classification",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "b97993079ab9c11a1199723dda83a871d67f39f780a84a135006e92db3194e0c"
+}

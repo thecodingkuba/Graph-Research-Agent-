@@ -1,0 +1,402 @@
+{
+  "counts": {
+    "graph-u6": {
+      "reviewed": 10,
+      "published": 1,
+      "automated_pass": 1,
+      "direct": 2,
+      "published_direct": 0,
+      "withheld_direct": 2,
+      "passed_but_first_finding_not_direct": 1
+    },
+    "prior": {
+      "reviewed": 10,
+      "published": 1,
+      "automated_pass": 1,
+      "direct": 1,
+      "published_direct": 0,
+      "withheld_direct": 1,
+      "passed_but_first_finding_not_direct": 1
+    },
+    "ranked": {
+      "reviewed": 10,
+      "published": 3,
+      "automated_pass": 3,
+      "direct": 3,
+      "published_direct": 1,
+      "withheld_direct": 2,
+      "passed_but_first_finding_not_direct": 2
+    },
+    "supervised": {
+      "reviewed": 10,
+      "published": 3,
+      "automated_pass": 3,
+      "direct": 5,
+      "published_direct": 2,
+      "withheld_direct": 3,
+      "passed_but_first_finding_not_direct": 1
+    }
+  },
+  "cases": [
+    {
+      "id": "00A",
+      "arm": "graph-u6",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/graph-u6-s0/q000",
+      "grade": "background",
+      "note": "The path finds RPTQ on read three. The first finding gives a bit width and leaves the outlier treatment unspecified."
+    },
+    {
+      "id": "00B",
+      "arm": "prior",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/prior-s0/q000",
+      "grade": "background",
+      "note": "The first four reads include RPTQ. The cited sentence reports eight-bit performance without giving a mechanism for large activations."
+    },
+    {
+      "id": "00C",
+      "arm": "ranked",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/ranked-s0/q000",
+      "grade": "background",
+      "note": "The path detours through bacterial signaling. The finding describes training-time activation quantization, outside the post-training setting."
+    },
+    {
+      "id": "00D",
+      "arm": "supervised",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/supervised-s0/q000",
+      "grade": "direct",
+      "note": "RPTQ and the massive-activations paper are the first two reads. The source gives channel reordering and cluster quantization as the remedy for range differences."
+    },
+    {
+      "id": "02A",
+      "arm": "prior",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/prior-s0/q002",
+      "grade": "background",
+      "note": "FlowNet and Flow Fields are plausible reads. The finding gives overall estimation error and says nothing specific about motion boundaries."
+    },
+    {
+      "id": "02B",
+      "arm": "ranked",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/ranked-s0/q002",
+      "grade": "partial",
+      "note": "All four opening titles concern motion or flow. The source describes occlusion-aware bidirectional matching but gives no explicit boundary-retention mechanism."
+    },
+    {
+      "id": "02C",
+      "arm": "supervised",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/supervised-s0/q002",
+      "grade": "direct",
+      "note": "The fourth paper explains feature-driven local convolutional regularization for vague flow boundaries. The preceding video-denoising detour is peripheral."
+    },
+    {
+      "id": "02D",
+      "arm": "graph-u6",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/graph-u6-s0/q002",
+      "grade": "background",
+      "note": "The first four papers are relevant and include a regularization paper. The selected sentence only counts model parameters."
+    },
+    {
+      "id": "04A",
+      "arm": "prior",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/prior-s0/q004",
+      "grade": "partial",
+      "note": "The first source is well chosen, followed by drift into other tasks. The finding states the compression objective without explaining how to select an instance-specific connected subgraph."
+    },
+    {
+      "id": "04B",
+      "arm": "supervised",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/supervised-s0/q004",
+      "grade": "partial",
+      "note": "The list reaches a subgraph bottleneck and GNNExplainer. The quoted objective identifies predictive compression but leaves the selection procedure unspecified."
+    },
+    {
+      "id": "04C",
+      "arm": "ranked",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/ranked-s0/q004",
+      "grade": "direct",
+      "note": "The first reads are generic or from another task. The eventually cited GNNExplainer sentence identifies instance-specific subgraph and feature selection, although connectivity is unverified."
+    },
+    {
+      "id": "04D",
+      "arm": "graph-u6",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/graph-u6-s0/q004",
+      "grade": "direct",
+      "note": "The path stays mostly in graph prediction. The GNNExplainer finding identifies compact subgraph and feature selection per instance, with connectivity unverified."
+    },
+    {
+      "id": "06A",
+      "arm": "supervised",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/supervised-s0/q006",
+      "grade": "background",
+      "note": "The survey and adaptive-temperature paper are appropriate. The cited sentence lists a survey's scope without naming a post-hoc method."
+    },
+    {
+      "id": "06B",
+      "arm": "graph-u6",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/graph-u6-s0/q006",
+      "grade": "background",
+      "note": "The opening includes adaptive temperature scaling. The eventual finding describes topics covered by a survey."
+    },
+    {
+      "id": "06C",
+      "arm": "prior",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/prior-s0/q006",
+      "grade": "direct",
+      "note": "The second paper gives a concrete answer. The excerpt names beta and logistic calibration and compares them, although it does not describe fitting on validation data."
+    },
+    {
+      "id": "06D",
+      "arm": "ranked",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/ranked-s0/q006",
+      "grade": "off-topic",
+      "note": "Early reads range from OOD detection to organ segmentation. The finding concerns pruning erroneous labels rather than calibrating predicted probabilities."
+    },
+    {
+      "id": "08A",
+      "arm": "prior",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/prior-s0/q008",
+      "grade": "off-topic",
+      "note": "Two early papers concern recognition and one concerns disambiguation. The finding about scarce annotations never addresses linking identical names."
+    },
+    {
+      "id": "08B",
+      "arm": "supervised",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/supervised-s0/q008",
+      "grade": "direct",
+      "note": "Several opening reads concern named-entity recognition. The later source explains how mention-name similarity and joint knowledge-graph evidence disambiguate candidates."
+    },
+    {
+      "id": "08C",
+      "arm": "graph-u6",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/graph-u6-s0/q008",
+      "grade": "direct",
+      "note": "The path reaches the disambiguation paper at read four. The finding identifies lexical matching plus graph coherence across mentions."
+    },
+    {
+      "id": "08D",
+      "arm": "ranked",
+      "published": true,
+      "automated_pass": true,
+      "directory": "test/ranked-s0/q008",
+      "grade": "partial",
+      "note": "The early list includes two relevant disambiguation papers. The cited survey names context encoding and ranking but gives no specific rule for resolving ambiguity."
+    },
+    {
+      "id": "10A",
+      "arm": "ranked",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/ranked-s0/q010",
+      "grade": "background",
+      "note": "The route follows generic uses of ranking, including gene-expression analysis. The finding concerns hard negatives in multimodal embeddings without a top-weighted loss."
+    },
+    {
+      "id": "10B",
+      "arm": "supervised",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/supervised-s0/q010",
+      "grade": "off-topic",
+      "note": "The first reads involve gene ranks and generic differentiable sorting. Segmentation metric rankings do not address errors at the top of a search list."
+    },
+    {
+      "id": "10C",
+      "arm": "prior",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/prior-s0/q010",
+      "grade": "off-topic",
+      "note": "The route includes an image-segmentation loss. The finding compares segmentation metrics, outside search ranking."
+    },
+    {
+      "id": "10D",
+      "arm": "graph-u6",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/graph-u6-s0/q010",
+      "grade": "off-topic",
+      "note": "The route includes gene rankings and differentiable sorting. The finding evaluates a person-reidentification triplet loss without position weights."
+    },
+    {
+      "id": "12A",
+      "arm": "graph-u6",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/graph-u6-s0/q012",
+      "grade": "background",
+      "note": "The first four titles are on odometry or drift. The cited visual-tracking mechanism contains no revisiting or loop-closure step."
+    },
+    {
+      "id": "12B",
+      "arm": "supervised",
+      "published": true,
+      "automated_pass": true,
+      "directory": "test/supervised-s0/q012",
+      "grade": "direct",
+      "note": "Most early reads cover visual or multisensor odometry. A later source explicitly links map reuse on revisits to reduced drift."
+    },
+    {
+      "id": "12C",
+      "arm": "ranked",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/ranked-s0/q012",
+      "grade": "direct",
+      "note": "The opening moves from lidar-inertial to stereo SLAM. The source explains a loop-closure procedure using a bag of point and line features."
+    },
+    {
+      "id": "12D",
+      "arm": "prior",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/prior-s0/q012",
+      "grade": "background",
+      "note": "Event-camera datasets occupy two early reads. The cited tracking and triangulation mechanism omits revisits and drift correction."
+    },
+    {
+      "id": "14A",
+      "arm": "graph-u6",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/graph-u6-s0/q014",
+      "grade": "partial",
+      "note": "The route stays on channel pruning. The excerpt gives the small-norm assumption but leaves its validity and preservation of accuracy open."
+    },
+    {
+      "id": "14B",
+      "arm": "supervised",
+      "published": true,
+      "automated_pass": true,
+      "directory": "test/supervised-s0/q014",
+      "grade": "direct",
+      "note": "All four opening titles address pruning. The cited paper gives a concrete constant-output criterion and explains bias adjustment and fine-tuning."
+    },
+    {
+      "id": "14C",
+      "arm": "prior",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/prior-s0/q014",
+      "grade": "background",
+      "note": "The navigation stays on channel pruning, but the selected sentence restates the aim of reducing cost while maintaining performance."
+    },
+    {
+      "id": "14D",
+      "arm": "ranked",
+      "published": true,
+      "automated_pass": true,
+      "directory": "test/ranked-s0/q014",
+      "grade": "direct",
+      "note": "The path connects channel-count architecture search with structured pruning. The source gives the constant-channel criterion and compensation after removal."
+    },
+    {
+      "id": "16A",
+      "arm": "supervised",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/supervised-s0/q016",
+      "grade": "off-topic",
+      "note": "The route moves between activity recognition, fairness and Atari. The quote concerns transferring activity classifiers, with no item ranking for a new recommender user."
+    },
+    {
+      "id": "16B",
+      "arm": "ranked",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/ranked-s0/q016",
+      "grade": "off-topic",
+      "note": "The path opens a protein-interaction paper and a privacy survey. The eventual fairness taxonomy does not explain cold-start personalization."
+    },
+    {
+      "id": "16C",
+      "arm": "graph-u6",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/graph-u6-s0/q016",
+      "grade": "off-topic",
+      "note": "The opening jumps between unrelated literatures before reaching activity recognition. The quote concerns recognizing activities, outside recommender item ranking."
+    },
+    {
+      "id": "16D",
+      "arm": "prior",
+      "published": false,
+      "automated_pass": false,
+      "directory": "test/prior-s0/q016",
+      "grade": "background",
+      "note": "Two early titles concern recommendation, interspersed with unrelated personalization. Training a local user-item GNN does not address learning from few interactions."
+    },
+    {
+      "id": "18A",
+      "arm": "ranked",
+      "published": true,
+      "automated_pass": true,
+      "directory": "test/ranked-s0/q018",
+      "grade": "background",
+      "note": "The time-series imputation paper is followed by single-cell methods. The cited diffusion model captures dependencies but gives no mechanism for conditioning on both sides of a gap."
+    },
+    {
+      "id": "18B",
+      "arm": "graph-u6",
+      "published": true,
+      "automated_pass": true,
+      "directory": "test/graph-u6-s0/q018",
+      "grade": "background",
+      "note": "The path starts on time series and turns to single-cell data. The finding names diffusion imputation but leaves the direction of temporal conditioning unspecified."
+    },
+    {
+      "id": "18C",
+      "arm": "supervised",
+      "published": true,
+      "automated_pass": true,
+      "directory": "test/supervised-s0/q018",
+      "grade": "off-topic",
+      "note": "The first four concentrate on anomaly detection. The cited method combines different omics sources instead of earlier and later timestamps."
+    },
+    {
+      "id": "18D",
+      "arm": "prior",
+      "published": true,
+      "automated_pass": true,
+      "directory": "test/prior-s0/q018",
+      "grade": "off-topic",
+      "note": "Early papers focus on anomaly detection. The finding explains cross-omics imputation and supplies no earlier or later temporal observations."
+    }
+  ]
+}

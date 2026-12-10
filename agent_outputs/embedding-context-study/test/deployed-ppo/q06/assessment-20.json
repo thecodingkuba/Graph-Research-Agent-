@@ -1,0 +1,391 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.65,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed solution is fully graph-based and does not require additional search structures, which trades off search accuracy for query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.\"",
+      "reason": "The excerpt directly supports the finding by stating that starting the search from the upper layer and utilizing scale separation improves performance and allows logarithmic complexity scaling, which is a key aspect of trade-off between search accuracy and the",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.\"",
+      "reason": "The excerpt directly supports the finding by stating that NSG has superior performance in the E-commerce scenario of Taobao, which is a high-dimensional embedding scenario, and has been integrated into a large-scale search engine.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.\"",
+      "reason": "The excerpt directly supports the finding by stating that the paper conducts a comprehensive evaluation of various methods for approximate nearest neighbor search, which aligns with the finding about experimental evaluation.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.",
+      "reason": "The excerpt directly supports the finding by stating that the new method achieves both high query efficiency and high recall, which trade off search accuracy for query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "high query efficiency and high recall",
+          "margin": -8.116362571716309,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed solution is fully graph-based, without any need for additional search structures (typically used at the coarse search stage of the most proximity graph techniques).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed solution is fully graph-based and does not require additional search structures, which is relevant to the question about trade-offs in high-dimensional embeddings."
+      },
+      {
+        "text": "“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that starting the search from the upper layer and utilizing scale separation improves performance compared to NSW and allows for logarithmic complexity scaling."
+      },
+      {
+        "text": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing evidence of NSG's superior performance in the E-commercial scenario of Taobao, which is relevant to the question of how approximate nearest-neighbor indexes trade search accuracy for query time in high-dimensional embeddings."
+      },
+      {
+        "text": "“In this paper, we conduct a comprehensive experimental evaluation of many state-of-the-art methods for approximate nearest neighbor search.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the paper conducts a comprehensive experimental evaluation of state-of-the-art methods for approximate nearest neighbor search, which aligns with the claim."
+      },
+      {
+        "text": "“Furthermore, we propose a new method that achieves both high query efficiency and high recall empirically on majority of the datasets under a wide range of settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the new method achieves both high query efficiency and high recall on majority of the datasets under various settings, which is what the claim asserts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Query-aware locality-sensitive hashing for approximate nearest neighbor search with Query-aware bucket partition, measuring Query performance improvement.",
+        "basis": "The proposal suggests comparing two methods (Query-aware locality-sensitive hashing and Query-aware bucket partition) for approximate nearest neighbor search. The sources provide theoretical support for the proposed method, indicating that QALSH (a.k",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Fast approximate nearest neighbor search with the navigating spreading-out graph with NSG, measuring Superior performance in E-commercial scenario.",
+        "basis": "The proposal draws on the NSG (navigating spreading-out graph) method, which has been shown to perform well in high-dimensional embeddings, particularly in the E-commerce scenario of Taobao. This suggests that the proposed experiment has a recognized",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      4,
+      5,
+      6,
+      14,
+      15,
+      16
+    ],
+    "drifting_searches": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search Algorithms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search and High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Learning to Hash",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Self-Learning Gene Expression Programming",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "High-Dimensional Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Fast approximate nearest neighbor search in high-dimensional embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search on High Dimensional Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Locality-sensitive hashing and nearest neighbor search in high-dimensional spaces",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Nearest neighbor search on embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph-based Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Search and Graphs",
+          "plausible": false
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

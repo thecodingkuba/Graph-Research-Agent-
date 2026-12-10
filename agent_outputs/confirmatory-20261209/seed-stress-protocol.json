@@ -1,0 +1,5 @@
+{
+  "declared_unix": 1796869480.144139,
+  "design": "Post-primary sensitivity to training randomness. Fit 12 new independent heads from random initialization for seeds 3..14, in addition to the three published primary seeds. Each head receives the same six epochs on the previous 34,208 ten-paper training slates, same 8-epoch supervised graph adaptation, same 12-epoch PPO phase and native-only validation rules. The fixed cross-encoder, graph encoder and training datasets are held constant. Finish all seeds regardless of intermediate results. No new model chosen for deployment, no held-out tuning.",
+  "estimand": "Compute the within-seed PPO minus supervised Hit@8 difference on the frozen 524 LitSearch queries, weighting 476 source groups equally. Report all 15 seed differences and the two-way 95% percentile interval from 20,000 independent paired resamples over training seeds and source groups. This sensitivity panel reuses the LitSearch questions and is not a new benchmark."
+}

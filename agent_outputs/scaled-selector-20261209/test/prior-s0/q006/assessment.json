@@ -1,0 +1,350 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Extensive experiments show that beta calibration is superior to logistic calibration for a wide range of classifiers: Naive Bayes, Adaboost, random forest, logistic regression, support vector machine and multi-layer perceptron.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Extensive experiments show that beta calibration is superior to logistic calibration for a wide range of classifiers: Naive Bayes, Adaboost, random forest, logistic regression, support vector machine and multi-layer perceptron.\"",
+      "reason": "The excerpt directly supports the finding by stating that extensive experiments have shown beta calibration to be superior to logistic calibration for various classifiers.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“If the original classifier is already calibrated, then beta calibration learns a function close to the identity.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"If the original classifier is already calibrated, then beta calibration learns a function close to the identity.\"",
+      "reason": "This excerpt directly supports the finding by stating that if the original classifier is already calibrated, beta calibration results in a function that is close to the identity function, which implies post-processing methods calibrating a classifier's output.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Additionally, we address the problem of calibrating out-of-distribution detectors, where we demonstrate that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"Additionally, we address the problem of calibrating out-of-distribution detectors, where we demonstrate that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples.\"",
+      "reason": "The excerpt directly mentions addressing the problem of calibrating out-of-distribution detectors and provides a method for using misclassified in-distribution examples as a proxy for out-of-distribution examples.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we study the post-hoc calibration of modern neural networks, a problem that has drawn a lot of attention in recent years.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we study the post-hoc calibration of modern neural networks, a problem that has drawn a lot of attention in recent years.\"",
+      "reason": "The excerpt mentions studying the post-hoc calibration of modern neural networks, which aligns with the finding about post-processing methods calibrating a classifier's confidence. However, it does not specify which post-processing methods are used.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Extensive experiments show that beta calibration is superior to logistic calibration for a wide range of classifiers: Naive Bayes, Adaboost, random forest, logistic regression, support vector machine and multi-layer perceptron.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that extensive experiments show beta calibration is superior to logistic calibration for various classifiers, which matches the claim."
+      },
+      {
+        "text": "“If the original classifier is already calibrated, then beta calibration learns a function close to the identity.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that if the original classifier is already calibrated, beta calibration learns a function close to the identity, which is equivalent to saying the post-processing method calibrates the classifier's confidence."
+      },
+      {
+        "text": "“Additionally, we address the problem of calibrating out-of-distribution detectors, where we demonstrate that misclassified in-distribution examples can be used as a proxy for out-of-distribution examples.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of misclassified in-distribution examples as a proxy for out-of-distribution examples, which is relevant to calibrating a classifier's confidence."
+      },
+      {
+        "text": "“In this paper, we study the post-hoc calibration of modern neural networks, a problem that has drawn a lot of attention in recent years.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the paper studies the post-hoc calibration of modern neural networks, which aligns with the claim about the problem drawing attention in recent years."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare beta calibration with logistic calibration, measuring superior performance across various classifiers including Naive Bayes, Adaboost, random forest, logistic regression, support vector machine,.",
+        "basis": "The sources provide evidence that beta calibration is superior to logistic calibration for various classifiers, including Naive Bayes, Adaboost, random forest, logistic regression, support vector machine, and multi-layer perceptron. This suggests a '",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Adaptive Temperature Scaling with prior works, measuring improves inference procedures and demonstrates effectiveness on various image datasets.",
+        "basis": "The proposal suggests comparing Adaptive Temperature Scaling with prior works, which aligns with the sources mentioning post-hoc calibration of neural networks. However, the sources do not explicitly mention Adaptive Temperature Scaling or provide a ",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      12,
+      14,
+      20
+    ],
+    "drifting_searches": [
+      9,
+      10
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Classifier Calibration and Post-Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "classifier calibration and validation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Calibration of binary classifiers",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Forgery Detection and Post-Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Medical Image Segmentation and Confidence Calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Deep Learning and Confidence Calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Neural Networks and Out-of-Distribution Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Calibration and Confidence Calibration in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": false
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Adaptive temperature scaling and deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": false
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "confidence calibration in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Calibrated One-Class Classification for Unsupervised Time Series Anomaly Detection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "confidence calibration in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Neural Networks and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "confidence calibration in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Semi-supervised Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "confidence calibration in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Measuring Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "confidence calibration in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Neural Networks and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Machine Learning and Bias Mitigation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "genomics and bioinformatics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Photo Post-Processing and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-processing methods for confidence calibration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Machine Learning and Classification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "post-processing methods for confidence calibration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which post-processing methods calibrate a classifier's confidence using labeled validation examples?",
+  "index": 6,
+  "family": "probabilistic-calibration",
+  "seed": 0,
+  "arm": "prior",
+  "checkpoint_sha256": "03db6b0b2bfa790ffa741f743d4de8b103815651dab817d80d17f72568a80f55"
+}

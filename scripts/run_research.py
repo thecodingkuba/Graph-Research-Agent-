@@ -40,6 +40,15 @@ def load_corpus(args, method):
 
 def load_selector(path):
     bundle = torch.load(path, map_location="cpu", weights_only=True)
+    from src.research.search_selector import SCHEMA, from_bundle
+
+    if bundle["schema"] == SCHEMA:
+        return from_bundle(bundle)
+    from src.research.policy import PaperGraphSelector
+    if bundle["schema"] == PaperGraphSelector.schema:
+        model = PaperGraphSelector(bundle["graph_dim"]).eval()
+        model.load_state_dict(bundle["model"])
+        return model
     if bundle["schema"] != "paper-selector-v1":
         raise ValueError("Unrecognized PPO checkpoint")
     model = Selector().eval()
@@ -63,13 +72,20 @@ def main():
         ),
     )
     p.add_argument("--method", choices=CONTROLLERS + RANKERS, default="gnn")
-    p.add_argument("--policy", type=Path, help="trained PPO checkpoint")
+    selection = p.add_mutually_exclusive_group()
+    selection.add_argument("--policy", type=Path, help="trained PPO checkpoint")
+    selection.add_argument("--ranked", action="store_true", help="use the first screened paper as a baseline")
+    p.add_argument(
+        "--title-reranker", type=Path, help="experimental title reranking and source-qualified findings"
+    )
     p.add_argument("--reads", type=int, default=10)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--fixed-budget", action="store_true")
     p.add_argument("--out", type=Path)
     corpus_args(p)
     args = p.parse_args()
+    if args.method == "gnn" and not args.ranked and args.policy is None:
+        args.policy = ROOT / "checkpoints" / "paper-graph-selector.pt"
     if args.retrieval:
         os.environ["RESEARCH_RETRIEVAL"] = args.retrieval
     elif args.policy and "RESEARCH_RETRIEVAL" not in os.environ:
@@ -79,7 +95,21 @@ def main():
     args.retrieval = os.environ["RESEARCH_RETRIEVAL"]
     torch.set_num_threads(4)
     corpus = load_corpus(args, args.method)
+    if args.title_reranker:
+        if args.method not in ("gnn", "text", "citation", "walk") or args.retrieval != "grounded-v7":
+            p.error("Title reranking requires a grounded-v7 adaptive controller")
+        from src.research.title_reranker import RerankedCorpus, load_reranker
+
+        corpus = RerankedCorpus(corpus, load_reranker(args.title_reranker))
     policy = load_selector(args.policy) if args.policy else None
+    if policy is not None:
+        from src.research.search_selector import SearchCorpus, SearchSelector, load_search_encoder
+
+        if isinstance(policy, SearchSelector):
+            if args.method != "gnn" or args.retrieval != "grounded-v7":
+                p.error("The scientific-search selector requires grounded-v7 GraphSAGE retrieval")
+            encoder_path = args.title_reranker or Path.home() / ".cache/graph-research-agent/title-reranker"
+            corpus = SearchCorpus(corpus, load_search_encoder(encoder_path))
     out = args.out or ROOT / "agent_outputs/research_runs" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     out.mkdir(parents=True, exist_ok=False)
     save_json(out / "config.json", {k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()})
@@ -110,7 +140,35 @@ def main():
             seed=args.seed,
             output=first,
         )
-        if checked:
+        if args.title_reranker or (policy is not None and isinstance(policy, SearchSelector)):
+            from src.research.title_reranker import load_reranker
+            encoder_path = args.title_reranker or Path.home() / ".cache/graph-research-agent/title-reranker"
+            from scripts.review_read_abstracts import passage_queue
+            from src.research.answerability import load_answerability
+            from src.research.trajectory_assessment import assess
+
+            report = assess(
+                state, corpus, llm, load_answerability(encoder_path.parent / "answerability")
+            )
+            save_json(out / "assessment.json", report)
+            state = {
+                **state,
+                "answer": report["released_answer"],
+                "quality_status": "passed" if report["passed"] else "review required",
+            }
+            state["source_review_status"] = "independent review pending"
+            save_json(out / "trace.json", state)
+            papers = corpus.papers.set_index("openalex_id", verify_integrity=True)
+            queue = passage_queue(state, papers, load_reranker(encoder_path))
+            save_json(out / "passages-for-review.json", queue)
+            brief = render(args.query, state["answer"], state["evidence"])
+            title, _, body = brief.partition("\n")
+            status = (
+                "Automated research draft. Check the cited passage against the question before using a finding. "
+                "[Review passages from the papers this agent opened](passages-for-review.json)."
+            )
+            (out / "brief.md").write_text(f"{title}\n\n{status}\n{body}")
+        elif checked:
             result = review_and_retry(state, corpus, llm, out / "review", policy)
             selected = result["selected"]
             if selected:

@@ -1,0 +1,387 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 2,
+  "finding_grades": [
+    {
+      "text": "“The method was proposed by Liu and Yu to infer a species tree topology from unrooted topological gene trees.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The method was proposed by Liu and Yu to infer a species tree topology from unrooted topological gene trees.\"",
+      "reason": "This verbatim phrase directly supports the finding by stating that the method proposed by Liu and Yu is used to infer a species tree topology from unrooted topological gene trees.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“A common heuristic is concatenation, which assumes that the evolutionary history of each gene tree is identical to the species tree.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"A common heuristic is concatenation, which assumes that the evolutionary history of each gene tree is identical to the species tree.\"",
+      "reason": "The excerpt directly supports the finding by stating that a common heuristic, concatenation, assumes the evolutionary history of each gene tree is identical to the species tree.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To enable accurate estimates of per-species substitution rates, we introduce species tree relaxed clocks, and show that StarBEAST2 is a more powerful and robust estimator of rate variation than concatenation.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"To enable accurate estimates of per-species substitution rates, we introduce species tree relaxed clocks, and show that StarBEAST2 is a more powerful and robust estimator of rate variation than concatenation.\"'}",
+      "reason": "The excerpt directly supports the finding by stating that StarBEAST2 is a more powerful and robust estimator of rate variation than concatenation, which is related to the reconstruction methods' ability to infer evolutionary tree topology from aligned sequence",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Concatenation approaches to tree inference assume that there is a single topology for the entire dataset, but different loci may have different evolutionary histories due to incomplete lineage sorting (ILS), introgression, and/or horizontal gene transfer; even single loci may not be treelike due to recombination.”",
+      "refs": [
+        10
+      ],
+      "direct": true,
+      "witness": "Concatenation approaches to tree inference assume that there is a single topology for the entire dataset, but different loci may have different evolutionary histories due to incomplete lineage sorting (ILS), introgression, and/or horizontal gene transfer; even single loci may not be treelike due to recombination.",
+      "reason": "The excerpt directly supports the finding by explaining that concatenation methods assume a single tree topology for the entire dataset, but different loci can have different evolutionary histories due to factors like incomplete lineage sorting, introgression,",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Concatenation approaches to tree inference assume that there is a single topology",
+          "margin": 2.388902187347412,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Simulations show that we can accurately recover the true model parameters, including branch lengths and tree weights for a given set of tree topologies, under a wide range of biologically realistic scenarios.”",
+      "refs": [
+        11
+      ],
+      "direct": true,
+      "witness": "Simulations show that we can accurately recover the true model parameters, including branch lengths and tree weights for a given set of tree topologies, under a wide range of biologically realistic scenarios.",
+      "reason": "The excerpt directly supports the finding by stating that simulations show accurate recovery of branch lengths and tree weights for various tree topologies under biologically realistic conditions.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "under a wide range of biologically realistic scenarios",
+          "margin": 2.0745491981506348,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The method was proposed by Liu and Yu to infer a species tree topology from unrooted topological gene trees.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method was proposed by Liu and Yu to infer a species tree topology from unrooted topological gene trees, which is equivalent to inferring evolutionary tree topology from aligned sequence observations in the context of species tree inference."
+      },
+      {
+        "text": "“A common heuristic is concatenation, which assumes that the evolutionary history of each gene tree is identical to the species tree.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a common heuristic, concatenation, assumes the evolutionary history of each gene tree is identical to the species tree."
+      },
+      {
+        "text": "“To enable accurate estimates of per-species substitution rates, we introduce species tree relaxed clocks, and show that StarBEAST2 is a more powerful and robust estimator of rate variation than concatenation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that StarBEAST2 is a more powerful and robust estimator of rate variation than concatenation, which is part of the claim."
+      },
+      {
+        "text": "“Concatenation approaches to tree inference assume that there is a single topology for the entire dataset, but different loci may have different evolutionary histories due to incomplete lineage sorting (ILS), introgression, and/or horizontal gene transfer; even single loci may not be treelike due to recombination.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that concatenation approaches assume a single topology for the entire dataset, which is consistent with the claim about different loci having different evolutionary histories. The excerpt also mentions that even single loci may not be treelike due,"
+      },
+      {
+        "text": "“Simulations show that we can accurately recover the true model parameters, including branch lengths and tree weights for a given set of tree topologies, under a wide range of biologically realistic scenarios.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that simulations show accurate recovery of true model parameters, including branch lengths and tree weights, for various realistic biological scenarios."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Concatenation with Mixture models, measuring Accurate recovery of true model parameters including branch lengths and tree weights for a given set of tree topologies under biologically-​.",
+        "basis": "The proposal compares Concatenation with Mixture models, which is based on the premise that different loci may have different evolutionary histories. The sources provide evidence that simulations show accurate recovery of true model parameters under ",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Full-likelihood method with Pseudolikelihood measure, measuring Evaluation and inference of networks using a pseudolikelihood measure.",
+        "basis": "The sources provide information about methods for inferring phylogenetic networks, including Full-likelihood and pseudolikelihood measures. However, they do not explicitly compare Full-likelihood with pseudolikelihood or discuss evaluation and infere",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Species Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Species Tree Estimation and Evolutionary Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "species tree inference and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "species tree inference and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "evolutionary biology and molecular evolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "species tree inference and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gene tree and species tree inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "phylogenetic tree inference and evolutionary relationships",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gene tree and species tree inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Phylogenetics and Molecular Evolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "gene tree and species tree inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "phylogenomics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Phylogenomics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "genetics and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "genetics and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Phylogenetic tree reconstruction and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "genetics and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "genetics and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Phylogenetic Trees and Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "genetics and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "genetics and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "genetics and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "genetics and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "genetics and phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "genetics and phylogenetics",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Concatenation approaches to tree inference assume that there is a single topology for the entire dataset, but different loci may have different evolutionary histories due to incomplete lineage sorting (ILS), introgression, and/or horizontal gene transfer; even single loci may not be treelike due to recombination.”",
+        "refs": [
+          10
+        ]
+      },
+      {
+        "text": "“Simulations show that we can accurately recover the true model parameters, including branch lengths and tree weights for a given set of tree topologies, under a wide range of biologically realistic scenarios.”",
+        "refs": [
+          11
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of incomplete lineage sorting on the accuracy of species tree estimation methods?",
+      "How does the use of mixture models in phylogenetic inference compare to concatenation methods in terms of resolving gene tree discordance?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    1,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

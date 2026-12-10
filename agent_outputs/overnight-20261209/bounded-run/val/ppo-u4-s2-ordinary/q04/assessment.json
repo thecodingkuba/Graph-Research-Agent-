@@ -1,0 +1,335 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Then the pooling operation adaptively selects a subset of nodes to form an induced subgraph based on the ranking list.”",
+      "refs": [
+        2
+      ],
+      "direct": true,
+      "witness": "Then the pooling operation adaptively selects a subset of nodes to form an induced subgraph based on the ranking list.",
+      "reason": "The excerpt directly supports the finding by stating that graph pooling operators select a subset of nodes to form an induced subgraph based on a ranking list, which answers how graph pooling operators produce a graph-level representation.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "adaptively selects a subset of nodes to form an induced subgraph based on the ranking list",
+          "margin": 3.0405640602111816,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).",
+      "reason": "The excerpt directly supports the finding by stating that the authors present an operational framework to unify the literature on pooling operators, describing them as the combination of three functions: selection, reduction, and connection (SRC).",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "combination of three functions",
+          "margin": -1.9888815879821777,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Then the pooling operation adaptively selects a subset of nodes to form an induced subgraph based on the ranking list.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the pooling operation selects a subset of nodes based on a ranking list to form an induced subgraph, which answers the question about how graph pooling operators produce a graph-level representation from a variable number of nodes."
+      },
+      {
+        "text": "“In this article, we present an operational framework to unify this vast and diverse literature by describing pooling operators as the combination of three functions: selection, reduction, and connection (SRC).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the article presents an operational framework to unify the literature on pooling operators, which includes the three functions: selection, reduction, and connection (SRC)."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare EdgePool with alternative pooling methods, measuring performance improvement on both node and graph classification tasks.",
+        "basis": "The sources provide background on graph pooling operators and EdgePool's performance, but do not explicitly detail how EdgePool works or its mechanism for producing graph-level representations.",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare LaPool with recent GNNs, measuring outperformance on molecular graph prediction and understanding tasks.",
+        "basis": "The proposal draws on the notion of edge contraction from the source text, suggesting a graph pooling layer called EdgePool.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      10,
+      13,
+      14,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph Pooling and Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Neural Networks and Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Node Variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph-Level Representation and Drug Discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling Operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph Theory and Machine Learning in Drug Discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Graph Pooling and Deep Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Differential gene expression analysis tools and graph pooling operators",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Pooling and Graph-Level Representations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "drug-target interactions and network embedding",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Graph Representation Learning and Pooling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Pooling and Hierarchical Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Neural Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Then the pooling operation adaptively selects a subset of nodes to form an induced subgraph based on the ranking list.”",
+        "refs": [
+          2
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the effect of the selection, reduction, and connection functions in the SRC framework on the performance of graph pooling operators?",
+      "How does the variable number of hyperparameters in deep learning models impact the efficiency of hyperparameter optimization?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "graph-pooling",
+  "query": "How do graph pooling operators produce a graph-level representation from a variable number of nodes?",
+  "index": 4,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

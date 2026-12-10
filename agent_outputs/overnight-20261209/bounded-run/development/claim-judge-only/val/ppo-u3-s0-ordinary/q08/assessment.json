@@ -1,0 +1,372 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 5,
+  "released_findings": 2,
+  "finding_grades": [
+    {
+      "text": "“However, the characteristics of AUC calculated on time-changing data streams have not been studied.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"However, the characteristics of AUC calculated on time-changing data streams have not been studied.\"",
+      "reason": "The excerpt directly supports the finding by stating that the characteristics of AUC on time-changing data streams have not been studied, which implies a gap in understanding how AUC can be used to detect changes in the distribution of a data stream.",
+      "witness_verified": false
+    },
+    {
+      "text": "“In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.\"",
+      "reason": "The excerpt directly supports the finding by stating that in real-world scenarios, the data stream is nonstationary, which is a key requirement for detecting changes in the distribution of a data stream in an online learning system.",
+      "witness_verified": false
+    },
+    {
+      "text": "“In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.”",
+      "refs": [
+        3
+      ],
+      "direct": true,
+      "witness": "In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.",
+      "reason": "The excerpt directly supports the finding by describing the consequences of using a non-adaptive model in nonstationary environments, which matches the finding's statement.",
+      "witness_verified": true
+    },
+    {
+      "text": "“These changes, frequently described as concept drift, influence many industrial and technical processes.”",
+      "refs": [
+        4
+      ],
+      "direct": true,
+      "witness": "These changes, frequently described as concept drift, influence many industrial and technical processes.",
+      "reason": "The excerpt directly supports the finding by identifying concept drift as influencing industrial and technical processes, which aligns with the need for an online learning system to detect changes in data distribution.",
+      "witness_verified": true
+    },
+    {
+      "text": "“In practice, several critical issues emerge when extracting useful knowledge from these potentially infinite data, mainly because of their evolving nature and high arrival rate which implies an inability to store them entirely.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"In practice, several critical issues emerge when extracting useful knowledge from these potentially infinite data, mainly because of their evolving nature and high arrival rate which implies an inability to store them entirely.\"",
+      "reason": "The excerpt directly addresses the issue of storing infinite data, which is relevant to the question of detecting changes in the distribution of a data stream in an online learning system.",
+      "witness_verified": false
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“However, the characteristics of AUC calculated on time-changing data streams have not been studied.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the characteristics of AUC calculated on time-changing data streams have not been studied."
+      },
+      {
+        "text": "“In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that in many real-world scenarios, the underlying process generating the data stream is nonstationary, which is relevant to the question of detecting changes in the distribution of a data stream in an online learning system."
+      },
+      {
+        "text": "“In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a clear explanation of the consequences of using a non-adaptive model in nonstationary environments, where the probabilistic properties of the data change over time."
+      },
+      {
+        "text": "“These changes, frequently described as concept drift, influence many industrial and technical processes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that changes, or concept drift, influence many industrial and technical processes, which aligns with the question about detecting changes in an online learning system."
+      },
+      {
+        "text": "“In practice, several critical issues emerge when extracting useful knowledge from these potentially infinite data, mainly because of their evolving nature and high arrival rate which implies an inability to store them entirely.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the critical issues of evolving nature and high arrival rate of data streams, which imply an inability to store them entirely, aligning with the claim about detecting changes in the distribution of a data stream."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Building an heterogeneous ensemble of fundamentally different model types with A non-adaptive model trained under the false stationarity assumption, measuring Performance estimation framework for data streams.",
+        "basis": "The excerpt suggests that an ensemble of fundamentally different model types can be used to detect changes in data distribution, which aligns with the proposed experiment.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Incremental learning and online learning with Multiple passes over data, measuring Incremental learning and online learning.",
+        "basis": "The proposal compares Incremental learning and online learning with Multiple passes over data, which aligns with the sources mentioning these terms. However, the sources do not provide a specific method or connection to suggest. The proposal is vague",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      6,
+      11,
+      12,
+      15
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Data Stream Learning and Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online anomaly detection in evolving data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Learning in Nonstationary Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Adversarial Attacks Against Medical Deep Learning Systems",
+          "plausible": false
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "concept drift in data streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "online learning systems and concept drift detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "online learning systems and data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "AI-enabled adaptive learning systems and data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine learning for streaming data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Sentiment Analysis of Twitter Data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Machine Learning and Deep Learning for Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Federated Learning and Data Stream Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Machine Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "online learning systems and adaptive learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "ensemble learning for data stream classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "concept drift in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in online learning systems",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.”",
+        "refs": [
+          3
+        ]
+      },
+      {
+        "text": "“These changes, frequently described as concept drift, influence many industrial and technical processes.”",
+        "refs": [
+          4
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific types of fundamentally different model types that can be used in an ensemble for detecting concept drift in data streams?",
+      "How does the performance of an online learning system change when it is trained on a data stream with concept drift compared to a data stream without concept drift?"
+    ]
+  },
+  "seed": 0,
+  "family": "drift-detection",
+  "query": "How can an online learning system detect changes in the distribution of a data stream?",
+  "index": 8,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 3,
+  "weight_sha256": "8c060b9b09e311beca79cf190362de53281204b9672dd7425df195efd78f44ac"
+}

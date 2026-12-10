@@ -1,0 +1,348 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 3,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.",
+      "reason": "The excerpt directly supports the finding by demonstrating that Prior Networks (PNs) can distinguish between data uncertainty and distributional uncertainty in experiments on synthetic and MNIST and CIFAR-10 data sets.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "PNs are able to distinguish between data and distributional uncertainty",
+          "margin": 1.6485298871994019,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.",
+      "reason": "The excerpt directly supports the finding by identifying and naming the two types of uncertainty, aleatoric and epistemic, which are crucial for distinguishing between uncertainty due to noisy observations and uncertainty about the model's parameters.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "distinguishing between (at least) two different types of uncertainty",
+          "margin": -0.8468503952026367,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“whether a change in model parameters can lead to a significant qualitative change in model behaviour (bifurcation).”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "\"whether a change in model parameters can lead to a significant qualitative change in model behaviour (bifurcation).\"",
+      "reason": "The excerpt directly supports the finding by linking changes in model parameters to qualitative changes in model behavior, which is relevant to distinguishing uncertainty due to noisy observations from uncertainty about parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing experimental evidence that prior networks (PNs) can distinguish between data and distributional uncertainty, which is relevant to the question of how predictive models can distinguish uncertainty due to noisy observations from uncertainty about their parameters"
+      },
+      {
+        "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating the importance of distinguishing between aleatoric and epistemic uncertainty, which is directly relevant to the question of how to distinguish between uncertainty due to noisy observations and uncertainty about model parameters."
+      },
+      {
+        "text": "“whether a change in model parameters can lead to a significant qualitative change in model behaviour (bifurcation).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by mentioning that a change in model parameters can lead to a significant qualitative change in model behavior (bifurcation), which is relevant to distinguishing uncertainty due to noisy observations from uncertainty about parameters in a predictive model."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Joint state and parameter robust estimation of stochastic nonlinear systems with Traditional state-estimation techniques, measuring whether a change in model parameters can lead to a significant qualitative change in model behaviour (bifurcation).",
+        "basis": "The proposal draws on the source text's discussion of traditional state-estimation techniques and their assumptions about uncertainty.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Aleatoric and epistemic uncertainty in machine learning: an introduction to concepts and methods with Existing methods, measuring the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.",
+        "basis": "The proposal draws on the concept of distinguishing between aleatoric and epistemic uncertainty from existing literature.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      9
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in noisy observations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Predictive Modeling and Uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "predictive uncertainty estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Model Uncertainty and Predictive Distinguishability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "predictive models and uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "uncertainty quantification in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Uncertainty Quantification in Regression Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Joint state and parameter estimation in stochastic nonlinear systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "stochastic reaction networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "State estimation of a physical system with unknown governing equations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Predictive modeling and uncertainty",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Explainable uncertainty quantifications for deep learning-based molecular property prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Identifiability analysis for stochastic differential equation models in systems biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Predictive Modeling and Uncertainty Quantification",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Experiments on synthetic and MNIST and CIFAR-10 data show that unlike previous non-Bayesian methods PNs are able to distinguish between data and distributional uncertainty.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "How does the joint estimation of states and unknown parameters in stochastic nonlinear systems help in distinguishing between aleatoric and epistemic uncertainties?",
+      "What are the implications of the findings on joint state and parameter estimation for the understanding of stochastic differential equation models in systems biology?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

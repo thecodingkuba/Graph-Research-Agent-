@@ -1,0 +1,384 @@
+{
+  "passed": false,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“This study further reveals issues with the evaluation metrics Mean Time Ratio and lift-per-drift . Finally, it highlights open research challenges.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "This study further reveals issues with the evaluation metrics Mean Time Ratio and lift-per-drift . Finally, it highlights open research challenges.",
+      "reason": "The excerpt directly mentions the evaluation metrics Mean Time Ratio and lift-per-drift as the ones that reveal issues, thus supporting the finding that these statistics trigger concept drift alarms.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Mean Time Ratio and lift-per-drift",
+          "margin": 0.4681410789489746,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Patterns in such data stream problems may change quickly.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Patterns in such data stream problems may change quickly.\"",
+      "reason": "The excerpt directly supports the finding by stating that patterns in data streams can change quickly, which is a key aspect of concept drift.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This phenomenon is called concept drift in machine learning and data mining literature.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"This phenomenon is called concept drift in machine learning and data mining literature.\"",
+      "reason": "The excerpt directly supports the finding by identifying the term 'concept drift' in machine learning and data mining literature.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Although such behavior is not usually expected in controlled environments, real-world scenarios can face changes in the data, such as new classes, clusters, and features.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"Although such behavior is not usually expected in controlled environments, real-world scenarios can face changes in the data, such as new classes, clusters, and features.\"",
+      "reason": "The excerpt mentions changes in data such as new classes, clusters, and features, which are forms of concept drift. However, it does not specify which statistics trigger concept drift alarms or how methods trade off false alarms and delay.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Traditional classifiers can be easily fooled in such situations, resulting in poor performances.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"Traditional classifiers can be easily fooled in such situations, resulting in poor performances.\"",
+      "reason": "The excerpt directly supports the finding by stating that traditional classifiers are easily fooled, leading to poor performances when concept drift occurs.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“This study further reveals issues with the evaluation metrics Mean Time Ratio and lift-per-drift . Finally, it highlights open research challenges.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning the evaluation metrics Mean Time Ratio and lift-per-drift as issues revealed in the study, which aligns with the claim stating these metrics trigger concept drift alarms."
+      },
+      {
+        "text": "“Patterns in such data stream problems may change quickly.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that patterns in data stream problems may change quickly, which aligns with the claim that statistics may trigger concept drift alarms due to changes in patterns."
+      },
+      {
+        "text": "“This phenomenon is called concept drift in machine learning and data mining literature.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the phenomenon is called concept drift in machine learning and data mining literature."
+      },
+      {
+        "text": "“Although such behavior is not usually expected in controlled environments, real-world scenarios can face changes in the data, such as new classes, clusters, and features.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning changes in data such as new classes, clusters, and features, which are relevant to the question of concept drift and its triggers."
+      },
+      {
+        "text": "“Traditional classifiers can be easily fooled in such situations, resulting in poor performances.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that traditional classifiers can be easily fooled in situations of concept drift, resulting in poor performances."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare A Lightweight Concept Drift Detection and Adaptation Framework for IoT Data Streams with Traditional classifiers, measuring Performance improvement under concept drift conditions.",
+        "basis": "The proposal draws on the context provided in the sources, which highlight the challenges of concept drift in IoT data streams. The sources mention the importance of analytics in IoT services and the specific challenges of skewed class distributions,",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Learning under Concept Drift: A Review with Unsupervised drift detection methods, measuring Quality and instructive knowledge of research developments.",
+        "basis": "The proposal draws on the idea that concept drift occurs in local data space and affects classifier performance differently at various locations, which is mentioned in the source text.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      7,
+      13,
+      18,
+      19,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "concept drift detection in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "concept drift and anomaly detection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "concept drift detection algorithms and statistics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "concept drift and anomaly detection in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection algorithms and statistics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "concept drift and model degradation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical Monitoring and Anomaly Detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "statistics and machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical Monitoring and Anomaly Detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "concept drift and anomaly detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical Monitoring and Anomaly Detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "statistics and concept drift",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Statistical Monitoring and Anomaly Detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Machine Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Statistical Monitoring and Anomaly Detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Learning under Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in real-world data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "concept drift detection and adaptation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in real-world data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Concept Drift Detection and Incremental Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in real-world data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "concept drift detection and anomaly detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in real-world data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "statistics and concept drift",
+          "plausible": false
+        },
+        "search": {
+          "topic": "concept drift detection in real-world data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "concept drift in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in real-world data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "concept drift and anomaly detection in online learning systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in real-world data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Machine Learning and Data Streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in real-world data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Anomaly Detection and Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "concept drift detection in real-world data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "statistics and machine learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Statistical Monitoring and Anomaly Detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Fall Detection and Concept Drift",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Statistical Monitoring and Anomaly Detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Data Drift and Anomaly Detection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Statistical Monitoring and Anomaly Detection",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“This study further reveals issues with the evaluation metrics Mean Time Ratio and lift-per-drift . Finally, it highlights open research challenges.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What specific patterns in IoT data streams are most prone to concept drift?",
+      "How does the performance of dynamic ensemble selection methods compare to traditional classifiers in concept drift scenarios?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "drift-detection",
+  "query": "Which statistics trigger concept drift alarms, and how do methods trade off false alarms and delay?",
+  "index": 9,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

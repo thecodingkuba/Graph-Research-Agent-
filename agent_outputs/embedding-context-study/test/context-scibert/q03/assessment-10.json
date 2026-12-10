@@ -1,0 +1,259 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Surprisingly, the answer is no - current GNN pooling methods often fail to recover the cluster structure in cases where simple baselines, such as k-means applied on learned representations, work well.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Surprisingly, the answer is no - current GNN pooling methods often fail to recover the cluster structure in cases where simple baselines, such as k-means applied on learned representations, work well.",
+      "reason": "The excerpt directly supports the finding by stating that GNN pooling methods often fail to recover cluster structure, even when simple baselines like k-means work well.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "k-means",
+          "margin": -9.029061317443848,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Most existing methods degenerate the applicability of models due to their intractable hyper-parameters triggered by various regularization terms.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Most existing methods degenerate the applicability of models due to their intractable hyper-parameters triggered by various regularization terms.\"",
+      "reason": "The excerpt directly supports the finding by stating that hyper-parameters, which are scale parameters, are intractable and lead to degeneration of model applicability.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“They also usually optimize their objectives based on fixed graph similarity matrices of all views.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"They also usually optimize their objectives based on fixed graph similarity matrices of all views.\"",
+      "reason": "The excerpt directly supports the finding by stating that the optimization of objectives is based on fixed graph similarity matrices, which implies that these matrices influence the communities recovered from the graph.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Despite its simplicity, our model outperforms the existing baselines by a large margin in the task of community recovery.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding states that the model outperforms existing baselines in community recovery, but it does not specify which objectives or scale parameters change the communities recovered. The excerpt only mentions the model outperforming baselines in community (or,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.\"",
+      "reason": "The excerpt directly supports the finding by stating that the model is robust to hyperparameter settings, which includes objectives and scale parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Surprisingly, the answer is no - current GNN pooling methods often fail to recover the cluster structure in cases where simple baselines, such as k-means applied on learned representations, work well.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that current GNN pooling methods often fail to recover cluster structure, which is consistent with the claim that simple baselines like k-means applied on learned representations work well."
+      },
+      {
+        "text": "“Most existing methods degenerate the applicability of models due to their intractable hyper-parameters triggered by various regularization terms.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that most existing methods degenerate the applicability of models due to intractable hyper-parameters, which are triggered by various regularization terms. This directly addresses the claim about hyper-parameters and their impact on model applicability."
+      },
+      {
+        "text": "“They also usually optimize their objectives based on fixed graph similarity matrices of all views.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the objectives are optimized based on fixed graph similarity matrices of all views, which is consistent with the claim."
+      },
+      {
+        "text": "“Despite its simplicity, our model outperforms the existing baselines by a large margin in the task of community recovery.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the model outperforms existing baselines in community recovery, which is relevant to the question about objectives and scale parameters that affect community recovery."
+      },
+      {
+        "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed model is effective, scalable, and robust to hyperparameter settings, which includes objectives and scale parameters."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Introducing a fixed graph similarity matrix with k-means applied on learned representations, measuring recovery of cluster structure.",
+        "basis": "The proposal suggests comparing a fixed graph similarity matrix with k-means applied on learned representations, which aligns with the sources mentioning the intractable hyper-parameters and fixed graph similarity matrices.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Optimizing objectives based on fixed graph similarity matrices with data-driven normalisation of the simulations, measuring performance improvement.",
+        "basis": "The proposal suggests comparing different optimization objectives and scale parameters, which aligns with the source text that mentions optimizing objectives and hyperparameter settings.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Signal Recovery on Graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graph theory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "signal recovery on graph communities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning or Graph Theory",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community detection in graph theory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Multiview Clustering and Graph Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph-Based Multi-View Clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Overlapping Community Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "System Biology and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Neural Networks and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Diffusion Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "graph clustering and community detection",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

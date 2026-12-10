@@ -1,0 +1,257 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.\"",
+      "reason": "The excerpt directly supports the finding by mentioning the three types of sensors (visual sensor, LiDAR sensor, and IMU) that are used in multi-sensor fusion, and it explains why this fusion is becoming common due to the complementary sensing capabilities and",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This paper proposes a sensor fusion-based low-cost vehicle localization system.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions a sensor fusion-based low-cost vehicle localization system, but it does not specify any fusion strategies or how they preserve prediction quality under incomplete sensor modalities. The excerpt only states that a sensor fusion-based system",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The proposed system fuses a global positioning system (GPS), an inertial measurement unit (IMU), a wheel speed sensor, a single front camera, and a digital map via the particle filter.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"The proposed system fuses a global positioning system (GPS), an inertial measurement unit (IMU), a wheel speed sensor, a single front camera, and a digital map via the particle filter.\"",
+      "reason": "The excerpt directly supports the finding by listing all the sensor modalities used in the fusion system, which matches the question asking about fusion strategies that preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when the individual sensors would otherwise produce degenerate estimation.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "The key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when the individual sensors would otherwise produce degenerate estimation.",
+      "reason": "The excerpt directly supports the finding by stating that the key novelty is the tight fusion of four different sensor modalities, which preserves prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "tight fusion",
+          "margin": -2.0111262798309326,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This bias is observable because of the tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "This bias is observable because of the tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors.",
+      "reason": "The excerpt directly supports the finding by identifying the factors that cause the bias, which are the preintegrated velocity factor and the integration of vision, lidar, and inertial measurement unit (IMU) factors.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors",
+          "margin": -6.007402420043945,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Multi-sensor fusion using the most popular three types of sensors (e.g., visual sensor, LiDAR sensor, and IMU) is becoming ubiquitous in SLAM, in part because of the complementary sensing capabilities and the inevitable shortages (e.g., low precision and long-term drift) of the stand-alone sensor in challenging environments.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of visual sensor, LiDAR sensor, and IMU as the most popular three types of sensors in multi-sensor fusion, which is consistent with the claim about the popularity of these sensors in SLAM."
+      },
+      {
+        "text": "“This paper proposes a sensor fusion-based low-cost vehicle localization system.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper proposes a sensor fusion-based low-cost vehicle localization system, which aligns with the claim that the paper proposes a sensor fusion-based system."
+      },
+      {
+        "text": "“The proposed system fuses a global positioning system (GPS), an inertial measurement unit (IMU), a wheel speed sensor, a single front camera, and a digital map via the particle filter.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by listing the same sensors (GPS, IMU, wheel speed sensor, single front camera, digital map) used in the proposed system for fusion, which is relevant to the question of fusion strategies preserving prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“The key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when the individual sensors would otherwise produce degenerate estimation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the key novelty is the tight fusion of four different sensor modalities to achieve reliable operation when individual sensors produce degenerate estimation, which aligns with the empirical claim."
+      },
+      {
+        "text": "“This bias is observable because of the tight fusion of this preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the bias is observable due to the tight fusion of a preintegrated velocity factor with vision, lidar, and inertial measurement unit (IMU) factors, which matches the context of the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Propose a sensor fusion-based low-cost vehicle localization system with Not specified, measuring Improves the performance of the fusion of GNSS/IMU/DMI/LiDAR sensor.",
+        "basis": "The source text provides a recognizable basis for the proposed method of sensor fusion-based low-cost vehicle localization system.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "spatiotemporal calibration and sensor fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Data Fusion and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Robot Navigation and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Vision-Based Relative-Localization and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Chemical Language Models and Fusion Strategies",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Multi-sensor data fusion and incomplete measurements",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor fusion",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

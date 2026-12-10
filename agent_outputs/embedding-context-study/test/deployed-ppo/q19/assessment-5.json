@@ -1,0 +1,150 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.",
+      "reason": "The excerpt directly supports the finding by stating that the inverse problem is ambiguous, meaning that a single measurement can correspond to multiple different sets of parameters, addressing the ambiguity between surface reflectance and lighting.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "one measurement may map to multiple different sets of parameters",
+          "margin": -5.176237106323242,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We present a deep learning-based technique to infer high-quality facial reflectance and geometry given a single unconstrained image of the subject, which may contain partial occlusions and arbitrary illumination conditions.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"We present a deep learning-based technique to infer high-quality facial reflectance and geometry given a single unconstrained image of the subject, which may contain partial occlusions and arbitrary illumination conditions.\"'}",
+      "reason": "The excerpt directly supports the finding by describing a deep learning-based technique to infer high-quality facial reflectance and geometry from a single unconstrained image, which can handle partial occlusions and arbitrary illumination conditions, thus it",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Often, the forward process from parameter- to measurement-space is a well-defined function, whereas the inverse problem is ambiguous: one measurement may map to multiple different sets of parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the inverse problem is ambiguous, where one measurement can map to multiple different sets of parameters."
+      },
+      {
+        "text": "“We present a deep learning-based technique to infer high-quality facial reflectance and geometry given a single unconstrained image of the subject, which may contain partial occlusions and arbitrary illumination conditions.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by presenting a deep learning-based technique to infer high-quality facial reflectance and geometry from a single unconstrained image, which aligns with the claim's description of addressing ambiguity between surface reflectance and lighting."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Inverse rendering with Direct measurement techniques, measuring Clarity in distinguishing surface reflectance and lighting conditions.",
+        "basis": "The proposal compares Inverse rendering with Direct measurement techniques, which is a clear connection to the source text.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Inverse rendering with Traditional imaging techniques, measuring Reduction in ambiguity between surface reflectance and lighting.",
+        "basis": "The proposal compares Inverse rendering with Traditional imaging techniques, which aligns with the source text that discusses techniques to measure objects with different characteristics of reflectance.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Inverse Rendering and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "surface reflectance estimation and ambiguity in inverse rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Low-Rank Regularized Retinex",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Surface Reflectance Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Inverse Rendering and Surface Reflectance Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Inverse rendering and high dynamic range 3D measurements",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Lighting",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Facial Imaging and Rendering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Inverse Rendering and Surface Reflectance Estimation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

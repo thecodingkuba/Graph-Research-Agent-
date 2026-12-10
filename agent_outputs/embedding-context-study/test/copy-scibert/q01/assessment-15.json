@@ -1,0 +1,285 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8666666666666667,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“ASHS uses deformable registration (Avants et al., 2008) to warp 20-30 expert-labeled example scans called atlases to a new subject’s T2w MRI scan, and combines the deformed segmentations using intelligent label fusion.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "ASHS uses deformable registration (Avants et al., 2008) to warp 20-30 expert-labeled example scans called atlases to a new subject’s T2w MRI scan, and combines the deformed segmentations using intelligent label fusion.",
+      "reason": "The excerpt directly supports the finding by describing how deformable registration is used to align and combine atlases with a new subject's MRI scan, balancing image matching and anatomical regularity.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "intelligent label fusion",
+          "margin": -0.8207268714904785,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In particular, we use a conditional variational autoencoder network and constrain transformations to be symmetric and diffeomorphic by applying a differentiable exponentiation layer with a symmetric loss function.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "In particular, we use a conditional variational autoencoder network and constrain transformations to be symmetric and diffeomorphic by applying a differentiable exponentiation layer with a symmetric loss function.",
+      "reason": "The excerpt directly supports the finding by describing the use of a conditional variational autoencoder network and the application of a differentiable exponentiation layer with a symmetric loss function to ensure transformations are symmetric and diffeomorph",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "by applying a differentiable exponentiation layer with a symmetric loss function",
+          "margin": -2.1990411281585693,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We also present a formulation that includes spatial regularization such as the diffusion-based filters.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"We also present a formulation that includes spatial regularization such as the diffusion-based filters.\"",
+      "reason": "This excerpt directly supports the finding by mentioning the inclusion of spatial regularization, specifically diffusion-based filters, in the registration formulation.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“ASHS uses deformable registration (Avants et al., 2008) to warp 20-30 expert-labeled example scans called atlases to a new subject’s T2w MRI scan, and combines the deformed segmentations using intelligent label fusion.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about ASHS using deformable registration to align atlases with a new subject's MRI scan and combining the deformed segmentations using intelligent label fusion."
+      },
+      {
+        "text": "“In particular, we use a conditional variational autoencoder network and constrain transformations to be symmetric and diffeomorphic by applying a differentiable exponentiation layer with a symmetric loss function.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of a conditional variational autoencoder network and symmetric transformations, which are key elements in balancing image matching and anatomical regularity as described in the claim."
+      },
+      {
+        "text": "“We also present a formulation that includes spatial regularization such as the diffusion-based filters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning the inclusion of spatial regularization, specifically mentioning diffusion-based filters, which are relevant to balancing image matching and anatomical regularity in deformable registration objectives."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare deformable registration with fixed atlas, measuring accurate segmentation of hippocampal subfields and medial temporal lobe subregions.",
+        "basis": "The proposed experiment draws on the use of deformable registration in the ASHS method, which aligns expert-labeled atlases to a new subject's MRI scan and combines deformed segmentations using intelligent label fusion.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare diffeomorphic registration with non-diffeomorphic registration, measuring avoiding physically implausible displacement fields and local minima.",
+        "basis": "The sources suggest using a conditional variational autoencoder network and applying a differentiable exponentiation layer with a symmetric loss function to constrain transformations to be symmetric and diffeomorphic.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      4,
+      14
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Processing and Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration and anatomical constraints",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "fetal brain development and MRI imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Medical Imaging and Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Medical Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Image Matching and Deformable Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Deformable registration and image matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Medical Image Registration and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Hippocampal subfields and medial temporal lobe subregions segmentation in MRI",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Deformable Registration and Image Matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Medical Imaging and Surgery",
+          "plausible": false
+        },
+        "search": {
+          "topic": "deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

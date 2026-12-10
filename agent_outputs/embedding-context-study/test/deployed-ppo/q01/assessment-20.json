@@ -1,0 +1,371 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“It enables to compare deformations, to generate normal or pathological deformations for any new image, or to transport deformations from one image pair to any other image.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"It enables to compare deformations, to generate normal or pathological deformations for any new image, or to transport deformations from one image pair to any other image.\"",
+      "reason": "\"It enables to compare deformations, to generate normal or pathological deformations for any new image, or to transport deformations from one image pair to any other image.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our method promises to speed up medical image analysis and processing pipelines, while facilitating novel directions in learning-based registration and its applications.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "Our method promises to speed up medical image analysis and processing pipelines, while facilitating novel directions in learning-based registration and its applications.",
+      "reason": "The excerpt directly supports the finding by stating that the method promises to speed up medical image analysis and processing pipelines, which aligns with the idea of balancing image matching and anatomical regularity in a concrete setting.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "learning-based",
+          "margin": -4.482269287109375,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In this paper, we propose a structure-constrained cycleGAN for unsupervised MR-to-CT synthesis by defining an extra structure-consistency loss based on the modality independent neighborhood descriptor.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we propose a structure-constrained cycleGAN for unsupervised MR-to-CT synthesis by defining an extra structure-consistency loss based on the modality independent neighborhood descriptor.\"",
+      "reason": "The excerpt directly supports the finding by proposing a structure-constrained cycleGAN that introduces a structure-consistency loss, which balances image matching and anatomical regularity.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We also utilize a spectral normalization technique to stabilize the training process and a self-attention module to model the long-range spatial dependencies in the synthetic images.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions using a spectral normalization technique and a self-attention module, but does not directly address how these techniques balance image matching and anatomical regularity. The excerpt discusses techniques for stabilizing training and model,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Tikhonov regularization (squared l2 -norm) is unable to correctly represent non-smooth displacement fields, that can, for example, occur at sliding interfaces in the thorax and abdomen in image time-series during respiration.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"Tikhonov regularization (squared l2 -norm) is unable to correctly represent non-smooth displacement fields, that can, for example, occur at sliding interfaces in the thorax and abdomen in image time-series during respiration.\"",
+      "reason": "The excerpt directly supports the finding by stating that Tikhonov regularization fails to represent non-smooth displacement fields, which can occur at interfaces in the thorax and abdomen during respiration.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“It enables to compare deformations, to generate normal or pathological deformations for any new image, or to transport deformations from one image pair to any other image.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that deformable registration objectives enable comparing deformations, generating normal or pathological deformations for any new image, and transporting deformations from one image pair to any other image."
+      },
+      {
+        "text": "“Our method promises to speed up medical image analysis and processing pipelines, while facilitating novel directions in learning-based registration and its applications.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning that the method promises to speed up medical image analysis and processing pipelines, which aligns with the claim about speeding up medical image analysis."
+      },
+      {
+        "text": "“In this paper, we propose a structure-constrained cycleGAN for unsupervised MR-to-CT synthesis by defining an extra structure-consistency loss based on the modality independent neighborhood descriptor.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses a structure-constrained cycleGAN for unsupervised MR-to-CT synthesis, but it does not mention anything about balancing image matching and anatomical regularity."
+      },
+      {
+        "text": "“We also utilize a spectral normalization technique to stabilize the training process and a self-attention module to model the long-range spatial dependencies in the synthetic images.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses techniques for stabilizing the training process and modeling long-range spatial dependencies in synthetic images, but it does not address how deformable registration objectives balance image matching and anatomical regularity."
+      },
+      {
+        "text": "“Tikhonov regularization (squared l2 -norm) is unable to correctly represent non-smooth displacement fields, that can, for example, occur at sliding interfaces in the thorax and abdomen in image time-series during respiration.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that Tikhonov regularization (squared l2-norm) is unable to correctly represent non-smooth displacement fields, which aligns with the claim about non-smooth displacement fields occurring at sliding interfaces in the thorax and abdomen during respiration."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Learn2Reg with other registration methods, measuring improved registration accuracy and efficiency across various anatomies and modalities.",
+        "basis": "The sources suggest that Learn2Reg is designed to cover a wide range of anatomies and modalities, which aligns with the proposed experiment's focus on various anatomies and modalities. However, the sources do not explicitly propose a comparison with ",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare VoxelMorph with traditional registration methods, measuring faster and more accurate deformable registration.",
+        "basis": "The proposal draws on the presented VoxelMorph framework, which is described in the source text as a fast learning-based framework for deformable, pairwise medical image registration.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      14,
+      18,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Cerebral Tumors and Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration and anatomical constraints",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deformable Registration and Image Matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Medical Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Medical Image Registration and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Medical image registration and deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Image Processing and Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Anatomical Structure Segmentation and Landmark Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Image Registration and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Image Registration and Synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration and anatomical constraints",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration and anatomical variability",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Medical Imaging and Surgery",
+          "plausible": false
+        },
+        "search": {
+          "topic": "anatomical regularity in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Medical Imaging and Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical regularity in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Medical Imaging and Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Atlas-based segmentation and nonlinear deformations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Image Matching and Anatomical Regularity in Deformable Registration",
+          "plausible": false
+        },
+        "search": {
+          "topic": "anatomical regularity in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical regularity in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": false
+        },
+        "search": {
+          "topic": "anatomical regularity in deformable registration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

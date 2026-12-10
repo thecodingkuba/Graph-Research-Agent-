@@ -1,0 +1,326 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9333333333333333,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The overall classification rate of the developed real-time system is shown to be >97%, which is at least 9% higher than when each sensing modality is used individually.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"The overall classification rate of the developed real-time system is shown to be >97%, which is at least 9% higher than when each sensing modality is used individually.\"",
+      "reason": "\"The overall classification rate\" indicates the prediction quality, and the comparison to individual modalities shows the preservation of quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classifier-level sensor fusion technique",
+          "margin": -9.509988784790039,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Our method overall takes a generative adversarial architecture, which aims to synthesize missing modalities from any combination of available ones with a single model.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Our method overall takes a generative adversarial architecture, which aims to synthesize missing modalities from any combination of available ones with a single model.",
+      "reason": "The excerpt directly supports the finding by stating that the method uses a generative adversarial architecture to synthesize missing modalities from any combination of available ones, which aligns with the preservation of prediction quality under incomplete,",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "generative adversarial architecture",
+          "margin": -0.20519447326660156,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.\"",
+      "reason": "This excerpt directly supports the finding by stating that the bi-LSTM implements soft feature fusion and two hard-fusion methods using the confusion matrices of both sensors (wearable sensors and radar data).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity between irrelevant instances.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity",
+      "reason": "The excerpt directly supports the finding by stating that COCOA is a self-supervised model designed to learn quality representations from multisensor data by computing cross-correlation and minimizing similarity between irrelevant instances. This aligns with a",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Cross mOdality COntrastive leArning",
+          "margin": -8.722023010253906,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The overall classification rate of the developed real-time system is shown to be >97%, which is at least 9% higher than when each sensing modality is used individually.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a specific example of a real-time human action recognition system where the overall classification rate is >97%, which is at least 9% higher than using each modality individually."
+      },
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model combining class-probabilities from multiple sensor modalities can improve classification performance, which is equivalent to preserving prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“Our method overall takes a generative adversarial architecture, which aims to synthesize missing modalities from any combination of available ones with a single model.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method aims to synthesize missing modalities from any combination of available ones with a single model, which is relevant to the question of fusion strategies that preserve prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is one of the fusion strategies mentioned in the claim."
+      },
+      {
+        "text": "“While existing CL methods are limited to learning from one or two data sources, we propose COCOA (Cross mOdality COntrastive leArning), a self-supervised model that employs a novel objective function to learn quality representations from multisensor data by computing the cross-correlation between different data modalities and minimizing the similarity between irrelevant instances.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing COCOA as a self-supervised model that learns quality representations from multisensor data using a novel objective function based on cross-correlation and minimizing similarity between irrelevant instances."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Bi-LSTM Network with wearable sensors and radar data, measuring stabilizing the classification performance among different participants.",
+        "basis": "The sources suggest the use of Bi-LSTM for feature fusion between wearable sensors and radar data, which aligns with the proposed experiment.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare COCOA with state-of-the-art self-supervised models and supervised baselines, measuring effectiveness across five public datasets.",
+        "basis": "The proposal suggests comparing COCOA with state-of-the-art models, which aligns with the source text that introduces COCOA as a novel self-supervised model for learning from multisensor data.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      7
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "multi-modality data integration and prediction quality preservation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "multi-sensor fusion and underwater SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor data fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multi-sensor data fusion and prediction quality preservation under incomplete modalities",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image Synthesis and Modality Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Unified Multi-Modal Landmark Tracking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Stress Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Semantic scene understanding and sensor modalities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Cross-modality learning and sensor data fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Robot Navigation and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Information Fusion and Sensor Modality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

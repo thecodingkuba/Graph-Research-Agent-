@@ -18,6 +18,26 @@ class Selector(nn.Module):
         return Categorical(logits=self.actor(hidden).squeeze(-1)), self.critic(hidden.mean(0)).squeeze()
 
 
+class PaperGraphSelector(Selector):
+    """PPO actor/critic over full paper text embeddings, graph vectors and search context."""
+
+    schema = "paper-text-graph-ppo-v1"
+
+    def __init__(self, graph_dim):
+        super().__init__()
+        self.graph_dim = graph_dim
+        # Text, query-by-text interaction, projected GraphSAGE vector, eight search features.
+        self.hidden = nn.Sequential(nn.Linear(2 * 768 + graph_dim + 8, 64), nn.Tanh())
+
+    def candidate_features(self, corpus, query, gap, shortlist, read, remaining):
+        if corpus.graph is None or corpus.graph.shape[1] != self.graph_dim:
+            raise ValueError("Paper/graph policy requires the matching graph embedding dimension")
+        paper = corpus.x[shortlist.nodes]  # Frozen SciBERT(title + abstract).
+        graph = corpus.graph[shortlist.nodes]
+        context = corpus.features(query, gap, shortlist, read, remaining)[:, -8:]
+        return torch.cat((paper, paper * corpus.encode(query), graph, context), dim=1)
+
+
 @dataclass
 class Decision:
     features: torch.Tensor

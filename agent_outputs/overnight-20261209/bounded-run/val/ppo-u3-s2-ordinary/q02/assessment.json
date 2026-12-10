@@ -1,0 +1,390 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The proposed method is robust to noise, outliers, and partial overlaps and is effective in multiple real registration scenarios, such as object registration, scene reconstruction, and simultaneous localization and mapping.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The proposed method is robust to noise, outliers, and partial overlaps and is effective in multiple real registration scenarios, such as object registration, scene reconstruction, and simultaneous localization and mapping.\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed method is effective in multiple real registration scenarios, including object registration and scene reconstruction, which aligns with the finding about partial overlapping 3D point clouds.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To ease this difficulty, the recent approaches generally project the 3D points onto the 2D image plane to sample the image data and then aggregate the data at the points.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"To ease this difficulty, the recent approaches generally project the 3D points onto the 2D image plane to sample the image data and then aggregate the data at the points.\"",
+      "reason": "The excerpt directly supports the finding by describing a method used to project 3D points onto a 2D image plane to sample and aggregate data at the points.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We introduce Point-Bind, a 3D multi-modality model aligning point clouds with 2D image, language, audio, and video.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "We introduce Point-Bind, a 3D multi-modality model aligning point clouds with 2D image, language, audio, and video.",
+      "reason": "The excerpt directly states that Point-Bind is a 3D multi-modality model that aligns point clouds with other modalities like images, language, audio, and video, which aligns with the finding about methods for partially overlapping 3D point clouds.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Point-Bind",
+          "margin": -4.658079147338867,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Guided by ImageBind, we construct a joint embedding space between 3D and multi-modalities, enabling many promising applications, e.g., any-to-3D generation, 3D embedding arithmetic, and 3D open-world understanding.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "Guided by ImageBind, we construct a joint embedding space between 3D and multi-modalities, enabling many promising applications, e.g., any-to-3D generation, 3D embedding arithmetic, and 3D open-world understanding.",
+      "reason": "The excerpt mentions the construction of a joint embedding space between 3D and multi-modalities, which aligns with the methods of partially overlapping 3D point clouds as described in the question.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "any-to-3D generation, 3D embedding arithmetic",
+          "margin": -11.118027687072754,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The pipeling uses 3D-3D point correspondences in LiDAR and camera frame and gives a closed form solution.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"The pipeling uses 3D-3D point correspondences in LiDAR and camera frame and gives a closed form solution.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method uses 3D-3D point correspondences and provides a closed form solution for aligning partially overlapping 3D point clouds.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed method is robust to noise, outliers, and partial overlaps and is effective in multiple real registration scenarios, such as object registration, scene reconstruction, and simultaneous localization and mapping.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed method is robust to noise, outliers, and partial overlaps, and is effective in multiple real registration scenarios, including object registration, scene reconstruction, and simultaneous localization and mapping."
+      },
+      {
+        "text": "“To ease this difficulty, the recent approaches generally project the 3D points onto the 2D image plane to sample the image data and then aggregate the data at the points.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that recent approaches project 3D points onto the 2D image plane to sample and aggregate data at the points."
+      },
+      {
+        "text": "“We introduce Point-Bind, a 3D multi-modality model aligning point clouds with 2D image, language, audio, and video.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by introducing Point-Bind, a model that aligns 3D point clouds with 2D image, language, audio, and video, which is consistent with the claim."
+      },
+      {
+        "text": "“Guided by ImageBind, we construct a joint embedding space between 3D and multi-modalities, enabling many promising applications, e.g., any-to-3D generation, 3D embedding arithmetic, and 3D open-world understanding.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning that ImageBind is used to construct a joint embedding space between 3D and multi-modalities, which aligns with the methods for partially overlapping 3D point clouds."
+      },
+      {
+        "text": "“The pipeling uses 3D-3D point correspondences in LiDAR and camera frame and gives a closed form solution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the pipeling uses 3D-3D point correspondences in LiDAR and camera frames, which aligns with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare ImageBind with 3D-3D point correspondences, measuring 3D multi-modality model alignment.",
+        "basis": "The sources suggest that ImageBind can be used to align 3D point clouds with 2D modalities, but the proposed experiment compares ImageBind with 3D-3D point correspondences, which is not directly supported by the sources.",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Extrinsic LiDAR-camera calibration with 3D-3D point correspondences, measuring Robust calibration.",
+        "basis": "The sources provide a basis for the proposed method by mentioning the use of 3D-3D point correspondences in LiDAR and camera frames, which aligns with the proposal to compare extrinsic LiDAR-camera calibration with 3D-3D point correspondences.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      4,
+      5,
+      13,
+      19
+    ],
+    "drifting_searches": [
+      2,
+      3,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Point Cloud Registration and Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D point cloud registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "3D point cloud processing and object detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Point Cloud Registration",
+          "plausible": false
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Perceptual Quality Assessment of Colored 3D Point Clouds",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Point Cloud Registration",
+          "plausible": false
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "3D point cloud segmentation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "3D point cloud alignment methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Computer Vision and 3D Point Clouds",
+          "plausible": false
+        },
+        "search": {
+          "topic": "3D point cloud alignment methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "3D Object Detection and Point Cloud Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D point cloud alignment methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "3D point cloud compression and video compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Point Cloud Registration",
+          "plausible": false
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "3D Point Cloud Alignment and Quality Assessment",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Point Cloud Registration",
+          "plausible": false
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "3D point clouds and alignment methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D point cloud alignment methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "3D point clouds and deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Point Cloud Registration",
+          "plausible": false
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "3D point cloud registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Point Cloud Registration",
+          "plausible": false
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "LiDAR-Camera Calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D point cloud alignment methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "3D point clouds and machine learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Point Cloud Registration",
+          "plausible": false
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "3D point cloud processing and LiDAR technology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Point Cloud Registration",
+          "plausible": false
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "3D Object Detection and Point Clouds",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D point cloud alignment methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Deep Learning and LiDAR Point Clouds",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D point cloud alignment methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "3D point cloud registration and localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "3D point cloud alignment methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "3D point cloud processing and localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "point cloud registration methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "3D point cloud mapping and object removal",
+          "plausible": false
+        },
+        "search": {
+          "topic": "point cloud registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "3D Point Cloud Recognition and Corruptions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "point cloud registration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "point-cloud-registration",
+  "query": "Which methods align partially overlapping 3D point clouds?",
+  "index": 2,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 3,
+  "weight_sha256": "37f304a48901bb7897a728353a7b27d24c9caac9ec6b404ba0f463b5d8965a94"
+}

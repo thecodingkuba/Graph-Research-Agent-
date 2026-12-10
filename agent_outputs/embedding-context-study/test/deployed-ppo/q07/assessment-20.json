@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Hierarchical NSW incrementally builds a multi-layer structure consisting of a hierarchical set of proximity graphs (layers) for nested subsets of the stored elements.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Hierarchical NSW incrementally builds a multi-layer structure consisting of a hierarchical set of proximity graphs (layers) for nested subsets of the stored elements.\"",
+      "reason": "This excerpt directly supports the finding by describing the structure built by Hierarchical NSW, which is an index structure that speeds up similarity search.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.\"",
+      "reason": "The excerpt directly supports the finding by stating that starting the search from the upper layer and utilizing scale separation improves performance over NSW, and allows logarithmic complexity scaling.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The NSG takes the four aspects into account simultaneously.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions that the NSG considers four aspects simultaneously, but it does not specify which index structures speed up similarity search or what happens to recall and memory. The excerpt only provides information about the NSG and does not address NS",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.\"",
+      "reason": "The excerpt directly supports the finding by stating a reduction in the cost of maintaining freshness in indices, which is related to the speed up of similarity search.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.",
+      "reason": "The excerpt directly supports the finding by providing the specific details about Starling's performance, including the number of vectors it can accommodate, the precision and recall rates, and the latency.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "top-10",
+          "margin": -0.16579031944274902,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Hierarchical NSW incrementally builds a multi-layer structure consisting of a hierarchical set of proximity graphs (layers) for nested subsets of the stored elements.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing how Hierarchical NSW builds a multi-layer structure of proximity graphs for nested subsets of stored elements, which is consistent with the statement in the claim."
+      },
+      {
+        "text": "“Starting the search from the upper layer together with utilizing the scale separation boosts the performance compared to NSW and allows a logarithmic complexity scaling.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that starting the search from the upper layer together with utilizing the scale separation boosts performance compared to NSW and allows logarithmic complexity scaling."
+      },
+      {
+        "text": "“The NSG takes the four aspects into account simultaneously.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim that the NSG considers four aspects simultaneously, which is relevant to the question about index structures for similarity search."
+      },
+      {
+        "text": "“This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that 'This represents a 5-10x reduction in the cost of maintaining freshness in indices when compared to existing methods.'"
+      },
+      {
+        "text": "“On a data segment with 2GB memory and 10GB disk capacity, Starling can accommodate up to 33 million vectors in 128 dimensions, offering HVSS with over 0.9 average precision and top-10 recall rate, and latency under 1 millisecond.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about Starling's performance on a 2GB memory and 10GB disk capacity data segment, including the number of vectors, precision, recall rate, and latency."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Hierarchical Navigable Small World Graphs (NSW) with NSG, measuring Performance boost and logarithmic complexity scaling.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method of comparing NSW and NSG. It explains the structure and performance benefits of NSW, which aligns with the proposed experiment.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Navigating Spreading-Out Graph (NSG) with Existing methods, measuring 5-10x reduction in the cost of maintaining freshness.",
+        "basis": "The proposal mentions Navigating Spreading-Out Graph (NSG) and compares it with existing methods, suggesting a reduction in the cost of maintaining freshness. However, the excerpt does not provide a recognizable basis for the proposed method or the N",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Pharmacophore modeling and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Topological Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "index structures and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hierarchical navigable small world graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Index structures and similarity search in biomolecular structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hierarchical navigable small world graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "QSAR-derived affinity fingerprints and similarity searching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hierarchical navigable small world graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hierarchical navigable small world graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Chemical Structure Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hierarchical navigable small world graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "High-dimensional vector similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hierarchical navigable small world graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Chemical Information",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hierarchical navigable small world graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hierarchical navigable small world graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "hierarchical navigable small world graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Hierarchical Navigable Small World Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Deep-learning-based target screening and similarity search for the pathways in Parkinson's disease",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

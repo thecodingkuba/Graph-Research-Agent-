@@ -1,0 +1,172 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Unlike existing CNNs and RNNs that receive pixels or patches of a hyperspectral image as inputs, this network takes the whole image (including both labeled and unlabeled data) in.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Unlike existing CNNs and RNNs that receive pixels or patches of a hyperspectral image as inputs, this network takes the whole image (including both labeled and unlabeled data) in.\"",
+      "reason": "The excerpt directly supports the finding by stating that the network considers the entire hyperspectral image, including both labeled and unlabeled data, rather than just pixels or patches.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“It explicitly utilizes the adjacency nodes in graph to approximate the convolution.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"It explicitly utilizes the adjacency nodes in graph to approximate the convolution.\"",
+      "reason": "The excerpt directly supports the finding by stating that the adjacency nodes in the graph are used to approximate the convolution.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The experimental results on three real-life HSI data sets, i.e., Botswana Hyperion, Kennedy Space Center, and Indian Pines, show that the proposed S2GCN can significantly improve the classification accuracy.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"The experimental results on three real-life HSI data sets, i.e., Botswana Hyperion, Kennedy Space Center, and Indian Pines, show that the proposed S2GCN can significantly improve the classification accuracy.\"",
+      "reason": "The witness quote directly supports the finding by stating that the experimental results on the specified HSI data sets (Botswana Hyperion, Kennedy Space Center, and Indian Pines) demonstrate that the proposed S2GCN significantly improves classification. The S",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Unlike existing CNNs and RNNs that receive pixels or patches of a hyperspectral image as inputs, this network takes the whole image (including both labeled and unlabeled data) in.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the network takes the whole image, including both labeled and unlabeled data, as inputs, which is equivalent to saying it receives the whole hyperspectral image."
+      },
+      {
+        "text": "“It explicitly utilizes the adjacency nodes in graph to approximate the convolution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the adjacency nodes in the graph are utilized to approximate the convolution."
+      },
+      {
+        "text": "“The experimental results on three real-life HSI data sets, i.e., Botswana Hyperion, Kennedy Space Center, and Indian Pines, show that the proposed S2GCN can significantly improve the classification accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim by mentioning the same three real-life HSI data sets (Botswana Hyperion, Kennedy Space Center, and Indian Pines) and stating that the proposed S2GCN can significantly improve the classification accuracy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Spectral–Spatial Graph Convolutional Networks (S2GCN) with Nonlocal Graph Convolutional Networks (nonlocal GCN), measuring Significantly improved classification accuracy on three real-life HSI data sets (Botswana Hyperion, Kennedy Space Center, and Indian Pines).",
+        "basis": "The proposal draws on the source text which introduces the nonlocal graph convolutional network (nonlocal GCN).",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Multiscale Dynamic Graph Convolutional Network with Graph Convolutional Networks (GCNs), measuring Improved classification accuracy by capturing long-range contextual relations in HSI.",
+        "basis": "The sources suggest that traditional CNN models have limitations in handling irregular data, which is why graph convolutional networks (GCNs) are proposed as an alternative. The excerpt provides a recognizable basis for the proposed method by showing",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Nonlocal Graph Convolutional Networks for Hyperspectral Image Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Nonlocal structures in hyperspectral images for improved classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Spectral-Spatial Graph Convolutional Networks for Hyperspectral Image Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Nonlocal structures in hyperspectral images",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Multiscale Dynamic Graph Convolutional Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Nonlocal structures in hyperspectral images for improved classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Convolutional Networks for Hyperspectral Image Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Nonlocal structures in nonlocal graph convolutional networks for hyperspectral image classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Hyperspectral Image Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Nonlocal structures in nonlocal graph convolutional networks for hyperspectral image classification",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Convolutional Neural Networks for Hyperspectral Image Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Nonlocal structures in nonlocal graph convolutional networks for hyperspectral image classification",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "Nonlocal Graph Convolutional Networks forHyperspectral Image Classification",
+  "index": 8,
+  "family": "Remote-Sensing Image Classification",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "162b723c119c11b26bfa73452dbccbb6eee7ac457979f48e6ccf1df42349b40d"
+}

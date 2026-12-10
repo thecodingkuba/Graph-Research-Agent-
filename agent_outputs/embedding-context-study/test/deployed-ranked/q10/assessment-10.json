@@ -1,0 +1,203 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.",
+      "reason": "The excerpt directly supports the finding by explaining how logged decisions can estimate the value of an untried policy without deploying it by using real experience and modeling alternative outcomes under counterfactual actions.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "counterfactual actions",
+          "margin": 0.2153160572052002,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.\"",
+      "reason": "The excerpt directly supports the finding by stating that structural causal models are used for evaluating policies without deploying them.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Instead of de novo synthesis of data, here we assume logged, real experience and model alternative outcomes of this experience under counterfactual actions, actions that were not actually taken.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that alternative outcomes are modeled under counterfactual actions, which aligns with the idea of estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“It leverages structural causal models for counterfactual evaluation of arbitrary policies on individual off-policy episodes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that structural causal models are used for counterfactual evaluation of policies on individual episodes, which aligns with the claim about estimating the value of untried policies without deployment."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare counterfactual evaluation with de novo synthesis of data, measuring alternative outcomes of logged experience under counterfactual actions.",
+        "basis": "The proposal suggests comparing counterfactual evaluation with de novo synthesis of data, utilizing logged experience to estimate the value of untried policies. The sources provide a basis for this method by explaining how logged experience can be re",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare structural causal models with no use of logged experience, measuring evaluation of alternative outcomes.",
+        "basis": "The proposal suggests using structural causal models to estimate the value of an untried policy based on logged experience, which aligns with the source text that assumes logged experience and models alternative outcomes under counterfactual actions.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Artificial Intelligence (AI) and Policy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Value Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Value Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Policy Search and Counterfactual Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Counterfactual Multi-Agent Policy Gradients",
+          "plausible": true
+        },
+        "search": {
+          "topic": "counterfactual evaluation of untried policies",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "counterfactual evaluation of untried policies",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "counterfactual evaluation of untried policies",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "counterfactual evaluation of untried policies",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "counterfactual evaluation of untried policies",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

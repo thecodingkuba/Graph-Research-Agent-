@@ -1,0 +1,370 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 2,
+  "finding_grades": [
+    {
+      "text": "“In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.\"",
+      "reason": "The excerpt directly supports the finding by stating that in real-world scenarios, the data stream is nonstationary, which is a key requirement for detecting changes in the distribution of a data stream in an online learning system.",
+      "witness_verified": false
+    },
+    {
+      "text": "“In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.”",
+      "refs": [
+        2
+      ],
+      "direct": true,
+      "witness": "In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.",
+      "reason": "The excerpt directly supports the finding by describing the consequences of using a non-adaptive model in nonstationary environments, which matches the finding's statement.",
+      "witness_verified": true
+    },
+    {
+      "text": "“However, information about density in the area between micro-clusters is not preserved in the online process and reclustering is based on possibly inaccurate assumptions about the distribution of data within and between micro-clusters (e.g., uniform or Gaussian).”",
+      "refs": [
+        6
+      ],
+      "direct": true,
+      "witness": "However, information about density in the area between micro-clusters is not preserved in the online process and reclustering is based on possibly inaccurate assumptions about the distribution of data within and between micro-clusters (e.g., uniform or Gaussian).",
+      "reason": "The excerpt directly supports the finding by explaining that the online process does not preserve information about density between micro-clusters, leading to inaccurate assumptions about the data distribution.",
+      "witness_verified": true
+    },
+    {
+      "text": "“This paper describes DBSTREAM, the first micro-cluster-based online clustering component that explicitly captures the density between micro-clusters via a shared density graph.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"This paper describes DBSTREAM, the first micro-cluster-based online clustering component that explicitly captures the density between micro-clusters via a shared density graph.\"",
+      "reason": "The excerpt directly supports the finding by stating that DBSTREAM is the first micro-cluster-based online clustering component that explicitly captures the density between micro-clusters via a shared density graph, which is a key part of how an online system,",
+      "witness_verified": false
+    },
+    {
+      "text": "“The resulting evaluation measure, called prequential AUC, is studied in terms of: visualization over time, processing speed, differences compared to AUC calculated on blocks of examples, and consistency with AUC calculated traditionally.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"The resulting evaluation measure, called prequential AUC, is studied in terms of: visualization over time, processing speed, differences compared to AUC calculated on blocks of examples, and consistency with AUC calculated traditionally.\"",
+      "reason": "The excerpt directly supports the finding by stating that prequential AUC is studied in terms of visualization over time, processing speed, differences compared to AUC calculated on blocks of examples, and consistency with AUC calculated traditionally.",
+      "witness_verified": false
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In many real-world scenarios, however, such an assumption is simply not true, and the underlying process generating the data stream is characterized by an intrinsic nonstationary (or evolving or drifting) phenomenon.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that in many real-world scenarios, the underlying process generating the data stream is nonstationary, which is relevant to the question of detecting changes in the distribution of a data stream in an online learning system."
+      },
+      {
+        "text": "“In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a clear explanation of the consequences of using a non-adaptive model in nonstationary environments, where the data distribution changes over time."
+      },
+      {
+        "text": "“However, information about density in the area between micro-clusters is not preserved in the online process and reclustering is based on possibly inaccurate assumptions about the distribution of data within and between micro-clusters (e.g., uniform or Gaussian).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that information about density between micro-clusters is not preserved in an online process, leading to inaccurate assumptions about the distribution of data."
+      },
+      {
+        "text": "“This paper describes DBSTREAM, the first micro-cluster-based online clustering component that explicitly captures the density between micro-clusters via a shared density graph.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing DBSTREAM, which explicitly captures the density between micro-clusters via a shared density graph, addressing how an online learning system can detect changes in the distribution of a data stream."
+      },
+      {
+        "text": "“The resulting evaluation measure, called prequential AUC, is studied in terms of: visualization over time, processing speed, differences compared to AUC calculated on blocks of examples, and consistency with AUC calculated traditionally.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning that prequential AUC is studied in terms of visualization over time, processing speed, differences compared to AUC calculated on blocks of examples, and consistency with AUC calculated traditionally, which are all aspects mentioned in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare DBSTREAM with clustering based on uniform or Gaussian assumptions, measuring improved detection of anomalous drops in noisy data streams with shared density between micro-clusters.",
+        "basis": "The proposal draws on DBSTREAM, which is described in the sources as a micro-cluster-based online clustering component that explicitly captures the density between micro-clusters via a shared density graph.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare heterogeneous ensemble learning with single model, measuring enhanced diversity and performance in dynamic data streams.",
+        "basis": "The proposal draws on the sources provided, which emphasize the importance of diversity in ensemble models for successful performance.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      5,
+      12
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Learning in Nonstationary Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "online anomaly detection in evolving data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "AI-based anomaly detection in IoT and sensor networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Next Generation Sequencing and Viral Discovery",
+          "plausible": false
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Time Series Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Online Learning Systems and Data Stream Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Data Stream Clustering and Online Learning Systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine Learning and Deep Learning for Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "concept drift in data streams",
+          "plausible": true
+        },
+        "search": {
+          "topic": "nonstationary data streams anomaly detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Data Streams and Online Learning Systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "AI-enabled adaptive learning systems and data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Data Stream Learning and Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "online learning systems and data stream analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "detecting concept drift in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "online learning systems and data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "online learning systems and data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Online Learning Systems and Data Stream Monitoring",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Machine Learning for Streaming Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "concept drift in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Data stream analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "online learning systems and concept drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Online Learning Systems and Concept Drift",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in nonstationary data streams",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "detecting concept drift in nonstationary data streams",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“In such nonstationary environments, where the probabilistic properties of the data change over time, a non-adaptive model trained under the false stationarity assumption is bound to become obsolete in time, and perform sub-optimally at best, or fail catastrophically at worst.”",
+        "refs": [
+          2
+        ]
+      },
+      {
+        "text": "“However, information about density in the area between micro-clusters is not preserved in the online process and reclustering is based on possibly inaccurate assumptions about the distribution of data within and between micro-clusters (e.g., uniform or Gaussian).”",
+        "refs": [
+          6
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific characteristics of AUC calculated on time-changing data streams?",
+      "How does the diversity of models in an ensemble affect their performance in dynamic data streams?"
+    ]
+  },
+  "seed": 1,
+  "family": "drift-detection",
+  "query": "How can an online learning system detect changes in the distribution of a data stream?",
+  "index": 8,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

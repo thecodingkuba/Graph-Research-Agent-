@@ -1,0 +1,156 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8333333333333334,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“This paper proposes a self-supervised learning approach for video features that results in significantly improved performance on downstream tasks (such as video classification, captioning and segmentation) compared to existing methods.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"This paper proposes a self-supervised learning approach for video features that results in significantly improved performance on downstream tasks (such as video classification, captioning and segmentation) compared to existing methods.\"",
+      "reason": "The excerpt directly supports the finding by stating that the proposed approach results in significantly improved performance on downstream tasks compared to existing methods.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our method extends the BERT model for text sequences to the case of sequences of real-valued feature vectors, by replacing the softmax loss with noise contrastive estimation (NCE).”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Our method extends the BERT model for text sequences to the case of sequences of real-valued feature vectors, by replacing the softmax loss with noise contrastive estimation (NCE).\"",
+      "reason": "The excerpt directly states that the method extends BERT to real-valued feature vectors and replaces softmax loss with noise contrastive estimation (NCE).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“This paper proposes a self-supervised learning approach for video features that results in significantly improved performance on downstream tasks (such as video classification, captioning and segmentation) compared to existing methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports and is relevant to the empirical claim, as it precisely matches the statement made in the claim."
+      },
+      {
+        "text": "“Our method extends the BERT model for text sequences to the case of sequences of real-valued feature vectors, by replacing the softmax loss with noise contrastive estimation (NCE).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method extends the BERT model to sequences of real-valued feature vectors and replaces the softmax loss with noise contrastive estimation (NCE)."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Temporal Contrastive Graph Learning (TCGL) with Existing contrastive self-supervised video representation learning methods, measuring Improved temporal representation learning with multi-scale temporal dependencies.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method of Temporal Contrastive Graph Learning (TCGL). It clearly outlines how TCGL overcomes limitations by modeling multi-scale temporal dependencies within videos using a hybrid graph-based",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Contrastive Representation Learning (CRL) with Metric Learning and natural language processing, measuring Unified contrastive learning methods.",
+        "basis": "The proposal suggests comparing Contrastive Representation Learning (CRL) with Metric Learning and natural language processing, which aligns with the provided source text that mentions the origins of Contrastive Learning dating back to the 1990s and,",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      6
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Learning Video Representations using Contrastive",
+          "plausible": true
+        },
+        "search": {
+          "topic": "video representation learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Temporal contrastive learning for video representation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "contrastive learning for video representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Temporal Contrastive Graph (TCGL) for Self-Supervised Video Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "temporal contrastive learning for video representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Contrastive Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "temporal contrastive learning for video representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Convolutional Networks and Video Representations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "temporal contrastive learning for video representation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Single-Cell Data Clustering",
+          "plausible": false
+        },
+        "search": {
+          "topic": "temporal contrastive learning for video representation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "learning video represenrtations using contrastive",
+  "index": 26,
+  "family": "Multimodal Machine Learning Applications",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "03bc3fe010790f3de0d061d04c324f01122139e167d55448f412c7035f05be01"
+}

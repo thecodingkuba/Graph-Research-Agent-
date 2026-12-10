@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Adversarial training is the process of explicitly training a model on adversarial examples, in order to make it more robust to attack or to reduce its test error on clean inputs.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Adversarial training is the process of explicitly training a model on adversarial examples, in order to make it more robust to attack or to reduce its test error on clean inputs.\"",
+      "reason": "The excerpt directly supports the finding by defining adversarial training and its purpose.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our contributions include: (1) recommendations for how to succesfully scale adversarial training to large models and datasets, (2) the observation that adversarial training confers robustness to single-step attack methods, (3) the finding that multi-step attack methods are somewhat less transferable than single-step attack methods, so single-step attacks are the best for mounting black-box attacks, and (4) resolution of a \"label leaking\" effect that causes adversarially trained models to perform better on adversarial examples than on clean examples, because the adversarial example construction process uses the true label and the model can learn to exploit regularities in the construction process.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"the finding that multi-step attack methods are somewhat less transferable than single-step attack methods, so single-step attacks are the best for mounting black-box attacks, and\".",
+      "reason": "The excerpt directly supports the finding by stating that multi-step attack methods are less transferable than single-step attack methods, making single-step attacks the best for black-box attacks.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Adversarial training is the process of explicitly training a model on adversarial examples, in order to make it more robust to attack or to reduce its test error on clean inputs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by defining adversarial training as explicitly training a model on adversarial examples to increase robustness against attacks and reduce test error on clean inputs."
+      },
+      {
+        "text": "“Our contributions include: (1) recommendations for how to succesfully scale adversarial training to large models and datasets, (2) the observation that adversarial training confers robustness to single-step attack methods, (3) the finding that multi-step attack methods are somewhat less transferable than single-step attack methods, so single-step attacks are the best for mounting black-box attacks, and (4) resolution of a \"label leaking\" effect that causes adversarially trained models to perform better on adversarial examples than on clean examples, because the adversarial example construction process uses the true label and the model can learn to exploit regularities in the construction process.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim by providing all four contributions mentioned in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare adversarial training with non-adversarial training, measuring robustness to attack and reduced test error on clean inputs.",
+        "basis": "The proposal compares adversarial training with non-adversarial training, focusing on robustness to attack and reduced test error on clean inputs. The sources provide background on adversarial training and its benefits, suggesting a clear basis for a",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare single-step attack with multi-step attack, measuring less transferable.",
+        "basis": "The proposal compares single-step attack with multi-step attack, measuring less transferable. The sources provide information on adversarial training and its effects on robustness and transferability of attacks. However, the sources do not explicitly",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "adversarial machine learning robustness mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "adversarial machine learning and label leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Adversarial Machine Learning in Image Classification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "adversarial machine learning and label leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Adversarial Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "adversarial machine learning and label leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Adversarial machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "adversarial machine learning and label leakage",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Adversarial Machine Learning in Cybersecurity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "adversarial machine learning and label leakage",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "adversarial machine learning huang lin",
+  "index": 17,
+  "family": "Adversarial Robustness in Machine Learning",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "73653aa1ced96b04d4b8ea67d0608b387489ec44da69bad3e1fac126db6de569"
+}

@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We present NeuroSAT, a message passing neural network that learns to solve SAT problems after only being trained as a classifier to predict satisfiability.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We present NeuroSAT, a message passing neural network that learns to solve SAT problems after only being trained as a classifier to predict satisfiability.\"",
+      "reason": "The excerpt directly supports the finding by stating that NeuroSAT learns to solve SAT problems after being trained only to predict satisfiability.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Although it is not competitive with state-of-the-art SAT solvers, NeuroSAT can solve problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Although it is not competitive with state-of-the-art SAT solvers, NeuroSAT can solve problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.\"",
+      "reason": "The excerpt directly supports the finding by stating that NeuroSAT can solve problems larger and more difficult than it was trained on, by simply running for more iterations.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We present NeuroSAT, a message passing neural network that learns to solve SAT problems after only being trained as a classifier to predict satisfiability.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that NeuroSAT learns to solve SAT problems after being trained as a classifier to predict satisfiability."
+      },
+      {
+        "text": "“Although it is not competitive with state-of-the-art SAT solvers, NeuroSAT can solve problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that NeuroSAT can solve problems larger and more difficult than it was trained on, simply by running for more iterations."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare NeuroSAT with state-of-the-art SAT solvers, measuring solving problems that are substantially larger and more difficult than it ever saw during training by simply running for more iterations.",
+        "basis": "The proposal draws on the premise that NeuroSAT, a neural network trained to predict SAT problem satisfiability, can solve problems larger and more difficult than it was trained on by simply running for more iterations. This is suggested by the text,",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare BitLinear with nn.Linear layer, measuring training 1-bit weights from scratch.",
+        "basis": "The proposal suggests comparing BitLinear with nn.Linear layer, which aligns with the source text that introduces BitLinear as a replacement for nn.Linear. However, the source text does not provide a specific comparison or experiment proposal.",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and SAT Solvers",
+          "plausible": true
+        },
+        "search": {
+          "topic": "SAT solver optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Large Language Models and Bit-Level Computation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Low-bit Quantization and Efficient Computing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Quantum Computing and Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Feature Learning and Deep Supervised Hashing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "neural networks and machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Medical Image Encryption",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sat from single bit supervision",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "sat from single bit supervision",
+  "index": 25,
+  "family": "Constraint Satisfaction and Optimization",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "2e2527eadb45157b501aac033a1718429c36505b9036cdda6f2ac9be3c5b677c"
+}

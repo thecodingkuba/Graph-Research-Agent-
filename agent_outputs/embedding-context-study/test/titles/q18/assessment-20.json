@@ -1,0 +1,396 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.",
+      "reason": "The excerpt directly supports the finding by stating that a straightforward but remarkable prior-atmospheric illumination prior is proposed to solve the problem of single image dehazing.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "prior-atmospheric illumination prior",
+          "margin": -0.2444169521331787,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.",
+      "reason": "The excerpt directly supports the finding by stating that the prior is used to maintain the intrinsic color of a hazy scene and enhance its visual contrast, which aligns with the stated finding about inferring material and illumination properties from observed",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "we try to maintain the intrinsic color of hazy scene and enhance its visual contrast",
+          "margin": -0.5088253021240234,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In this paper, we collect a LOw-Light dataset (LOL) containing low/normal-light image pairs and propose a deep Retinex-Net learned on this dataset, including a Decom-Net for decomposition and an Enhance-Net for illumination adjustment.”",
+      "refs": [
+        6
+      ],
+      "direct": true,
+      "witness": "In this paper, we collect a LOw-Light dataset (LOL) containing low/normal-light image pairs and propose a deep Retinex-Net learned on this dataset, including a Decom-Net for decomposition and an Enhance-Net for illumination adjustment.",
+      "reason": "The excerpt directly supports the finding by describing the creation of a dataset and the proposed deep learning model for low-light image enhancement, including decomposition and illumination adjustment networks.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Decom-Net for decomposition and an Enhance-Net",
+          "margin": 4.287814140319824,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.\"",
+      "reason": "The excerpt directly supports the finding by stating that the network is learned with constraints on consistent reflectance and smoothness of illumination, which are key to inferring material and illumination properties from observed images.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To address these issues, we first propose a multi-scale illumination adjustment network to balance both global illumination and local contrast.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "To address these issues, we first propose a multi-scale illumination adjustment network to balance both global illumination and local contrast.",
+      "reason": "The excerpt directly supports the finding by proposing a network that balances both global illumination and local contrast, which are the material and illumination properties inferred from observed images.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "multi-scale illumination adjustment",
+          "margin": -3.4447836875915527,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the authors propose a 'straightforward but remarkable prior-atmospheric illumination prior' to solve the problem of single image dehazing, which is consistent with the claim."
+      },
+      {
+        "text": "“According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the intrinsic color of a hazy scene is maintained and its visual contrast is enhanced, which aligns with the claim provided."
+      },
+      {
+        "text": "“In this paper, we collect a LOw-Light dataset (LOL) containing low/normal-light image pairs and propose a deep Retinex-Net learned on this dataset, including a Decom-Net for decomposition and an Enhance-Net for illumination adjustment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing a deep learning approach (Retinex-Net) for inferring illumination properties from low-light images, which is consistent with the claim."
+      },
+      {
+        "text": "“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the network is learned with key constraints including consistent reflectance and smoothness of illumination, which are relevant to inferring material and illumination properties from observed images."
+      },
+      {
+        "text": "“To address these issues, we first propose a multi-scale illumination adjustment network to balance both global illumination and local contrast.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing a multi-scale illumination adjustment network, which addresses the issues mentioned in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare multi-scale illumination adjustment network with global illumination and local contrast, measuring preferable generalization ability and stable performance.",
+        "basis": "The proposed method is based on the excerpt which suggests using a multi-scale illumination adjustment network to balance global and local contrast.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare wavelet-based attention network with noise amplification, measuring effective suppression of noise.",
+        "basis": "The proposal draws on the source text's mention of a wavelet-based attention network for noise suppression.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      4,
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Processing and Dehazing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "material and illumination property inference from scene images",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Enhancement and Lighting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image dehazing and illumination modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image dehazing and illumination modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "materials-science",
+          "plausible": false
+        },
+        "search": {
+          "topic": "image dehazing and illumination modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Image Analysis and Scene Understanding",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Image Enhancement and Scene Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Image and Video Enhancement",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Image Super-Resolution and Illumination Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Image Enhancement and Scene Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Image Enhancement and Exposure Correction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Image Restoration and Illumination Modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Image Enhancement and Scene Understanding",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Image Enhancement and Scene Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“In this paper, we collect a LOw-Light dataset (LOL) containing low/normal-light image pairs and propose a deep Retinex-Net learned on this dataset, including a Decom-Net for decomposition and an Enhance-Net for illumination adjustment.”",
+        "refs": [
+          6
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific constraints used in the training of the deep Retinex-Net?",
+      "How does the multi-exposure fusion framework improve the contrast and lightness of low-light images?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

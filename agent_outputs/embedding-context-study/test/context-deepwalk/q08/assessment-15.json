@@ -1,0 +1,285 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8666666666666667,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.",
+      "reason": "The excerpt directly supports the finding by stating that the researchers developed an image analysis pipeline to address the challenge of linking individual cells over time, even when objects overlap or divide.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "robust lineage reconstruction",
+          "margin": -3.2833526134490967,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“One of the major segmentation challenges is overlapping of cytoplasm, which has not been well-addressed in previous studies.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"One of the major segmentation challenges is overlapping of cytoplasm, which has not been well-addressed in previous studies.\"",
+      "reason": "The excerpt directly addresses the microscopy pipelines' challenge of overlapping cytoplasm, which is relevant to the question of linking individual cells over time when objects overlap.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We address this issue by characterising transcriptional changes in cord blood-derived CD34+ cells at the single-cell level and integrating data with cell division history and morphological changes determined by time-lapse microscopy.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "We address this issue by characterising transcriptional changes in cord blood-derived CD34+ cells at the single-cell level and integrating data with cell division history and morphological changes determined by time-lapse microscopy.",
+      "reason": "The excerpt directly supports the finding by stating that the issue is addressed by characterizing transcriptional changes in CD34+ cells at the single-cell level and integrating data with cell division history and morphological changes from time-lapse imaging",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "integrating data with cell division history and morphological changes",
+          "margin": -5.733327388763428,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the development of an image analysis pipeline for robust lineage reconstruction, which addresses the challenge of linking individual cells over time when objects overlap or divide."
+      },
+      {
+        "text": "“One of the major segmentation challenges is overlapping of cytoplasm, which has not been well-addressed in previous studies.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that overlapping cytoplasm is a major segmentation challenge, which is relevant to the question of linking individual cells over time when objects overlap."
+      },
+      {
+        "text": "“We address this issue by characterising transcriptional changes in cord blood-derived CD34+ cells at the single-cell level and integrating data with cell division history and morphological changes determined by time-lapse microscopy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the use of time-lapse microscopy to determine cell division history and morphological changes, which are key to linking individual cells over time, even when they overlap or divide."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare developing an image analysis pipeline for robust lineage reconstruction with enhanced microfluidic cell-culture device, measuring overcome the challenge of linking individual cells over time when objects overlap or divide.",
+        "basis": "The proposed experiment draws on the results from the source text, which mentions enhancing a microfluidic cell-culture device and developing an image analysis pipeline for robust lineage reconstruction. This suggests a recognizable basis for the use",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare learning-based method with robust shape priors with previous segmentation methods, measuring segment individual cells in Pap smear images accurately.",
+        "basis": "The sources suggest that overlapping cytoplasm is a major segmentation challenge, which aligns with the proposed method's focus on addressing this issue.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      11,
+      13
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Microscopy and Cell Division",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Processing and Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Segmentation and Microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Cell segmentation and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "microscopy and image segmentation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Single-cell transcription and hematopoiesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Unsupervised multi-object segmentation in microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Organoid cell fate dynamics in space and time",
+          "plausible": false
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Cellular Dynamics and Proteomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "microscopy and cell tracking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell segmentation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Cellular dynamics and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Microscopy Pipelines and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell segmentation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

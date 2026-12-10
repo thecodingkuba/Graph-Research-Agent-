@@ -25,7 +25,11 @@ revision_file = OUT / "active-retrieval.json"
 REVISION = json.loads(revision_file.read_text())["protocol"] if revision_file.exists() else "dense-v1"
 if REVISION not in ("dense-v1","screened-v3","focused-v4","concept-v5", "topic-v6", "grounded-v7"):
     raise ValueError("Unexpected experiment revision")
-WORK = OUT if REVISION == "dense-v1" else OUT/"revisions"/REVISION
+REWARD = json.loads(revision_file.read_text()).get("reward","gain-v1") if revision_file.exists() else "gain-v1"
+if REWARD not in ("gain-v1","scoped-v2"):
+    raise ValueError("Unexpected reward protocol")
+EXPERIMENT = REVISION if REWARD == "gain-v1" else REVISION+"_"+REWARD
+WORK = OUT if EXPERIMENT == "dense-v1" else OUT/"revisions"/EXPERIMENT
 WORK.mkdir(parents=True,exist_ok=True)
 MATRIX = WORK / "all-methods"
 EVENTS = OUT / "events.jsonl"
@@ -36,6 +40,7 @@ ENV = dict(os.environ, HF_HUB_OFFLINE="1", PYTHONUNBUFFERED="1", TOKENIZERS_PARA
            OMP_NUM_THREADS="2", OPENBLAS_NUM_THREADS="1", VECLIB_MAXIMUM_THREADS="2")
 ENV.pop("RESEARCH_LLM_KEY", None)
 ENV["RESEARCH_RETRIEVAL"] = REVISION
+ENV["RESEARCH_REWARD_PROTOCOL"] = REWARD
 EXPECTED = "142e61f2b19d84478dc39725b2ad7eab394ce88bfd5e28a51488d4d35ab23e10"
 
 
@@ -45,11 +50,11 @@ def stamp():
 
 def event(stage, state, **extra):
     with MUTEX, EVENTS.open("a") as fp:
-        fp.write(json.dumps(dict(time=stamp(), protocol=REVISION, stage=stage, state=state, **extra)) + "\n")
+        fp.write(json.dumps(dict(time=stamp(), protocol=REVISION, reward=REWARD, stage=stage, state=state, **extra)) + "\n")
 
 
 def seed_dir(seed):
-    suffix = "" if REVISION=="dense-v1" else REVISION+"_"
+    suffix = "" if REVISION=="dense-v1" else EXPERIMENT+"_"
     return Path(f"runs/overnight_20261209_{suffix}ppo_s{seed}")
 
 
@@ -66,7 +71,17 @@ def task(name, script, args, done, attempts=3):
         return True
     log = OUT / "logs" / (name + ".log")
     for attempt in range(1, attempts + 1):
-        argv = [PY, "-u", "scripts/" + script, *map(str, args)]
+        # Historical runs keep their original code and immutable resume checks as the main worktree evolves.
+        receipt = OUT / "frozen-source.json"
+        code_root = Path(read_json(receipt, {}).get("code_root", ROOT))
+        call_args = list(args)
+        if code_root != ROOT and script in {"evaluate_research.py", "train_research_policy.py"}:
+            call_args += ["--data-dir", ROOT / "data/processed_50k"]
+            if script == "evaluate_research.py":
+                call_args += ["--mlp-run", ROOT / "runs/mlp_deg_s0"]
+                if "--gat-run" not in call_args:
+                    call_args += ["--gat-run", ROOT / "runs/s8k_gat_deg"]
+        argv = [PY, "-u", str(code_root / "scripts" / script), *map(str, call_args)]
         with log.open("a") as fp:
             fp.write(f"\n{stamp()} {json.dumps(argv)}\n")
             fp.flush()
@@ -137,7 +152,7 @@ def status():
         lines.append(f"| {seed} | {n}/50 | {eps}/32 | {last} |")
     with MUTEX:
         jobs, failures = dict(ACTIVE), dict(FAILED)
-    lines += ["",f"Active retrieval protocol: {REVISION}.", "", "Active jobs: " + (", ".join(f"{k} (PID {v})" for k,v in jobs.items()) or "between stages"),
+    lines += ["",f"Active retrieval protocol: {REVISION}. Reward protocol: {REWARD}.", "", "Active jobs: " + (", ".join(f"{k} (PID {v})" for k,v in jobs.items()) or "between stages"),
               "", "DeepWalk: " + ("complete" if WALK.exists() else "building or queued"),
               "", "50k GAT: " + ("complete" if (GAT/"fit-complete.json").exists() else
                   (f"{len(read_json(GAT/'fit-history.json', []))} epochs saved" if (GAT/"config.json").exists() else "queued")),

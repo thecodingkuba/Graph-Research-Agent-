@@ -1,0 +1,184 @@
+{
+  "query": "How can masked image modeling teach a visual encoder to represent unlabeled images?",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "gnn",
+  "selector": "ppo",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 2,
+  "seed": 0,
+  "initial_anchors": [
+    "W4281702809",
+    "W4301914798",
+    "W4392427358",
+    "W4385285835",
+    "W4288391486"
+  ],
+  "training": false,
+  "focus_terms": [
+    "maskedimgmod",
+    "unlabeledimgrep",
+    "visualencodemask"
+  ],
+  "focused_retry": false,
+  "required_concepts": [],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "unlabeled image representation in masked image modeling",
+      "picked": "W4301914798",
+      "title": "BEiT v2: Masked Image Modeling with Vector-Quantized Visual Tokenizers",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "ppo_argmax",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4281702809",
+        "W4301914798",
+        "W4392427358",
+        "W4385285835",
+        "W4288391486"
+      ],
+      "shortlist": [
+        {
+          "id": "W4389104669",
+          "score": 0.07069998724977687,
+          "ranks": {
+            "question": 6,
+            "gap": 6,
+            "citation": 9,
+            "embedding": 33
+          }
+        },
+        {
+          "id": "W4301914798",
+          "score": 0.04838709677419355,
+          "ranks": {
+            "question": 2,
+            "gap": 2
+          }
+        },
+        {
+          "id": "W4387687151",
+          "score": 0.04091591591591592,
+          "ranks": {
+            "question": 14,
+            "embedding": 12
+          }
+        },
+        {
+          "id": "W4387415409",
+          "score": 0.03580901856763925,
+          "ranks": {
+            "question": 27,
+            "gap": 18
+          }
+        }
+      ],
+      "evidence_ids": [
+        1
+      ]
+    },
+    {
+      "step": 2,
+      "gap": "unlabeled image representation in masked image modeling",
+      "picked": "W4389104669",
+      "title": "Contrastive Masked Autoencoders are Stronger Vision Learners",
+      "bank_size_before": 1,
+      "selection": {
+        "mode": "ppo_argmax",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W4281702809",
+        "W4301914798",
+        "W4392427358",
+        "W4385285835",
+        "W4288391486"
+      ],
+      "shortlist": [
+        {
+          "id": "W4389104669",
+          "score": 0.07139928794907757,
+          "ranks": {
+            "question": 5,
+            "gap": 5,
+            "citation": 9,
+            "embedding": 33
+          }
+        },
+        {
+          "id": "W4387687151",
+          "score": 0.04128614916286149,
+          "ranks": {
+            "question": 13,
+            "embedding": 12
+          }
+        }
+      ],
+      "evidence_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W4301914798",
+      "title": "BEiT v2: Masked Image Modeling with Vector-Quantized Visual Tokenizers",
+      "abstract_sha256": "ba118f4425ce183bc3a333a20288ae023ed5e0887f4a53468fe09ed5912b73d4",
+      "start": 294,
+      "end": 488,
+      "excerpt": "In this work, we propose to use a semantic-rich visual tokenizer as the reconstruction target for masked prediction, providing a systematic way to promote MIM from pixel-level to semantic-level.",
+      "facet": "short topic",
+      "claim": "In this work, we propose to use a semantic-rich visual tokenizer as the reconstruction target for masked prediction, providing a systematic way to promote MIM from pixel-level to semantic-level.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W4389104669",
+      "title": "Contrastive Masked Autoencoders are Stronger Vision Learners",
+      "abstract_sha256": "0c69c13b781c7ca3baaab7e9dcfc6397044654f88ba388eddb8698f7effc47f6",
+      "start": 224,
+      "end": 403,
+      "excerpt": "Towards this goal, we propose Contrastive Masked Autoencoders (CMAE), a new self-supervised pre-training method for learning more comprehensive and capable vision representations.",
+      "facet": "short topic",
+      "claim": "CMAE leverages contrastive learning and masked image modeling to learn comprehensive and capable vision representations.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W4389104669",
+      "title": "Contrastive Masked Autoencoders are Stronger Vision Learners",
+      "abstract_sha256": "0c69c13b781c7ca3baaab7e9dcfc6397044654f88ba388eddb8698f7effc47f6",
+      "start": 941,
+      "end": 1080,
+      "excerpt": "The momentum encoder, fed with the full images, enhances the feature discriminability via contrastive learning with its online counterpart.",
+      "facet": "short topic",
+      "claim": "CMAE enhances feature discriminability via contrastive learning with its online counterpart.",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {},
+  "tokens": 5065,
+  "stop_reason": "read budget",
+  "answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "quality_status": "review required",
+  "source_review_status": "independent review pending"
+}

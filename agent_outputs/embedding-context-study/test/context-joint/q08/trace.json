@@ -1,0 +1,4747 @@
+{
+  "query": "How do microscopy pipelines link individual cells over time when objects overlap or divide?",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "citation",
+  "selector": "context-joint",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 20,
+  "seed": 0,
+  "initial_anchors": [
+    "W4214667766",
+    "W4383373483",
+    "W2090013807",
+    "W2773177943",
+    "W2946902586"
+  ],
+  "training": false,
+  "focus_terms": [
+    "cell tracking over time",
+    "overlapping objects",
+    "cell division analysis"
+  ],
+  "focused_retry": false,
+  "required_concepts": [],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "cell tracking algorithms for time-lapse microscopy",
+      "picked": "W2588998333",
+      "title": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586"
+      ],
+      "shortlist": [
+        {
+          "id": "W2588998333",
+          "score": 0.037698412698412696,
+          "ranks": {
+            "question": 24,
+            "gap": 12
+          }
+        },
+        {
+          "id": "W2767587403",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W4385971475",
+          "score": 0.04395604395604395,
+          "ranks": {
+            "question": 10,
+            "gap": 5
+          }
+        },
+        {
+          "id": "W1998994856",
+          "score": 0.024096385542168676,
+          "ranks": {
+            "question": 23
+          }
+        }
+      ],
+      "evidence_ids": [
+        1
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2767587403",
+          "W4385971475",
+          "W2588998333",
+          "W1998994856"
+        ],
+        "presented_order": [
+          "W4385971475",
+          "W1998994856",
+          "W2588998333",
+          "W2767587403"
+        ],
+        "candidates": [
+          {
+            "paper": "W4385971475",
+            "title": "Organoid cell fate dynamics in space and time",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6441,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9361,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9111,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9743,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.4539,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W1998994856",
+            "title": "Using morphological transforms to enhance the contrast of medical images",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6141,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.7116,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.6407,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.5507,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": null,
+              "closest_anchor": null,
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W2588998333",
+            "title": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5949,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9171,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9688,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9861,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.4408,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W2767587403",
+            "title": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6534,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": null
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9549,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": null
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9026,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": null
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9798,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": null
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.4169,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": null
+            }
+          }
+        ],
+        "embedding_top": "W2767587403",
+        "selected": "W2588998333",
+        "reads_remaining": 20
+      }
+    },
+    {
+      "step": 2,
+      "gap": "cell tracking algorithms for time-lapse microscopy",
+      "picked": "W3101361690",
+      "title": "A mechanistic stochastic framework for regulating bacterial cell division",
+      "bank_size_before": 1,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333"
+      ],
+      "shortlist": [
+        {
+          "id": "W3101361690",
+          "score": 0.03737373737373738,
+          "ranks": {
+            "question": 30,
+            "citation": 6
+          }
+        },
+        {
+          "id": "W2767587403",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W1998994856",
+          "score": 0.024096385542168676,
+          "ranks": {
+            "question": 23
+          }
+        },
+        {
+          "id": "W4404344715",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2767587403",
+          "W3101361690",
+          "W1998994856",
+          "W4404344715"
+        ],
+        "presented_order": [
+          "W4404344715",
+          "W1998994856",
+          "W3101361690",
+          "W2767587403"
+        ],
+        "candidates": [
+          {
+            "paper": "W4404344715",
+            "title": "YOLO Evolution: A Comprehensive Benchmark and Architectural Review of YOLOv12, YOLO11, and Their Previous Versions",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6062,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8583
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.7665,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.227
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.8924,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.0455
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9771,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.1567
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.5249,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": -0.01
+            }
+          },
+          {
+            "paper": "W1998994856",
+            "title": "Using morphological transforms to enhance the contrast of medical images",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6141,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8417
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.7116,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.132
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.6407,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.1652
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.5507,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.4749
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": null,
+              "closest_anchor": null,
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W3101361690",
+            "title": "A mechanistic stochastic framework for regulating bacterial cell division",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5948,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9355
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9623,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9433
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9854,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9854
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9987,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9987
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.9147,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9147
+            }
+          },
+          {
+            "paper": "W2767587403",
+            "title": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6534,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9163
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9549,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9129
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9026,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.8954
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9798,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9689
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.4169,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.3244
+            }
+          }
+        ],
+        "embedding_top": "W3101361690",
+        "selected": "W3101361690",
+        "reads_remaining": 19
+      }
+    },
+    {
+      "step": 3,
+      "gap": "cell tracking algorithms for robust lineage reconstruction",
+      "picked": "W4308732938",
+      "title": "TiDeTree: a Bayesian phylogenetic framework to estimate single-cell trees and population dynamic parameters from genetic lineage tracing data",
+      "bank_size_before": 1,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333"
+      ],
+      "shortlist": [
+        {
+          "id": "W4308732938",
+          "score": 0.03256410256410257,
+          "ranks": {
+            "question": 44,
+            "gap": 15
+          }
+        },
+        {
+          "id": "W4214667766",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "question": 1
+          }
+        },
+        {
+          "id": "W2963847116",
+          "score": 0.02564102564102564,
+          "ranks": {
+            "question": 18
+          }
+        },
+        {
+          "id": "W4283029931",
+          "score": 0.025,
+          "ranks": {
+            "question": 20
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4214667766",
+          "W4308732938",
+          "W2963847116",
+          "W4283029931"
+        ],
+        "presented_order": [
+          "W4214667766",
+          "W4308732938",
+          "W2963847116",
+          "W4283029931"
+        ],
+        "candidates": [
+          {
+            "paper": "W4214667766",
+            "title": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6279,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8339
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": -0.0282,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": -0.0469
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.0874,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": -0.0359
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.2543,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.1186
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": -0.0189,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": -0.0489
+            }
+          },
+          {
+            "paper": "W4308732938",
+            "title": "TiDeTree: a Bayesian phylogenetic framework to estimate single-cell trees and population dynamic parameters from genetic lineage tracing data",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6322,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.914
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.8717,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.8717
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.8204,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.8104
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9039,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8109
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.3095,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.0658
+            }
+          },
+          {
+            "paper": "W2963847116",
+            "title": "Overcoming Language Variation in Sentiment Analysis with Social Attention",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5934,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.8632
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.4985,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": -0.0987
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.4199,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": -0.0216
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.6439,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.2414
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.0578,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": -0.0078
+            }
+          },
+          {
+            "paper": "W4283029931",
+            "title": "Swin-Transformer-Enabled YOLOv5 with Attention Mechanism for Small Object Detection on Satellite Images",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6003,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8584
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.917,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": -0.058
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9259,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": -0.1102
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9754,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.1632
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.551,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.02
+            }
+          }
+        ],
+        "embedding_top": "W4283029931",
+        "selected": "W4308732938",
+        "reads_remaining": 18
+      }
+    },
+    {
+      "step": 4,
+      "gap": "How do microscopy pipelines link individual cells over time when objects overlap or divide?",
+      "picked": "W2767587403",
+      "title": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+      "bank_size_before": 1,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 3,
+        "recovery": true,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333"
+      ],
+      "shortlist": [
+        {
+          "id": "W2767587403",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W4214667766",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "question": 1
+          }
+        },
+        {
+          "id": "W4391333047",
+          "score": 0.030303030303030304,
+          "ranks": {
+            "question": 6
+          }
+        },
+        {
+          "id": "W1998994856",
+          "score": 0.024096385542168676,
+          "ranks": {
+            "question": 23
+          }
+        }
+      ],
+      "evidence_ids": [
+        2,
+        3
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4214667766",
+          "W4391333047",
+          "W2767587403",
+          "W1998994856"
+        ],
+        "presented_order": [
+          "W4214667766",
+          "W1998994856",
+          "W2767587403",
+          "W4391333047"
+        ],
+        "candidates": [
+          {
+            "paper": "W4214667766",
+            "title": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6452,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8339
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": -0.0282,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": -0.0469
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.0874,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": -0.0359
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.2543,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.1186
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": -0.0189,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": -0.0489
+            }
+          },
+          {
+            "paper": "W1998994856",
+            "title": "Using morphological transforms to enhance the contrast of medical images",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6165,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8417
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.7116,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.132
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.6407,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.1652
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.5507,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.4749
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": null,
+              "closest_anchor": null,
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W2767587403",
+            "title": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.7185,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9163
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9549,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9129
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9026,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.8954
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9798,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9689
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.4169,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.3244
+            }
+          },
+          {
+            "paper": "W4391333047",
+            "title": "Toward a mathematical theory of trajectory inference",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6846,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8674
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.7222,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.6891
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.8949,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8041
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9965,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8192
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.6942,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.1903
+            }
+          }
+        ],
+        "embedding_top": "W2767587403",
+        "selected": "W2767587403",
+        "reads_remaining": 17
+      }
+    },
+    {
+      "step": 5,
+      "gap": "cell tracking algorithms for robust lineage reconstruction",
+      "picked": "W3006800618",
+      "title": "Protein velocity and acceleration from single-cell multiomics experiments",
+      "bank_size_before": 3,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403"
+      ],
+      "shortlist": [
+        {
+          "id": "W3006800618",
+          "score": 0.031544957774465976,
+          "ranks": {
+            "gap": 6,
+            "citation": 1
+          }
+        },
+        {
+          "id": "W4214667766",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "question": 1
+          }
+        },
+        {
+          "id": "W4383373483",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W2090013807",
+          "score": 0.031746031746031744,
+          "ranks": {
+            "question": 3
+          }
+        }
+      ],
+      "evidence_ids": [
+        4
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4214667766",
+          "W4383373483",
+          "W2090013807",
+          "W3006800618"
+        ],
+        "presented_order": [
+          "W2090013807",
+          "W4383373483",
+          "W4214667766",
+          "W3006800618"
+        ],
+        "candidates": [
+          {
+            "paper": "W2090013807",
+            "title": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6262,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9084
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9387,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9183
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9049,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9049
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9324,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9296
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.4297,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.3606
+            }
+          },
+          {
+            "paper": "W4383373483",
+            "title": "Transcriptomic forecasting with neural ordinary differential equations",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6455,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9173
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.883,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.8716
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.8624,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.824
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9677,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.8063
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.3913,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.1879
+            }
+          },
+          {
+            "paper": "W4214667766",
+            "title": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6279,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8339
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": -0.0282,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": -0.0469
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.0874,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": -0.0285
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.2543,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.1479
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": -0.0153,
+              "closest_anchor": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+              "similarity_to_prior_evidence": -0.0153
+            }
+          },
+          {
+            "paper": "W3006800618",
+            "title": "Protein velocity and acceleration from single-cell multiomics experiments",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.7143,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.9176
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.944,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.907
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9662,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.7686
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9961,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8021
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.7201,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.3012
+            }
+          }
+        ],
+        "embedding_top": "W3006800618",
+        "selected": "W3006800618",
+        "reads_remaining": 16
+      }
+    },
+    {
+      "step": 6,
+      "gap": "cell tracking algorithms for robust lineage reconstruction",
+      "picked": "W4391333047",
+      "title": "Toward a mathematical theory of trajectory inference",
+      "bank_size_before": 4,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618"
+      ],
+      "shortlist": [
+        {
+          "id": "W4391333047",
+          "score": 0.04479578392621871,
+          "ranks": {
+            "question": 6,
+            "gap": 9
+          }
+        },
+        {
+          "id": "W4214667766",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "question": 1
+          }
+        },
+        {
+          "id": "W4383373483",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        },
+        {
+          "id": "W2517303441",
+          "score": 0.023809523809523808,
+          "ranks": {
+            "question": 24
+          }
+        }
+      ],
+      "evidence_ids": [
+        5,
+        6
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4391333047",
+          "W4214667766",
+          "W4383373483",
+          "W2517303441"
+        ],
+        "presented_order": [
+          "W4383373483",
+          "W2517303441",
+          "W4214667766",
+          "W4391333047"
+        ],
+        "candidates": [
+          {
+            "paper": "W4383373483",
+            "title": "Transcriptomic forecasting with neural ordinary differential equations",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6455,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.9251
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.944,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.944
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9662,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.9662
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9961,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.9961
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.7201,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.7201
+            }
+          },
+          {
+            "paper": "W2517303441",
+            "title": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5948,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9308
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9672,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9234
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9709,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9709
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9923,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9923
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8151,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.8151
+            }
+          },
+          {
+            "paper": "W4214667766",
+            "title": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6279,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8411
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": -0.0282,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": -0.0469
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.0874,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": -0.0285
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.2543,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.2526
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": -0.0153,
+              "closest_anchor": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+              "similarity_to_prior_evidence": -0.0153
+            }
+          },
+          {
+            "paper": "W4391333047",
+            "title": "Toward a mathematical theory of trajectory inference",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6515,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.9088
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.725,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.725
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9151,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.9151
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9965,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.995
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.6942,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.6072
+            }
+          }
+        ],
+        "embedding_top": "W2517303441",
+        "selected": "W4391333047",
+        "reads_remaining": 15
+      }
+    },
+    {
+      "step": 7,
+      "gap": "cell tracking algorithms for robust lineage reconstruction",
+      "picked": "W3002219094",
+      "title": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+      "bank_size_before": 6,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047"
+      ],
+      "shortlist": [
+        {
+          "id": "W3002219094",
+          "score": 0.032467532467532464,
+          "ranks": {
+            "question": 50,
+            "gap": 10
+          }
+        },
+        {
+          "id": "W3162248440",
+          "score": 0.03614640048396854,
+          "ranks": {
+            "question": 27,
+            "gap": 16
+          }
+        },
+        {
+          "id": "W3133020697",
+          "score": 0.04580520732883317,
+          "ranks": {
+            "question": 8,
+            "gap": 1
+          }
+        },
+        {
+          "id": "W4383373483",
+          "score": 0.03225806451612903,
+          "ranks": {
+            "question": 2
+          }
+        }
+      ],
+      "evidence_ids": [
+        7,
+        8
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W3002219094",
+          "W3162248440",
+          "W3133020697",
+          "W4383373483"
+        ],
+        "presented_order": [
+          "W4383373483",
+          "W3162248440",
+          "W3133020697",
+          "W3002219094"
+        ],
+        "candidates": [
+          {
+            "paper": "W4383373483",
+            "title": "Transcriptomic forecasting with neural ordinary differential equations",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6455,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.9251
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.944,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.944
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9662,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.9662
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9965,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9965
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.7201,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.7201
+            }
+          },
+          {
+            "paper": "W3162248440",
+            "title": "Frequency Domain Analysis of Fluctuations of mRNA and Protein Copy Numbers within a Cell Lineage: Theory and Experimental Validation",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6676,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9339
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9552,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9484
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9731,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9731
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9959,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9959
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8656,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.8656
+            }
+          },
+          {
+            "paper": "W3133020697",
+            "title": "Cell size distribution of lineage data: Analytic results and parameter inference",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.7006,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.9223
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9512,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9512
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.98,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.98
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.998,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.998
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.899,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.899
+            }
+          },
+          {
+            "paper": "W3002219094",
+            "title": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6667,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.9303
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9647,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.9368
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.9652,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.9487
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9939,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.9939
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.7294,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.7294
+            }
+          }
+        ],
+        "embedding_top": "W3133020697",
+        "selected": "W3002219094",
+        "reads_remaining": 14
+      }
+    },
+    {
+      "step": 8,
+      "gap": "cell tracking algorithms for robust lineage reconstruction",
+      "picked": "W3162248440",
+      "title": "Frequency Domain Analysis of Fluctuations of mRNA and Protein Copy Numbers within a Cell Lineage: Theory and Experimental Validation",
+      "bank_size_before": 8,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094"
+      ],
+      "shortlist": [
+        {
+          "id": "W3162248440",
+          "score": 0.03632183908045977,
+          "ranks": {
+            "question": 27,
+            "gap": 15
+          }
+        },
+        {
+          "id": "W3159883015",
+          "score": 0.037042925278219396,
+          "ranks": {
+            "question": 25,
+            "gap": 14
+          }
+        },
+        {
+          "id": "W3006560095",
+          "score": 0.034575260804769,
+          "ranks": {
+            "question": 50,
+            "citation": 1
+          }
+        },
+        {
+          "id": "W2963847116",
+          "score": 0.025974025974025976,
+          "ranks": {
+            "question": 17
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W3159883015",
+          "W3006560095",
+          "W3162248440",
+          "W2963847116"
+        ],
+        "presented_order": [
+          "W3006560095",
+          "W2963847116",
+          "W3162248440",
+          "W3159883015"
+        ],
+        "candidates": [
+          {
+            "paper": "W3006560095",
+            "title": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6525,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9315
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.8479,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8246
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9649,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9649
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9949,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9949
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.7876,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.7876
+            }
+          },
+          {
+            "paper": "W2963847116",
+            "title": "Overcoming Language Variation in Sentiment Analysis with Social Attention",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5934,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.892
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.4985,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.1427
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.4199,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": -0.018
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.6439,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.3394
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.0578,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.0242
+            }
+          },
+          {
+            "paper": "W3162248440",
+            "title": "Frequency Domain Analysis of Fluctuations of mRNA and Protein Copy Numbers within a Cell Lineage: Theory and Experimental Validation",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6676,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9339
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9552,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9484
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9731,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9731
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9959,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9959
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8656,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.8656
+            }
+          },
+          {
+            "paper": "W3159883015",
+            "title": "A single-embryo, single-cell time-resolved model for mouse gastrulation",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6666,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9434
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9656,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9656
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9732,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9732
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9938,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9938
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.7286,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.7286
+            }
+          }
+        ],
+        "embedding_top": "W3162248440",
+        "selected": "W3162248440",
+        "reads_remaining": 13
+      }
+    },
+    {
+      "step": 9,
+      "gap": "cell tracking algorithms for robust lineage reconstruction",
+      "picked": "W2517303441",
+      "title": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+      "bank_size_before": 8,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094"
+      ],
+      "shortlist": [
+        {
+          "id": "W2517303441",
+          "score": 0.024096385542168676,
+          "ranks": {
+            "question": 23
+          }
+        },
+        {
+          "id": "W3006560095",
+          "score": 0.034742066476161834,
+          "ranks": {
+            "question": 49,
+            "citation": 1
+          }
+        },
+        {
+          "id": "W1998994856",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W2964479623",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        }
+      ],
+      "evidence_ids": [
+        9,
+        10
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W3006560095",
+          "W1998994856",
+          "W2964479623",
+          "W2517303441"
+        ],
+        "presented_order": [
+          "W2517303441",
+          "W3006560095",
+          "W1998994856",
+          "W2964479623"
+        ],
+        "candidates": [
+          {
+            "paper": "W2517303441",
+            "title": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5948,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9308
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9672,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9234
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9709,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9709
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9923,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9923
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.8151,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.8151
+            }
+          },
+          {
+            "paper": "W3006560095",
+            "title": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6525,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9315
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.8479,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8246
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9649,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9649
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9949,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9949
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.7876,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.7876
+            }
+          },
+          {
+            "paper": "W1998994856",
+            "title": "Using morphological transforms to enhance the contrast of medical images",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6134,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8577
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.7116,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.1672
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.6407,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.1652
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.5507,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.4749
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": null,
+              "closest_anchor": null,
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W2964479623",
+            "title": "An Improved Faster R-CNN for Small Object Detection",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5923,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8376
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9332,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.2678
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.947,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.0939
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9751,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.2542
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.6087,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": -0.0259
+            }
+          }
+        ],
+        "embedding_top": "W2517303441",
+        "selected": "W2517303441",
+        "reads_remaining": 12
+      }
+    },
+    {
+      "step": 10,
+      "gap": "cell tracking algorithms for robust lineage reconstruction",
+      "picked": "W3006560095",
+      "title": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+      "bank_size_before": 10,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441"
+      ],
+      "shortlist": [
+        {
+          "id": "W3006560095",
+          "score": 0.03491196114146934,
+          "ranks": {
+            "question": 48,
+            "citation": 1
+          }
+        },
+        {
+          "id": "W2283051572",
+          "score": 0.02127659574468085,
+          "ranks": {
+            "question": 34
+          }
+        },
+        {
+          "id": "W2773177943",
+          "score": 0.03125,
+          "ranks": {
+            "question": 4
+          }
+        },
+        {
+          "id": "W2952593782",
+          "score": 0.022988505747126436,
+          "ranks": {
+            "question": 27
+          }
+        }
+      ],
+      "evidence_ids": [
+        11
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2283051572",
+          "W3006560095",
+          "W2773177943",
+          "W2952593782"
+        ],
+        "presented_order": [
+          "W2952593782",
+          "W3006560095",
+          "W2773177943",
+          "W2283051572"
+        ],
+        "candidates": [
+          {
+            "paper": "W2952593782",
+            "title": "A comprehensive, mechanistically detailed, and executable model of the cell division cycle in Saccharomyces cerevisiae",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5847,
+              "closest_anchor": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+              "similarity_to_prior_evidence": 0.8905
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9483,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.8861
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.8797,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.8797
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9609,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9609
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.336,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.336
+            }
+          },
+          {
+            "paper": "W3006560095",
+            "title": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6525,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9315
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.8479,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.8462
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9649,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9649
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9949,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9949
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.7876,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.7876
+            }
+          },
+          {
+            "paper": "W2773177943",
+            "title": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6337,
+              "closest_anchor": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+              "similarity_to_prior_evidence": 0.9335
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9672,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9672
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9688,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9688
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9861,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9861
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.499,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.499
+            }
+          },
+          {
+            "paper": "W2283051572",
+            "title": "From START to FINISH: computational analysis of cell cycle control in budding yeast",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.611,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9306
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9412,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.9173
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9029,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.8981
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9762,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9762
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.4806,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.4806
+            }
+          }
+        ],
+        "embedding_top": "W2773177943",
+        "selected": "W3006560095",
+        "reads_remaining": 11
+      }
+    },
+    {
+      "step": 11,
+      "gap": "cell tracking algorithms for continuous cellular dynamics",
+      "picked": "W4310437432",
+      "title": "DeepVelo: Single-cell transcriptomic deep velocity field learning with neural ordinary differential equations",
+      "bank_size_before": 11,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441",
+        "W3006560095"
+      ],
+      "shortlist": [
+        {
+          "id": "W4310437432",
+          "score": 0.027730294396961064,
+          "ranks": {
+            "gap": 21,
+            "citation": 5
+          }
+        },
+        {
+          "id": "W4214667766",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "question": 1
+          }
+        },
+        {
+          "id": "W4392886361",
+          "score": 0.021739130434782608,
+          "ranks": {
+            "question": 32
+          }
+        },
+        {
+          "id": "W2406365003",
+          "score": 0.019417475728155338,
+          "ranks": {
+            "question": 43
+          }
+        }
+      ],
+      "evidence_ids": [
+        12
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4214667766",
+          "W4310437432",
+          "W4392886361",
+          "W2406365003"
+        ],
+        "presented_order": [
+          "W2406365003",
+          "W4310437432",
+          "W4214667766",
+          "W4392886361"
+        ],
+        "candidates": [
+          {
+            "paper": "W2406365003",
+            "title": "Formation and maintenance of nitrogen-fixing cell patterns in filamentous cyanobacteria",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6054,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9327
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9059,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.8799
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.8655,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.8467
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9337,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.9245
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": null,
+              "closest_anchor": null,
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W4310437432",
+            "title": "DeepVelo: Single-cell transcriptomic deep velocity field learning with neural ordinary differential equations",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6173,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.9224
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.962,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.9514
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9868,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.972
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9905,
+              "closest_anchor": "Protein velocity and acceleration from single-cell multiomics experiments",
+              "similarity_to_prior_evidence": 0.9905
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.7253,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.7235
+            }
+          },
+          {
+            "paper": "W4214667766",
+            "title": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6002,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.8711
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.3142,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.3142
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.142,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.142
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.3058,
+              "closest_anchor": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+              "similarity_to_prior_evidence": 0.3058
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.0098,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.0098
+            }
+          },
+          {
+            "paper": "W4392886361",
+            "title": "Single-cell division tracing and transcriptomics reveal cell types and differentiation paths in the regenerating lung",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6023,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9151
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9643,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.9606
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9403,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.8869
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9787,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.9426
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.5186,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.4687
+            }
+          }
+        ],
+        "embedding_top": "W4310437432",
+        "selected": "W4310437432",
+        "reads_remaining": 10
+      }
+    },
+    {
+      "step": 12,
+      "gap": "cell tracking algorithms for continuous cellular dynamics",
+      "picked": "W4392886361",
+      "title": "Single-cell division tracing and transcriptomics reveal cell types and differentiation paths in the regenerating lung",
+      "bank_size_before": 12,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441",
+        "W3006560095",
+        "W4310437432"
+      ],
+      "shortlist": [
+        {
+          "id": "W4392886361",
+          "score": 0.021739130434782608,
+          "ranks": {
+            "question": 32
+          }
+        },
+        {
+          "id": "W4214667766",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "question": 1
+          }
+        },
+        {
+          "id": "W2964479623",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        },
+        {
+          "id": "W2135538129",
+          "score": 0.018691588785046728,
+          "ranks": {
+            "question": 47
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4214667766",
+          "W2964479623",
+          "W4392886361",
+          "W2135538129"
+        ],
+        "presented_order": [
+          "W4214667766",
+          "W2135538129",
+          "W2964479623",
+          "W4392886361"
+        ],
+        "candidates": [
+          {
+            "paper": "W4214667766",
+            "title": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6002,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.8711
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.3142,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.3142
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.142,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.142
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.3058,
+              "closest_anchor": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+              "similarity_to_prior_evidence": 0.3058
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.0098,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.0098
+            }
+          },
+          {
+            "paper": "W2135538129",
+            "title": "Babela massiliensis, a representative of a widespread bacterial phylum with unusual adaptations to parasitism in amoebae",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5465,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.8957
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.5799,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.5799
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.6021,
+              "closest_anchor": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+              "similarity_to_prior_evidence": 0.6021
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.735,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.6399
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.0952,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.0952
+            }
+          },
+          {
+            "paper": "W2964479623",
+            "title": "An Improved Faster R-CNN for Small Object Detection",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5599,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.844
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9332,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.2678
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.947,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.0939
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9751,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.2852
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.6087,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": -0.0096
+            }
+          },
+          {
+            "paper": "W4392886361",
+            "title": "Single-cell division tracing and transcriptomics reveal cell types and differentiation paths in the regenerating lung",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6023,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9151
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9643,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.9606
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9403,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.8869
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9787,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.967
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.5728,
+              "closest_anchor": "DeepVelo: Single-cell transcriptomic deep velocity field learning with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.5728
+            }
+          }
+        ],
+        "embedding_top": "W4392886361",
+        "selected": "W4392886361",
+        "reads_remaining": 9
+      }
+    },
+    {
+      "step": 13,
+      "gap": "cellular dynamics inference from overlapping or dividing cells",
+      "picked": "W2952840385",
+      "title": "Fundamental limits on dynamic inference from single-cell snapshots",
+      "bank_size_before": 12,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441",
+        "W3006560095",
+        "W4310437432"
+      ],
+      "shortlist": [
+        {
+          "id": "W2952840385",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "gap": 1,
+            "citation": 1
+          }
+        },
+        {
+          "id": "W2770907192",
+          "score": 0.06032546082949308,
+          "ranks": {
+            "question": 10,
+            "gap": 4,
+            "citation": 2
+          }
+        },
+        {
+          "id": "W4311173915",
+          "score": 0.0264808362369338,
+          "ranks": {
+            "gap": 22,
+            "citation": 10
+          }
+        },
+        {
+          "id": "W2952593782",
+          "score": 0.022988505747126436,
+          "ranks": {
+            "question": 27
+          }
+        }
+      ],
+      "evidence_ids": [
+        13,
+        14
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2770907192",
+          "W2952840385",
+          "W4311173915",
+          "W2952593782"
+        ],
+        "presented_order": [
+          "W2952840385",
+          "W4311173915",
+          "W2952593782",
+          "W2770907192"
+        ],
+        "candidates": [
+          {
+            "paper": "W2952840385",
+            "title": "Fundamental limits on dynamic inference from single-cell snapshots",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6113,
+              "closest_anchor": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+              "similarity_to_prior_evidence": 0.9411
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9524,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.9415
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.971,
+              "closest_anchor": "DeepVelo: Single-cell transcriptomic deep velocity field learning with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.971
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9992,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.9992
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.8741,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.8741
+            }
+          },
+          {
+            "paper": "W4311173915",
+            "title": "Coupling gene expression dynamics to cell size dynamics and cell cycle events: Exact and approximate solutions of the extended telegraph model",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6197,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.95
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9789,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9789
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9822,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9822
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9896,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9896
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8888,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.8888
+            }
+          },
+          {
+            "paper": "W2952593782",
+            "title": "A comprehensive, mechanistically detailed, and executable model of the cell division cycle in Saccharomyces cerevisiae",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6126,
+              "closest_anchor": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+              "similarity_to_prior_evidence": 0.8905
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.9483,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.8861
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.8797,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.8797
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9609,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9609
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.336,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.336
+            }
+          },
+          {
+            "paper": "W2770907192",
+            "title": "Making sense of snapshot data: ergodic principle for clonal cell populations",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6819,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9285
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9753,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9753
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9884,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9884
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9986,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9986
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.9114,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9114
+            }
+          }
+        ],
+        "embedding_top": "W2770907192",
+        "selected": "W2952840385",
+        "reads_remaining": 8
+      }
+    },
+    {
+      "step": 14,
+      "gap": "cell tracking algorithms for continuous cellular dynamics",
+      "picked": "W4214667766",
+      "title": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+      "bank_size_before": 14,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441",
+        "W3006560095",
+        "W4310437432",
+        "W2952840385"
+      ],
+      "shortlist": [
+        {
+          "id": "W4214667766",
+          "score": 0.03278688524590164,
+          "ranks": {
+            "question": 1
+          }
+        },
+        {
+          "id": "W1939349075",
+          "score": 0.027777777777777776,
+          "ranks": {
+            "question": 12
+          }
+        },
+        {
+          "id": "W2942930375",
+          "score": 0.0273972602739726,
+          "ranks": {
+            "question": 13
+          }
+        },
+        {
+          "id": "W2798305197",
+          "score": 0.02702702702702703,
+          "ranks": {
+            "question": 14
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W4214667766",
+          "W1939349075",
+          "W2942930375",
+          "W2798305197"
+        ],
+        "presented_order": [
+          "W2798305197",
+          "W2942930375",
+          "W4214667766",
+          "W1939349075"
+        ],
+        "candidates": [
+          {
+            "paper": "W2798305197",
+            "title": "Continuous Dice Coefficient: a Method for Evaluating Probabilistic Segmentations",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.551,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.8888
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.5989,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.5989
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.5504,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.4376
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.6552,
+              "closest_anchor": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+              "similarity_to_prior_evidence": 0.6552
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.0193,
+              "closest_anchor": "DeepVelo: Single-cell transcriptomic deep velocity field learning with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.0193
+            }
+          },
+          {
+            "paper": "W2942930375",
+            "title": "The 2019 DAVIS Challenge on VOS: Unsupervised Multi-Object Segmentation",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5933,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8673
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.7678,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.3056
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.8471,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.2176
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9261,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.4223
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.3126,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.0337
+            }
+          },
+          {
+            "paper": "W4214667766",
+            "title": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6002,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.8711
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.3142,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.3142
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.142,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.142
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.3058,
+              "closest_anchor": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+              "similarity_to_prior_evidence": 0.3058
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.0098,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.0098
+            }
+          },
+          {
+            "paper": "W1939349075",
+            "title": "Segmentation of Overlapping Elliptical Objects in Silhouette Images",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6439,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8791
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.8615,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.3885
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.8839,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.1948
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.8149,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.4192
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.3537,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.0887
+            }
+          }
+        ],
+        "embedding_top": "W1939349075",
+        "selected": "W4214667766",
+        "reads_remaining": 7
+      }
+    },
+    {
+      "step": 15,
+      "gap": "cell tracking algorithms for continuous cellular dynamics",
+      "picked": "W3006526394",
+      "title": "GeneSwitches: ordering gene expression and functional events in single-cell experiments",
+      "bank_size_before": 14,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 4,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441",
+        "W3006560095",
+        "W4310437432",
+        "W2952840385"
+      ],
+      "shortlist": [
+        {
+          "id": "W3006526394",
+          "score": 0.020202020202020204,
+          "ranks": {
+            "question": 39
+          }
+        },
+        {
+          "id": "W2964479623",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W4401433012",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        },
+        {
+          "id": "W3159883015",
+          "score": 0.024096385542168676,
+          "ranks": {
+            "question": 23
+          }
+        }
+      ],
+      "evidence_ids": [
+        15
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2964479623",
+          "W4401433012",
+          "W3159883015",
+          "W3006526394"
+        ],
+        "presented_order": [
+          "W3006526394",
+          "W4401433012",
+          "W2964479623",
+          "W3159883015"
+        ],
+        "candidates": [
+          {
+            "paper": "W3006526394",
+            "title": "GeneSwitches: ordering gene expression and functional events in single-cell experiments",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6156,
+              "closest_anchor": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+              "similarity_to_prior_evidence": 0.934
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.949,
+              "closest_anchor": "Transcriptomic forecasting with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.9336
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9369,
+              "closest_anchor": "DeepVelo: Single-cell transcriptomic deep velocity field learning with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.9369
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9821,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.9777
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.5749,
+              "closest_anchor": "Fundamental limits on dynamic inference from single-cell snapshots",
+              "similarity_to_prior_evidence": 0.5749
+            }
+          },
+          {
+            "paper": "W4401433012",
+            "title": "CEH-YOLO: A composite enhanced YOLO-based model for underwater object detection",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.641,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9118
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.8536,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8536
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.9006,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9006
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9644,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9644
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.524,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.524
+            }
+          },
+          {
+            "paper": "W2964479623",
+            "title": "An Improved Faster R-CNN for Small Object Detection",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5599,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9268
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9332,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9332
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.947,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.947
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9751,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9751
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.6087,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.6087
+            }
+          },
+          {
+            "paper": "W3159883015",
+            "title": "A single-embryo, single-cell time-resolved model for mouse gastrulation",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.64,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9434
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9656,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9656
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9732,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9732
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9938,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9938
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.7286,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.7286
+            }
+          }
+        ],
+        "embedding_top": "W3159883015",
+        "selected": "W3006526394",
+        "reads_remaining": 6
+      }
+    },
+    {
+      "step": 16,
+      "gap": "cell tracking algorithms for continuous cellular dynamics",
+      "picked": "W3159883015",
+      "title": "A single-embryo, single-cell time-resolved model for mouse gastrulation",
+      "bank_size_before": 15,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 3,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441",
+        "W3006560095",
+        "W4310437432",
+        "W2952840385",
+        "W3006526394"
+      ],
+      "shortlist": [
+        {
+          "id": "W3159883015",
+          "score": 0.024096385542168676,
+          "ranks": {
+            "question": 23
+          }
+        },
+        {
+          "id": "W2964479623",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W4401433012",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        },
+        {
+          "id": "W4313312704",
+          "score": 0.020202020202020204,
+          "ranks": {
+            "question": 39
+          }
+        }
+      ],
+      "evidence_ids": [
+        16,
+        17
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2964479623",
+          "W4401433012",
+          "W3159883015",
+          "W4313312704"
+        ],
+        "presented_order": [
+          "W4313312704",
+          "W4401433012",
+          "W2964479623",
+          "W3159883015"
+        ],
+        "candidates": [
+          {
+            "paper": "W4313312704",
+            "title": "Molecular and spatial signatures of mouse brain aging at single-cell resolution",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6025,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9097
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9279,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9279
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.9171,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9171
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9768,
+              "closest_anchor": "CellTag Indexing: genetic barcode-based sample multiplexing for single-cell genomics",
+              "similarity_to_prior_evidence": 0.9756
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.428,
+              "closest_anchor": "DeepVelo: Single-cell transcriptomic deep velocity field learning with neural ordinary differential equations",
+              "similarity_to_prior_evidence": 0.428
+            }
+          },
+          {
+            "paper": "W4401433012",
+            "title": "CEH-YOLO: A composite enhanced YOLO-based model for underwater object detection",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.641,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9118
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.8536,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8536
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.9006,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9006
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.9644,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9644
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.524,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.524
+            }
+          },
+          {
+            "paper": "W2964479623",
+            "title": "An Improved Faster R-CNN for Small Object Detection",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5599,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9268
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9332,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9332
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.947,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.947
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9751,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9751
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.6087,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.6087
+            }
+          },
+          {
+            "paper": "W3159883015",
+            "title": "A single-embryo, single-cell time-resolved model for mouse gastrulation",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.64,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9434
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9656,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9656
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9732,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9732
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9938,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.9938
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.7286,
+              "closest_anchor": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+              "similarity_to_prior_evidence": 0.7286
+            }
+          }
+        ],
+        "embedding_top": "W3159883015",
+        "selected": "W3159883015",
+        "reads_remaining": 5
+      }
+    },
+    {
+      "step": 17,
+      "gap": "cell tracking algorithms for continuous cellular dynamics",
+      "picked": "W4401433012",
+      "title": "CEH-YOLO: A composite enhanced YOLO-based model for underwater object detection",
+      "bank_size_before": 17,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441",
+        "W3006560095",
+        "W4310437432",
+        "W2952840385",
+        "W3006526394",
+        "W3159883015"
+      ],
+      "shortlist": [
+        {
+          "id": "W4401433012",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        },
+        {
+          "id": "W2964479623",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2964479623",
+          "W4401433012"
+        ],
+        "presented_order": [
+          "W4401433012",
+          "W2964479623"
+        ],
+        "candidates": [
+          {
+            "paper": "W4401433012",
+            "title": "CEH-YOLO: A composite enhanced YOLO-based model for underwater object detection",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.641,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9118
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.8536,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8536
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9006,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9006
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9644,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9644
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.524,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.524
+            }
+          },
+          {
+            "paper": "W2964479623",
+            "title": "An Improved Faster R-CNN for Small Object Detection",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5599,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9268
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9332,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9332
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.947,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.947
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9751,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9751
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.6087,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.6087
+            }
+          }
+        ],
+        "embedding_top": "W2964479623",
+        "selected": "W4401433012",
+        "reads_remaining": 4
+      }
+    },
+    {
+      "step": 18,
+      "gap": "cell tracking algorithms for continuous cellular dynamics",
+      "picked": "W2964479623",
+      "title": "An Improved Faster R-CNN for Small Object Detection",
+      "bank_size_before": 17,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441",
+        "W3006560095",
+        "W4310437432",
+        "W2952840385",
+        "W3006526394",
+        "W3159883015"
+      ],
+      "shortlist": [
+        {
+          "id": "W2964479623",
+          "score": 0.024691358024691357,
+          "ranks": {
+            "question": 21
+          }
+        },
+        {
+          "id": "W4405218868",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        },
+        {
+          "id": "W2952593782",
+          "score": 0.023809523809523808,
+          "ranks": {
+            "question": 24
+          }
+        },
+        {
+          "id": "W2474444548",
+          "score": 0.023529411764705882,
+          "ranks": {
+            "question": 25
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2964479623",
+          "W4405218868",
+          "W2952593782",
+          "W2474444548"
+        ],
+        "presented_order": [
+          "W4405218868",
+          "W2952593782",
+          "W2474444548",
+          "W2964479623"
+        ],
+        "candidates": [
+          {
+            "paper": "W4405218868",
+            "title": "FlavorMiner: a machine learning platform for extracting molecular flavor profiles from structural data",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.5456,
+              "closest_anchor": "Fundamental limits on dynamic inference from single-cell snapshots",
+              "similarity_to_prior_evidence": 0.9014
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.3406,
+              "closest_anchor": "GeneSwitches: ordering gene expression and functional events in single-cell experiments",
+              "similarity_to_prior_evidence": 0.3406
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.272,
+              "closest_anchor": "GeneSwitches: ordering gene expression and functional events in single-cell experiments",
+              "similarity_to_prior_evidence": 0.272
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.4186,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.3842
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.0997,
+              "closest_anchor": "GeneSwitches: ordering gene expression and functional events in single-cell experiments",
+              "similarity_to_prior_evidence": 0.0997
+            }
+          },
+          {
+            "paper": "W2952593782",
+            "title": "A comprehensive, mechanistically detailed, and executable model of the cell division cycle in Saccharomyces cerevisiae",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5953,
+              "closest_anchor": "GeneSwitches: ordering gene expression and functional events in single-cell experiments",
+              "similarity_to_prior_evidence": 0.8949
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9483,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.8861
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.8797,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.8797
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9609,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9609
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.336,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.336
+            }
+          },
+          {
+            "paper": "W2474444548",
+            "title": "Relevant parameters in models of cell division control",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6039,
+              "closest_anchor": "Fundamental limits on dynamic inference from single-cell snapshots",
+              "similarity_to_prior_evidence": 0.9399
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9526,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9245
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9761,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9761
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9989,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9989
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.9379,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9379
+            }
+          },
+          {
+            "paper": "W2964479623",
+            "title": "An Improved Faster R-CNN for Small Object Detection",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5599,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9268
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9332,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9332
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.947,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.947
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9751,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9751
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.6087,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.6087
+            }
+          }
+        ],
+        "embedding_top": "W2474444548",
+        "selected": "W2964479623",
+        "reads_remaining": 3
+      }
+    },
+    {
+      "step": 19,
+      "gap": "How do microscopy pipelines link individual cells over time when objects overlap or divide?",
+      "picked": "W1939349075",
+      "title": "Segmentation of Overlapping Elliptical Objects in Silhouette Images",
+      "bank_size_before": 17,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 1,
+        "recovery": true,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441",
+        "W3006560095",
+        "W4310437432",
+        "W2952840385",
+        "W3006526394",
+        "W3159883015"
+      ],
+      "shortlist": [
+        {
+          "id": "W1939349075",
+          "score": 0.028169014084507043,
+          "ranks": {
+            "question": 11
+          }
+        },
+        {
+          "id": "W1998994856",
+          "score": 0.025,
+          "ranks": {
+            "question": 20
+          }
+        },
+        {
+          "id": "W2518754795",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        },
+        {
+          "id": "W2769306988",
+          "score": 0.022988505747126436,
+          "ranks": {
+            "question": 27
+          }
+        }
+      ],
+      "evidence_ids": [
+        18,
+        19
+      ],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W1939349075",
+          "W1998994856",
+          "W2518754795",
+          "W2769306988"
+        ],
+        "presented_order": [
+          "W2769306988",
+          "W1939349075",
+          "W1998994856",
+          "W2518754795"
+        ],
+        "candidates": [
+          {
+            "paper": "W2769306988",
+            "title": "HMMBinder: DNA-Binding Protein Prediction Using HMM Profile Based Features",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.6044,
+              "closest_anchor": "GeneSwitches: ordering gene expression and functional events in single-cell experiments",
+              "similarity_to_prior_evidence": 0.8923
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.0775,
+              "closest_anchor": "GeneSwitches: ordering gene expression and functional events in single-cell experiments",
+              "similarity_to_prior_evidence": 0.0775
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.2581,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.2581
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.4914,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.3995
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.0623,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.0623
+            }
+          },
+          {
+            "paper": "W1939349075",
+            "title": "Segmentation of Overlapping Elliptical Objects in Silhouette Images",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6737,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8985
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.8615,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8615
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.8839,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8839
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.8149,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.8149
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.3537,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.3537
+            }
+          },
+          {
+            "paper": "W1998994856",
+            "title": "Using morphological transforms to enhance the contrast of medical images",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.6165,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.9024
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.7116,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.7116
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.6407,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.6407
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.5507,
+              "closest_anchor": "Detecting Overlapped Objects in X-Ray Security Imagery by a Label-Aware Mechanism",
+              "similarity_to_prior_evidence": 0.5507
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": null,
+              "closest_anchor": null,
+              "similarity_to_prior_evidence": null
+            }
+          },
+          {
+            "paper": "W2518754795",
+            "title": "Gene Tree Discordance Can Generate Patterns of Diminishing Convergence over Time",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.6347,
+              "closest_anchor": "Fundamental limits on dynamic inference from single-cell snapshots",
+              "similarity_to_prior_evidence": 0.9048
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.6707,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.6707
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.7325,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.69
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.7512,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.6614
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.079,
+              "closest_anchor": "Toward a mathematical theory of trajectory inference",
+              "similarity_to_prior_evidence": 0.079
+            }
+          }
+        ],
+        "embedding_top": "W1939349075",
+        "selected": "W1939349075",
+        "reads_remaining": 2
+      }
+    },
+    {
+      "step": 20,
+      "gap": "cell tracking algorithms for continuous cellular dynamics",
+      "picked": "W2793372306",
+      "title": "Division rate, cell size and proteome allocation: impact on gene expression noise and implications for the dynamics of genetic circuits",
+      "bank_size_before": 19,
+      "selection": {
+        "mode": "context-joint",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W4214667766",
+        "W4383373483",
+        "W2090013807",
+        "W2773177943",
+        "W2946902586",
+        "W2588998333",
+        "W2767587403",
+        "W3006800618",
+        "W4391333047",
+        "W3002219094",
+        "W2517303441",
+        "W3006560095",
+        "W4310437432",
+        "W2952840385",
+        "W3006526394",
+        "W3159883015",
+        "W1939349075"
+      ],
+      "shortlist": [
+        {
+          "id": "W2793372306",
+          "score": 0.036757624398073833,
+          "ranks": {
+            "question": 29,
+            "citation": 10
+          }
+        },
+        {
+          "id": "W4311173915",
+          "score": 0.02817460317460317,
+          "ranks": {
+            "gap": 10,
+            "citation": 12
+          }
+        },
+        {
+          "id": "W2798305197",
+          "score": 0.027777777777777776,
+          "ranks": {
+            "question": 12
+          }
+        },
+        {
+          "id": "W2952593782",
+          "score": 0.024390243902439025,
+          "ranks": {
+            "question": 22
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "embedding_decision": {
+        "mode": "context",
+        "embedding_method": "joint",
+        "screened_order": [
+          "W2793372306",
+          "W4311173915",
+          "W2798305197",
+          "W2952593782"
+        ],
+        "presented_order": [
+          "W2798305197",
+          "W2793372306",
+          "W4311173915",
+          "W2952593782"
+        ],
+        "candidates": [
+          {
+            "paper": "W2798305197",
+            "title": "Continuous Dice Coefficient: a Method for Evaluating Probabilistic Segmentations",
+            "scibert": {
+              "rank": 4,
+              "cosine": 0.551,
+              "closest_anchor": "Segmentation of Overlapping Elliptical Objects in Silhouette Images",
+              "similarity_to_prior_evidence": 0.8947
+            },
+            "mlp": {
+              "rank": 4,
+              "cosine": 0.8171,
+              "closest_anchor": "Segmentation of Overlapping Elliptical Objects in Silhouette Images",
+              "similarity_to_prior_evidence": 0.8171
+            },
+            "sage": {
+              "rank": 4,
+              "cosine": 0.6281,
+              "closest_anchor": "Segmentation of Overlapping Elliptical Objects in Silhouette Images",
+              "similarity_to_prior_evidence": 0.6281
+            },
+            "gat": {
+              "rank": 4,
+              "cosine": 0.7804,
+              "closest_anchor": "Segmentation of Overlapping Elliptical Objects in Silhouette Images",
+              "similarity_to_prior_evidence": 0.7804
+            },
+            "deepwalk": {
+              "rank": 4,
+              "cosine": 0.1218,
+              "closest_anchor": "Segmentation of Overlapping Elliptical Objects in Silhouette Images",
+              "similarity_to_prior_evidence": 0.1218
+            }
+          },
+          {
+            "paper": "W2793372306",
+            "title": "Division rate, cell size and proteome allocation: impact on gene expression noise and implications for the dynamics of genetic circuits",
+            "scibert": {
+              "rank": 3,
+              "cosine": 0.5934,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9419
+            },
+            "mlp": {
+              "rank": 2,
+              "cosine": 0.9613,
+              "closest_anchor": "Phenotypic diversity and temporal variability in a bacterial signaling network revealed by single-cell FRET",
+              "similarity_to_prior_evidence": 0.9526
+            },
+            "sage": {
+              "rank": 2,
+              "cosine": 0.9755,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9755
+            },
+            "gat": {
+              "rank": 1,
+              "cosine": 0.9981,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.9981
+            },
+            "deepwalk": {
+              "rank": 1,
+              "cosine": 0.9013,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9013
+            }
+          },
+          {
+            "paper": "W4311173915",
+            "title": "Coupling gene expression dynamics to cell size dynamics and cell cycle events: Exact and approximate solutions of the extended telegraph model",
+            "scibert": {
+              "rank": 1,
+              "cosine": 0.6143,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.95
+            },
+            "mlp": {
+              "rank": 1,
+              "cosine": 0.9789,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9789
+            },
+            "sage": {
+              "rank": 1,
+              "cosine": 0.9822,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9822
+            },
+            "gat": {
+              "rank": 2,
+              "cosine": 0.9896,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9896
+            },
+            "deepwalk": {
+              "rank": 2,
+              "cosine": 0.8888,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.8888
+            }
+          },
+          {
+            "paper": "W2952593782",
+            "title": "A comprehensive, mechanistically detailed, and executable model of the cell division cycle in Saccharomyces cerevisiae",
+            "scibert": {
+              "rank": 2,
+              "cosine": 0.5953,
+              "closest_anchor": "GeneSwitches: ordering gene expression and functional events in single-cell experiments",
+              "similarity_to_prior_evidence": 0.8949
+            },
+            "mlp": {
+              "rank": 3,
+              "cosine": 0.9483,
+              "closest_anchor": "MAPK feedback encodes a switch and timer for tunable stress adaptation in yeast",
+              "similarity_to_prior_evidence": 0.8861
+            },
+            "sage": {
+              "rank": 3,
+              "cosine": 0.8797,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.8797
+            },
+            "gat": {
+              "rank": 3,
+              "cosine": 0.9609,
+              "closest_anchor": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+              "similarity_to_prior_evidence": 0.9609
+            },
+            "deepwalk": {
+              "rank": 3,
+              "cosine": 0.336,
+              "closest_anchor": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+              "similarity_to_prior_evidence": 0.336
+            }
+          }
+        ],
+        "embedding_top": "W4311173915",
+        "selected": "W2793372306",
+        "reads_remaining": 1
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W2588998333",
+      "title": "Long-term microfluidic tracking of coccoid cyanobacterial cells reveals robust control of division timing",
+      "abstract_sha256": "48b46e7eafb07b5e182c26f3324d5f29c2fe9345698d24087ed604a7e71eb0f5",
+      "start": 643,
+      "end": 802,
+      "excerpt": "RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.",
+      "facet": "cell tracking algorithms for time-lapse microscopy",
+      "claim": "To overcome the challenge of monitoring and quantifying cell growth and division dynamics, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W2767587403",
+      "title": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+      "abstract_sha256": "708eb8442b41259a1da80f4fd604b8a8a55e2cbfaa0eb1b23cc1867b8c9be0c2",
+      "start": 336,
+      "end": 599,
+      "excerpt": "Here we present an automated, programmable platform that combines image-based gene expression and growth measurements with on-line optogenetic expression control for hundreds of individual Escherichia coli cells over days, in a dynamically adjustable environment.",
+      "facet": "short topic",
+      "claim": "an automated, programmable platform that combines image-based gene expression and growth measurements with on-line optogenetic expression control for hundreds of individual Escherichia coli cells over days, in a dynamically adjustable environment",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W2767587403",
+      "title": "Shaping bacterial population behavior through computer-interfaced control of individual cells",
+      "abstract_sha256": "708eb8442b41259a1da80f4fd604b8a8a55e2cbfaa0eb1b23cc1867b8c9be0c2",
+      "start": 1015,
+      "end": 1213,
+      "excerpt": "These examples showcase the potential for real-time integration of theoretical models with measurement and control of many individual cells to investigate and engineer microbial population behavior.",
+      "facet": "short topic",
+      "claim": "these examples showcase the potential for real-time integration of theoretical models with measurement and control of many individual cells to investigate and engineer microbial population behavior",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 4,
+      "paper_id": "W3006800618",
+      "title": "Protein velocity and acceleration from single-cell multiomics experiments",
+      "abstract_sha256": "b5b3bde0f8d45dc9720a16b0a53410a4dfdc4e0f07e1bdd612286d97e37c1dc7",
+      "start": 157,
+      "end": 385,
+      "excerpt": "To enable such temporal analysis from multimodal single-cell experiments, we introduce an extension of the RNA velocity method that leverages estimates of unprocessed transcript and protein abundances to extrapolate cell states.",
+      "facet": "cell tracking algorithms",
+      "claim": "To enable such temporal analysis from multimodal single-cell experiments, we introduce an extension of the RNA velocity method that leverages estimates of unprocessed transcript and protein abundances to extrapolate cell states.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 5,
+      "paper_id": "W4391333047",
+      "title": "Toward a mathematical theory of trajectory inference",
+      "abstract_sha256": "6b06b0a5bdd477264d03ddfc0923b742133d8521cbcebcc3ed509e2df259eb9b",
+      "start": 143,
+      "end": 331,
+      "excerpt": "This problem arises in the analysis of single-cell RNA-sequencing data, which provide high-dimensional measurements of cell states but cannot track the trajectories of the cells over time.",
+      "facet": "short topic",
+      "claim": "the problem of tracking cells over time arises in single-cell RNA-sequencing data",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 6,
+      "paper_id": "W4391333047",
+      "title": "Toward a mathematical theory of trajectory inference",
+      "abstract_sha256": "6b06b0a5bdd477264d03ddfc0923b742133d8521cbcebcc3ed509e2df259eb9b",
+      "start": 562,
+      "end": 749,
+      "excerpt": "The method we develop, Global Waddington-OT (gWOT), boils down to a smooth convex optimization problem posed globally over all time-points involving entropy-regularized optimal transport.",
+      "facet": "short topic",
+      "claim": "the method gWOT boils down to a smooth convex optimization problem",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 7,
+      "paper_id": "W3002219094",
+      "title": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+      "abstract_sha256": "e9267ab11caab7fb7fb4f64a3b2a713590d201a6e9086744a77922e420ad197f",
+      "start": 476,
+      "end": 596,
+      "excerpt": "Analysis of sister cells also revealed cells to have intrinsic fate biases not detectable by single-cell RNA sequencing.",
+      "facet": "cell tracking algorithms for robust lineage reconstruction",
+      "claim": "Analysis of sister cells also revealed cells to have intrinsic fate biases not detectable by single-cell RNA sequencing.",
+      "qualifier": "empty string",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 8,
+      "paper_id": "W3002219094",
+      "title": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+      "abstract_sha256": "e9267ab11caab7fb7fb4f64a3b2a713590d201a6e9086744a77922e420ad197f",
+      "start": 597,
+      "end": 869,
+      "excerpt": "Finally, we benchmarked computational methods of dynamic inference from single-cell snapshots, showing that fate choice occurs earlier than is detected by state-of the-art algorithms and that cells progress steadily through pseudotime with precise and consistent dynamics.",
+      "facet": "cell tracking algorithms for robust lineage reconstruction",
+      "claim": "Finally, we benchmarked computational methods of dynamic inference from single-cell snapshots, showing that fate choice occurs earlier than is detected by state-of the-art algorithms and that cells progress steadily through pseudotime with precise and consistent dynamics.",
+      "qualifier": "empty string",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 9,
+      "paper_id": "W2517303441",
+      "title": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+      "abstract_sha256": "8f18d31ae69f2c67a80f9a76005ff706e9c82b134f4a71d8a2ad5f7541f0ae29",
+      "start": 479,
+      "end": 629,
+      "excerpt": "We derive analytical formulas for the total noise in protein levels when the cell-cycle duration follows a general class of probability distributions.",
+      "facet": "cell tracking algorithms for robust lineage reconstruction",
+      "claim": "We derive analytical formulas for the total noise in protein levels when the cell-cycle duration follows a general class of probability distributions.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 10,
+      "paper_id": "W2517303441",
+      "title": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+      "abstract_sha256": "8f18d31ae69f2c67a80f9a76005ff706e9c82b134f4a71d8a2ad5f7541f0ae29",
+      "start": 836,
+      "end": 1024,
+      "excerpt": "These formulas reveal that random cell-division times not only generate additional extrinsic noise, but also critically affect the mean protein copy numbers and intrinsic noise components.",
+      "facet": "cell tracking algorithms for robust lineage reconstruction",
+      "claim": "These formulas reveal that random cell-division times not only generate additional extrinsic noise, but also critically affect the mean protein copy numbers and intrinsic noise components.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 11,
+      "paper_id": "W3006560095",
+      "title": "TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics",
+      "abstract_sha256": "f6b942f52c0e8ecc30c3a9fc9861c46bd5041b9e376efaf0995f38d860b5fdfa",
+      "start": 299,
+      "end": 416,
+      "excerpt": "However, these methods cannot model continuous dynamics and non-linear paths that entities can take in these systems.",
+      "facet": "cell tracking algorithms for robust lineage reconstruction",
+      "claim": "To address the issue of modeling continuous dynamics and non-linear paths that entities can take in these systems, we establish a link between continuous normalizing flows and dynamic optimal transport, that allows us to model the expected paths of points over time.",
+      "qualifier": "conflicts with the premise",
+      "relation": "conflicts"
+    },
+    {
+      "evidence_id": 12,
+      "paper_id": "W4310437432",
+      "title": "DeepVelo: Single-cell transcriptomic deep velocity field learning with neural ordinary differential equations",
+      "abstract_sha256": "93c8f476e4e26751d9cc9dbff1166d58c769d8e8d719de86835f7ba0f6ee7da0",
+      "start": 593,
+      "end": 849,
+      "excerpt": "We apply DeepVelo to public datasets from different sequencing platforms to (i) formulate transcriptome dynamics on different time scales, (ii) measure the instability of cell states, and (iii) identify developmental driver genes via perturbation analysis.",
+      "facet": "cell tracking algorithms for continuous cellular dynamics",
+      "claim": "We apply DeepVelo to public datasets from different sequencing platforms to (i) formulate transcriptome dynamics on different time scales, (ii) measure the instability of cell states, and (iii) identify developmental driver genes via perturbation analysis.",
+      "qualifier": " ",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 13,
+      "paper_id": "W2952840385",
+      "title": "Fundamental limits on dynamic inference from single-cell snapshots",
+      "abstract_sha256": "f975cef4765038baeab5d2e327dbea2a8fc2fe78b2e063e571c22cfb396d04a8",
+      "start": 482,
+      "end": 723,
+      "excerpt": "However, all such attempts face a common limitation: for any measured distribution of cell states, there are multiple dynamics that could give rise to it, and by extension, multiple possibilities for underlying mechanisms of gene regulation.",
+      "facet": "short topic",
+      "claim": "limitations of static snapshots in inferring dynamics",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 14,
+      "paper_id": "W2952840385",
+      "title": "Fundamental limits on dynamic inference from single-cell snapshots",
+      "abstract_sha256": "f975cef4765038baeab5d2e327dbea2a8fc2fe78b2e063e571c22cfb396d04a8",
+      "start": 724,
+      "end": 941,
+      "excerpt": "Here, we describe the aspects of gene expression dynamics that cannot be inferred from a static snapshot alone and identify assumptions necessary to constrain a unique solution for cell dynamics from static snapshots.",
+      "facet": "short topic",
+      "claim": "fundamental limits on dynamic inference",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 15,
+      "paper_id": "W3006526394",
+      "title": "GeneSwitches: ordering gene expression and functional events in single-cell experiments",
+      "abstract_sha256": "858f9c9322bce3f2832baec3dca9bee0ce4eaa8e9e77ce0cb96caa8c6116d431",
+      "start": 608,
+      "end": 764,
+      "excerpt": "GeneSwitches uses a statistical framework based on logistic regression to identify the order in which genes are either switched on or off along pseudo-time.",
+      "facet": "cell tracking algorithms for continuous cellular dynamics",
+      "claim": "GeneSwitches uses a statistical framework based on logistic regression to identify the order in which genes are either switched on or off along pseudo-time.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 16,
+      "paper_id": "W3159883015",
+      "title": "A single-embryo, single-cell time-resolved model for mouse gastrulation",
+      "abstract_sha256": "3d747707cc0bdfe56fbd430910405cd01e952d62753c570b193c471eb36db6ca",
+      "start": 445,
+      "end": 592,
+      "excerpt": "Using algorithms and precise timing, we infer differentiation flows and lineage specification dynamics over the embryonic transcriptional manifold.",
+      "facet": "cell tracking algorithms for continuous cellular dynamics",
+      "claim": "Using algorithms and precise timing, we infer differentiation flows and lineage specification dynamics over the embryonic transcriptional manifold.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 17,
+      "paper_id": "W3159883015",
+      "title": "A single-embryo, single-cell time-resolved model for mouse gastrulation",
+      "abstract_sha256": "3d747707cc0bdfe56fbd430910405cd01e952d62753c570b193c471eb36db6ca",
+      "start": 593,
+      "end": 698,
+      "excerpt": "Rapid transcriptional bifurcations characterize the commitment of early specialized node and blood cells.",
+      "facet": "cell tracking algorithms for continuous cellular dynamics",
+      "claim": "Rapid transcriptional bifurcations characterize the commitment of early specialized node and blood cells.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 18,
+      "paper_id": "W1939349075",
+      "title": "Segmentation of Overlapping Elliptical Objects in Silhouette Images",
+      "abstract_sha256": "ce144b7e442fc3e54bc079ad6c89161796e00382af92077007a9b3af1ea187bc",
+      "start": 139,
+      "end": 283,
+      "excerpt": "This paper presents a method for segmentation of clustered partially overlapping objects with a shape that can be approximated using an ellipse.",
+      "facet": "short topic",
+      "claim": "This paper presents a method for segmentation of clustered partially overlapping objects with a shape that can be approximated using an ellipse.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 19,
+      "paper_id": "W1939349075",
+      "title": "Segmentation of Overlapping Elliptical Objects in Silhouette Images",
+      "abstract_sha256": "ce144b7e442fc3e54bc079ad6c89161796e00382af92077007a9b3af1ea187bc",
+      "start": 284,
+      "end": 439,
+      "excerpt": "The method utilizes silhouette images, which means that it requires only that the foreground (objects) and background can be distinguished from each other.",
+      "facet": "short topic",
+      "claim": "The method utilizes silhouette images, which means that it requires only that the foreground (objects) and background can be distinguished from each other.",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {
+    "5": {
+      "findings": [
+        {
+          "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“Here we present an automated, programmable platform that combines image-based gene expression and growth measurements with on-line optogenetic expression control for hundreds of individual Escherichia coli cells over days, in a dynamically adjustable environment.”",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare automated, programmable platform with no control, measuring investigate and engineer microbial population behavior over days.",
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Compare microfluidic cell-culture device with no device, measuring robust lineage reconstruction over time.",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limitations": [
+        "What are the specific challenges in long-term tracking of coccoid cyanobacterial cells?",
+        "How does the automated platform in the second experiment compare in terms of scalability and efficiency for tracking bacterial cells over days?"
+      ]
+    },
+    "10": {
+      "findings": [
+        {
+          "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“Finally, we benchmarked computational methods of dynamic inference from single-cell snapshots, showing that fate choice occurs earlier than is detected by state-of the-art algorithms and that cells progress steadily through pseudotime with precise and consistent dynamics.”",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare develop an image analysis pipeline for robust lineage reconstruction with no specific comparator mentioned, measuring overcome the challenge of linking individual cells over time when objects overlap or divide.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "Compare benchmark computational methods of dynamic inference from single-cell snapshots with no specific comparator mentioned, measuring cells progress steadily through pseudotime with precise and consistent dynamics.",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "limitations": [
+        "What is the effect of cell division timing on the mean protein copy numbers and intrinsic noise components?",
+        "How does the development of Global Waddington-OT (gWOT) method improve trajectory inference in single-cell RNA-sequencing data?"
+      ]
+    },
+    "15": {
+      "findings": [
+        {
+          "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“Finally, we benchmarked computational methods of dynamic inference from single-cell snapshots, showing that fate choice occurs earlier than is detected by state-of the-art algorithms and that cells progress steadily through pseudotime with precise and consistent dynamics.”",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "text": "“We apply DeepVelo to public datasets from different sequencing platforms to (i) formulate transcriptome dynamics on different time scales, (ii) measure the instability of cell states, and (iii) identify developmental driver genes via perturbation analysis.”",
+          "refs": [
+            12
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare Global Waddington-OT (gWOT) with state-of-the-art algorithms, measuring precise and consistent dynamics of cell progression over time.",
+          "refs": [
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Compare DeepVelo with static snapshots, measuring developmental driver genes via perturbation analysis.",
+          "refs": [
+            12
+          ]
+        }
+      ],
+      "limitations": [
+        "What are the fundamental limits on dynamic inference from single-cell snapshots?",
+        "How do continuous dynamics and non-linear paths affect the modeling of cellular trajectories?"
+      ]
+    },
+    "20": {
+      "findings": [
+        {
+          "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "“Finally, we benchmarked computational methods of dynamic inference from single-cell snapshots, showing that fate choice occurs earlier than is detected by state-of the-art algorithms and that cells progress steadily through pseudotime with precise and consistent dynamics.”",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "text": "“We apply DeepVelo to public datasets from different sequencing platforms to (i) formulate transcriptome dynamics on different time scales, (ii) measure the instability of cell states, and (iii) identify developmental driver genes via perturbation analysis.”",
+          "refs": [
+            12
+          ]
+        },
+        {
+          "text": "“However, all such attempts face a common limitation: for any measured distribution of cell states, there are multiple dynamics that could give rise to it, and by extension, multiple possibilities for underlying mechanisms of gene regulation.”",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "text": "“GeneSwitches uses a statistical framework based on logistic regression to identify the order in which genes are either switched on or off along pseudo-time.”",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "Compare Develop an image analysis pipeline for robust lineage reconstruction with No specific comparator provided, measuring Robust lineage reconstruction of coccoid cyanobacterial cells over time.",
+          "refs": [
+            1,
+            8
+          ]
+        },
+        {
+          "text": "Compare Formulate transcriptome dynamics on different time scales with No specific comparator provided, measuring Formulate transcriptome dynamics on different time scales.",
+          "refs": [
+            12
+          ]
+        }
+      ],
+      "limitations": [
+        "What are the fundamental limits on dynamic inference from single-cell snapshots?",
+        "How can we identify the order in which genes are switched on or off along pseudo-time in single-cell experiments?"
+      ]
+    }
+  },
+  "tokens": 108463,
+  "stop_reason": "read budget",
+  "answer": {
+    "findings": [
+      {
+        "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“Finally, we benchmarked computational methods of dynamic inference from single-cell snapshots, showing that fate choice occurs earlier than is detected by state-of the-art algorithms and that cells progress steadily through pseudotime with precise and consistent dynamics.”",
+        "refs": [
+          8
+        ]
+      },
+      {
+        "text": "“We apply DeepVelo to public datasets from different sequencing platforms to (i) formulate transcriptome dynamics on different time scales, (ii) measure the instability of cell states, and (iii) identify developmental driver genes via perturbation analysis.”",
+        "refs": [
+          12
+        ]
+      },
+      {
+        "text": "“However, all such attempts face a common limitation: for any measured distribution of cell states, there are multiple dynamics that could give rise to it, and by extension, multiple possibilities for underlying mechanisms of gene regulation.”",
+        "refs": [
+          13
+        ]
+      },
+      {
+        "text": "“GeneSwitches uses a statistical framework based on logistic regression to identify the order in which genes are either switched on or off along pseudo-time.”",
+        "refs": [
+          15
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "text": "Compare Develop an image analysis pipeline for robust lineage reconstruction with No specific comparator provided, measuring Robust lineage reconstruction of coccoid cyanobacterial cells over time.",
+        "refs": [
+          1,
+          8
+        ]
+      },
+      {
+        "text": "Compare Formulate transcriptome dynamics on different time scales with No specific comparator provided, measuring Formulate transcriptome dynamics on different time scales.",
+        "refs": [
+          12
+        ]
+      }
+    ],
+    "limitations": [
+      "What are the fundamental limits on dynamic inference from single-cell snapshots?",
+      "How can we identify the order in which genes are switched on or off along pseudo-time in single-cell experiments?"
+    ]
+  }
+}

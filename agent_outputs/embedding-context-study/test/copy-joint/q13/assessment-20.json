@@ -1,0 +1,373 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.\"",
+      "reason": "This excerpt directly supports the finding by stating that the bi-LSTM implements soft feature fusion and two hard-fusion methods using the confusion matrices of both sensors (wearable sensors and radar data).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.",
+      "reason": "The excerpt directly supports the finding by stating that the hybrid-fusion approach reduces accuracy variance and increases minimum, worst-case accuracy, which are fusion strategies that preserve prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "classifier-level sensor fusion technique",
+          "margin": -9.509988784790039,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Moreover, a layer-wise multi-modal fusion strategy effectively exploits the correlations among multiple modalities, where a Mixed Fusion Block (MFB) is proposed to adaptively weight different fusion strategies.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Moreover, a layer-wise multi-modal fusion strategy effectively exploits the correlations among multiple modalities, where a Mixed Fusion Block (MFB) is proposed to adaptively weight different fusion strategies.",
+      "reason": "The excerpt directly supports the finding by describing a layer-wise multi-modal fusion strategy that adaptsively weights different fusion strategies using a Mixed Fusion Block (MFB).",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "layer-wise multi-modal fusion strategy",
+          "margin": -9.361957550048828,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Extensive experiments demonstrate the proposed model outperforms other state-of-the-art medical image synthesis methods.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Extensive experiments demonstrate the proposed model outperforms other state-of-the-art medical image synthesis methods.\"",
+      "reason": "The excerpt directly supports the finding by stating that extensive experiments show the proposed model outperforms other methods in medical image synthesis, which aligns with the claim of preserving prediction quality under incomplete sensor modalities.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, as well as two robust hard-fusion methods using the confusion matrices of both sensors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed bi-LSTM implements soft feature fusion between wearable sensors and radar data, which is one of the fusion strategies mentioned in the claim."
+      },
+      {
+        "text": "“The developed hybrid-fusion approach is capable of stabilizing the classification performance among different participants in terms of reducing accuracy variance of up to 18.1% and increasing minimum, worst-case accuracy up to 16.2%.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same empirical claim about the hybrid-fusion approach's performance improvements."
+      },
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model combining class-probabilities from multiple sensor modalities can improve classification performance, which is equivalent to preserving prediction quality under incomplete sensor modalities."
+      },
+      {
+        "text": "“Moreover, a layer-wise multi-modal fusion strategy effectively exploits the correlations among multiple modalities, where a Mixed Fusion Block (MFB) is proposed to adaptively weight different fusion strategies.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a Mixed Fusion Block (MFB) is proposed to adaptively weight different fusion strategies, which is a layer-wise multi-modal fusion strategy that effectively exploits correlations among multiple modalities."
+      },
+      {
+        "text": "“Extensive experiments demonstrate the proposed model outperforms other state-of-the-art medical image synthesis methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed model outperforms other state-of-the-art medical image synthesis methods, which is relevant to the question about fusion strategies preserving prediction quality under incomplete sensor modalities."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Two-level ensemble model with Individual use of each sensing modality, measuring Overall classification rate of >97% (at least 9% higher than when each sensing modality is used individually).",
+        "basis": "The sources provide evidence of high classification rates when multiple sensor modalities are used together, but they do not specifically compare a two-level ensemble model to individual use of each modality.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Layer-wise multi-modal fusion strategy with Individual use of each sensor modality, measuring Extensive experiments demonstrate the proposed model outperforms other state-of-the-art medical image synthesis methods.",
+        "basis": "The proposal draws on the source text's demonstration of a model outperforming others, suggesting the proposed method could preserve prediction quality.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor data fusion",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Sensor Data Integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multimodal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Sensor Fusion and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Human Activity Recognition using Wearable Sensors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Learning and Data Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Cross-modality learning and sensor data fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Convolutional Neural Networks and Sensor Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Medical image fusion and synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "SLAM (Simultaneous Localization and Mapping) and sensor modalities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion with incomplete data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM (Simultaneous Localization and Mapping)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Deep learning and sensor data analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Robotics and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Multi-Sensor Fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "3D Object Detection and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Simultaneous Localization and Mapping (SLAM) techniques, specifically focusing on visual-inertial systems and their robustness under incomplete sensor data.",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "multi-sensor fusion and underwater SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "bi-modal sensor fusion and prediction quality preservation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Image Synthesis and Modality Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Sensor Fusion and Prediction Quality",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

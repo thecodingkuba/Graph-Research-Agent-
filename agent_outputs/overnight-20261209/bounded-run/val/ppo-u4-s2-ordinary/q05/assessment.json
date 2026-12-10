@@ -1,0 +1,338 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“FedPNScan preferentially select nodes that propel faster model convergence.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"FedPNScan preferentially select nodes that propel faster model convergence.\"",
+      "reason": "The excerpt directly supports the finding by stating that FedPNScan preferentially selects nodes that lead to faster model convergence, which is a mechanism for selecting nodes before predicting a whole-graph property in federated learning settings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we present the first convergence analysis of federated optimization for biased client selection strategies, and quantify how the selection bias affects convergence speed.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we present the first convergence analysis of federated optimization for biased client selection strategies, and quantify how the selection bias affects convergence speed.\"",
+      "reason": "The excerpt directly addresses the mechanisms of client selection in federated learning, which is relevant to the question of selecting or coarsening nodes before predicting a whole-graph property. The finding discusses convergence analysis and selection bias,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We reveal that biasing client selection towards clients with higher local loss achieves faster error convergence.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"We reveal that biasing client selection towards clients with higher local loss achieves faster error convergence.\"",
+      "reason": "The excerpt directly supports the finding by stating that biasing client selection towards clients with higher local loss leads to faster error convergence, which is a mechanism for selecting or coarsening nodes before predicting a whole-graph property in the",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“FedPNScan preferentially select nodes that propel faster model convergence.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that FedPNScan preferentially selects nodes that lead to faster model convergence, which is equivalent to saying it selects nodes that propel faster convergence."
+      },
+      {
+        "text": "“In this paper, we present the first convergence analysis of federated optimization for biased client selection strategies, and quantify how the selection bias affects convergence speed.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning federated optimization and convergence analysis, which are relevant to the question of mechanisms selecting or coarsening nodes before predicting a whole-graph property."
+      },
+      {
+        "text": "“We reveal that biasing client selection towards clients with higher local loss achieves faster error convergence.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that biasing client selection towards clients with higher local loss achieves faster error convergence, which aligns with the claim about selecting nodes with higher local loss."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Biasing client selection towards clients with higher local loss with Random selection, measuring Faster error convergence.",
+        "basis": "The sources discuss non-i.i.d. data and local objectives, which aligns with the proposed experiment's focus on selecting nodes with higher local loss to potentially speed up convergence.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Integrating a Mamba block with the input-dependent node selection mechanism with Standard graph networks, measuring Substantial improvement in predictive performance.",
+        "basis": "The excerpt suggests that FedPNScan preferentially selects nodes that propel faster model convergence, which aligns with the proposed experiment's focus on selecting or coarsening nodes. However, the excerpt does not explicitly mention the input node",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      11,
+      14,
+      15,
+      20
+    ],
+    "drifting_searches": [
+      13,
+      14,
+      15,
+      19
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Federated Learning and Graph Properties",
+          "plausible": false
+        },
+        "search": {
+          "topic": "node selection and coarsening in graph property prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Node Selection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Graph Theory and Machine Learning in Molecular Biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Node Selection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Graph Neural Networks and Intrusion Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Molecular Graphs and Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph Neural Networks and Graph Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Federated Learning and Graph Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "federated learning",
+          "plausible": false
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Data Heterogeneity-Robust Federated Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "federated learning",
+          "plausible": false
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "federated learning",
+          "plausible": false
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Neural Networks and Molecular Property Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Embedding and Node Selection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Federated Reinforcement Learning and Mobile Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "federated learning and graph properties",
+          "plausible": false
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Formal Semantics and Network Representations",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Neural Networks and Node Selection",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "graph-pooling",
+  "query": "Which mechanisms select or coarsen nodes before predicting a whole-graph property?",
+  "index": 5,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

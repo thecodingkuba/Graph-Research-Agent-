@@ -1,0 +1,389 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.65,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“To this end, we propose an Inverse-Consistent deep Network (ICNet) for unsupervised deformable image registration.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "To this end, we propose an Inverse-Consistent deep Network (ICNet) for unsupervised deformable image registration.",
+      "reason": "The excerpt directly supports the finding by proposing an ICNet for unsupervised deformable image registration, which addresses the need for estimating rigid transformations in the presence of noise or incompleteness.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Inverse-Consistent deep Network",
+          "margin": -6.8672194480896,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Specifically, we develop an inverse-consistent constraint to encourage that a pair of images are symmetrically deformed toward one another, until both warped images are matched.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Specifically, we develop an inverse-consistent constraint to encourage that a pair of images are symmetrically deformed toward one another, until both warped images are matched.",
+      "reason": "The excerpt directly supports the finding by describing the development of an inverse-consistent constraint that encourages symmetric deformation of images until both warped images are matched, addressing the need for registration to estimate a rigid transform",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "inverse-consistent constraint",
+          "margin": -3.4314231872558594,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Feature descriptors such as shape context are used to establish rough correspondence.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "Feature descriptors such as shape context are used to establish rough correspondence.",
+      "reason": "The excerpt directly supports the finding by stating that feature descriptors like shape context are used to establish rough correspondence, which is a key part of estimating a rigid transformation when correspondences are noisy or incomplete.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Feature descriptors",
+          "margin": -7.092050552368164,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This enables us to deal with the noise and outliers which arise in the correspondence step.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"This enables us to deal with the noise and outliers which arise in the correspondence step.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method can handle noise and outliers in the correspondence step, which is relevant to the question of how registration can estimate a rigid transformation when correspondences are noisy or missing.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To ensure the well-posedness of the problem, we develop a local geometrical constraint that can preserve local structures among neighboring feature points, and it is also robust to a large number of outliers.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "To ensure the well-posedness of the problem, we develop a local geometrical constraint that can preserve local structures among neighboring feature points, and it is also robust to a large number of outliers.",
+      "reason": "The excerpt directly supports the finding by stating that the developed local geometrical constraint is robust to a large number of outliers, which is relevant to the robustness needed for noisy or incomplete correspondences in registration.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "local geometrical constraint",
+          "margin": -5.8593926429748535,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“To this end, we propose an Inverse-Consistent deep Network (ICNet) for unsupervised deformable image registration.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing an ICNet for unsupervised deformable image registration, which is relevant to estimating rigid transformations with noisy or incomplete correspondences."
+      },
+      {
+        "text": "“Specifically, we develop an inverse-consistent constraint to encourage that a pair of images are symmetrically deformed toward one another, until both warped images are matched.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing the development of an inverse-consistent constraint to encourage symmetric deformation of images until both warped images are matched, which is relevant to estimating a rigid transformation with noisy or incomplete correspondences."
+      },
+      {
+        "text": "“Feature descriptors such as shape context are used to establish rough correspondence.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that feature descriptors like shape context are used to establish rough correspondence, which is relevant to the context of estimating a rigid transformation with noisy or incomplete correspondences."
+      },
+      {
+        "text": "“This enables us to deal with the noise and outliers which arise in the correspondence step.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the method enables dealing with noise and outliers in the correspondence step, which is relevant to the question of how registration can estimate a rigid transformation when correspondences are noisy or incomplete."
+      },
+      {
+        "text": "“To ensure the well-posedness of the problem, we develop a local geometrical constraint that can preserve local structures among neighboring feature points, and it is also robust to a large number of outliers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that a local geometrical constraint is developed to preserve local structures among neighboring feature points and is robust to a large number of outliers, which addresses the need for robust registration in the presence of noisy or incomplete data"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Real-Time Deep Pose Estimation With Geodesic Loss for Image-to-Template Rigid Registration with Regression convolutional neural networks, measuring Learning to predict angle-axis representation of 3-D rotations and translations.",
+        "basis": "The proposal suggests using regression convolutional neural networks (CNNs) to predict the angle-axis representation of 3-D rotations and translations, which is a method that could be applied to estimate rigid transformations even when correspondents",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      5,
+      7,
+      8,
+      10,
+      14,
+      16
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Registration and Deformable Transformations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "rigid transformation estimation and noisy/incomplete correspondences",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Registration and Deformable Transformation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "rigid transformation estimation from noisy or incomplete correspondences",
+          "plausible": false
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "image registration and transformation estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Control of Gene Regulatory Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "rigid transformation estimation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Medical Image Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Rigid Transformation Estimation and Noisy Data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Computer Vision and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Non-Rigid Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Image-to-Template Rigid Registration and Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Rigid Transformation Estimation and Noisy Data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Rigid Transformation and Feature Matching in Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Image Registration and Transformation Estimation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Image Registration and Transformation Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Rigid Transformation and Correspondence Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Rigid Transformation Estimation in Noisy or Incomplete Correspondences",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "rigid transformation estimation from noisy correspondences",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Remote Sensing Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "rigid transformation estimation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "point-cloud-registration",
+  "query": "How can registration estimate a rigid transformation when correspondences are noisy or incomplete?",
+  "index": 3,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

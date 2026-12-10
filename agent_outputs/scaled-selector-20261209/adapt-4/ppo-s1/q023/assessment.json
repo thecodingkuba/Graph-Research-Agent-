@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we present a new model with an attribute attention mechanism for the description generation of remote sensing images.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we present a new model with an attribute attention mechanism for the description generation of remote sensing images.\"",
+      "reason": "The excerpt directly states the finding, mentioning a new model with an attribute attention mechanism for generating descriptions of remote sensing images.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We benchmark existing state-of-the-art synthetic image change captioning methods on the LEVIR-CC dataset, and our RSICCformer outperforms previous methods with a significant margin (+4.98% on BLEU-4 and +9.86% on CIDEr-D).”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "We benchmark existing state-of-the-art synthetic image change captioning methods on the LEVIR-CC dataset, and our RSICCformer outperforms previous methods with a significant margin (+4.98% on BLEU-4 and +9.86% on CIDEr-D).",
+      "reason": "The excerpt directly supports the finding by stating that the RSICCformer outperforms previous methods on the LEVIR-CC dataset with specific improvements in BLEU-4 and CIDEr-D metrics.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "RSICCformer",
+          "margin": -8.862407684326172,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we present a new model with an attribute attention mechanism for the description generation of remote sensing images.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper presents a new model with an attribute attention mechanism for generating descriptions of remote sensing images."
+      },
+      {
+        "text": "“We benchmark existing state-of-the-art synthetic image change captioning methods on the LEVIR-CC dataset, and our RSICCformer outperforms previous methods with a significant margin (+4.98% on BLEU-4 and +9.86% on CIDEr-D).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same benchmark results and margin of improvement (+4.98% on BLEU-4 and +9.86% on CIDEr-D) as stated in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Dual-Branch Transformers with state-of-the-art synthetic image change captioning methods, measuring significantly improved performance on the LEVIR-CC dataset (e.g., +4.98% on BLEU-4 and +9.86% on CIDEr-D).",
+        "basis": "The sources suggest exploring the impact of attributes from remote sensing images on the attention mechanism, which could potentially inform the dual-branch Transformer architecture. However, the sources do not explicitly propose a comparison with a ",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Task-Adaptive Attention with no specific comparator mentioned, measuring alleviates misleading problem and learns implicit non-visual clues.",
+        "basis": "The source text provides a recognizable basis for the proposed method of Task-Adaptive Attention in automatic image caption generation.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Automatic Image Caption Generation and Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation and attention mechanisms in convolutional neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Automatic Image Caption Generation in Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation and remote sensing image description",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Automatic Image Caption Generation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation and remote sensing image description",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Automatic Image Caption Generation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation and remote sensing image description",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Automatic Image Caption Generation using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Remote Sensing Image Caption Generation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "automatic image caption generation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "automatic image caption generation",
+  "index": 23,
+  "family": "Multimodal Machine Learning Applications",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "03bc3fe010790f3de0d061d04c324f01122139e167d55448f412c7035f05be01"
+}

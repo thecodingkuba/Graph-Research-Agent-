@@ -1,0 +1,172 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 3,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Our method directly learns an end-to-end mapping between the low/high-resolution images.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Our method directly learns an end-to-end mapping between the low/high-resolution images.\"",
+      "reason": "The excerpt directly supports the finding by stating that the method learns an end-to-end mapping between low and high-resolution images.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The mapping is represented as a deep convolutional neural network (CNN) that takes the low-resolution image as the input and outputs the high-resolution one.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The mapping is represented as a deep convolutional neural network (CNN) that takes the low-resolution image as the input and outputs the high-resolution one.\"",
+      "reason": "The excerpt directly supports the finding by stating that the mapping is represented as a deep convolutional neural network (CNN) that processes low-resolution images and produces high-resolution outputs.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we propose the deep Laplacian Pyramid Super-Resolution Network for fast and accurate image super-resolution.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we propose the deep Laplacian Pyramid Super-Resolution Network for fast and accurate image super-resolution.\"",
+      "reason": "The excerpt directly supports the finding by stating the proposed network and its purpose in terms of speed and accuracy for image super-resolution.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Our method directly learns an end-to-end mapping between the low/high-resolution images.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the method learns an end-to-end mapping between low and high-resolution images, which is identical to the claim."
+      },
+      {
+        "text": "“The mapping is represented as a deep convolutional neural network (CNN) that takes the low-resolution image as the input and outputs the high-resolution one.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the mapping is represented as a deep convolutional neural network (CNN) that takes a low-resolution image as input and outputs a high-resolution one, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“In this paper, we propose the deep Laplacian Pyramid Super-Resolution Network for fast and accurate image super-resolution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the deep Laplacian Pyramid Super-Resolution Network is proposed for fast and accurate image super-resolution, which matches the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Deep Laplacian Pyramid Super-Resolution Network with bicubic interpolation, measuring lower computational loads and faster results.",
+        "basis": "The proposal draws on the source text's assertion that the proposed method directly extracts features from the low-resolution input space, which is different from bicubic interpolation that involves large feature maps and pre-processing steps.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Coarse-to-Fine CNN for Image Super-Resolution with traditional SR methods, measuring robust SR model with enhanced features.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method of Coarse-to-Fine CNN (CFSRCNN) for image super-resolution. It mentions the use of feature extraction blocks, enhancement block, construction block, and feature refinement block, which",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Super-Resolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep convolutional neural networks for image super-resolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Super-Resolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Super-Resolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Super-Resolution and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Super-Resolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Super-Resolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Super-Resolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Super-Resolution and Classification Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Super-Resolution",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Learning for Image Super-Resolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Super-Resolution",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "Accurate Image Super-Resolution Using Very Deep Convolutional Networks",
+  "index": 19,
+  "family": "Advanced Image Processing Techniques",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "a675a8dac6de32daf459d90c92d09cb2ae697fa36aa6123807a48bbe25e4ac47"
+}

@@ -1,0 +1,386 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.4,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“A new density-based clustering algorithm, RNN-DBSCAN, is presented which uses reverse nearest neighbor counts as an estimate of observation density.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "A new density-based clustering algorithm, RNN-DBSCAN, is presented which uses reverse nearest neighbor counts as an estimate of observation density.",
+      "reason": "The excerpt directly supports the finding by stating that RNN-DBSCAN uses reverse nearest neighbor counts as a density estimate, which is relevant to recovering irregularly shaped groups in noisy data.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "reverse nearest neighbor counts as an estimate of observation density",
+          "margin": -0.7663099765777588,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“RNN-DBSCAN is preferable to the popular density-based clustering algorithm DBSCAN in two aspects.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions RNN-DBSCAN being preferable to DBSCAN in two aspects, but it does not specify how RNN-DBSCAN specifically recovers irregularly shaped groups in noisy data. The excerpt only provides information about RNN-DBSCAN being preferable to DBSCAN,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Data objects located in low‐density regions are typically considered noise or outliers.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"Data objects located in low‐density regions are typically considered noise or outliers.\"",
+      "reason": "The excerpt directly supports the finding by stating that objects in low-density regions are considered noise or outliers, which implies that they are not part of the desired clusters, thus supporting the idea that density-based clustering can recover groups (",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Clustering approach by fast search and find of density peaks and density-based spatial clustering of applications with noise, and so many other methods are reported to be capable of completing this task but are limited by their computation time of mutual distances between points or patterns.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "Clustering approach by fast search and find of density peaks and density-based spatial clustering of applications with noise, and so many other methods are reported to be capable of completing this task but are limited by their computation time of mutual distances between points or patterns.",
+      "reason": "The excerpt directly supports the finding by stating that clustering methods, including density-based ones, are capable of recovering irregularly shaped groups in noisy data but are limited by the computation time of mutual distances between points or patterns",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "fast search",
+          "margin": -1.5941665172576904,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“It is based on the fact that an object and its local neighbors have similar distribution and they have high possibility of belonging to the same class.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"It is based on the fact that an object and its local neighbors have similar distribution and they have high possibility of belonging to the same class.\"",
+      "reason": "The excerpt directly supports the finding by explaining the basis of density-based clustering, which is the similarity of distribution and the high possibility of belonging to the same class for objects and their local neighbors.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“A new density-based clustering algorithm, RNN-DBSCAN, is presented which uses reverse nearest neighbor counts as an estimate of observation density.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that RNN-DBSCAN uses reverse nearest neighbor counts as an estimate of observation density, which is relevant to how density-based clustering can recover irregularly shaped groups in noisy data."
+      },
+      {
+        "text": "“RNN-DBSCAN is preferable to the popular density-based clustering algorithm DBSCAN in two aspects.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses RNN-DBSCAN being preferable to DBSCAN in two aspects, but it does not provide any information about how density-based clustering, in general, can recover irregularly shaped groups in noisy data."
+      },
+      {
+        "text": "“Data objects located in low‐density regions are typically considered noise or outliers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that data objects in low-density regions are considered noise or outliers, which is relevant to the context of density-based clustering recovering irregularly shaped groups in noisy data."
+      },
+      {
+        "text": "“Clustering approach by fast search and find of density peaks and density-based spatial clustering of applications with noise, and so many other methods are reported to be capable of completing this task but are limited by their computation time of mutual distances between points or patterns.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by mentioning that clustering methods, including those by fast search and find of density peaks and density-based spatial clustering of applications with noise, are capable of recovering irregularly shaped groups in noisy data but are limited by their computation time ofmut"
+      },
+      {
+        "text": "“It is based on the fact that an object and its local neighbors have similar distribution and they have high possibility of belonging to the same class.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that an object and its local neighbors having similar distribution and high possibility of belonging to the same class is the basis for density-based clustering."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare RNN-DBSCAN with DBSCAN, measuring RNN-DBSCAN is preferable to DBSCAN in two aspects.",
+        "basis": "The proposal compares RNN-DBSCAN with DBSCAN, suggesting RNN-DBSCAN is preferable in two aspects. The sources provide context for RNN-DBSCAN and DBSCAN, but they do not explicitly compare the two methods or detail the two aspects in which RNN-DBSCANs",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare KNN-BLOCK DBSCAN with DBSCAN, measuring KNN-BLOCK DBSCAN uses a fast approximate kNN algorithm, namely, FLANN, to detect core-blocks (CBs), noncore-blocks, and noise-blocks within,.",
+        "basis": "The proposal draws on the findings from the source text, suggesting a comparison between KNN-BLOCK DBSCAN and DBSCAN. The source text supports the use of KNN-BLOCK DBSCAN by explaining that identifying core points is a kNN problem and that points of ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16,
+      17,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Affective Image Content Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering and noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "density-based clustering and irregularly shaped groups in noisy data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "density-based clustering and irregularly shaped groups",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Density-based clustering and irregularly shaped groups in noisy data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-Based Clustering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "density-based clustering and noisy data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Density-based clustering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Density-based clustering and noise reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Brain Tumors",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning and Data Clustering",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Data Clustering",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "clustering and data analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Density-based clustering and noise impact",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Density-based clustering and irregularly shaped groups",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-Based Clustering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Data Clustering and Noise Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-Based Clustering and Noisy Data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Numerical Gaussian Processes for Time-Dependent and Nonlinear Partial Differential Equations",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Density-Based Clustering and Noisy Data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Density-based clustering and irregularly shaped groups in noisy data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Density-Based Clustering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Data Clustering and Noise",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering performance with noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "gene regulatory networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering performance with noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Density-based clustering and irregularly shaped groups in noisy data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "density-based clustering performance with noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Density-based clustering and noise reduction in data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "density-based clustering performance with noisy data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Data Clustering and Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "density-based clustering performance with noisy data",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

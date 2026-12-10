@@ -1,0 +1,343 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 3,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.",
+      "reason": "The excerpt directly supports the finding by stating that knowledge distillation during the pre-training phase can reduce the size of a BERT model by 40% while retaining 97% of its language understanding capabilities and being 60% faster.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "reduce the size of a BERT model by 40%,",
+          "margin": -2.5304083824157715,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Across multiple datasets in paraphrasing, natural language inference, and sentiment classification, we achieve comparable results with ELMo, while using roughly 100 times fewer parameters and 15 times less inference time.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Across multiple datasets in paraphrasing, natural language inference, and sentiment classification, we achieve comparable results with ELMo, while using roughly 100 times fewer parameters and 15 times less inference time.\"'} wearer. Could you also explain how the reduction in inference time is achieved through model distillation? I'm curious if",
+      "reason": "#15 times less inference time",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The distilled model is 5.8 times faster with 51% fewer parameters, while performing to within 1% WER on out-of-distribution test data in a zero-shot transfer setting.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"The distilled model is 5.8 times faster with 51% fewer parameters, while performing to within 1% WER on out-of-distribution test data in a zero-shot transfer setting.\"'}",
+      "reason": "The excerpt directly supports the finding by providing both the speedup and parameter reduction of the distilled model, as well as the performance retention on out-of-distribution data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence of reducing the size of a BERT model by 40%, retaining 97% of its language understanding capabilities, and being 60% faster, which are all aspects of the claim."
+      },
+      {
+        "text": "“Across multiple datasets in paraphrasing, natural language inference, and sentiment classification, we achieve comparable results with ELMo, while using roughly 100 times fewer parameters and 15 times less inference time.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by providing comparable results with ELMo while using significantly fewer parameters and inference time, which answers the question about how model distillation reduces inference cost while retaining prediction quality."
+      },
+      {
+        "text": "“The distilled model is 5.8 times faster with 51% fewer parameters, while performing to within 1% WER on out-of-distribution test data in a zero-shot transfer setting.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same metrics (5.8 times faster, 51% fewer parameters, and within 1% WER) mentioned in the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Model Distillation with Finetuning, measuring Better performance with much fewer labeled/unlabeled training examples and 5.8 times faster with 51% fewer parameters.",
+        "basis": "The proposal draws on the sources to suggest that model distillation can achieve better performance with fewer labeled/unlabeled training examples and faster inference with fewer parameters. However, the sources do not explicitly compare model distil",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Knowledge Distillation with Zero-shot transfer, measuring Performing to within 1% WER on out-of-distribution test data.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method of Knowledge Distillation, showing that the distilled model is faster and uses fewer parameters while maintaining prediction quality.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      10
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Natural Language Processing (NLP) and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Pre-trained Summarization Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning and Deep Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation and inference optimization",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Network Pruning and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Natural Language Processing and Model Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Model Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Diffusion Models and Acceleration Techniques",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Model Distillation and Inference Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Knowledge Distillation and Inference Cost Reduction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Training Deep Nets with Sublinear Memory Cost",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Model Compression and Efficient Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Model Distillation and Federated Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Neural Network Compression and Efficiency",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model distillation and inference cost reduction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Natural Language Processing and Summarization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Network Distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Knowledge Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Network Distillation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Diffusion Models and Model Distillation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Network Distillation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“While most prior work investigated the use of distillation for building task-specific models, we leverage knowledge distillation during the pre-training phase and show that it is possible to reduce the size of a BERT model by 40%, while retaining 97% of its language understanding capabilities and being 60% faster.”",
+        "refs": [
+          1
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of model distillation on the generalization ability of the distilled model?",
+      "How does the reduction in inference cost affect the robustness of the model in different environments?"
+    ]
+  },
+  "seed": 1,
+  "family": "model-compression",
+  "query": "How does model distillation reduce inference cost while retaining prediction quality?",
+  "index": 0,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 3,
+  "weight_sha256": "b2ca8109dbe5eabf173f1dbab11b394828d60adbdd09488c279931925f293eb5"
+}

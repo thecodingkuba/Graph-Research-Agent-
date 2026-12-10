@@ -1,0 +1,348 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Offline REM trained on the DQN replay dataset surpasses strong RL baselines.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Offline REM trained on the DQN replay dataset surpasses strong RL baselines.\"",
+      "reason": "This excerpt directly supports the finding by stating that Offline REM, trained on the DQN replay dataset, outperforms strong RL baselines, which implies that it can estimate the value of an untried policy without deploying it.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We demonstrate that recent off-policy deep RL algorithms, even when trained solely on this fixed dataset, outperform the fully trained DQN agent.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We demonstrate that recent off-policy deep RL algorithms, even when trained solely on this fixed dataset, outperform the fully trained DQN agent.\"",
+      "reason": "The excerpt directly supports the finding by stating that recent off-policy deep RL algorithms, when trained on a fixed dataset, outperform the fully trained DQN agent.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our work takes a strong focus on diversity of experimental design to enable stress testing of OPE methods.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Our work takes a strong focus on diversity of experimental design to enable stress testing of OPE methods.\"",
+      "reason": "The excerpt directly supports the finding by stating that the work focuses on diversity of experimental design to test OPE methods, which is relevant to estimating the value of an untried policy without deploying it.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We provide a comprehensive benchmarking suite to study the interplay of different attributes on method performance.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding states that a comprehensive benchmarking suite is provided to study the interplay of different attributes on method performance. However, the excerpt does not mention anything about logged decisions estimating the value of an untried policy without",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Offline REM trained on the DQN replay dataset surpasses strong RL baselines.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that Offline REM trained on the DQN replay dataset surpasses strong RL baselines, which implies that it can estimate the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“We demonstrate that recent off-policy deep RL algorithms, even when trained solely on this fixed dataset, outperform the fully trained DQN agent.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that recent off-policy deep RL algorithms outperform the fully trained DQN agent when trained solely on a fixed dataset, which is relevant to the question of estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“Our work takes a strong focus on diversity of experimental design to enable stress testing of OPE methods.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt supports the claim by stating that the work focuses on diversity of experimental design to enable stress testing of OPE methods, which is relevant to estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“We provide a comprehensive benchmarking suite to study the interplay of different attributes on method performance.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses a benchmarking suite for studying the performance of different methods in reinforcement learning, but it does not provide a method to estimate the value of an untried policy without deploying it."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Off-policy policy evaluation with On-policy policy evaluation, measuring Accuracy of estimated policies.",
+        "basis": "The sources suggest that off-policy methods can estimate the value of policies without deploying them, which aligns with the proposed experiment comparing Off-policy policy evaluation with On-policy policy evaluation.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Empirical study with Theoretical analysis, measuring Performance of different methods.",
+        "basis": "The proposal suggests comparing empirical study with theoretical analysis to estimate the value of an untried policy. However, the excerpt from the sources does not explicitly provide a recognizable basis for this proposed method or connection. The '",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Causal Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Deep Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Robotics and Autonomous Systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Risk-Constrained Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Reinforcement Learning and Autonomous Vehicles",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Machine Learning and Drug Discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Planning and Decision Making in Dynamic Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Deep Multi-Agent Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Mean-Field Games",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Markov Decision Processes and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "model-based reinforcement learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Markov Decision Processes and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Policy Search and Counterfactual Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Counterfactual decision making and policy evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "counterfactually-guided policy search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Policy Optimization and Decision Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "counterfactually-guided policy search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Patient-specific kidney graft survival analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Decision Making and Policy Evaluation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "offline-policy-evaluation",
+  "query": "How can logged decisions estimate the value of an untried policy without deploying it?",
+  "index": 10,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

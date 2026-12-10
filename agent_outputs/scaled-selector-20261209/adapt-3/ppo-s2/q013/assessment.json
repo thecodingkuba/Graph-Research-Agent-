@@ -1,0 +1,196 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Root mean square displacement (RMSD) calculations play a fundamental role in the comparison of different conformers of the same ligand.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Root mean square displacement (RMSD) calculations play a fundamental role in the comparison of different conformers of the same ligand.\"",
+      "reason": "The excerpt directly supports the finding by stating that RMSD calculations are fundamental for comparing different conformers of the same ligand.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To capture this complexity, we introduce Multimodal Protein Representation Learning (MPRL), a novel framework for symmetry-preserving multimodal pretraining that learns unified, unsupervised protein representations by integrating primary and tertiary structures.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"To capture this complexity, we introduce Multimodal Protein Representation Learning (MPRL), a novel framework for symmetry-preserving multimodal pretraining that learns unified, unsupervised protein representations by integrating primary and tertiary structures.\"",
+      "reason": "The excerpt directly supports the finding by introducing MPRL, a framework that learns unified, unsupervised protein representations by integrating primary and tertiary structures, which is the same as the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“GalaxyTongDock performs asymmetric docking of two different proteins (GalaxyTongDock_A) and symmetric docking of homo-oligomeric proteins with Cn and Dn symmetries (GalaxyTongDock_C and GalaxyTongDock_D).”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "GalaxyTongDock performs asymmetric docking of two different proteins (GalaxyTongDock_A) and symmetric docking of homo-oligomeric proteins with Cn and Dn symmetries (GalaxyTongDock_C and GalaxyTongDock_D).",
+      "reason": "This excerpt directly supports the finding by explicitly stating the capabilities of GalaxyTongDock for both asymmetric and symmetric docking of proteins.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "asymmetric docking",
+          "margin": -11.3119478225708,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The energy parameters were trained by iterative docking and parameter search so that more native-like structures are selected as top rankers.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"The energy parameters were trained by iterative docking and parameter search so that more native-like structures are selected as top rankers.\"",
+      "reason": "This excerpt directly supports the finding by providing the method used to train the energy parameters, which is iterative docking and parameter search, and the result of this method is to select more native-like structures as top rankers.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Root mean square displacement (RMSD) calculations play a fundamental role in the comparison of different conformers of the same ligand.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that RMSD calculations are fundamental for comparing different conformers of the same ligand."
+      },
+      {
+        "text": "“To capture this complexity, we introduce Multimodal Protein Representation Learning (MPRL), a novel framework for symmetry-preserving multimodal pretraining that learns unified, unsupervised protein representations by integrating primary and tertiary structures.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by introducing Multimodal Protein Representation Learning (MPRL) and describing its purpose of learning unified, unsupervised protein representations by integrating primary and tertiary structures, which aligns with the claim."
+      },
+      {
+        "text": "“GalaxyTongDock performs asymmetric docking of two different proteins (GalaxyTongDock_A) and symmetric docking of homo-oligomeric proteins with Cn and Dn symmetries (GalaxyTongDock_C and GalaxyTongDock_D).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that GalaxyTongDock performs asymmetric docking of two different proteins and symmetric docking of homo-oligomeric proteins with Cn and Dn symmetries, which matches the claim."
+      },
+      {
+        "text": "“The energy parameters were trained by iterative docking and parameter search so that more native-like structures are selected as top rankers.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the energy parameters were trained using iterative docking and parameter search to select more native-like structures as top rankers."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare HSYMDOCK with Dn symmetry docking, measuring prediction accuracy of protein homo-oligomers structure.",
+        "basis": "The source text mentions the development of symmetric docking algorithms for Cn symmetry but lacks specific details about Dn symmetry docking. The proposed experiment compares HSYMDOCK with Dn symmetry docking, suggesting a new approach for Dn symmet",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare GalaxyTongDock_C and GalaxyTongDock_D with GalaxyTongDock_A, measuring native-like structures selection.",
+        "basis": "The proposal compares GalaxyTongDock_C and GalaxyTongDock_D with GalaxyTongDock_A, which is based on the provided sources that describe the docking methods. GalaxyTongDock_A deals with asymmetric docking, while GalaxyTongDock_C and GalaxyTongDock_D p",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Chemical Structure and Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "symmetry in deep learning architectures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Protein Representation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deep learning and molecular symmetry",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Genomics and Proteomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "symmetry in molecular representations learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Protein Docking and Symmetry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "symmetry in molecular representations learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Coiled-coil assemblies and symmetry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "symmetry in molecular representations learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "protein docking and symmetry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "symmetry in molecular representations learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "Learning: A Survey, Symmetry",
+  "index": 13,
+  "family": "Face and Expression Recognition",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "cfa75b84a9eabc26432bce85203d0628646ae01857ff0d003ad1dbde81913162"
+}

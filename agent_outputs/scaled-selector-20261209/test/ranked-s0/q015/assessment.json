@@ -1,0 +1,362 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We also define a metric of pruned parameter efficiency that could serve as a baseline for comparison of different sparse networks.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We also define a metric of pruned parameter efficiency that could serve as a baseline for comparison of different sparse networks.\"",
+      "reason": "The excerpt directly supports the finding by stating that a metric of pruned parameter efficiency is defined, which could serve as a baseline for comparing different sparse networks, including those resulting from structured network pruning.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We also show that pruning can lead to more than 10x theoretical (5x practical) reduction in adapted 3D-convolutional filters with a small drop in accuracy in a recurrent gesture classifier.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"We also show that pruning can lead to more than 10x theoretical (5x practical) reduction in adapted 3D-convolutional filters with a small drop in accuracy in a recurrent gesture classifier.\"",
+      "reason": "The excerpt directly supports the finding by stating that pruning can lead to a more than 10x reduction in 3D-convolutional filters, which is a key part of evaluating whether structured network pruning produces latency gains on real hardware.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Across a broad range of neural network architectures (deep CNNs, stacked LSTM, and seq2seq LSTM models), we find large-sparse models to consistently outperform small-dense models and achieve up to 10x reduction in number of non-zero parameters with minimal loss in accuracy.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Across a broad range of neural network architectures (deep CNNs, stacked LSTM, and seq2seq LSTM models), we find large-sparse models to consistently outperform small-dense models and achieve up to 10x reduction in number of non-zero parameters with minimal loss in accuracy.\"",
+      "reason": "The excerpt directly supports the finding by stating that large-sparse models consistently outperform small-dense models and achieve up to 10x reduction in non-zero parameters with minimal loss in accuracy across various neural network architectures.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“The proposed work shows that when pruning granularities are applied in combination, we can prune the CIFAR-10 network by more than 70% with less than a 1% loss in accuracy.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"The proposed work shows that when pruning granularities are applied in combination, we can prune the CIFAR-10 network by more than 70% with less than a 1% loss in accuracy.",
+      "reason": "This excerpt directly supports the finding by providing a specific example of structured network pruning applied to the CIFAR-10 network, showing the percentage of pruning and the accuracy loss.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To enable the deployment of modern models on resource-constrained environments and to accelerate inference time, researchers have increasingly explored pruning techniques as a popular research direction in neural network compression.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"To enable the deployment of modern models on resource-constrained environments and to accelerate inference time, researchers have increasingly explored pruning techniques as a popular research direction in neural network compression.\"",
+      "reason": "The excerpt directly supports the finding by stating that researchers are exploring pruning techniques to accelerate inference time, which is relevant to evaluating whether structured network pruning produces latency gains on real hardware.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We also define a metric of pruned parameter efficiency that could serve as a baseline for comparison of different sparse networks.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a metric of pruned parameter efficiency is defined, which could serve as a baseline for comparing different sparse networks, addressing the question of evaluating latency gains on real hardware."
+      },
+      {
+        "text": "“We also show that pruning can lead to more than 10x theoretical (5x practical) reduction in adapted 3D-convolutional filters with a small drop in accuracy in a recurrent gesture classifier.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a quantitative example of the reduction in 3D-convolutional filters and the corresponding accuracy drop in a recurrent gesture classifier, which aligns with the claim's assertion of more than 10x theoretical reduction in filters with a small drop in accuracy."
+      },
+      {
+        "text": "“Across a broad range of neural network architectures (deep CNNs, stacked LSTM, and seq2seq LSTM models), we find large-sparse models to consistently outperform small-dense models and achieve up to 10x reduction in number of non-zero parameters with minimal loss in accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence from a study that large-sparse models consistently outperform small-dense models and achieve up to 10x reduction in non-zero parameters with minimal loss in accuracy across various neural network architectures."
+      },
+      {
+        "text": "“The proposed work shows that when pruning granularities are applied in combination, we can prune the CIFAR-10 network by more than 70% with less than a 1% loss in accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence that structured network pruning can reduce the CIFAR-10 network by more than 70% with a minimal loss in accuracy."
+      },
+      {
+        "text": "“To enable the deployment of modern models on resource-constrained environments and to accelerate inference time, researchers have increasingly explored pruning techniques as a popular research direction in neural network compression.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the survey supports the claim by stating that researchers have increasingly explored pruning techniques to enable deployment of modern models on resource-constrained environments and to accelerate inference time, which aligns with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare structured network pruning with non-structured pruning, measuring latency gains on real hardware.",
+        "basis": "The proposal draws on the sources' statements about structured pruning having greater potential and encouraging further study, suggesting a basis for the proposed method.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare resource efficient inference with full pipeline training, measuring accuracy and model size reduction.",
+        "basis": "The proposal suggests comparing resource efficient inference with full pipeline training, which aligns with the idea of evaluating structured network pruning. However, the sources provided do not directly support the proposed method or connection. It",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      15
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Sparsity in Deep Learning: Pruning and growth for efficient inference and training in neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Pruning Convolutional Neural Networks for Resource Efficient Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Neural Network Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Neural Network Pruning and Edge Devices",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "model compression and pruning techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Structured Network Pruning and Hardware Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Structured Pruning for Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Structured Pruning of Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Deep Model Compression and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Deep Neural Network Pruning and Hardware Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Compressed Deep Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Structured Network Pruning and Hardware Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Network Pruning and Hardware Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Learning Sparse Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Network Pruning and Hardware Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Convolutional Neural Networks (ConvNets) and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Structured Network Pruning and Hardware Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Model Compression and Acceleration for Deep Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Non-Structured DNN Weight Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Convolutional Neural Networks (ConvNets) and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Convolutional Neural Networks (CNNs) and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "structured network pruning and hardware evaluation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do researchers evaluate whether structured network pruning produces latency gains on real hardware?",
+  "index": 15,
+  "family": "model-pruning",
+  "seed": 0,
+  "arm": "ranked",
+  "checkpoint_sha256": null
+}

@@ -1,0 +1,354 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Moreover, as many mRNA/protein species are expressed at low-copy numbers, errors incurred in partitioning of molecules between two daughter cells are significant.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"Moreover, as many mRNA/protein species are expressed at low-copy numbers, errors incurred in partitioning of molecules between two daughter cells are significant.\"",
+      "reason": "The excerpt directly supports the finding by stating that due to low mRNA/protein copy numbers, errors occur in the partitioning of molecules between daughter cells, which is relevant to the issue of overlapping or dividing objects in microscopy pipelines.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We derive analytical formulas for the total noise in protein levels when the cell-cycle duration follows a general class of probability distributions.”",
+      "refs": [
+        17
+      ],
+      "direct": false,
+      "witness": "We derive analytical formulas for the total noise in protein levels when the cell-cycle duration follows a general class of probability distributions.",
+      "reason": "The excerpt provides formulas for noise in protein levels, which is not directly related to linking individual cells over time when objects overlap or divide. The finding is about noise in protein levels and does not address the microscopy pipelines or cell-to",
+      "source_judge_direct": false,
+      "witness_verified": true,
+      "extractive_checks": []
+    },
+    {
+      "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+      "refs": [
+        18
+      ],
+      "direct": false,
+      "witness": "RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.",
+      "reason": "The excerpt directly supports the finding by stating that the researchers developed an image analysis pipeline to address the challenge of linking individual cells over time, even when objects overlap or divide.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "robust lineage reconstruction",
+          "margin": -3.2833526134490967,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We show that protein distributions are well approximated by the solution of implicit models (a negative binomial) when the mean number of mRNAs produced per cycle is low and the cell cycle length variability is large.”",
+      "refs": [
+        20
+      ],
+      "direct": false,
+      "witness": "\"We show that protein distributions are well approximated by the solution of implicit models (a negative binomial) when the mean number of mRNAs produced per cycle is low and the cell cycle length variability is large.\"",
+      "reason": "The excerpt directly supports the finding by stating that protein distributions can be well approximated by implicit models (specifically, a negative binomial) under certain conditions (low mean number of mRNAs produced per cycle and large cell cycle length).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Moreover, as many mRNA/protein species are expressed at low-copy numbers, errors incurred in partitioning of molecules between two daughter cells are significant.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that errors in partitioning molecules between daughter cells are significant due to low-copy numbers of mRNA/protein species."
+      },
+      {
+        "text": "“We derive analytical formulas for the total noise in protein levels when the cell-cycle duration follows a general class of probability distributions.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses the total noise in protein levels during cell cycles with various probability distributions, but it does not address how microscopy pipelines link individual cells over time when objects overlap or divide."
+      },
+      {
+        "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the development of an image analysis pipeline for robust lineage reconstruction, which addresses the challenge of linking individual cells over time when objects overlap or divide."
+      },
+      {
+        "text": "“We show that protein distributions are well approximated by the solution of implicit models (a negative binomial) when the mean number of mRNAs produced per cycle is low and the cell cycle length variability is large.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses protein distributions approximated by implicit models (negative binomial) under specific conditions, but it does not address how microscopy pipelines link individual cells over time when objects overlap or divide."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare developing a microfluidic cell-culture device and enhancing an image analysis pipeline with traditional cell-culture methods, measuring robust lineage reconstruction of coccoid cyanobacterial cells over long-term microfluidic tracking.",
+        "basis": "The proposal draws on the results from the source text, which mentions enhancing an image analysis pipeline to overcome the challenge of lineage reconstruction in microfluidic cell-culture devices.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare using stochastic gene expression models with bursting, cell cycle and replication dynamics with implicit models, measuring well-approximated protein distributions.",
+        "basis": "The source text suggests that protein distributions can be well approximated by implicit models (a negative binomial) when certain conditions are met. This aligns with the proposed experiment's use of stochastic gene expression models and bursting, a",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      2,
+      12,
+      17
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Organoid cell fate dynamics in space and time",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "microscopy and cell tracking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cell fate tracking in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell fate tracking in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Embryonic Development and Cell Dynamics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Single-cell analysis and developmental biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell fate tracking in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Microscopy and Cell Trajectories",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell fate tracking in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Bacterial Metabolism",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Cellular dynamics and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Single-cell transcriptomics and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Single-cell phylogenetics and lineage tracing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Cell lineage tracing and differentiation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Single-cell analysis and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Microscopy and Cell Division",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "microscopy and cell tracking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Single-cell RNA-seq and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Cellular Dynamics and Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trajectory inference in single-cell time-lapse microscopy",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

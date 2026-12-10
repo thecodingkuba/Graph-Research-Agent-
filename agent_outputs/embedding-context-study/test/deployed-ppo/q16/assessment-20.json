@@ -1,0 +1,395 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Results: We found that, as expected, maximum likelihood trees from good quality alignments were the most accurate, but also the most computationally intensive.”",
+      "refs": [
+        6
+      ],
+      "direct": true,
+      "witness": "Results: We found that, as expected, maximum likelihood trees from good quality alignments were the most accurate, but also the most computationally intensive.",
+      "reason": "The excerpt directly supports the finding by stating that maximum likelihood trees from good quality alignments are both the most accurate and the most computationally intensive.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "maximum likelihood trees from good quality alignments were the most accurate",
+          "margin": 1.8888468742370605,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“In real data we found that highly conserved core genes, such as those involved in translation, gave an inaccurate tree topology, whereas genes involved in recombination events gave inaccurate branch lengths.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "In real data we found that highly conserved core genes, such as those involved in translation, gave an inaccurate tree topology, whereas genes involved in recombination events gave inaccurate branch lengths.",
+      "reason": "The excerpt directly supports the finding by providing specific examples of genes (translation and recombination) and their effects on tree topology and branch lengths in real data.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "highly conserved core genes, such as those involved in translation, gave an inaccurate tree topology",
+          "margin": -1.7263282537460327,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Here we present ClonalFrameML, which uses maximum likelihood inference to simultaneously detect recombination in bacterial genomes and account for it in phylogenetic reconstruction.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "Here we present ClonalFrameML, which uses maximum likelihood inference to simultaneously detect recombination in bacterial genomes and account for it in phylogenetic reconstruction.",
+      "reason": "The excerpt directly supports the finding by stating that ClonalFrameML uses maximum likelihood inference to account for recombination in phylogenetic reconstruction.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "maximum likelihood inference",
+          "margin": -2.3362326622009277,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“ClonalFrameML can analyse hundreds of genomes in a matter of hours, and we demonstrate its usefulness on simulated and real datasets.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "ClonalFrameML can analyse hundreds of genomes in a matter of hours, and we demonstrate its usefulness on simulated and real datasets.",
+      "reason": "The excerpt directly supports the finding by stating that ClonalFrameML can analyze a large number of genomes (hundreds) in a short amount of time (hours), and it demonstrates its usefulness on both simulated and real datasets.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "simulated and real datasets",
+          "margin": -6.000051975250244,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In recent years, the study of hybridization and introgression has made significant progress, with ghost introgression-the transfer of genetic material from extinct or unsampled lineages to extant species-emerging as a key area for research.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses the progress in studying hybridization and introgression, particularly ghost introgression, but does not provide information on how reconstruction methods infer evolutionary tree topology from aligned sequence observations. The excerpt is",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Results: We found that, as expected, maximum likelihood trees from good quality alignments were the most accurate, but also the most computationally intensive.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that maximum likelihood trees from good quality alignments are the most accurate and also the most computationally intensive, which aligns with the claim provided."
+      },
+      {
+        "text": "“In real data we found that highly conserved core genes, such as those involved in translation, gave an inaccurate tree topology, whereas genes involved in recombination events gave inaccurate branch lengths.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that highly conserved core genes, such as those involved in translation, give an inaccurate tree topology, which matches the claim."
+      },
+      {
+        "text": "“Here we present ClonalFrameML, which uses maximum likelihood inference to simultaneously detect recombination in bacterial genomes and account for it in phylogenetic reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ClonalFrameML uses maximum likelihood inference to detect recombination and account for it in phylogenetic reconstruction, which is relevant to how reconstruction methods infer evolutionary tree topology from aligned sequence observations."
+      },
+      {
+        "text": "“ClonalFrameML can analyse hundreds of genomes in a matter of hours, and we demonstrate its usefulness on simulated and real datasets.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence that ClonalFrameML can analyze hundreds of genomes in a short time frame, which is relevant to the question of how reconstruction methods infer evolutionary tree topology from aligned sequence observations."
+      },
+      {
+        "text": "“In recent years, the study of hybridization and introgression has made significant progress, with ghost introgression-the transfer of genetic material from extinct or unsampled lineages to extant species-emerging as a key area for research.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source directly supports the claim by mentioning ghost introgression as a key area of research in recent years, which is relevant to the question about reconstruction methods inferring evolutionary tree topology from aligned sequence observations."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare ClonalFrameML with maximum likelihood trees, measuring accurate tree topology and branch lengths in real data, especially for highly conserved core genes and genes involved in recombination.",
+        "basis": "The proposal draws on the results from the sources, comparing ClonalFrameML with maximum likelihood trees and measuring accuracy in real data. The sources indicate that maximum likelihood trees are accurate but computationally intensive, and that ClA",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare ezTree with single-copy marker genes, measuring reliable phylogenetic relationships for microbial populations.",
+        "basis": "The sources suggest that single-copy marker genes are useful for building genome trees and inferring reliable phylogenetic relationships for microbial populations. The proposed experiment compares ezTree with single-copy marker genes, which aligns to",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Phylogenetics and Molecular Evolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Evolutionary Biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "evolutionary biology",
+          "plausible": false
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Horizontal gene transfer and bacterial evolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "phylogenetic reconstruction methods and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Evolutionary Biology and Recombination",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "phylogenetic tree inference and evolutionary relationships",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Genomics and Evolutionary Biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "evolutionary biology and sequence analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Phylogenetics and Phylogenetic Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Protein-Protein Interactions and Evolutionary Conservation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "sequence alignment and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic trees and evolutionary biology",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Results: We found that, as expected, maximum likelihood trees from good quality alignments were the most accurate, but also the most computationally intensive.”",
+        "refs": [
+          6
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the systematic biases in the way sequences evolve that lead to errors in phylogenetic trees?",
+      "How does horizontal gene transfer affect the accuracy of phylogenetic reconstruction methods?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

@@ -1,0 +1,462 @@
+{
+  "query": "schema guided dialogue dataset",
+  "retrieval_protocol": "grounded-v7",
+  "model": "research-local",
+  "method": "gnn",
+  "selector": "ppo",
+  "cutoff": 2024,
+  "corpus_size": 50000,
+  "read_budget": 6,
+  "seed": 0,
+  "initial_anchors": [
+    "W2997771882",
+    "W2761590056",
+    "W2805206884",
+    "W2784070054",
+    "W2992914527"
+  ],
+  "training": true,
+  "focus_terms": [
+    "Schema-Guided Dialogs",
+    "Dialogue Schema Dataset",
+    "Schema-Driven Dialogs"
+  ],
+  "focused_retry": false,
+  "required_concepts": [],
+  "steps": [
+    {
+      "step": 1,
+      "gap": "schema guided dialogue dataset generation evaluation metrics",
+      "picked": "W2997771882",
+      "title": "Towards Scalable Multi-Domain Conversational Agents: The Schema-Guided Dialogue Dataset",
+      "bank_size_before": 0,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2997771882",
+        "W2761590056",
+        "W2805206884",
+        "W2784070054",
+        "W2992914527"
+      ],
+      "shortlist": [
+        {
+          "id": "W2997771882",
+          "score": 0.04918032786885246,
+          "ranks": {
+            "question": 1,
+            "gap": 1
+          }
+        },
+        {
+          "id": "W2761590056",
+          "score": 0.04838709677419355,
+          "ranks": {
+            "question": 2,
+            "gap": 2
+          }
+        },
+        {
+          "id": "W2992914527",
+          "score": 0.04639423076923077,
+          "ranks": {
+            "question": 5,
+            "gap": 4
+          }
+        },
+        {
+          "id": "W2810809989",
+          "score": 0.04245472837022133,
+          "ranks": {
+            "question": 11,
+            "gap": 10
+          }
+        }
+      ],
+      "evidence_ids": [
+        1,
+        2
+      ],
+      "reward": 2,
+      "reward_reason": "New, in-scope source statement: our dataset exceeds the existing task-oriented dialogue corpora in scale"
+    },
+    {
+      "step": 2,
+      "gap": "evaluation metrics for schema guided dialogue datasets",
+      "picked": "W2992914527",
+      "title": "MultiWOZ 2.1: A Consolidated Multi-Domain Dialogue Dataset with State Corrections and State Tracking Baselines",
+      "bank_size_before": 2,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2997771882",
+        "W2761590056",
+        "W2805206884",
+        "W2784070054",
+        "W2992914527"
+      ],
+      "shortlist": [
+        {
+          "id": "W3091355780",
+          "score": 0.07262882909865388,
+          "ranks": {
+            "question": 9,
+            "gap": 7,
+            "citation": 5,
+            "embedding": 15
+          }
+        },
+        {
+          "id": "W2992914527",
+          "score": 0.04712301587301587,
+          "ranks": {
+            "question": 4,
+            "gap": 3
+          }
+        }
+      ],
+      "evidence_ids": [
+        3
+      ],
+      "reward": 1,
+      "reward_reason": "new excerpts provide additional context about the SGD dataset and its scale, which was already mentioned in the prior bank but not elaborated upon."
+    },
+    {
+      "step": 3,
+      "gap": "evaluation metrics for schema guided dialogue datasets",
+      "picked": "W3087300239",
+      "title": "Task-Oriented Dialogue as Dataflow Synthesis",
+      "bank_size_before": 3,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 2,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2997771882",
+        "W2761590056",
+        "W2805206884",
+        "W2784070054",
+        "W2992914527"
+      ],
+      "shortlist": [
+        {
+          "id": "W3091355780",
+          "score": 0.07328122857534622,
+          "ranks": {
+            "question": 8,
+            "gap": 6,
+            "citation": 5,
+            "embedding": 15
+          }
+        },
+        {
+          "id": "W3087300239",
+          "score": 0.04824064824064825,
+          "ranks": {
+            "question": 31,
+            "citation": 6,
+            "embedding": 30
+          }
+        }
+      ],
+      "evidence_ids": [
+        4,
+        5
+      ],
+      "reward": 0,
+      "reward_reason": "The source check found insufficient support for a distinct contribution to this query."
+    },
+    {
+      "step": 4,
+      "gap": "evaluation metrics for schema guided dialogue datasets",
+      "picked": "W3091355780",
+      "title": "DialoGLUE: A Natural Language Understanding Benchmark for Task-Oriented Dialogue",
+      "bank_size_before": 5,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "direct"
+      },
+      "anchors_before": [
+        "W2997771882",
+        "W2761590056",
+        "W2805206884",
+        "W2784070054",
+        "W2992914527",
+        "W3087300239"
+      ],
+      "shortlist": [
+        {
+          "id": "W3091355780",
+          "score": 0.07328122857534622,
+          "ranks": {
+            "question": 8,
+            "gap": 6,
+            "citation": 5,
+            "embedding": 15
+          }
+        },
+        {
+          "id": "W3194676777",
+          "score": 0.03952991452991453,
+          "ranks": {
+            "question": 18,
+            "citation": 12
+          }
+        },
+        {
+          "id": "W4389495228",
+          "score": 0.03492063492063492,
+          "ranks": {
+            "question": 24,
+            "gap": 30
+          }
+        },
+        {
+          "id": "W2739883206",
+          "score": 0.03378226711560045,
+          "ranks": {
+            "question": 21,
+            "gap": 50
+          }
+        }
+      ],
+      "evidence_ids": [
+        6
+      ],
+      "reward": 0,
+      "reward_reason": "The source check found insufficient support for a distinct contribution to this query."
+    },
+    {
+      "step": 5,
+      "gap": "evaluation metrics for schema guided dialogue datasets",
+      "picked": "W3194676777",
+      "title": "WinoGrande: an adversarial winograd schema challenge at scale",
+      "bank_size_before": 6,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2997771882",
+        "W2761590056",
+        "W2805206884",
+        "W2784070054",
+        "W2992914527",
+        "W3087300239",
+        "W3091355780"
+      ],
+      "shortlist": [
+        {
+          "id": "W3194676777",
+          "score": 0.039862914862914864,
+          "ranks": {
+            "question": 17,
+            "citation": 12
+          }
+        },
+        {
+          "id": "W2403702038",
+          "score": 0.0315136476426799,
+          "ranks": {
+            "citation": 2,
+            "embedding": 5
+          }
+        }
+      ],
+      "evidence_ids": [
+        7
+      ],
+      "reward": 0,
+      "reward_reason": "new excerpt does not provide information about the Schema-Guided Dialogue dataset"
+    },
+    {
+      "step": 6,
+      "gap": "evaluation metrics for schema guided dialogue datasets",
+      "picked": "W2196674927",
+      "title": "Schema.org: evolution of structured data on the web",
+      "bank_size_before": 7,
+      "selection": {
+        "mode": "ppo_sample",
+        "shortlist_rank": 1,
+        "recovery": false,
+        "title_assessment": "bridge"
+      },
+      "anchors_before": [
+        "W2997771882",
+        "W2761590056",
+        "W2805206884",
+        "W2784070054",
+        "W2992914527",
+        "W3087300239",
+        "W3091355780",
+        "W3194676777"
+      ],
+      "shortlist": [
+        {
+          "id": "W2196674927",
+          "score": 0.04019933554817276,
+          "ranks": {
+            "question": 10,
+            "gap": 26
+          }
+        },
+        {
+          "id": "W2249233388",
+          "score": 0.03888888888888889,
+          "ranks": {
+            "question": 20,
+            "gap": 12
+          }
+        }
+      ],
+      "evidence_ids": [],
+      "reward": 0,
+      "reward_reason": "No supported excerpt."
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": 1,
+      "paper_id": "W2997771882",
+      "title": "Towards Scalable Multi-Domain Conversational Agents: The Schema-Guided Dialogue Dataset",
+      "abstract_sha256": "121f0348dc4114a45892f5b5d6c48a54a5d1d22cafac4219ed37900df0ec1cff",
+      "start": 522,
+      "end": 662,
+      "excerpt": "In this work, we introduce the the Schema-Guided Dialogue (SGD) dataset, containing over 16k multi-domain conversations spanning 16 domains.",
+      "facet": "short topic",
+      "claim": "Schema-Guided Dialogue (SGD) dataset contains over 16k multi-domain conversations spanning 16 domains",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 2,
+      "paper_id": "W2997771882",
+      "title": "Towards Scalable Multi-Domain Conversational Agents: The Schema-Guided Dialogue Dataset",
+      "abstract_sha256": "121f0348dc4114a45892f5b5d6c48a54a5d1d22cafac4219ed37900df0ec1cff",
+      "start": 663,
+      "end": 832,
+      "excerpt": "Our dataset exceeds the existing task-oriented dialogue corpora in scale, while also highlighting the challenges associated with building large-scale virtual assistants.",
+      "facet": "short topic",
+      "claim": "Schema-Guided Dialogue (SGD) dataset highlights the challenges associated with building large-scale virtual assistants",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 3,
+      "paper_id": "W2992914527",
+      "title": "MultiWOZ 2.1: A Consolidated Multi-Domain Dialogue Dataset with State Corrections and State Tracking Baselines",
+      "abstract_sha256": "edc7cc7b5ed471afd58b619e0955fce47c8e1ccc112ba30d275e324982afb3b6",
+      "start": 1315,
+      "end": 1502,
+      "excerpt": "We then benchmark a number of state-of-the-art dialogue state tracking models on the MultiWOZ 2.1 dataset and show the joint state tracking performance on the corrected state annotations.",
+      "facet": "evaluation metrics",
+      "claim": "We benchmark a number of state-of-the-art dialogue state tracking models on the MultiWOZ 2.1 dataset and show the joint state tracking performance on the corrected state annotations.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 4,
+      "paper_id": "W3087300239",
+      "title": "Task-Oriented Dialogue as Dataflow Synthesis",
+      "abstract_sha256": "e00ee7562e52d31748bc036d7d00245a75dd0c13091ae11129b3fadc7aaf0c0d",
+      "start": 595,
+      "end": 738,
+      "excerpt": "Experiments show that dataflow graphs and metacomputation substantially improve representability and predictability in these natural dialogues.",
+      "facet": "evaluation metrics",
+      "claim": "Experiments show that dataflow graphs and metacomputation substantially improve representability and predictability in these natural dialogues.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 5,
+      "paper_id": "W3087300239",
+      "title": "Task-Oriented Dialogue as Dataflow Synthesis",
+      "abstract_sha256": "e00ee7562e52d31748bc036d7d00245a75dd0c13091ae11129b3fadc7aaf0c0d",
+      "start": 739,
+      "end": 948,
+      "excerpt": "Additional experiments on the MultiWOZ dataset show that our dataflow representation enables an otherwise off-the-shelf sequence-to-sequence model to match the best existing task-specific state tracking model.",
+      "facet": "evaluation metrics",
+      "claim": "Additional experiments on the MultiWOZ dataset show that our dataflow representation enables an otherwise off-the-shelf sequence-to-sequence model to match the best existing task-specific state tracking model.",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 6,
+      "paper_id": "W3091355780",
+      "title": "DialoGLUE: A Natural Language Understanding Benchmark for Task-Oriented Dialogue",
+      "abstract_sha256": "b943a8a24ed931a736fece8a9248918e3f863d6db784b2c912b978cec9c5565f",
+      "start": 121,
+      "end": 483,
+      "excerpt": "To progress research in this direction, we introduce DialoGLUE (Dialogue Language Understanding Evaluation), a public benchmark consisting of 7 task-oriented dialogue datasets covering 4 distinct natural language understanding tasks, designed to encourage dialogue research in representation-based transfer, domain adaptation, and sample-efficient task learning.",
+      "facet": "evaluation metrics",
+      "claim": "DialoGLUE (Dialogue Language Understanding Evaluation) is a public benchmark consisting of 7 task-oriented dialogue datasets covering 4 distinct natural language understanding tasks",
+      "qualifier": "",
+      "relation": "supports"
+    },
+    {
+      "evidence_id": 7,
+      "paper_id": "W3194676777",
+      "title": "WinoGrande: an adversarial winograd schema challenge at scale",
+      "abstract_sha256": "35d41af5d7c3296888cf3a7c9a0975477192aa610e28fc5e77065d412c7b4d76",
+      "start": 1059,
+      "end": 1310,
+      "excerpt": "Our experiments demonstrate that state-of-the-art models achieve considerably lower accuracy (59.4%-79.1%) on WINOGRANDE compared to humans (94%), confirming that the high performance on the original WSC was inflated by spurious biases in the dataset.",
+      "facet": "evaluation metrics",
+      "claim": "state-of-the-art models achieve considerably lower accuracy (59.4%-79.1%) on WINOGRANDE compared to humans (94%)",
+      "qualifier": "",
+      "relation": "supports"
+    }
+  ],
+  "briefs": {},
+  "tokens": 20106,
+  "stop_reason": "read budget",
+  "answer": {
+    "findings": [
+      {
+        "text": "“In this work, we introduce the the Schema-Guided Dialogue (SGD) dataset, containing over 16k multi-domain conversations spanning 16 domains.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“Our dataset exceeds the existing task-oriented dialogue corpora in scale, while also highlighting the challenges associated with building large-scale virtual assistants.”",
+        "refs": [
+          2
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "text": "Compare Schema-Guided Dialogue (SGD) dataset with existing task-oriented dialogue corpora, measuring scale and challenges highlighted.",
+        "refs": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Compare MultiWOZ 2.1 dataset with state-of-the-art dialogue state tracking models, measuring joint state tracking performance.",
+        "refs": [
+          3
+        ]
+      }
+    ],
+    "limitations": [
+      "What are the specific challenges highlighted in the Schema-Guided Dialogue dataset?",
+      "How does the MultiWOZ 2.1 dataset compare to state-of-the-art dialogue state tracking models in terms of joint state tracking performance?"
+    ]
+  }
+}

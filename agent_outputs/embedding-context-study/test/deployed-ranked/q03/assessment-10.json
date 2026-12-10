@@ -1,0 +1,243 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.7,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Despite its simplicity, our model outperforms the existing baselines by a large margin in the task of community recovery.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding states that the model outperforms existing baselines in community recovery, but it does not specify which objectives or scale parameters change the communities recovered. The excerpt only mentions the model outperforming baselines in community (or,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.\"",
+      "reason": "The excerpt directly supports the finding by stating that the model is robust to hyperparameter settings, which includes objectives and scale parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Nevertheless, current graph-based methods have some limitations that need to be addressed, such as large-scale parameters and insufficient bond information extraction.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "Nevertheless, current graph-based methods have some limitations that need to be addressed, such as large-scale parameters and insufficient bond information extraction.",
+      "reason": "The excerpt directly supports the finding by mentioning large-scale parameters as one of the limitations that need to be addressed in graph-based methods.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "large-scale parameters and insufficient bond information extraction",
+          "margin": -8.853445053100586,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In the early years, molecular properties are mainly calculated by quantum mechanics or predicted by traditional machine learning methods, which requires expert knowledge and is often labor-intensive.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses the methods used to calculate molecular properties in the early years, mentioning quantum mechanics and traditional machine learning methods. It does not mention any objectives or scale parameters that change communities recovered from a",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Despite its simplicity, our model outperforms the existing baselines by a large margin in the task of community recovery.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the model outperforms existing baselines in community recovery, which is relevant to the question about objectives and scale parameters that affect community recovery."
+      },
+      {
+        "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed model is effective, scalable, and robust to hyperparameter settings, which includes objectives and scale parameters."
+      },
+      {
+        "text": "“Nevertheless, current graph-based methods have some limitations that need to be addressed, such as large-scale parameters and insufficient bond information extraction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning 'large-scale parameters' as one of the limitations that need to be addressed in graph-based methods, which is consistent with the claim."
+      },
+      {
+        "text": "“In the early years, molecular properties are mainly calculated by quantum mechanics or predicted by traditional machine learning methods, which requires expert knowledge and is often labor-intensive.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses the challenges of calculating molecular properties in the early years using quantum mechanics or traditional machine learning methods, requiring expert knowledge and being labor-intensive. This does not support or inform the claim about which objectives and scale parameters change communities in a"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Learning Neural Causal Models from Unknown Interventions with Observational data alone, measuring Underlying structures obtained from observational data alone.",
+        "basis": "The proposal suggests comparing learning methods for causal models from observational data, which aligns with the source text's mention of theoretical limitations on identifiability from observational data alone. However, the source does not provide,",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare TrimNet: learning molecular representation from triplet messages for biomedicine with Traditional machine learning methods, measuring Molecular properties calculation.",
+        "basis": "The proposal suggests comparing TrimNet with traditional machine learning methods, which aligns with the source text that mentions traditional methods for calculating molecular properties.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      7,
+      8
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Parameter estimation in large-scale systems biology models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graph theory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Overlapping Community Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graph theory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning or Graph Theory",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Theory and Community Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "System Biology and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Neural Networks and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Theory and Community Recovery",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Theory and Community Detection in Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Genome binning and microbial communities",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Differential Privacy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

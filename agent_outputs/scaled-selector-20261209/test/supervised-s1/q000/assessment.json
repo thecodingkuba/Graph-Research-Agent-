@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Neural network quantization has significant benefits in reducing the amount of intermediate results, but it often requires the full datasets and time-consuming fine tuning to recover the accuracy lost after quantization.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"Neural network quantization has significant benefits in reducing the amount of intermediate results, but it often requires the full datasets and time-consuming fine tuning to recover the accuracy lost after quantization.\"",
+      "reason": "The excerpt directly addresses the finding by mentioning that quantization reduces intermediate results but requires full datasets and fine tuning to recover lost accuracy, which aligns with the need to handle large activations and preserve accuracy in the new",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“AWQ finds that not all weights in an LLM are equally important.”",
+      "refs": [
+        14
+      ],
+      "direct": false,
+      "witness": "\"AWQ finds that not all weights in an LLM are equally important.\"",
+      "reason": "The excerpt directly supports the finding by stating that not all weights in a large language model (LLM) are equally important, which is relevant to understanding which weights might be more critical to preserve during quantization to handle unusually large,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To avoid the hardware-inefficient mix-precision quantization, we mathematically derive that scaling up the salient channels can reduce the quantization error.”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "\"To avoid the hardware-inefficient mix-precision quantization, we mathematically derive that scaling up the salient channels can reduce the quantization error.\"",
+      "reason": "The excerpt directly supports the finding by stating that scaling up salient channels can reduce quantization error, which is relevant to handling large activations and preserving language-model accuracy in the context of post-training quantization methods.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We observe an empirical phenomenon in Large Language Models (LLMs) -- very few activations exhibit significantly larger values than others (e.g., 100,000 times larger).”",
+      "refs": [
+        20
+      ],
+      "direct": false,
+      "witness": "We observe an empirical phenomenon in Large Language Models (LLMs) -- very few activations exhibit significantly larger values than others (e.g., 100,000 times larger).",
+      "reason": "The excerpt directly supports the finding by stating that in Large Language Models, very few activations exhibit values that are significantly larger than others, with an example of 100,000 times larger.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "very few activations exhibit significantly larger values than others",
+          "margin": -0.10072493553161621,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We call them massive activations.”",
+      "refs": [
+        21
+      ],
+      "direct": false,
+      "witness": "\"We call them massive activations.\"",
+      "reason": "The excerpt directly supports the finding by using the phrase 'We call them massive activations' to define the term being discussed.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Neural network quantization has significant benefits in reducing the amount of intermediate results, but it often requires the full datasets and time-consuming fine tuning to recover the accuracy lost after quantization.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that neural network quantization reduces intermediate results but requires full datasets and time-consuming fine tuning to recover accuracy lost after quantization."
+      },
+      {
+        "text": "“AWQ finds that not all weights in an LLM are equally important.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that AWQ identifies that not all weights in an LLM are equally important, which is relevant to understanding how post-training quantization methods handle the importance of different weights during the process."
+      },
+      {
+        "text": "“To avoid the hardware-inefficient mix-precision quantization, we mathematically derive that scaling up the salient channels can reduce the quantization error.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that scaling up the salient channels can reduce quantization error, which is relevant to handling unusually large activations while preserving language-model accuracy in the context of post-training quantization methods."
+      },
+      {
+        "text": "“We observe an empirical phenomenon in Large Language Models (LLMs) -- very few activations exhibit significantly larger values than others (e.g., 100,000 times larger).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the empirical claim in the question, stating that very few activations in Large Language Models exhibit significantly larger values than others, such as 100,000 times larger."
+      },
+      {
+        "text": "“We call them massive activations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by using the term 'massive activations' which aligns with the claim 'We call them massive activations.'"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Atom: Low-bit Quantization for Efficient and Accurate LLM Serving with state-of-the-art 8-bit quantization methods and FP16 Transformer baselines, measuring high accuracy with negligible accuracy loss and high throughput improvements.",
+        "basis": "The excerpt provides a recognizable basis for the proposed method by identifying a specific issue (massive activations) in LLMs and suggesting a solution (Atom: Low-bit Quantization).",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare RPTQ: Reorder-based Post-training Quantization for Large Language Models with training-free methods, measuring significant breakthrough in 3-bit activation for LLMs, resulting in substantial reduction in memory usage.",
+        "basis": "The proposal draws on the sources' discussion of the importance of weights and the necessity of avoiding inefficient quantization methods.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      8,
+      9
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Open Language Model Post-Training and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling large activations in quantized neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Large Language Models and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Quantization and Optimization in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Quantization of Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Quantized Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Trained Ternary Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Loss aware post-training quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Quantization Techniques and Model Accuracy",
+          "plausible": false
+        },
+        "search": {
+          "topic": "post-training quantization methods and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "model accuracy estimation and selection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "post-training quantization methods and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Learned Step Size Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Quantization Techniques in Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Model Compression and Efficient Inference for Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "post-training quantization methods and activation management",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Post-training quantization methods and their impact on neural network activations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Model Compression and Activation Quantization in Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Quantization and Activation Management in Large Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Neural Network Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Large Language Models and Quantization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Low-bit quantization and activation management in large language models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Large Language Models and Activation Management",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Large Language Models and Quantization Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Large Language Models and Quantization Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "handling unusually large activations in quantized large language models",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do post-training quantization methods handle unusually large activations while preserving language-model accuracy?",
+  "index": 0,
+  "family": "quantization",
+  "seed": 1,
+  "arm": "supervised",
+  "checkpoint_sha256": "fcf3b9ce33b319406e3a5d39db6d9ac9fd662c470484f339d238a0e15e1d8466"
+}

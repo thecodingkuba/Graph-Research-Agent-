@@ -1,0 +1,388 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“SSGs define a new family of MSNETs in which the out-edges of each node are distributed evenly in all directions.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding discusses the distribution of out-edges in SSGs but does not mention index structures or their impact on similarity search, recall, or memory. The excerpt from the source discusses the distribution of edges in SSGs, not index structures or their in",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We show that linear and ridge regression often outperform RF and similarity searching, reducing the number of iterations to find an active compound by a factor of 2 or more.”",
+      "refs": [
+        3
+      ],
+      "direct": true,
+      "witness": "We show that linear and ridge regression often outperform RF and similarity searching, reducing the number of iterations to find an active compound by a factor of 2 or more.",
+      "reason": "The excerpt directly supports the finding by stating that linear and ridge regression outperform RF and similarity searching, and it mentions that this improvement reduces the number of iterations needed to find an active compound by a factor of 2 or more.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "linear and ridge regression",
+          "margin": 0.3317599296569824,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“In addition, examination of the scaffold diversity in the data sets used shows that in some cases similarity searching and RF require two times as many iterations as random selection depending on the chemical space covered in the initial training data.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "In addition, examination of the scaffold diversity in the data sets used shows that in some cases similarity searching and RF require two times as many iterations as random selection depending on the chemical space covered in the initial training data.",
+      "reason": "The finding directly states that similarity searching and RF require twice as many iterations as random selection, indicating an index structure that speeds up similarity search but also impacts recall and memory negatively.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "two times as many iterations",
+          "margin": -5.793902397155762,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.\"",
+      "reason": "The excerpt directly supports the finding by stating that NSG shows superior performance in the E-commercial scenario of Taobao, which is a specific instance of an E-commercial scenario. This implies that NSG speeds up similarity search in a commercial setting",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We present a new approach for the approximate K-nearest neighbor search based on navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW).”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions a new approach for approximate K-nearest neighbor search using navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW). However, it does not provide any information about index structures that speed up similarity,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“SSGs define a new family of MSNETs in which the out-edges of each node are distributed evenly in all directions.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses the distribution of out-edges in SSGs but does not support or address the claim about SSGs defining a new family of MSNETs or the specific statement about evenly distributed out-edges. It also does not relate to the question about index structures speeding up similarity search or the impact on the"
+      },
+      {
+        "text": "“We show that linear and ridge regression often outperform RF and similarity searching, reducing the number of iterations to find an active compound by a factor of 2 or more.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that linear and ridge regression outperform RF and similarity searching, reducing the number of iterations by a factor of 2 or more."
+      },
+      {
+        "text": "“In addition, examination of the scaffold diversity in the data sets used shows that in some cases similarity searching and RF require two times as many iterations as random selection depending on the chemical space covered in the initial training data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing an example where similarity searching and RF require two times as many iterations as random selection, depending on the chemical space covered in the initial training data."
+      },
+      {
+        "text": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine."
+      },
+      {
+        "text": "“We present a new approach for the approximate K-nearest neighbor search based on navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by presenting a new approach for approximate K-nearest neighbor search based on navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW)."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare NSG with Similarity searching and RF, measuring Performance improvement in E-commercial scenario of Taobao (Alibaba Group).",
+        "basis": "The sources suggest that similarity searching and RF require more iterations than random selection, indicating a potential need for faster methods like NSG.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Hierarchical Navigable Small World Graphs (HNSW) with New approach based on navigable small world graphs, measuring Logarithmic complexity scaling and boost in performance.",
+        "basis": "The proposal draws inspiration from the source text which mentions the benefits of utilizing a hierarchical structure in navigable small world graphs (HNSW) for improving search performance and recall.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3,
+      12,
+      19,
+      20
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Protein sequence similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "3CLpro and RdRp proteins of SARS-CoV-2",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Topological Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Index structures and similarity search in biomolecular databases",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Drug Discovery and Antiviral Research",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Computational Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Semantic SPARQL similarity search over RDF knowledge graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph theory and data structures",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Chemical Structure Search and Indexing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Index structures and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Hyperparameter Optimization of Deep Convolutional Neural Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest Neighbor Search",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "AI in research process",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“We show that linear and ridge regression often outperform RF and similarity searching, reducing the number of iterations to find an active compound by a factor of 2 or more.”",
+        "refs": [
+          3
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of the index structure on the recall and memory usage in high dimensional similarity search?",
+      "How does the scaffold diversity in the initial training data affect the performance of similarity searching and random selection?"
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "similarity-search",
+  "query": "Which index structures speed up similarity search, and what happens to recall and memory?",
+  "index": 7,
+  "arm": "ppo",
+  "rerank": false,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

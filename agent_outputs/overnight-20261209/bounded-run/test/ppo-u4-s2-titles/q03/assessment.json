@@ -1,0 +1,351 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“The scaling factor approach, which is commonly used for parameter estimation in dynamic systems, introduces scaling factors that multiply the simulations to convert them to the scale of the data.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"The scaling factor approach, which is commonly used for parameter estimation in dynamic systems, introduces scaling factors that multiply the simulations to convert them to the scale of the data.\"",
+      "reason": "The excerpt directly supports the finding by explaining how the scaling factor approach works, specifically mentioning that it introduces scaling factors that multiply simulations to match the scale of the data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our formulation coalesces multiple view-wise graphs straightforward and learns the weights as well as the joint graph interactively, which could actively release the model from any weight-related hyper-parameters.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Our formulation coalesces multiple view-wise graphs straightforward and learns the weights as well as the joint graph interactively, which could actively release the model from any weight-related hyper-parameters.\"",
+      "reason": "The excerpt directly supports the finding by stating that the model is released from weight-related hyper-parameters, which implies that the scale parameters (weights) are not a concern for the model's performance.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.\"",
+      "reason": "The excerpt directly supports the finding by stating that the model is robust to hyperparameter settings, which includes objectives and scale parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We also perform an ablation study that confirms that GNN is the key ingredient to the power of the proposed model.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"We also perform an ablation study that confirms that GNN is the key ingredient to the power of the proposed model.",
+      "reason": "The excerpt directly supports the finding by stating that GNN is the key ingredient to the power of the proposed model, which implies that GNN is crucial for the communities recovered from the graph.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The scaling factor approach, which is commonly used for parameter estimation in dynamic systems, introduces scaling factors that multiply the simulations to convert them to the scale of the data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by explaining that the scaling factor approach introduces scaling factors that multiply simulations to match the scale of the data."
+      },
+      {
+        "text": "“Our formulation coalesces multiple view-wise graphs straightforward and learns the weights as well as the joint graph interactively, which could actively release the model from any weight-related hyper-parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the formulation learns weights and the joint graph interactively, which implies that it actively releases the model from weight-related hyper-parameters."
+      },
+      {
+        "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed model is effective, scalable, and robust to hyperparameter settings, which includes objectives and scale parameters."
+      },
+      {
+        "text": "“We also perform an ablation study that confirms that GNN is the key ingredient to the power of the proposed model.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that GNN is the key ingredient to the power of the proposed model, which is relevant to understanding which components (like GNN) influence the communities recovered from a graph."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Adjusting the scaling factor approach with Commonly used scaling factor approach, measuring Improved performance in parameter estimation for dynamic systems.",
+        "basis": "The source text provides a basis for the proposed method by explaining the scaling factor approach used in parameter estimation for dynamic systems.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Introducing weights in a joint graph with No weight-related hyper-parameters, measuring Superior clustering performance and reduced time expenditure.",
+        "basis": "The proposal draws on the source text's description of a formulation that coalesces multiple view-wise graphs and learns weights interactively, suggesting a method that changes communities through weights and a joint graph. However, the source does *",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      6,
+      7,
+      14,
+      16
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "system biology models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community recovery in graph analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Parameter identifiability analysis and visualization in large-scale kinetic models of biosystems",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community structure in graph analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Multiview Clustering and Graph Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community recovery in graph analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Theory and Network Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community recovery in graph analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Overlapping Community Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community recovery in graph analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Convolutional Networks on Graph-Structured Data",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community recovery in graph analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine Learning and Natural Language Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community recovery in graph analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Theory and Community Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Theory and Single-Cell Genomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Graph-based algorithms and community recovery in dynamic systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Genomics and Metagenomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Graph theory and community detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph Learning and Anti-Money Laundering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "graph theory and community detection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "3D graph contrastive learning for molecular property prediction",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Convolutional Networks and Community Recovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "metagenomics strain resolution on assembly graphs",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Graph Theory and Community Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Graph representation learning in bioinformatics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Community Detection in Graphs",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "graph-partitioning",
+  "query": "Which objectives and scale parameters change the communities recovered from a graph?",
+  "index": 3,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

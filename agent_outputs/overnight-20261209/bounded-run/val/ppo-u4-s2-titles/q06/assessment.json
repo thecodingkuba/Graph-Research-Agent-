@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Here, we present SPARK-X, a non-parametric method for rapid and effective detection of spatially expressed genes in large spatial transcriptomic studies.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Here, we present SPARK-X, a non-parametric method for rapid and effective detection of spatially expressed genes in large spatial transcriptomic studies.\"",
+      "reason": "The excerpt directly supports the finding by introducing SPARK-X as a method for detecting spatially expressed genes in large spatial transcriptomic studies.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In these data, SPARK-X identifies many spatially expressed genes including those that are spatially expressed within the same cell type, revealing new biological insights.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"In these data, SPARK-X identifies many spatially expressed genes including those that are spatially expressed within the same cell type, revealing new biological insights.\"",
+      "reason": "The excerpt directly supports the finding by stating that SPARK-X identifies spatially expressed genes, including those within the same cell type, which reveals new biological insights.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“RESULTS: We present SOMDE, an efficient method for identifying SVgenes in large-scale spatial expression data.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "RESULTS: We present SOMDE, an efficient method for identifying SVgenes in large-scale spatial expression data.",
+      "reason": "The excerpt directly supports the finding by stating that SOMDE is a method for identifying spatially variable genes (SVgenes) in large-scale spatial expression data.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "SOMDE",
+          "margin": -2.01737380027771,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“SOMDE uses self-organizing map to cluster neighboring cells into nodes, and then uses a Gaussian process to fit the node-level spatial gene expression to identify SVgenes.”",
+      "refs": [
+        17
+      ],
+      "direct": false,
+      "witness": "\"SOMDE uses self-organizing map to cluster neighboring cells into nodes, and then uses a Gaussian process to fit the node-level spatial gene expression to identify SVgenes.\"",
+      "reason": "The excerpt directly states the method SOMDE uses for identifying spatially variable genes, which matches the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We propose HEARTSVG, a distribution-free, test-based method for fast and accurately identifying spatially variable genes in large-scale spatial transcriptomic data.”",
+      "refs": [
+        24
+      ],
+      "direct": false,
+      "witness": "\"We propose HEARTSVG, a distribution-free, test-based method for fast and accurately identifying spatially variable genes in large-scale spatial transcriptomic data.\"",
+      "reason": "The excerpt directly supports the finding by proposing HEARTSVG as a method for identifying spatially variable genes in large-scale spatial transcriptomic data, which is the same as the finding stated in the original research question.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Here, we present SPARK-X, a non-parametric method for rapid and effective detection of spatially expressed genes in large spatial transcriptomic studies.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by presenting SPARK-X as a method for detecting spatially expressed genes in large spatial transcriptomic studies, which is consistent with the claim."
+      },
+      {
+        "text": "“In these data, SPARK-X identifies many spatially expressed genes including those that are spatially expressed within the same cell type, revealing new biological insights.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that SPARK-X identifies spatially expressed genes, including those within the same cell type, which aligns with the claim's assertion of new biological insights."
+      },
+      {
+        "text": "“RESULTS: We present SOMDE, an efficient method for identifying SVgenes in large-scale spatial expression data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by presenting SOMDE, an efficient method for identifying spatially variable genes (SVgenes) in large-scale spatial expression data, which aligns with the claim."
+      },
+      {
+        "text": "“SOMDE uses self-organizing map to cluster neighboring cells into nodes, and then uses a Gaussian process to fit the node-level spatial gene expression to identify SVgenes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source directly supports the claim by describing how SOMDE uses a self-organizing map to cluster cells into nodes and a Gaussian process to fit the spatial gene expression."
+      },
+      {
+        "text": "“We propose HEARTSVG, a distribution-free, test-based method for fast and accurately identifying spatially variable genes in large-scale spatial transcriptomic data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proposing HEARTSVG as a method for identifying spatially variable genes in large-scale spatial transcriptomic data, which is consistent with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare SOMDE with existing methods, measuring higher F 1 scores (average F 1 Score=0.948), improved computational efficiency, scalability, and reduced false positives (FPs).",
+        "basis": "The proposal draws on the SOMDE method described in the source text, which uses self-organizing maps to cluster cells and Gaussian processes to analyze spatial gene expression.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare nnSVG with state-of-the-art methods, measuring identifies genes that vary in expression continuously across the entire tissue or within a priori defined spatial domains, uses gene-level (.",
+        "basis": "The proposal suggests comparing nnSVG with state-of-the-art methods to identify spatially patterned expression in tissue sections. The source text provides a basis for the proposed method by introducing nnSVG and its application in identifying genes'",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "spatial transcriptomics and expression pattern analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Micro-tissue RNA sequencing and spatial gene expression analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Spatial Expression Analysis in Tissue Sections",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "spatially resolved transcriptomics and analysis methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and analysis methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "High-definition spatial transcriptomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and analysis methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "spatial transcriptomics and analysis methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and analysis methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "spatially resolved transcriptomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and analysis methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "spatially resolved transcriptomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and analysis methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Tissue Microenvironment Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and analysis methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Spatial Gene Expression Analysis in Tissue Sections",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and analysis methods",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "spatial transcriptomics and gene expression prediction in tumors",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Spatial multi-omics sequencing and tissue analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "spatial transcriptomics and cancer",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "spatial transcriptomics and gene expression analysis in tissue sections",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Nearest-Neighbor Gaussian Processes (nnSVG) in Gene Expression Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Gene Expression Analysis and Visualization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "transcriptomics and spatial expression patterns",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Spatial Gene Expression Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "High-resolution gene expression analysis in tissue sections",
+          "plausible": true
+        },
+        "search": {
+          "topic": "spatial transcriptomics and gene expression analysis",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 2,
+  "family": "spatial-expression",
+  "query": "How do analysis methods identify spatially patterned expression in tissue sections?",
+  "index": 6,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "d161561ee42b81893158aee4329423320abf8fea928acbb9d826740d18fbd607"
+}

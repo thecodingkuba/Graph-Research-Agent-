@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We prove that maximum likelihood phylogenetic inference is consistent on gapped multiple sequence alignments (MSAs) as long as substitution rates across each edge are greater than zero, under mild assumptions on the structure of the alignment.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We prove that maximum likelihood phylogenetic inference is consistent on gapped multiple sequence alignments (MSAs) as long as substitution rates across each edge are greater than zero, under mild assumptions on the structure of the alignment.\"",
+      "reason": "The excerpt directly supports the finding by stating that maximum likelihood phylogenetic inference is consistent on gapped multiple sequence alignments as long as substitution rates across each edge are greater than zero, under mild assumptions on the structr",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Under these assumptions, maximum likelihood will asymptotically recover the tree with edge lengths corresponding to the mean number of substitutions per site on each edge.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"Under these assumptions, maximum likelihood will asymptotically recover the tree with edge lengths corresponding to the mean number of substitutions per site on each edge.\"",
+      "reason": "The excerpt directly supports the finding by stating that maximum likelihood will recover the tree with edge lengths corresponding to the mean number of substitutions per site on each edge, which is a key part of how reconstruction methods infer evolutionary树的",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Simulations show that using the GHOST model, IQ-TREE can accurately recover the tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Simulations show that using the GHOST model, IQ-TREE can accurately recover the tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences.\"",
+      "reason": "The excerpt directly supports the finding by stating that simulations demonstrate IQ-TREE's ability to accurately recover tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences using the GHOST model.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Moreover, it handles polytomies more efficiently than ASTRAL-II, exploits similarities between gene trees better, and uses several techniques to avoid searching parts of the search space that are mathematically guaranteed not to include the optimal tree.”",
+      "refs": [
+        18
+      ],
+      "direct": false,
+      "witness": "\"Moreover, it handles polytomies more efficiently than ASTRAL-II, exploits similarities between gene trees better, and uses several techniques to avoid searching parts of the search space that are mathematically guaranteed not to include the optimal tree.\"",
+      "reason": "The excerpt directly supports the finding by providing details on how ASTRAL-III improves upon ASTRAL-II in handling polytomies, exploiting gene tree similarities, and avoiding unnecessary search space exploration.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“RESULTS: A computational pipeline, ezTree, was developed to automatically identify single-copy marker genes for a group of genomes and build phylogenetic trees from the marker genes.”",
+      "refs": [
+        21
+      ],
+      "direct": false,
+      "witness": "RESULTS: A computational pipeline, ezTree, was developed to automatically identify single-copy marker genes for a group of genomes and build phylogenetic trees from the marker genes.",
+      "reason": "The excerpt directly supports the finding by stating that ezTree was developed to identify marker genes and build phylogenetic trees from them, which answers how reconstruction methods infer evolutionary tree topology from aligned sequence observations.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "build phylogenetic trees from the marker genes",
+          "margin": -0.2200019359588623,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We prove that maximum likelihood phylogenetic inference is consistent on gapped multiple sequence alignments (MSAs) as long as substitution rates across each edge are greater than zero, under mild assumptions on the structure of the alignment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proving that maximum likelihood phylogenetic inference is consistent on gapped multiple sequence alignments (MSAs) as long as substitution rates across each edge are greater than zero, under mild assumptions on the structure of the alignment."
+      },
+      {
+        "text": "“Under these assumptions, maximum likelihood will asymptotically recover the tree with edge lengths corresponding to the mean number of substitutions per site on each edge.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that under the given assumptions, maximum likelihood will asymptotically recover the tree with edge lengths corresponding to the mean number of substitutions per site on each edge, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“Simulations show that using the GHOST model, IQ-TREE can accurately recover the tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that simulations show the GHOST model, when used with IQ-TREE, can accurately recover tree topology, branch lengths, and substitution model parameters from heterotachously evolved sequences."
+      },
+      {
+        "text": "“Moreover, it handles polytomies more efficiently than ASTRAL-II, exploits similarities between gene trees better, and uses several techniques to avoid searching parts of the search space that are mathematically guaranteed not to include the optimal tree.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source directly supports the claim by providing information about ASTRAL-III's efficiency in handling polytomies, its ability to exploit similarities between gene trees, and its techniques to avoid searching parts of the search space that are not optimal."
+      },
+      {
+        "text": "“RESULTS: A computational pipeline, ezTree, was developed to automatically identify single-copy marker genes for a group of genomes and build phylogenetic trees from the marker genes.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ezTree, developed as part of the computational pipeline, identifies single-copy marker genes and builds phylogenetic trees from these genes, which is relevant to how reconstruction methods infer evolutionary tree topology from aligned sequence observations."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare GHOST model with standard approaches, measuring accurately recover the tree topology and branch lengths from heterotachously evolved sequences.",
+        "basis": "The proposal compares GHOST model with standard approaches, which aligns with the sources mentioning benchmarking different methods and comparing their accuracy and speed.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Multiple Sequence Alignment Averaging with inferred MSAs, measuring improve tree inference accuracy.",
+        "basis": "The proposal draws on the sources to suggest comparing Multiple Sequence Alignment Averaging (MSA) with inferred MSAs to measure the improvement in tree inference accuracy. However, the sources indicate that inferred MSAs are inaccurate and that this",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Maximum Likelihood Phylogenetic Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "phylogenetic reconstruction and sequence alignment",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "phylogenetic tree inference and marginal likelihood computation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "phylogeny reconstruction and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Multiple Sequence Alignment and Phylogeny Reconstruction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Species Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Phylogenetic Trees and Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Sequence alignment and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "phylogenetic tree inference and evolutionary relationships",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Microbial Defense Systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Phylogenomics and evolutionary inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary biology and sequence alignment",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "phylogenetic-inference",
+  "query": "How do reconstruction methods infer evolutionary tree topology from aligned sequence observations?",
+  "index": 16,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

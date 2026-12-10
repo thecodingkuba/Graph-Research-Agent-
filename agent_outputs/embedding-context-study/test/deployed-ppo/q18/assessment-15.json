@@ -1,0 +1,272 @@
+{
+  "passed": false,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.6666666666666666,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.\"",
+      "reason": "The excerpt directly supports the finding by stating that the network is learned with constraints on consistent reflectance and smoothness of illumination, which are key to inferring material and illumination properties from observed images.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+      "refs": [
+        4
+      ],
+      "direct": true,
+      "witness": "More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.",
+      "reason": "This excerpt directly supports the finding by explaining how the illumination of each pixel is estimated, specifically by finding the maximum value in the R, G, and B channels.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "individually by finding the maximum value in R, G, and B channels",
+          "margin": 1.006805658340454,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“The network is learned with only key constraints including the consistent reflectance shared by paired low/normal-light images, and the smoothness of illumination.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the network is learned with key constraints including consistent reflectance and smoothness of illumination, which are relevant to inferring material and illumination properties from observed images."
+      },
+      {
+        "text": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a concrete method for estimating the illumination of each pixel using the maximum value from the R, G, and B channels."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare LIME with normal-light images, measuring enhanced illumination estimation accuracy.",
+        "basis": "The proposal draws on the LIME method described in the source text, which focuses on enhancing low-light images by estimating the maximum value in R, G, and B channels for each pixel.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare STAR with normal-light images, measuring improved structure and texture separation.",
+        "basis": "The proposed experiment compares STAR with normal-light images, suggesting a methodological approach that aligns with the use of exponentiated local derivatives to generate structure and texture maps.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      8,
+      9,
+      10,
+      14
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": false
+        },
+        "search": {
+          "topic": "material and illumination property inference from scene images",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Machine Learning and Image Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "material and illumination inference",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Material Properties and Molecular Dynamics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Restoration and Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine Learning and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "materials-science",
+          "plausible": false
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Material and Illumination Properties in Biomolecular Condensates",
+          "plausible": false
+        },
+        "search": {
+          "topic": "image processing and computer vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Materials Science and Image Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Color correction in underwater imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Image Enhancement and Lighting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "material properties estimation from low-light images",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Materials Science and Image Analysis",
+          "plausible": false
+        },
+        "search": {
+          "topic": "material properties estimation from low-light images",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "material properties estimation from low-light images",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+        "refs": [
+          4
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the effect of varying the exponent γ in the STAR model on illumination map estimation accuracy?",
+      "How does the LIME method compare to other low-light image enhancement techniques in terms of computational efficiency?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

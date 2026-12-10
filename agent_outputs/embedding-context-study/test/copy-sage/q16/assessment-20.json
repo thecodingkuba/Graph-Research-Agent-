@@ -1,0 +1,401 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.95,
+  "raw_findings": 5,
+  "released_findings": 3,
+  "finding_grades": [
+    {
+      "text": "“Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.”",
+      "refs": [
+        1
+      ],
+      "direct": true,
+      "witness": "Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.",
+      "reason": "The excerpt directly supports the finding by describing how simulated data is generated from a defined true tree using a realistic evolutionary model, which is a key method in reconstructing evolutionary tree topology from aligned sequence observations.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "realistic evolutionary model",
+          "margin": 0.869718074798584,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“Results: We found that, as expected, maximum likelihood trees from good quality alignments were the most accurate, but also the most computationally intensive.”",
+      "refs": [
+        2
+      ],
+      "direct": true,
+      "witness": "Results: We found that, as expected, maximum likelihood trees from good quality alignments were the most accurate, but also the most computationally intensive.",
+      "reason": "The excerpt directly supports the finding by stating that maximum likelihood trees from good quality alignments are both the most accurate and the most computationally intensive.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "maximum likelihood trees from good quality alignments were the most accurate",
+          "margin": 1.8888468742370605,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“This is an inconsistent estimator of species tree topology, a worse estimator of divergence times, and induces spurious substitution rate variation when incomplete lineage sorting is present.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"This is an inconsistent estimator of species tree topology, a worse estimator of divergence times, and induces spurious substitution rate variation when incomplete lineage sorting is present.\"",
+      "reason": "The excerpt directly supports the finding by stating that StarBEAST2 is an inconsistent estimator of species tree topology, which is one of the issues mentioned in the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To enable accurate estimates of per-species substitution rates, we introduce species tree relaxed clocks, and show that StarBEAST2 is a more powerful and robust estimator of rate variation than concatenation.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"To enable accurate estimates of per-species substitution rates, we introduce species tree relaxed clocks, and show that StarBEAST2 is a more powerful and robust estimator of rate variation than concatenation.\"'}",
+      "reason": "The excerpt directly supports the finding by stating that StarBEAST2 is a more powerful and robust estimator of rate variation than concatenation, which is related to the reconstruction methods' ability to infer evolutionary tree topology from aligned sequence",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We recover a fully resolved topology placing rheas as the sister to kiwi and emu + cassowary that is congruent across marker types for two species tree methods (MP-EST and ASTRAL-II).”",
+      "refs": [
+        23
+      ],
+      "direct": true,
+      "witness": "We recover a fully resolved topology placing rheas as the sister to kiwi and emu + cassowary that is congruent across marker types for two species tree methods (MP-EST and ASTRAL-II).",
+      "reason": "The excerpt directly supports the finding by stating that the topology is fully resolved and congruent across marker types for two species tree methods (MP-EST and ASTRAL-II).",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "congruent across marker types",
+          "margin": 0.7547104358673096,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that methods simulate data from a defined 'true tree' using a realistic evolutionary model, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“Results: We found that, as expected, maximum likelihood trees from good quality alignments were the most accurate, but also the most computationally intensive.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that maximum likelihood trees from good quality alignments are the most accurate and also the most computationally intensive, which aligns with the claim provided."
+      },
+      {
+        "text": "“This is an inconsistent estimator of species tree topology, a worse estimator of divergence times, and induces spurious substitution rate variation when incomplete lineage sorting is present.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the method is an inconsistent estimator of species tree topology, a worse estimator of divergence times, and induces spurious substitution rate variation when incomplete lineage sorting is present."
+      },
+      {
+        "text": "“To enable accurate estimates of per-species substitution rates, we introduce species tree relaxed clocks, and show that StarBEAST2 is a more powerful and robust estimator of rate variation than concatenation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that StarBEAST2 is a more powerful and robust estimator of rate variation than concatenation, which is part of the claim."
+      },
+      {
+        "text": "“We recover a fully resolved topology placing rheas as the sister to kiwi and emu + cassowary that is congruent across marker types for two species tree methods (MP-EST and ASTRAL-II).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a fully resolved topology for flightless birds, congruent across marker types for two species tree methods (MP-EST and ASTRAL-II), which is exactly what the claim states."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Maximum Likelihood with Concatenation-based methods, measuring Accuracy and computational efficiency.",
+        "basis": "The proposal compares Maximum Likelihood (ML) with Concatenation-based methods, which is a clear and relevant comparison given the sources provided.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Quartet-based methods with Gene tree discordance, measuring Resolution of incongruence.",
+        "basis": "The sources suggest that heuristic approaches struggle with distinguishing between different types of introgression, while BPP, a full-likelihood method, can detect ghost introgression. This aligns with the proposal to compare Quartet-based methods (",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      12
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "phylogenetic reconstruction methods and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evolutionary tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Phylogenetics and Molecular Evolution",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction algorithms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetic tree reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Phylogenetics and Evolutionary Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Phylogenetic Trees and Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Species Tree Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Species Tree Estimation and Evolutionary Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Phylogenomics and evolutionary biology",
+          "plausible": false
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "evolutionary biology and phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Evolutionary Biology and Phylogenetics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Phylogenetic Inference and Evolutionary Trees",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "phylogenetics and evolutionary biology",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“Methods: We simulated data from a defined \"true tree\" using a realistic evolutionary model.”",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "text": "“Results: We found that, as expected, maximum likelihood trees from good quality alignments were the most accurate, but also the most computationally intensive.”",
+        "refs": [
+          2
+        ]
+      },
+      {
+        "text": "“We recover a fully resolved topology placing rheas as the sister to kiwi and emu + cassowary that is congruent across marker types for two species tree methods (MP-EST and ASTRAL-II).”",
+        "refs": [
+          23
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the impact of incomplete lineage sorting on divergence time estimation?",
+      "How does gene flow affect the accuracy of phylogenetic reconstruction methods?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    1
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

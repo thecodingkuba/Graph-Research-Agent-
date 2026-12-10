@@ -1,0 +1,363 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Next, we select the most discriminative channels for each layer by considering the discrimination-aware loss and the reconstruction error, simultaneously.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"Next, we select the most discriminative channels for each layer by considering the discrimination-aware loss and the reconstruction error, simultaneously.\"",
+      "reason": "This excerpt directly supports the finding by stating that the researchers select the most discriminative channels for each layer by considering both the discrimination-aware loss and the reconstruction error, which is a key part of evaluating structured model",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Thus, any evaluation of the effectiveness of pruning should be on top of quantization.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"Thus, any evaluation of the effectiveness of pruning should be on top of quantization.\"",
+      "reason": "The excerpt directly supports the finding by stating that any evaluation of pruning effectiveness should include quantization.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To overcome these challenges, we propose Scalpel that customizes DNN pruning to the underlying hardware by matching the pruned network structure to the data-parallel hardware organization.”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "\"To overcome these challenges, we propose Scalpel that customizes DNN pruning to the underlying hardware by matching the pruned network structure to the data-parallel hardware organization.\"",
+      "reason": "This excerpt directly supports the finding by stating that Scalpel customizes DNN pruning to the underlying hardware, specifically matching the pruned network structure to the data-parallel hardware organization, which is how researchers evaluate whether DNNs,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“It will also summarize various development resources that enable researchers and practitioners to quickly get started in this field, and highlight important benchmarking metrics and design considerations that should be used for evaluating the rapidly growing number of DNN hardware designs, optionally including algorithmic codesigns, being proposed in academia and industry.”",
+      "refs": [
+        17
+      ],
+      "direct": false,
+      "witness": "\"It will also summarize various development resources that enable researchers and practitioners to quickly get started in this field, and highlight important benchmarking metrics and design considerations that should be used for evaluating the rapidly growing number of DNN hardware designs, optionally including algorithmic codesigns, being proposed in...\"",
+      "reason": "The excerpt mentions benchmarking metrics and design considerations for evaluating DNN hardware designs, which is related to the evaluation of structured network pruning. However, it does not specifically address how researchers evaluate latency gains on real,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our experimental results show that coarse-grained pruning can achieve a sparsity ratio similar to unstructured pruning without loss of accuracy.”",
+      "refs": [
+        23
+      ],
+      "direct": false,
+      "witness": "\"Our experimental results show that coarse-grained pruning can achieve a sparsity ratio similar to unstructured pruning without loss of accuracy.\"",
+      "reason": "The excerpt directly supports the finding by stating that coarse-grained pruning can achieve a similar sparsity ratio to unstructured pruning without any loss of accuracy, which is relevant to evaluating whether structured network pruning produces latency gain",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Next, we select the most discriminative channels for each layer by considering the discrimination-aware loss and the reconstruction error, simultaneously.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing a method used in network pruning that involves considering both discrimination-aware loss and reconstruction error, which is relevant to evaluating latency gains on real hardware."
+      },
+      {
+        "text": "“Thus, any evaluation of the effectiveness of pruning should be on top of quantization.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that any evaluation of the effectiveness of pruning should be on top of quantization, which aligns with the question about evaluating structured network pruning on real hardware."
+      },
+      {
+        "text": "“To overcome these challenges, we propose Scalpel that customizes DNN pruning to the underlying hardware by matching the pruned network structure to the data-parallel hardware organization.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that Scalpel customizes DNN pruning to the underlying hardware by matching the pruned network structure to the data-parallel hardware organization, which is relevant to evaluating whether structured network pruning produces latency gains on real hardware."
+      },
+      {
+        "text": "“It will also summarize various development resources that enable researchers and practitioners to quickly get started in this field, and highlight important benchmarking metrics and design considerations that should be used for evaluating the rapidly growing number of DNN hardware designs, optionally including algorithmic codesigns, being proposed in academia and industry.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt supports the claim by mentioning the importance of benchmarking metrics and design considerations for evaluating DNN hardware designs, which is relevant to the question of evaluating structured network pruning for latency gains on real hardware."
+      },
+      {
+        "text": "“Our experimental results show that coarse-grained pruning can achieve a sparsity ratio similar to unstructured pruning without loss of accuracy.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that coarse-grained pruning can achieve a similar sparsity ratio to unstructured pruning without a loss of accuracy, which is what the claim asserts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Discrimination-aware Network Pruning for Deep Model Compression with Non-Structured DNN Weight Pruning, measuring storage and computation efficiency comparison.",
+        "basis": "The proposal suggests comparing Discrimination-aware Network Pruning with Non-Structured DNN Weight Pruning, which aligns with the sources indicating the need for fair and fundamental comparison of pruning methods.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Scalpel: Customizing DNN Pruning to the Underlying Hardware Parallelism with Non-Structured DNN Weight Pruning, measuring hardware parallelism utilization.",
+        "basis": "The proposal draws from the source text's discussion on hardware parallelism and weight pruning, suggesting a method to evaluate structured network pruning on real hardware.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      13,
+      16
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deep Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Structured Pruning for Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Structured Pruning of Deep Convolutional Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Neural Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Network Pruning and Hardware Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Neural Network Pruning and Hardware Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Sparsity in Deep Learning: Pruning and growth for efficient inference and training in neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Neural Network Pruning and Edge Devices",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Deep Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Neural Network Pruning and Hardware Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Deep Model Compression and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Non-Structured DNN Weight Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Network Pruning and Hardware Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Network Pruning and Hardware Optimization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Deep Neural Networks and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Protein Structure and Function",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Pruning Convolutional Neural Networks for Resource Efficient Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Convolutional Neural Networks (ConvNets) and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Convolutional Neural Networks (CNNs) and Network Pruning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "model compression and pruning techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for structured network pruning on real hardware",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How do researchers evaluate whether structured network pruning produces latency gains on real hardware?",
+  "index": 15,
+  "family": "model-pruning",
+  "seed": 2,
+  "arm": "supervised",
+  "checkpoint_sha256": "3a7fc4718e9cb4f6bd317f721a7b863b2f02b8192ccc952c89b0c0f23887a6e7"
+}

@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“This paper proposes LPRNet - end-to-end method for Automatic License Plate Recognition without preliminary character segmentation.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"This paper proposes LPRNet - end-to-end method for Automatic License Plate Recognition without preliminary character segmentation.\"",
+      "reason": "The excerpt directly supports the finding by stating that the paper proposes LPRNet as an end-to-end method for automatic license plate recognition without preliminary character segmentation.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our approach is inspired by recent breakthroughs in Deep Neural Networks, and works in real-time with recognition accuracy up to 95% for Chinese license plates: 3 ms/plate on nVIDIA GeForce GTX 1080 and 1.3 ms/plate on Intel Core i7-6700K CPU.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Our approach is inspired by recent breakthroughs in Deep Neural Networks, and works in real-time with recognition accuracy up to 95% for Chinese license plates: 3 ms/plate on nVIDIA GeForce GTX 1080 and 1.3 ms/plate on Intel Core i7-6700K CPU.",
+      "reason": "The excerpt directly supports the finding by stating that the approach is inspired by Deep Neural Networks and provides the recognition accuracy and processing time for the system.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Deep Neural Networks",
+          "margin": -5.476042747497559,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“This paper proposes LPRNet - end-to-end method for Automatic License Plate Recognition without preliminary character segmentation.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper proposes LPRNet as an end-to-end method for Automatic License Plate Recognition without preliminary character segmentation."
+      },
+      {
+        "text": "“Our approach is inspired by recent breakthroughs in Deep Neural Networks, and works in real-time with recognition accuracy up to 95% for Chinese license plates: 3 ms/plate on nVIDIA GeForce GTX 1080 and 1.3 ms/plate on Intel Core i7-6700K CPU.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the approach is inspired by recent breakthroughs in Deep Neural Networks, works in real-time, and has a recognition accuracy of up to 95% for Chinese license plates with specific timing details."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare YOLO detector with preliminary character segmentation, measuring real-time recognition accuracy up to 95% for Chinese license plates.",
+        "basis": "The proposal draws on the YOLO detector mentioned in the source text, which is a deep learning method for object detection. The source text provides a basis for the proposed method by mentioning the use of YOLO for license plate recognition.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare deep neural networks with existing approaches, measuring jointly solves license plate detection and recognition.",
+        "basis": "The proposed experiment draws on the source text's suggestion to compare deep neural networks with existing approaches, focusing on license plate detection and recognition. The source text explicitly mentions the use of a unified deep neural network,",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "License Plate Recognition (LPR)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "license plate recognition and deep learning architectures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "license plate recognition and deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "license plate recognition and deep learning architectures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "license plate recognition and deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "license plate recognition and deep learning architectures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "License Plate Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "license plate recognition and detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "License Plate Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "license plate recognition and detection",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "License Plate Recognition",
+          "plausible": true
+        },
+        "search": {
+          "topic": "license plate recognition and detection",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "license plate recognition deep learning",
+  "index": 23,
+  "family": "Vehicle License Plate Recognition",
+  "seed": 1,
+  "arm": "ppo",
+  "checkpoint_sha256": "f64eb06f3e814655264551fa56aaf4197298476526015f54ba57f93b12c14f9c"
+}

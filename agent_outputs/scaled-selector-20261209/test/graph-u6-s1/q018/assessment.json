@@ -1,0 +1,390 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“To overcome these limitations, we propose a novel anomaly detection framework named ImDiffusion, which combines time series imputation and diffusion models to achieve accurate and robust anomaly detection.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "To overcome these limitations, we propose a novel anomaly detection framework named ImDiffusion, which combines time series imputation and diffusion models to achieve accurate and robust anomaly detection.",
+      "reason": "The excerpt directly supports the finding by stating that ImDiffusion combines time series imputation and diffusion models to achieve accurate and robust anomaly detection, which answers how ImDiffusion exploits both earlier and later measurements to fill gaps",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "diffusion models",
+          "margin": -2.617927074432373,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“ImDiffusion further leverages diffusion models as time series imputers to accurately capture complex dependencies.”",
+      "refs": [
+        2
+      ],
+      "direct": true,
+      "witness": "ImDiffusion further leverages diffusion models as time series imputers to accurately capture complex dependencies.",
+      "reason": "The excerpt directly supports the finding by stating that ImDiffusion uses diffusion models to impute missing data in time series data, thereby capturing complex dependencies.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "diffusion models",
+          "margin": 0.05290508270263672,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“To capture the global probability distribution, scGCL introduces an autoencoder based on the ZINB distribution, which reconstructs the scRNA-seq data based on the prior distribution.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "To capture the global probability distribution, scGCL introduces an autoencoder based on the ZINB distribution, which reconstructs the scRNA-seq data based on the prior distribution.",
+      "reason": "The excerpt directly supports the finding by stating that scGCL uses an autoencoder based on the ZINB distribution to reconstruct scRNA-seq data based on the prior distribution, which implies the use of both earlier and later measurements to fill gaps in a scR",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "autoencoder",
+          "margin": -3.945955514907837,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Many existing imputation methods rely on simplistic data distribution assumptions while ignoring the intrinsic gene expression distribution specific to cells.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"Many existing imputation methods rely on simplistic data distribution assumptions while ignoring the intrinsic gene expression distribution specific to cells.\"",
+      "reason": "The excerpt directly supports the finding by stating that existing imputation methods make simplistic assumptions about data distribution and ignore the specific gene expression distribution of cells.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“scGGAN first leverages single-cell and bulk genomics data to explore inherent relations between genes and builds a more compact gene relation network to jointly capture the homogeneous and heterogeneous information.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "\"scGGAN first leverages single-cell and bulk genomics data to explore inherent relations between genes and builds a more compact gene relation network to jointly capture the homogeneous and heterogeneous information.\"",
+      "reason": "The excerpt directly supports the finding by stating that scGGAN uses both single-cell and bulk genomics data to build a gene relation network that captures both homogeneous and heterogeneous information, which is a form of exploiting earlier and later (single",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“To overcome these limitations, we propose a novel anomaly detection framework named ImDiffusion, which combines time series imputation and diffusion models to achieve accurate and robust anomaly detection.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ImDiffusion combines time series imputation and diffusion models to achieve accurate and robust anomaly detection, which addresses the need to fill gaps in a multivariate time series using both earlier and later measurements."
+      },
+      {
+        "text": "“ImDiffusion further leverages diffusion models as time series imputers to accurately capture complex dependencies.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that ImDiffusion leverages diffusion models to accurately capture complex dependencies, which is relevant to the context of using earlier and later measurements to fill gaps in a multivariate time series."
+      },
+      {
+        "text": "“To capture the global probability distribution, scGCL introduces an autoencoder based on the ZINB distribution, which reconstructs the scRNA-seq data based on the prior distribution.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that scGCL uses an autoencoder based on the ZINB distribution to reconstruct scRNA-seq data, which aligns with capturing the global probability distribution as mentioned in the claim."
+      },
+      {
+        "text": "“Many existing imputation methods rely on simplistic data distribution assumptions while ignoring the intrinsic gene expression distribution specific to cells.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that many existing imputation methods rely on simplistic data distribution assumptions and ignore the intrinsic gene expression distribution specific to cells, which is relevant to the question of how an imputation method can exploit both earlier ("
+      },
+      {
+        "text": "“scGGAN first leverages single-cell and bulk genomics data to explore inherent relations between genes and builds a more compact gene relation network to jointly capture the homogeneous and heterogeneous information.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that scGGAN leverages both single-cell and bulk genomics data to explore inherent relations between genes, which is similar to exploiting earlier and later measurements in a multivariate time series context."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare ImDiffusion with No Imputation, measuring Accuracy and robustness of anomaly detection.",
+        "basis": "The proposal suggests comparing ImDiffusion with No Imputation, focusing on Accuracy and robustness of anomaly detection. The excerpt provides a recognizable basis for the proposed method or connection, as it mentions ImDiffusion combining time imput",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare scImpute with No Imputation, measuring Accuracy and robustness of imputation.",
+        "basis": "The proposal draws on the capabilities of scImpute, which identifies and excludes dropouts and outliers, suggesting a method that exploits both earlier and later measurements to fill gaps. However, the proposal is not clearly tentative and lacks a st",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      6,
+      10
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Multivariate Time Series Imputation and Anomaly Detection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "multivariate time series imputation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Multivariate Time Series Imputation and Anomaly Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Single-cell RNA-seq data imputation methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Single-cell RNA-seq data imputation methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "scRNA-seq data imputation methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Anomaly Detection in Smart Environments",
+          "plausible": false
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "scRNA-seq data imputation and multivariate time series analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multivariate Time Series Imputation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Multivariate Time Series Imputation and Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "single-cell transcriptomics and imputation methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Anomaly Detection in Multivariate Time Series",
+          "plausible": false
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Single-cell RNA-seq data imputation and multivariate time series analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Time-Series Forecasting and Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multivariate Time Series Imputation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Time-series analysis and imputation methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multivariate Time Series Imputation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "single-cell RNA-seq imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Modeling Missing Data in Multivariate Time Series",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Single-cell RNA-sequencing and time series data imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Multivariate Time Series Imputation and Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "multivariate time series imputation and measurement lag/lead",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Time Series Analysis and Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "robust multivariate time series imputation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Single-cell RNA-seq data imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multivariate Time Series Imputation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "single-cell RNA-seq imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Multivariate Time Series Imputation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“ImDiffusion further leverages diffusion models as time series imputers to accurately capture complex dependencies.”",
+        "refs": [
+          2
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific conditions for efficient time-series processing in quantum reservoir computing?",
+      "How does scGGAN's integration of single-cell and bulk genomics data improve its imputation performance?"
+    ]
+  },
+  "query": "How can an imputation method exploit both earlier and later measurements to fill gaps in a multivariate time series?",
+  "index": 18,
+  "family": "time-series-imputation",
+  "seed": 1,
+  "arm": "graph-u6",
+  "checkpoint_sha256": "b97f2bc39aa47aae407558fb9b3368af0767ada840ded291f2c6f50a005008b6"
+}

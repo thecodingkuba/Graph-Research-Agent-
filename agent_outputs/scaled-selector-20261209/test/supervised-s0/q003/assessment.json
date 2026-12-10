@@ -1,0 +1,360 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we advance the concept of end-to-end learning of optical flow and make it work really well.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we advance the concept of end-to-end learning of optical flow and make it work really well.\"",
+      "reason": "The excerpt mentions advancing the concept of end-to-end learning of optical flow, but does not specify any techniques or methods used to estimate optical flow in occluded regions.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Therefore, recent end-to-end convolutional networks for optical flow rely on synthetic datasets for supervision, but the domain mismatch between training and test scenarios continues to be a challenge.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "\"Therefore, recent end-to-end convolutional networks for optical flow rely on synthetic datasets for supervision, but the domain mismatch between training and test scenarios continues to be a challenge.\"",
+      "reason": "The excerpt directly supports the finding by stating that recent end-to-end convolutional networks for optical flow rely on synthetic datasets for supervision, indicating that these techniques estimate optical flow in regions that become occluded between video",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Inspired by classical energy-based optical flow methods, we design an unsupervised loss based on occlusion-aware bidirectional flow estimation and the robust census transform to circumvent the need for ground truth flow.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"Inspired by classical energy-based optical flow methods, we design an unsupervised loss based on occlusion-aware bidirectional flow estimation and the robust census transform to circumvent the need for ground truth flow.\"",
+      "reason": "The excerpt directly states that the authors design an unsupervised loss using occlusion-aware bidirectional flow estimation and the robust census transform, which are techniques for estimating optical flow in regions that become occluded between video frames.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our approach does not require explicit regularization, smoothing (like median filtering) or a new data term.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Our approach does not require explicit regularization, smoothing (like median filtering) or a new data term.\"",
+      "reason": "The excerpt directly supports the finding by stating that the approach does not require explicit regularization, smoothing (like median filtering) or a new data term, which are techniques that estimate optical flow in regions that become occluded between video",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this article we present a dense correspondence field approach that is much less outlier-prone and thus much better suited for optical flow estimation than approximate nearest neighbor fields.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"In this article we present a dense correspondence field approach that is much less outlier-prone and thus much better suited for optical flow estimation than approximate nearest neighbor fields.\"",
+      "reason": "The excerpt directly states that the dense correspondence field approach is better suited for optical flow estimation than approximate nearest neighbor fields, which directly answers the question of techniques estimating optical flow in occluded regions.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we advance the concept of end-to-end learning of optical flow and make it work really well.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the paper 'FlowNet 2.0: Evolution of Optical Flow Estimation with Deep Networks' directly supports the claim by stating that the authors advance the concept of end-to-end learning of optical flow and make it work well."
+      },
+      {
+        "text": "“Therefore, recent end-to-end convolutional networks for optical flow rely on synthetic datasets for supervision, but the domain mismatch between training and test scenarios continues to be a challenge.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that recent end-to-end convolutional networks for optical flow rely on synthetic datasets for supervision, which is part of the claim."
+      },
+      {
+        "text": "“Inspired by classical energy-based optical flow methods, we design an unsupervised loss based on occlusion-aware bidirectional flow estimation and the robust census transform to circumvent the need for ground truth flow.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source article directly supports the claim by describing an unsupervised loss designed based on occlusion-aware bidirectional flow estimation and the robust census transform, which are techniques used to estimate optical flow in regions that become occluded between video frames."
+      },
+      {
+        "text": "“Our approach does not require explicit regularization, smoothing (like median filtering) or a new data term.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the approach does not require explicit regularization, smoothing (like median filtering) or a new data term, which aligns with the claim."
+      },
+      {
+        "text": "“In this article we present a dense correspondence field approach that is much less outlier-prone and thus much better suited for optical flow estimation than approximate nearest neighbor fields.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source article directly supports the claim by stating that the dense correspondence field approach is better suited for optical flow estimation than approximate nearest neighbor fields."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare UnFlow with Synthetic datasets, measuring Unsupervised learning of optical flow with bidirectional census loss.",
+        "basis": "The source text does not provide a recognizable basis for the proposed method or connection.",
+        "motivated": false,
+        "tentative": false
+      },
+      {
+        "text": "Compare Flow Fields with Approximate nearest neighbor fields, measuring Dense correspondence field approach.",
+        "basis": "The sources mention typical kernel-based interpolation methods, which are not directly related to the proposed method of comparing Flow Fields with Approximate nearest neighbor fields or measuring Dense correspondence field approach.",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating occluded optical flow regions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning of optical flow",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Optical Flow Estimation using Convolutional Neural Networks (CNNs)",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning of optical flow",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Optical Flow Estimation and Video Occlusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning of optical flow",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Optical Flow Estimation and Video Denoising",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning of optical flow",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning of optical flow",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Video Frame Interpolation and Optical Flow Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning of optical flow",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning of optical flow",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Optical Flow and Motion Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning of optical flow",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Optical Flow and Stereo Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Real-Time Traffic Flow Parameter Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Activity Recognition and Optical Flow",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning of optical flow",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "3D Motion Estimation and Optical Flow",
+          "plausible": true
+        },
+        "search": {
+          "topic": "unsupervised learning of optical flow",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Optical Flow and Video Quality Assessment",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Optical Flow Estimation and Occlusion Handling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Optical Flow Estimation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "Which techniques estimate optical flow in regions that become occluded between video frames?",
+  "index": 3,
+  "family": "visual-correspondence",
+  "seed": 0,
+  "arm": "supervised",
+  "checkpoint_sha256": "576c721d4227a20575eb8ee3105800121e80a968fe199b94483d4820ff498f33"
+}

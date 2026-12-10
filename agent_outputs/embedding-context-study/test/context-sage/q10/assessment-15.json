@@ -1,0 +1,300 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices,",
+      "reason": "The excerpt directly supports the finding by providing evidence that offline RL algorithms are not robust to hyperparameter choices and that controlling these factors allows for reliable ranking of policies across different hyperparameter choices.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "hyperparameter choices",
+          "margin": -10.967635154724121,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.\"",
+      "reason": "\"We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“This article presents a distributional soft actor-critic (DSAC) algorithm, which is an off-policy RL method for continuous control setting, to improve the policy performance by mitigating Q -value overestimations.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"This article presents a distributional soft actor-critic (DSAC) algorithm, which is an off-policy RL method for continuous control setting, to improve the policy performance by mitigating Q -value overestimations.\"",
+      "reason": "\"This article presents a distributional soft actor-critic (DSAC) algorithm, which is an off-policy RL method for continuous control setting, to improve the policy performance by mitigating Q -value overestimations.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Given such a DMDP with states $\\states$, actions $\\actions$, discount factor $\\gamma\\in(0,1)$, and rewards in range $[0, 1]$ we provide an algorithm which computes an $\\epsilon$-optimal policy with probability $1 - \\delta$ where {\\it both} the run time spent and number of sample taken is upper bounded by \\[ O\\left[\\frac{|\\cS||\\cA|}{(1-\\gamma)^3 \\epsilon^2} \\log \\left(\\frac{|\\cS||\\cA|}{(1-\\gamma)\\delta \\epsilon} \\right) \\log\\left(\\frac{1}{(1-\\gamma)\\epsilon}\\right)\\right] ~.”",
+      "refs": [
+        13
+      ],
+      "direct": false,
+      "witness": "Given such a DMDP with states $\\states$, actions $\\actions$, discount factor $\\gamma\\in(0,1)$, and rewards in range $[0, 1]$ we provide an algorithm which computes an $\\epsilon$-optimal policy with probability $1 - \\delta$ where {\\it both} the run time spent and number of sample taken is upper bounded by \\[ O\\left[\\frac{|\\cS||\\cA|}{(1-\\gamma)^3 \\epsilon^2} \\",
+      "reason": "The excerpt directly supports the finding by providing an algorithm that computes an $\\epsilon$-optimal policy with a specified upper bound on both the run time and the number of samples. It also mentions the discount factor $\\gamma$ and the range of rewards,",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "algorithm",
+          "margin": -11.5866117477417,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing evidence that offline RL algorithms are not robust to hyperparameter choices and that careful control of these factors allows for reliable ranking of policies across different hyperparameter choices."
+      },
+      {
+        "text": "“We prove that model-based offline RL yields ε-accuracy with a sample complexity of SCclipped⋆ (1−γ)3ε2(infinite-horizon MDPs),H4SCclipped⋆ ε2(finite-horizon MDPs), up to log factor, which is minimax optimal for the entire ε-range.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a mathematical proof for the sample complexity of model-based offline reinforcement learning, which is relevant to estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“This article presents a distributional soft actor-critic (DSAC) algorithm, which is an off-policy RL method for continuous control setting, to improve the policy performance by mitigating Q -value overestimations.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses a DSAC algorithm for improving policy performance in continuous control settings by mitigating Q-value overestimations. It does not provide any information on how logged decisions can estimate the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“Given such a DMDP with states $\\states$, actions $\\actions$, discount factor $\\gamma\\in(0,1)$, and rewards in range $[0, 1]$ we provide an algorithm which computes an $\\epsilon$-optimal policy with probability $1 - \\delta$ where {\\it both} the run time spent and number of sample taken is upper bounded by \\[ O\\left[\\frac{|\\cS||\\cA|}{(1-\\gamma)^3 \\epsilon^2} \\log \\left(\\frac{|\\cS||\\cA|}{(1-\\gamma)\\delta \\epsilon} \\right) \\log\\left(\\frac{1}{(1-\\gamma)\\epsilon}\\right)\\right] ~.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing an algorithm that computes an $\\epsilon$-optimal policy with a specified upper bound on run time and sample complexity, which matches the claim's mathematical expression."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare offline RL algorithms with strong RL baselines, measuring reliable ranking of policies across hyperparameter choices, and therefore choosing policies which are close to the best policy in the set.",
+        "basis": "The proposal draws on the sources' discussion of offline RL algorithms and their robustness to hyperparameter choices, suggesting a method to estimate policy values without deploying them.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare DSAC algorithm with other RL methods, measuring improved policy performance by mitigating Q-value overestimations.",
+        "basis": "The sources provide theoretical foundations for understanding the equivalence between $Q$-learning and policy gradient methods, and offer insights into computing optimal policies under certain constraints. However, they do not directly address the un",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Value Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Reinforcement Learning and Decision Making",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "model-based reinforcement learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Multi-Agent Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Policy Search and Counterfactual Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "AI, Opacity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Fairness in Technology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Markov Decision Processes and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Risk-Constrained Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 15,
+  "budget": 15
+}

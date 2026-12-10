@@ -1,0 +1,367 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.\"",
+      "reason": "The excerpt directly supports the finding by stating methods for selecting the best policy from multiple policies with varying hyperparameters, all based solely on logged data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices,",
+      "reason": "The excerpt directly supports the finding by providing evidence that offline RL algorithms are not robust to hyperparameter choices and that controlling these factors allows for reliable ranking of policies across different hyperparameter choices.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "hyperparameter choices",
+          "margin": -10.967635154724121,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Finally, we present a deep off-policy actor-critic variant of DSPI, called DSAC, which directly learns a continuous return distribution by keeping the variance of the state-action returns within a reasonable range to address exploding and vanishing gradient problems.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Finally, we present a deep off-policy actor-critic variant of DSPI, called DSAC, which directly learns a continuous return distribution by keeping the variance of the state-action returns within a reasonable range to address exploding and vanishing gradient problems.\"",
+      "reason": "The excerpt directly supports the finding by stating that DSAC directly learns a continuous return distribution to address exploding and vanishing gradient problems, which is relevant to estimating the value of an untried policy without deploying it.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Most deep reinforcement learning (RL) systems are not able to learn effectively from off-policy data, especially if they cannot explore online in the environment.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Most deep reinforcement learning (RL) systems are not able to learn effectively from off-policy data, especially if they cannot explore online in the environment.\"",
+      "reason": "The excerpt directly supports the finding by stating that deep reinforcement learning systems struggle with off-policy data, which is relevant to estimating the value of an untried policy without deploying it.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“These are critical shortcomings for applying RL to real-world problems where collecting data is expensive, and models must be tested offline before being deployed to interact with the environment -- e.g.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "\"These are critical shortcomings for applying RL to real-world problems where collecting data is expensive, and models must be tested offline before being deployed to interact with the environment -- e.g.\"",
+      "reason": "The excerpt directly addresses the question by mentioning that applying Reinforcement Learning (RL) to real-world problems has shortcomings, especially when data collection is expensive and models need to be tested offline before deployment.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“methods for choosing the best policy from a set of many policies trained using different hyperparameters, given only logged data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating methods for choosing the best policy from a set of many policies trained with different hyperparameters using only logged data."
+      },
+      {
+        "text": "“Through large-scale empirical evaluation we show that: 1) offline RL algorithms are not robust to hyperparameter choices, 2) factors such as the offline RL algorithm and method for estimating Q values can have a big impact on hyperparameter selection, and 3) when we control those factors carefully, we can reliably rank policies across hyperparameter choices, and therefore choose policies which are close to the best policy in the set.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing evidence that offline RL algorithms are not robust to hyperparameter choices and that careful control of these factors allows for reliable ranking of policies across different hyperparameter choices."
+      },
+      {
+        "text": "“Finally, we present a deep off-policy actor-critic variant of DSPI, called DSAC, which directly learns a continuous return distribution by keeping the variance of the state-action returns within a reasonable range to address exploding and vanishing gradient problems.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by introducing DSAC, a variant of DSPI that learns a continuous return distribution, addressing gradient problems. This implies DSAC can estimate the value of an untried policy without deploying it, as it learns from logged decisions."
+      },
+      {
+        "text": "“Most deep reinforcement learning (RL) systems are not able to learn effectively from off-policy data, especially if they cannot explore online in the environment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that most deep reinforcement learning systems cannot learn effectively from off-policy data, which is relevant to the question of estimating the value of an untried policy without deploying it."
+      },
+      {
+        "text": "“These are critical shortcomings for applying RL to real-world problems where collecting data is expensive, and models must be tested offline before being deployed to interact with the environment -- e.g.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning critical shortcomings for applying Reinforcement Learning (RL) to real-world problems, specifically the need for offline testing of models before deployment."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare DSAC with other RL algorithms, measuring reliable ranking of policies across hyperparameter choices, and choosing policies close to the best policy in the set.",
+        "basis": "The proposal suggests comparing DSAC with other RL algorithms, which is not directly supported by the provided source text. The source text discusses DSAC but does not provide a comparison with other algorithms.",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare way off-policy batch deep reinforcement learning with RL systems, measuring effective learning from off-policy data, especially if they cannot explore online in the environment.",
+        "basis": "The proposal suggests comparing off-policy batch deep reinforcement learning with RL systems to estimate the value of an untried policy. The sources provide context about the challenges of applying RL to real-world problems and the importance of off-",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Making and Value Estimation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Offline Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Reinforcement Learning and Decision Making",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Deep Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values in offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "model-based reinforcement learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values in offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values in offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Policy Search and Counterfactual Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values in offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Policy Optimization and Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values in offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Reinforcement Learning and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Markov Decision Processes and Policy Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "AI, Opacity",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values in offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Causal Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values in offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values in offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Deep Multi-Agent Reinforcement Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "estimating q values in offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Planning and Decision Making in Dynamic Environments",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Decision Value Estimation Without Deployment",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Reinforcement Learning and Decision Making",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Robotics and Decision Making",
+          "plausible": true
+        },
+        "search": {
+          "topic": "offline reinforcement learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

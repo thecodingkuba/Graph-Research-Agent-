@@ -1,0 +1,150 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8333333333333334,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“This article proposes an end-to-end learnt lossy image compression approach, which is built on top of the deep nerual network (DNN)-based variational auto-encoder (VAE) structure with Non-Local Attention optimization and Improved Context modeling (NLAIC).”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"This article proposes an end-to-end learnt lossy image compression approach, which is built on top of the deep nerual network (DNN)-based variational auto-encoder (VAE) structure with Non-Local Attention optimization and Improved Context modeling (NLAIC).\"",
+      "reason": "The excerpt directly states the proposed approach and the components, including Non-Local Attention optimization and Improved Context modeling (NLAIC), which matches the finding.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Our NLAIC 1) embeds non-local network operations as non-linear transforms in both main and hyper coders for deriving respective latent features and hyperpriors by exploiting both local and global correlations, 2) applies attention mechanism to generate implicit masks that are used to weigh the features for adaptive bit allocation, and 3) implements the improved conditional entropy modeling of latent features using joint 3D convolutional neural network (CNN)-based autoregressive contexts and hyperpriors.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Our NLAIC 1) embeds non-local network operations as non-linear transforms in both main and hyper coders for deriving respective latent features and hyperpriors by exploiting both local and global correlations, 2) applies attention mechanism to generate implicit masks that are used to weigh the features for adaptive bit allocation, and 3) implements the...the",
+      "reason": "The excerpt directly supports the finding by describing how NLAIC 1) embeds non-local network operations as non-linear transforms in both main and hyper coders, 2) applies attention mechanism to generate implicit masks, and 3) implements improved conditional熵建",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“This article proposes an end-to-end learnt lossy image compression approach, which is built on top of the deep nerual network (DNN)-based variational auto-encoder (VAE) structure with Non-Local Attention optimization and Improved Context modeling (NLAIC).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the article proposes an end-to-end learnt lossy image compression approach using a DNN-based VAE structure with Non-Local Attention optimization and Improved Context modeling (NLAIC)."
+      },
+      {
+        "text": "“Our NLAIC 1) embeds non-local network operations as non-linear transforms in both main and hyper coders for deriving respective latent features and hyperpriors by exploiting both local and global correlations, 2) applies attention mechanism to generate implicit masks that are used to weigh the features for adaptive bit allocation, and 3) implements the improved conditional entropy modeling of latent features using joint 3D convolutional neural network (CNN)-based autoregressive contexts and hyperpriors.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports and is relevant to the empirical claim. It explicitly mentions all three points made in the claim: embedding non-local network operations, applying attention mechanism, and implementing improved conditional entropy modeling."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare End-to-End Learnt Image Compression via Non-Local Attention Optimization and Improved Context Modeling with iWave++, measuring better rate-distortion performance.",
+        "basis": "The source text provides a recognizable basis for the proposed method of using non-local attention optimization and improved context modeling in end-to-end image compression.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "End-to-End Image Compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "end-to-end image compression and non-local attention mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Compression and Compression Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "end-to-end image compression and non-local attention mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "End-to-end image compression",
+          "plausible": true
+        },
+        "search": {
+          "topic": "end-to-end image compression and non-local attention mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Residual Non-local Attention Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "end-to-end image compression and non-local attention mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Non-Local Graph Neural Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "end-to-end image compression and non-local attention mechanisms",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "end-to-end image compression and non-local attention mechanisms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "end-to-end image compression and non-local attention mechanisms",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "end to end image compressiion non-local attention",
+  "index": 13,
+  "family": "Advanced Data Compression Techniques",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "2e2527eadb45157b501aac033a1718429c36505b9036cdda6f2ac9be3c5b677c"
+}

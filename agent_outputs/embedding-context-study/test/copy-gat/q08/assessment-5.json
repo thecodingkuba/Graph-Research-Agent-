@@ -1,0 +1,150 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.",
+      "reason": "The excerpt directly supports the finding by stating that the researchers developed an image analysis pipeline to address the challenge of linking individual cells over time, even when objects overlap or divide.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "robust lineage reconstruction",
+          "margin": -3.2833526134490967,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We prove that for a class of stochastic processes it is possible to recover the ground truth trajectories from limited samples of the temporal marginals at each time-point, and provide an efficient algorithm to do so in practice.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"We prove that for a class of stochastic processes it is possible to recover the ground truth trajectories from limited samples of the temporal marginals at each time-point, and provide an efficient algorithm to do so in practice.\"",
+      "reason": "The excerpt directly supports the finding by stating that it is possible to recover the ground truth trajectories from limited samples of the temporal marginals at each time-point, which is relevant to linking individual cells over time in microscopy pipelines",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the development of an image analysis pipeline for robust lineage reconstruction, which addresses the challenge of linking individual cells over time when objects overlap or divide."
+      },
+      {
+        "text": "“We prove that for a class of stochastic processes it is possible to recover the ground truth trajectories from limited samples of the temporal marginals at each time-point, and provide an efficient algorithm to do so in practice.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by proving that for a class of stochastic processes, it is possible to recover ground truth trajectories from limited samples of temporal marginals at each time-point, and provides an efficient algorithm to do so in practice. This directly addresses the question of how to link or"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare develop an image analysis pipeline for robust lineage reconstruction with no pipeline, measuring ability to link individual cells over time when objects overlap or divide robustly.",
+        "basis": "The proposed experiment is based on the results from a previous study that developed an image analysis pipeline for robust lineage reconstruction in a microfluidic cell-culture device.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare prove that for a class of stochastic processes it is possible to recover the ground truth trajectories from limited samples of the temporal with no recovery method, measuring ability to recover trajectories of cells over time from limited samples.",
+        "basis": "The proposed experiment draws on the provided source text, which discusses the recovery of ground truth trajectories from limited samples of temporal marginals for a class of stochastic processes. This suggests a methodological connection to the PROD",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Microscopy and Cell Division",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "microscopy and cell tracking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cell tracking and lineage reconstruction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Microscopy and Cell Trajectories",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Single-cell transcriptomics and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "time-lapse microscopy and cell lineage reconstruction",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

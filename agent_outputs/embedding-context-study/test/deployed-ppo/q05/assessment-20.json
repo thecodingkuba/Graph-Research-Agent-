@@ -1,0 +1,392 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Experimental variability (aleatoric uncertainty) of all historical Novartis in vitro clearance experiments was analyzed.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "“Experimental variability (aleatoric uncertainty) of all historical Novartis in vitro clearance experiments was analyzed.”",
+      "reason": "This excerpt directly supports the finding by mentioning the analysis of experimental variability, which corresponds to aleatoric uncertainty in the context of predictions.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Moreover, uncertainty estimation in predictions (epistemic uncertainty) enabled identifying predictions associated with lower and higher error.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "Moreover, uncertainty estimation in predictions (epistemic uncertainty) enabled identifying predictions associated with lower and higher error.",
+      "reason": "The excerpt directly supports the finding by stating that uncertainty estimation in predictions helps in identifying predictions with lower and higher error, which corresponds to distinguishing between aleatoric and epistemic uncertainty.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "uncertainty estimation",
+          "margin": -6.430644989013672,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This method can capture aleatoric and epistemic uncertainties separately and attribute the uncertainties to atoms present in the molecule.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "This method can capture aleatoric and epistemic uncertainties separately and attribute the uncertainties to atoms present in the molecule.",
+      "reason": "The excerpt directly supports the finding by stating that the method can separate and attribute uncertainties to specific components (atoms) in the molecule.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "attribute the uncertainties to atoms present in the molecule",
+          "margin": -1.738540530204773,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.\"",
+      "reason": "The excerpt directly supports the finding by stating the importance of distinguishing between aleatoric and epistemic uncertainty.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.”",
+      "refs": [
+        13
+      ],
+      "direct": true,
+      "witness": "For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.",
+      "reason": "The excerpt directly supports the finding by stating that the separation of uncertainty into reducible model uncertainty and irreducible data uncertainty is presented.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "reducible model uncertainty and irreducible data uncertainty",
+          "margin": 2.3917150497436523,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Experimental variability (aleatoric uncertainty) of all historical Novartis in vitro clearance experiments was analyzed.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the analysis of experimental variability (aleatoric uncertainty) in historical Novartis in vitro clearance experiments, which aligns with the claim about analyzing experimental variability."
+      },
+      {
+        "text": "“Moreover, uncertainty estimation in predictions (epistemic uncertainty) enabled identifying predictions associated with lower and higher error.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that uncertainty estimation in predictions (epistemic uncertainty) enabled identifying predictions associated with lower and higher error, which is precisely what the claim asserts."
+      },
+      {
+        "text": "“This method can capture aleatoric and epistemic uncertainties separately and attribute the uncertainties to atoms present in the molecule.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that the method can capture and attribute aleatoric and epistemic uncertainties separately to atoms in the molecule."
+      },
+      {
+        "text": "“In particular, this includes the importance of distinguishing between (at least) two different types of uncertainty, often referred to as aleatoric and epistemic.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by emphasizing the importance of distinguishing between aleatoric and epistemic uncertainty, which is precisely what the claim asserts."
+      },
+      {
+        "text": "“For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the separation of uncertainty into reducible model uncertainty and irreducible data uncertainty is presented."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Prior Networks (PNs) with non-Bayesian methods, measuring ability to distinguish between data and distributional uncertainty.",
+        "basis": "The proposal draws on the experiments on synthetic and MNIST and CIFAR-10 data, which show that Prior Networks (PNs) can distinguish between data and distributional uncertainty, unlike non-Bayesian methods.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Bayesian approaches with non-Bayesian approaches, measuring statistically principled estimation of uncertainty.",
+        "basis": "The proposal suggests comparing Bayesian approaches with non-Bayesian approaches to measure uncertainty estimation, which aligns with the sources provided. However, the sources do not explicitly separate aleatoric and epistemic uncertainty. They do, ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      3,
+      6,
+      15
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Monte Carlo simulations and uncertainty in biological systems",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty Quantification in Predictive Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Human Pharmacokinetics",
+          "plausible": false
+        },
+        "search": {
+          "topic": "assumptions distinguishing aleatoric and epistemic uncertainties in probabilistic models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning or Computational Biology",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Uncertainty Quantification in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Modeling and Simulations in Proteomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "In Silico Studies in Drug Research Against Neurodegenerative Diseases",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Machine Learning and Uncertainty Quantification in Predictions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Molecular Dynamics and Monte Carlo Simulations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "molecular property predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Uncertainty Quantification in Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "molecular property predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Bayesian semi-supervised learning and uncertainty quantification in molecular properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Bayesian statistics and uncertainty quantification in molecular properties prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Biophysics and Protein Science",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Monte Carlo simulations and protein modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Uncertainty Quantification in Predictions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Biological and Physical Sciences",
+          "plausible": false
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Explainable uncertainty quantifications in deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Aleatoric and epistemic uncertainty in machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Predictive Uncertainty Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictions",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "uncertainty quantification in predictions",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“For that, a comprehensive introduction to the most crucial sources of uncertainty is given and their separation into reducible model uncertainty and irreducible data uncertainty is presented.”",
+        "refs": [
+          13
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific assumptions that differentiate aleatoric and epistemic uncertainty in deep learning models?",
+      "How does the use of probabilistic models affect the estimation of aleatoric and epistemic uncertainties in molecular property predictions?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

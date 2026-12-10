@@ -1,0 +1,273 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“A scalable ANNS algorithm should be both memory-efficient and fast.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"A scalable ANNS algorithm should be both memory-efficient and fast.\"",
+      "reason": "The excerpt directly supports the finding by stating that a scalable ANNS algorithm should be both memory-efficient and fast, which addresses the trade-off between search accuracy and query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.",
+      "reason": "The excerpt directly supports the finding by identifying navigating spreading-out graph (NSG) as providing both fine theoretical analysis and state-of-the-art performance in high-dimensional embeddings, addressing the trade-off between search accuracy and the",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "navigating spreading-out graph",
+          "margin": -5.158177375793457,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+      "refs": [
+        9
+      ],
+      "direct": true,
+      "witness": "The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).",
+      "reason": "The excerpt directly supports the finding by explaining that graph-based methods improve query performance through greedy expansion in an approximate proximity graph (APG), which is a concrete trade-off for search accuracy in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "greedy expansion",
+          "margin": 1.0043325424194336,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.”",
+      "refs": [
+        10
+      ],
+      "direct": false,
+      "witness": "\"A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.\"",
+      "reason": "The excerpt directly supports the finding by stating that these techniques are developed to accelerate both index construction and query processing, thereby reducing the number of points accessed during the search.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“PQ computes distances to neighbors using cache-resident lookup tables, thus its performance remains limited by (i) the many cache accesses that the algorithm requires, and (ii) its inability to leverage SIMD instructions available on modern CPUs.”",
+      "refs": [
+        15
+      ],
+      "direct": false,
+      "witness": "\"PQ computes distances to neighbors using cache-resident lookup tables, thus its performance remains limited by (i) the many cache accesses that the algorithm requires, and (ii) its inability to leverage SIMD instructions available on modern CPUs.",
+      "reason": "The excerpt directly supports the finding by explaining that PQ's performance is limited by cache accesses and its inability to use SIMD instructions, which trade off search accuracy for query time in high-dimensional embeddings.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“A scalable ANNS algorithm should be both memory-efficient and fast.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that a scalable ANNS algorithm should be both memory-efficient and fast, which aligns with the claim that a scalable ANNS algorithm should be both memory-efficient and fast."
+      },
+      {
+        "text": "“Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance in high-dimensional similarity search."
+      },
+      {
+        "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by providing information about the trade-off between query quality and query time for LSH-based and graph-based methods in high-dimensional spaces."
+      },
+      {
+        "text": "“A high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing by reducing the number of points to be accessed during the search.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a high-quality entry point selection technique and an LSH-based pruning condition are developed to accelerate index construction and query processing, which are key aspects of trading search accuracy for query time in high-dimensional embeddings."
+      },
+      {
+        "text": "“PQ computes distances to neighbors using cache-resident lookup tables, thus its performance remains limited by (i) the many cache accesses that the algorithm requires, and (ii) its inability to leverage SIMD instructions available on modern CPUs.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing details on how PQ's performance is limited by cache accesses and its inability to leverage SIMD instructions, which are relevant to understanding the trade-off between search accuracy and query time in high-dimensional embeddings."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare NSG with LSH-based methods, measuring NSG achieves state-of-the-art performance in approximate nearest neighbor search, while LSH-based methods can be costly to reach high query.",
+        "basis": "The proposal suggests comparing NSG (likely a graph-based method) with LSH-based methods, which aligns with the sources mentioning graph-based methods and LSH-based methods. However, the sources do not provide a direct comparison of NSG with LSH, nor",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare ADSampling with AKNN algorithms, measuring ADSampling runs in logarithmic time for the majority of distance comparison operations (DCOs) and succeeds with high probability.",
+        "basis": "The proposal suggests comparing ADSampling with AKNN algorithms, which aligns with the source text that mentions an entry point selection technique and pruning conditions for accelerating index construction and query processing. However, the source's",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      10
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Fast approximate nearest neighbor search in high-dimensional embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "trade-offs between search accuracy and query time in high-dimensional embeddings using approximate nearest-neighbor indexes",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search Algorithms",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search on High Dimensional Data",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Locality-sensitive hashing and nearest neighbor search in high-dimensional spaces",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "High-Dimensional Approximate Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Nearest Neighbor Search in High-Dimensional Embeddings",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Approximate Nearest-Neighbor Search in High-Dimensional Embeddings",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Approximate Nearest-Neighbor Indexing and High-Dimensional Embeddings",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“The LSH-based methods can be costly to reach high query quality due to the hash-boundary issues, while the graph-based methods can achieve better query performance by greedy expansion in an approximate proximity graph (APG).”",
+        "refs": [
+          9
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the theoretical guarantee of NSG when the query is not indexed in the database?",
+      "How does ADSampling improve the efficiency of distance comparison operations in high-dimensional spaces?"
+    ]
+  },
+  "facet_grades": [
+    1,
+    0,
+    1
+  ],
+  "actual_reads": 10,
+  "budget": 10
+}

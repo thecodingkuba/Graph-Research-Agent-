@@ -1,0 +1,380 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.",
+      "reason": "The excerpt directly supports the finding by stating that navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance among index structures for similarity search.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "navigating spreading-out graph",
+          "margin": -2.3843817710876465,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.",
+      "reason": "The finding states that NSG performs superior in the E-commercial scenario of Taobao, which is an E-commerce platform. The excerpt from the source directly supports this finding by mentioning that NSG has been integrated into Taobao's search engine, indicating",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "NSG",
+          "margin": -5.382332801818848,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.\"",
+      "reason": "The excerpt mentions ANN search as a crucial component in computer vision and deep learning, but it does not specify which index structures speed up similarity search or what happens to recall and memory.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“index of sentences in documents, email, or a news index).”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt mentions indexing sentences in documents, email, or a news index, but it does not provide information about index structures that speed up similarity search or what happens to recall and memory.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding mentions Starling as an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment. However, it does not specifically address which index structures speed up similarity search or what happens",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Among them, navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that navigating spreading-out graph (NSG) provides fine theoretical analysis and achieves state-of-the-art performance, which is part of the claim."
+      },
+      {
+        "text": "“In addition, NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that NSG shows superior performance in the E-commercial scenario of Taobao (Alibaba Group) and has been integrated into their billion-scale search engine."
+      },
+      {
+        "text": "“Approximate nearest neighbor (ANN) search in high dimensions is an integral part of several computer vision systems and gains importance in deep learning with explicit memory representations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that approximate nearest neighbor (ANN) search is integral to several computer vision systems and deep learning with explicit memory representations, which aligns with the claim."
+      },
+      {
+        "text": "“index of sentences in documents, email, or a news index).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning 'index of sentences in documents, email, or a news index', which aligns with the idea of indexing sentences for similarity search."
+      },
+      {
+        "text": "“In this paper, we present Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning Starling, an I/O-efficient disk-resident graph index framework that optimizes data layout and search strategy within the segment, which aligns with the claim about optimizing data layout and search strategy."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Hierarchical Navigable Small World Graphs (HNSW) with NSG, measuring performance improvement and logarithmic complexity scaling.",
+        "basis": "The sources provide information about Hierarchical Navigable Small World Graphs (HNSW) and its performance compared to NSW. However, the sources do not explicitly compare HNSW with NSG (Navigable Small World Graphs).",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Starling with traditional disk-resident graph index, measuring reduced search path length and minimized disk bandwidth wastage.",
+        "basis": "The sources provide information about Starling's components and benefits, but do not explicitly compare Starling with traditional disk-resident graph index.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      5,
+      11
+    ],
+    "drifting_searches": [
+      4
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Index structures and similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "High Dimensional Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sequence alignment and indexing for similarity search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "high dimensional similarity search and index structures",
+          "plausible": false
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "3CLpro and RdRp proteins of SARS-CoV-2",
+          "plausible": false
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Computational Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Bioinformatics and Molecular Biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Similarity Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "GenBank",
+          "plausible": false
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Machine Learning and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Graph-based Nearest Neighbor Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Topological Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "High-dimensional vector similarity search and index structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Similarity Search Index Structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Index Structures and Similarity Search",
+          "plausible": true
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Bioinformatics and High-Throughput Sequencing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Approximate Nearest Neighbor Search and Index Structures",
+          "plausible": true
+        },
+        "search": {
+          "topic": "High-dimensional similarity search and index structures",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 1,
+  "family": "similarity-search",
+  "query": "Which index structures speed up similarity search, and what happens to recall and memory?",
+  "index": 7,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "0345b82b846e0c1e424c48d48ad93831e5c4395a7797c123568e29c6db9191fe"
+}

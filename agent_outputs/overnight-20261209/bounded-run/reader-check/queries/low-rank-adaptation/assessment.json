@@ -1,0 +1,363 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.75,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Low-Rank Adaptation (LoRA) has emerged as a promising method to mitigate these issues by introducing efficient fine-tuning techniques with a reduced number of trainable parameters.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Low-Rank Adaptation (LoRA) has emerged as a promising method to mitigate these issues by introducing efficient fine-tuning techniques with a reduced number of trainable parameters.\"",
+      "reason": "\"reduced number of trainable parameters\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“OLoRA significantly accelerates the convergence of LLM training while preserving the efficiency benefits of LoRA, such as the number of trainable parameters and GPU memory footprint.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "OLoRA significantly accelerates the convergence of LLM training while preserving the efficiency benefits of LoRA, such as the number of trainable parameters and GPU memory footprint.",
+      "reason": "The excerpt directly supports the finding by mentioning that OLoRA preserves the number of trainable parameters, which is one of the parameters trained by low-rank adaptation.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "GPU memory footprint",
+          "margin": -8.356484413146973,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“DoRA decomposes the pre-trained weight into two components, magnitude and direction, for fine-tuning, specifically employing LoRA for directional updates to efficiently minimize the number of trainable parameters.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "DoRA decomposes the pre-trained weight into two components, magnitude and direction, for fine-tuning, specifically employing LoRA for directional updates to efficiently minimize the number of trainable parameters.",
+      "reason": "The excerpt directly supports the finding by stating that DoRA decomposes the pre-trained weight into magnitude and direction components, which are then used for fine-tuning with LoRA.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "magnitude and direction",
+          "margin": -8.698966979980469,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“By employing \\ours, we enhance both the learning capacity and training stability of LoRA while avoiding any additional inference overhead.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt mentions enhancing learning capacity and training stability of LoRA, but does not specify which parameters are trained when the pretrained language model is kept frozen. It only discusses the benefits of the method without detailing the parameters.",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Low-Rank Adaptation (LoRA) has emerged as a promising method to mitigate these issues by introducing efficient fine-tuning techniques with a reduced number of trainable parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that Low-Rank Adaptation (LoRA) introduces efficient fine-tuning techniques with a reduced number of trainable parameters."
+      },
+      {
+        "text": "“OLoRA significantly accelerates the convergence of LLM training while preserving the efficiency benefits of LoRA, such as the number of trainable parameters and GPU memory footprint.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that OLoRA preserves the number of trainable parameters and GPU memory footprint, which are relevant parameters in the context of LLM training."
+      },
+      {
+        "text": "“DoRA decomposes the pre-trained weight into two components, magnitude and direction, for fine-tuning, specifically employing LoRA for directional updates to efficiently minimize the number of trainable parameters.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that DoRA decomposes the pre-trained weight into magnitude and direction, which is consistent with the claim that DoRA decomposes the pre-trained weight into two components, magnitude and direction, for fine-tuning."
+      },
+      {
+        "text": "“By employing \\ours, we enhance both the learning capacity and training stability of LoRA while avoiding any additional inference overhead.”",
+        "supported": false,
+        "relevant": false,
+        "reason": "The excerpt discusses enhancements to LoRA's learning capacity and training stability, but does not provide specific information about the parameters that low-rank adaptation trains when the pretrained language model is kept frozen."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Weight-Decomposed Low-Rank Adaptation (DoRA) with Vanilla models and existing instruction-tuned models, measuring Performance improvement in various multilingual evaluation settings.",
+        "basis": "The proposal mentions decomposing the pre-trained weights into magnitude and direction, which aligns with the concept of Low-Rank Adaptation (LoRA) as described in the sources. However, the sources do not explicitly mention Weight-Decomposed Low-Rank",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare Principal Singular Values and Singular Vectors Adaptation (PiSSA) with Full fine-tuning (Full-FT), measuring Minimization of discrepancy between induced low-rank gradient and full gradient.",
+        "basis": "The proposal draws on the concept of low-rank adaptation (LoRA) and Principal Singular Values and Singular Vectors Adaptation (PiSSA) from the provided sources. However, the sources do not explicitly detail the parameters or the process of training, ",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      8,
+      11,
+      13,
+      15,
+      18
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Large Language Models and Adaptation Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "low-rank adaptation and pretrained language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Multilingual Replicable Instruction-Following Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "low-rank adaptation and pretrained language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Low-rank adaptation and pretrained language models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "low-rank adaptation and pretrained language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Low-rank Adaptation and Pretrained Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "low-rank adaptation and pretrained language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Large Language Models and Adaptation Techniques",
+          "plausible": true
+        },
+        "search": {
+          "topic": "low-rank adaptation and pretrained language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "pretrained language models and their impact on training processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "low-rank adaptation and pretrained language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "machine learning and natural language processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "low-rank adaptation and pretrained language models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Low-Rank Discriminant Embedding for Multiview Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Low-Rank Preserving Projections",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "large-scale language models and parameter training",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Infrared Small Target Detection",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Fine-Tuning Pretrained Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Machine Learning and Natural Language Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Machine Learning and Natural Language Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Image Deblurring",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Learning Robust and Discriminative Subspace With Low-Rank Constraints",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Instruction-Finetuning and Model Scaling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Machine Learning",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Low Rank Adaptation and Fine-tuning in Pretrained Language Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Low-rank Adaptation in Pretrained Language Models",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Training Language Models with Low-Rank Adaptation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "low-rank adaptation and pretrained language models",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "low-rank-adaptation",
+  "query": "Which parameters does low-rank adaptation train when the pretrained language model is kept frozen?",
+  "index": 1,
+  "arm": "ranked",
+  "rerank": true,
+  "update": 0,
+  "weight_sha256": null
+}

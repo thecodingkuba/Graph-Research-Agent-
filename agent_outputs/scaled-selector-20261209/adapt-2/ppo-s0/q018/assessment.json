@@ -1,0 +1,148 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We develop a variational inference framework for these \\textit{neural SDEs} via stochastic automatic differentiation in Wiener space, where the variational approximations to the posterior are obtained by Girsanov (mean-shift) transformation of the standard Wiener process and the computation of gradients is based on the theory of stochastic flows.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"We develop a variational inference framework for these \\textit{neural SDEs} via stochastic automatic differentiation in Wiener space, where the variational approximations to the posterior are obtained by Girsanov (mean-shift) transformation of the standard Wiener process and the computation of gradients is based on the theory of stochastic flows.\"",
+      "reason": "\"We develop a variational inference framework for these \\textit{neural SDEs}\" directly supports the finding by stating the development of a variational inference framework specifically for neural stochastic differential equations (neural SDEs).",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In this paper, we propose a new continuous neural network framework called Neural Stochastic Differential Equation (Neural SDE) network, which naturally incorporates various commonly used regularization mechanisms based on random noise injection.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we propose a new continuous neural network framework called Neural Stochastic Differential Equation (Neural SDE) network, which naturally incorporates various commonly used regularization mechanisms based on random noise injection.\"",
+      "reason": "\"In this paper, we propose a new continuous neural network framework called Neural Stochastic Differential Equation (Neural SDE) network, which naturally incorporates various commonly used regularization mechanisms based on random noise injection.\"",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We develop a variational inference framework for these \\textit{neural SDEs} via stochastic automatic differentiation in Wiener space, where the variational approximations to the posterior are obtained by Girsanov (mean-shift) transformation of the standard Wiener process and the computation of gradients is based on the theory of stochastic flows.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing the same information about the variational inference framework for neural SDEs, including the use of Girsanov transformation and stochastic flows for gradient computation."
+      },
+      {
+        "text": "“In this paper, we propose a new continuous neural network framework called Neural Stochastic Differential Equation (Neural SDE) network, which naturally incorporates various commonly used regularization mechanisms based on random noise injection.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed framework, Neural SDE network, naturally incorporates various regularization mechanisms based on random noise injection, which is exactly what the claim asserts."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Neural SDE network with Neural ODE network, measuring generalization and resistance to perturbations.",
+        "basis": "The sources provide a basis for understanding Neural SDE networks and their variational inference framework, but they do not explicitly compare Neural SDE networks with Neural ODE networks. The sources focus on the variational inference for Neural Sd",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Neural Stochastic Differential Equations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for stochastic differential equation models in neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "neural ordinary differential equations and transcriptomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for neural stochastic differential equations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Deep learning and differential equations in single-cell genomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for neural stochastic differential equations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Neural stochastic differential equations",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for neural stochastic differential equations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Score-Based Generative Modeling",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for neural stochastic differential equations",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine Learning and Neural Networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "variational inference for neural stochastic differential equations",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "variational neural stochastic differential equations",
+  "index": 18,
+  "family": "Gaussian Processes and Bayesian Inference",
+  "seed": 0,
+  "arm": "ppo",
+  "checkpoint_sha256": "5b94054c1a9cf1d665e28dfba50f070552a02a4a52d8340a6038c5d49a371327"
+}

@@ -1,0 +1,385 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we propose a novel end-to-end dual-stream unsupervised framework, named TransMatch, where each image is fed into a separate stream branch, and each branch performs feature extraction independently.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "In this paper, we propose a novel end-to-end dual-stream unsupervised framework, named TransMatch, where each image is fed into a separate stream branch, and each branch performs feature extraction independently.",
+      "reason": "The excerpt directly supports the finding by describing TransMatch as a dual-stream unsupervised framework where each image is processed in a separate branch for independent feature extraction, addressing the balance between image matching and anatomical invar",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "feature extraction independently",
+          "margin": -6.447603225708008,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We optimized the registration in ASHS using separable one-dimensional algorithms for computing the normalized cross-correlation metric of image similarity, as well as approximate deformation field regularization.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "We optimized the registration in ASHS using separable one-dimensional algorithms for computing the normalized cross-correlation metric of image similarity, as well as approximate deformation field regularization.",
+      "reason": "The excerpt directly supports the finding by stating that the registration optimization used algorithms for both image similarity and deformation field regularization, addressing the balance between matching images and maintaining anatomical regularity.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "separable one-dimensional algorithms for computing the normalized cross-correlation metric of image similarity, as well as approximate deformation field regularization",
+          "margin": -5.722783088684082,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This means that anatomical geometry can be shifted in the synthetic CT images, clearly a highly undesirable outcome in the given application.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"This means that anatomical geometry can be shifted in the synthetic CT images, clearly a highly undesirable outcome in the given application.\"",
+      "reason": "The excerpt directly supports the finding by stating that shifting anatomical geometry in synthetic CT images is undesirable, which is relevant to balancing image matching and anatomical regularity in deformable registration objectives.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“RESULTS: The results suggest that DEEDS yielded the best registration performance.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "RESULTS: The results suggest that DEEDS yielded the best registration performance.",
+      "reason": "The finding is directly supported by the excerpt, which states that DEEDS yielded the best registration performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "DEEDS yielded the best registration performance",
+          "margin": -6.198653221130371,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“The proposed method does not require any supervision information, while encouraging the diffeomoprhic property of the transformation via the proposed inverse-consistent and anti-folding constraints.”",
+      "refs": [
+        20
+      ],
+      "direct": false,
+      "witness": "The proposed method does not require any supervision information, while encouraging the diffeomoprhic property of the transformation via the proposed inverse-consistent and anti-folding constraints.",
+      "reason": "The excerpt directly supports the finding by stating that the method does not require supervision and encourages a diffeomorphically correct transformation through specific constraints.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "inverse-consistent and anti-folding constraints",
+          "margin": -2.4404804706573486,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we propose a novel end-to-end dual-stream unsupervised framework, named TransMatch, where each image is fed into a separate stream branch, and each branch performs feature extraction independently.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing the TransMatch framework, which involves feeding each image into a separate stream branch for independent feature extraction, aligning with the proposed method in the claim."
+      },
+      {
+        "text": "“We optimized the registration in ASHS using separable one-dimensional algorithms for computing the normalized cross-correlation metric of image similarity, as well as approximate deformation field regularization.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that separable one-dimensional algorithms for computing the normalized cross-correlation metric of image similarity, as well as approximate deformation field regularization, were used to optimize the registration in ASHS."
+      },
+      {
+        "text": "“This means that anatomical geometry can be shifted in the synthetic CT images, clearly a highly undesirable outcome in the given application.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that shifting anatomical geometry in synthetic CT images is a highly undesirable outcome in the given application, which aligns with the claim."
+      },
+      {
+        "text": "“RESULTS: The results suggest that DEEDS yielded the best registration performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the empirical claim in the stated setting, as it confirms that DEEDS yielded the best registration performance, which aligns with the claim provided in the question."
+      },
+      {
+        "text": "“The proposed method does not require any supervision information, while encouraging the diffeomoprhic property of the transformation via the proposed inverse-consistent and anti-folding constraints.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed method does not require supervision information and encourages the diffeomorphisim of the transformation via inverse-consistent and anti-folding constraints."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Inverse-Consistent Deep Networks for Unsupervised Deformable Image Registration with Typical anatomical labels of interest, measuring symmetrically deformed images matched.",
+        "basis": "The proposal suggests comparing Inverse-Consistent Deep Networks for unsupervised deformable image registration with typical anatomical labels, which aligns with the idea of using anatomical labels to guide the registration process.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare Unsupervised MR-to-CT Synthesis Using Structure-Constrained CycleGAN with anatomical geometry, measuring synthetic CT images with correct anatomical geometry.",
+        "basis": "The source text mentions deformable registration methods, which aligns with the proposed experiment's use of deformable registration objectives. However, the source text does not provide specific details on how deformable registration balances image,",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Deformable registration and image matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "deformable registration and anatomical constraints",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Hippocampal subfields and medial temporal lobe subregions segmentation in MRI",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Registration and Synthesis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "fetal brain development and MRI imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Cerebral Tumors and Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Medical image registration and deep learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "image registration and anatomical embedding",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "image registration and machine learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Medical Imaging and Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Image Registration and Deformable Models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Medical Image Registration and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Medical Image Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Deformable Image Registration and Image Matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Deformable Registration and Image Matching",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Medical Image Registration and Deformable Registration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "anatomical constraints in deformable registration",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

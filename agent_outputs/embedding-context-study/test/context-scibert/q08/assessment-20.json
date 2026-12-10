@@ -1,0 +1,360 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.",
+      "reason": "The excerpt directly supports the finding by stating that the researchers developed an image analysis pipeline to address the challenge of linking individual cells over time, even when objects overlap or divide.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "robust lineage reconstruction",
+          "margin": -3.2833526134490967,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“This allowed simultaneous tracking of many cells over multiple generations, and revealed that cells expand exponentially throughout their cell cycle.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "This allowed simultaneous tracking of many cells over multiple generations, and revealed that cells expand exponentially throughout their cell cycle.",
+      "reason": "The excerpt directly supports the finding by describing how simultaneous tracking of many cells over multiple generations was achieved, and it also confirms the exponential expansion of cells throughout their cell cycle.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "expand exponentially throughout their cell cycle",
+          "margin": 0.789107084274292,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Bin2cell reconstructs cells from the highest resolution data (2 μm bins) by leveraging morphology image segmentation and gene expression information.”",
+      "refs": [
+        11
+      ],
+      "direct": false,
+      "witness": "\"Bin2cell reconstructs cells from the highest resolution data (2 μm bins) by leveraging morphology image segmentation and gene expression information.\"",
+      "reason": "The excerpt directly supports the finding by stating that Bin2cell reconstructs cells from high resolution data, specifically 2 μm bins, using morphology image segmentation and gene expression information.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We demonstrate improvements in downstream analysis when using the reconstructed cells over default 8 μm bins on mouse brain and human colorectal cancer data.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"We demonstrate improvements in downstream analysis when using the reconstructed cells over default 8 μm bins on mouse brain and human colorectal cancer data.\"",
+      "reason": "The excerpt directly supports the finding by stating that improvements in downstream analysis are demonstrated when using reconstructed cells over default 8 μm bins on specific datasets, which aligns with the requested microscopy pipelines linking individual,",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“RESULTS: To overcome this challenge, we enhanced a microfluidic cell-culture device and developed an image analysis pipeline for robust lineage reconstruction.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the development of an image analysis pipeline for robust lineage reconstruction, which addresses the challenge of linking individual cells over time when objects overlap or divide."
+      },
+      {
+        "text": "“This allowed simultaneous tracking of many cells over multiple generations, and revealed that cells expand exponentially throughout their cell cycle.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source directly supports the claim by stating that cells expand exponentially throughout their cell cycle, which is a part of the overall context provided in the claim."
+      },
+      {
+        "text": "“Bin2cell reconstructs cells from the highest resolution data (2 μm bins) by leveraging morphology image segmentation and gene expression information.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that Bin2cell reconstructs cells from high resolution data, which aligns with the claim mentioning 2 μm bins as the highest resolution data."
+      },
+      {
+        "text": "“We demonstrate improvements in downstream analysis when using the reconstructed cells over default 8 μm bins on mouse brain and human colorectal cancer data.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by demonstrating improvements in downstream analysis using reconstructed cells over default 8 μm bins on mouse brain and human colorectal cancer data, which is relevant to the question of linking individual cells over time when objects overlap or divide."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Developing an image analysis pipeline for robust lineage reconstruction with Enhanced microfluidic cell-culture device, measuring Simultaneous tracking of many cells over multiple generations, revealing that cells expand exponentially throughout their cell cycle.",
+        "basis": "The proposal draws on the source text's mention of an enhanced microfluidic cell-culture device and an image analysis pipeline for lineage reconstruction.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Reconstructing cells from high resolution Visium HD data with Using default 8 μm bins, measuring Improvements in downstream analysis when using reconstructed cells over default bins.",
+        "basis": "The proposal draws on the Bin2cell method, which reconstructs cells from high-resolution data (2 μm bins) using morphology image segmentation and gene expression information. However, the proposed experiment compares Visium HD data (16 μm bins) with ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      7,
+      10
+    ],
+    "drifting_searches": [
+      7
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Microscopy and Cell Division",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Cellular Dynamics and Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Cell lineage and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Organoid cell fate dynamics in space and time",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cell lineage and microscopy",
+          "plausible": false
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Microscopy and Cell Trajectories",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Cellular dynamics and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Single-cell analysis and transcriptomics",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Microscopy Pipelines and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Image Processing and Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Single-cell analysis and visualization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Single-cell genomics and imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Cellular Dynamics and Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Intercellular Variability in Protein Levels from Stochastic Expression and Noisy Cell Cycle Processes",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "cell division and microscopy",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Single-cell analysis and developmental biology",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking and microscopy",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

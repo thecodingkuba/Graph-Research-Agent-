@@ -1,0 +1,162 @@
+{
+  "passed": true,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 2,
+  "released_findings": 1,
+  "finding_grades": [
+    {
+      "text": "“Questions requiring this kind of physical commonsense pose a challenge to today's natural language understanding systems.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"Questions requiring this kind of physical commonsense pose a challenge to today's natural language understanding systems.\"",
+      "reason": "The excerpt directly supports the finding by stating that questions involving physical commonsense are challenging for natural language understanding systems.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“While recent pretrained models (such as BERT) have made progress on question answering over more abstract domains – such as news articles and encyclopedia entries, where text is plentiful – in more physical domains, text is inherently limited due to reporting bias.”",
+      "refs": [
+        4
+      ],
+      "direct": true,
+      "witness": "While recent pretrained models (such as BERT) have made progress on question answering over more abstract domains – such as news articles and encyclopedia entries, where text is plentiful – in more physical domains, text is inherently limited due to reporting bias.",
+      "reason": "The excerpt directly supports the finding by stating that in physical domains, the lack of text due to reporting bias limits the progress of pretrained models like BERT.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "pretrained models",
+          "margin": 1.3707661628723145,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Questions requiring this kind of physical commonsense pose a challenge to today's natural language understanding systems.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that questions requiring physical commonsense pose a challenge to natural language understanding systems."
+      },
+      {
+        "text": "“While recent pretrained models (such as BERT) have made progress on question answering over more abstract domains – such as news articles and encyclopedia entries, where text is plentiful – in more physical domains, text is inherently limited due to reporting bias.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that in more physical domains, text is inherently limited due to reporting bias, which is consistent with the claim about the limitations of text in physical domains."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare introduce more physical domain questions with current pretrained models, measuring improved performance on physical commonsense questions.",
+        "basis": "The proposal suggests comparing physical domain questions with current pretrained models, which aligns with the source text's concern about the limited availability of text in physical domains.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Knowledge Graphs and Natural Language Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Architecture Search Techniques in Natural Language Understanding",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Natural Language Inference",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Neural Architecture Search and Natural Language Understanding",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Natural Language Question Answering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Natural Language Processing and Question Answering",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Natural Language Processing and Commonsense Reasoning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Natural Language Question Answering and Subgraph Matching",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Natural Language Processing and Question Answering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Natural Language Question Answering and Subgraph Matching",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Natural Language Processing and AI Question Answering",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Natural Language Question Answering and Subgraph Matching",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“While recent pretrained models (such as BERT) have made progress on question answering over more abstract domains – such as news articles and encyclopedia entries, where text is plentiful – in more physical domains, text is inherently limited due to reporting bias.”",
+        "refs": [
+          4
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What are the specific physical domains where text is inherently limited?",
+      "How does the performance improvement on physical commonsense questions translate to broader natural language understanding tasks?"
+    ]
+  },
+  "clicked_source_read": true,
+  "clicked_source_offered": true,
+  "query": "Answering Natural Language Questions by  over",
+  "index": 20,
+  "family": "Semantic Web and Ontologies",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "f6937a4de4e41d217ddb93b31c1e3483c9c5d4889186e62f76df88f87eadd127"
+}

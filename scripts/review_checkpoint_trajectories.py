@@ -1,15 +1,41 @@
 """Review two validation families per PPO update; preserve independent test outcomes."""
 
 import argparse
+from collections import Counter
 from pathlib import Path
 import json
 import os
 import torch
 from run_research import ROOT, load_selector
+from src.research.search_selector import corpus_for_selector
 from src.research.retrieval import Corpus
 from src.research.quality import audit, navigation, problems, review_and_retry
+from src.research.publication import qualify_brief
 from src.research.language import LanguageModel, local_endpoint
 from src.research.session import save_json
+
+
+def review_training_signals(folder):
+    decisions = []
+    for trace in sorted(folder.glob("train-*/trace.json")):
+        state = json.loads(trace.read_text())
+        if not state["training"]:
+            raise ValueError("Expected an on-policy collection trace")
+        decisions.extend(state["steps"])
+    choices = sum(len(step["shortlist"]) > 1 for step in decisions)
+    rewards = Counter(step["reward"] for step in decisions)
+    warnings = []
+    if not choices:
+        warnings.append("Every selection was forced by a single candidate.")
+    if len(rewards) < 2:
+        warnings.append("The judge assigned fewer than two distinct reward values.")
+    return {
+        "decisions": len(decisions),
+        "decisions_with_alternatives": choices,
+        "forced_decisions": len(decisions) - choices,
+        "reward_counts": dict(sorted(rewards.items())),
+        "warnings": warnings,
+    }
 
 
 def main():
@@ -30,7 +56,7 @@ def main():
         revisit = [
             r["val_index"]
             for r in json.loads(previous.read_text())["reviewed"]
-            if r.get("selected") != "original"
+            if r.get("selected") != "original" or r.get("direct_coverage") == "none"
         ]
     out = folder / "trajectory-quality"
     out.mkdir(exist_ok=True)
@@ -40,6 +66,9 @@ def main():
         Path(cfg["data_dir"]), checkpoint=ROOT / "runs/sage_deg_knn100_s0", cutoff=cfg["cutoff"]
     )
     policy = load_selector(folder / "selector.pt")
+    corpus = corpus_for_selector(corpus, policy)
+    training = review_training_signals(folder)
+    save_json(out / "training-signal.json", training)
     reviewed = []
     with local_endpoint() as base:
         llm = LanguageModel(base, cache_dir=out / "llm-cache")
@@ -71,7 +100,37 @@ def main():
             ):
                 raise ValueError("Validation trace identity mismatch")
             report = review_and_retry(state, corpus, llm, out / f"val-{i}", policy)
-            reviewed.append({"val_index": i, "family": family, "query": state["query"], **report})
+            scope_status = "unresolved"
+            if report["selected"]:
+                chosen = (
+                    state
+                    if report["selected"] == "original"
+                    else json.loads((out / f"val-{i}" / report["selected"] / "trace.json").read_text())
+                )
+                qualified = qualify_brief(chosen, llm)
+                facets = qualified["question_coverage"]
+                count = sum(bool(c["direct_excerpt_ids"]) for c in facets)
+                scope_status = "all" if count == len(facets) else "partial" if count else "none"
+                save_json(
+                    out / f"val-{i}" / "scope.json",
+                    {"coverage": facets, "withheld_proposals": qualified["withheld_proposals"]},
+                )
+            proxy = json.loads((folder / f"val-{i}" / "coverage.json").read_text())
+            report["validation_coverage_proxy"] = proxy
+            report["accepted_reading_attempt"] = report["selected"]
+            if scope_status == "none":
+                report["selected"] = None
+                report["status"] = "direct evidence unresolved"
+            report["coverage_disagreement"] = bool(proxy > 0 and scope_status == "none")
+            reviewed.append(
+                {
+                    "val_index": i,
+                    "family": family,
+                    "query": state["query"],
+                    "direct_coverage": scope_status,
+                    **report,
+                }
+            )
     save_json(out / "completed.json", {"update": args.update, "reviewed": reviewed})
     print([(r["family"], r["status"]) for r in reviewed])
 

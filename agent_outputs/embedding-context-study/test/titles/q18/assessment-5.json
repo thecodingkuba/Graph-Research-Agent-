@@ -1,0 +1,157 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.6,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.",
+      "reason": "The excerpt directly supports the finding by stating that a straightforward but remarkable prior-atmospheric illumination prior is proposed to solve the problem of single image dehazing.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "prior-atmospheric illumination prior",
+          "margin": -0.2444169521331787,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.",
+      "reason": "The excerpt directly supports the finding by stating that the prior is used to maintain the intrinsic color of a hazy scene and enhance its visual contrast, which aligns with the stated finding about inferring material and illumination properties from observed",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "we try to maintain the intrinsic color of hazy scene and enhance its visual contrast",
+          "margin": -0.5088253021240234,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“To resolve an illposed and intractable problem of single image dehazing, we propose a straightforward but remarkable prior-atmospheric illumination prior in this paper.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the authors propose a 'straightforward but remarkable prior-atmospheric illumination prior' to solve the problem of single image dehazing, which is consistent with the claim."
+      },
+      {
+        "text": "“According to this prior, we try to maintain the intrinsic color of hazy scene and enhance its visual contrast.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the intrinsic color of a hazy scene is maintained and its visual contrast is enhanced, which aligns with the claim provided."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare AIPNet with no atmospheric illumination prior, measuring visual contrast enhancement and intrinsic color preservation of hazy scenes.",
+        "basis": "The proposal compares AIPNet with a new method that introduces an atmospheric illumination prior, which is suggested in the source text to resolve a problem of single image dehazing.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare LIME with no structure prior, measuring improved low-light image enhancement.",
+        "basis": "The proposal compares LIME with no structure prior, suggesting a method to measure improved low-light image enhancement. However, the source text does not provide a clear basis for the proposed method or connection between LIME and structure prior. L",
+        "motivated": false,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      4,
+      5
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Processing and Dehazing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "material and illumination property inference from scene images",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Image Enhancement and Lighting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image dehazing and illumination modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "image dehazing and illumination modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "materials-science",
+          "plausible": false
+        },
+        "search": {
+          "topic": "image dehazing and illumination modeling",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Image-based modeling and rendering",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

@@ -1,0 +1,383 @@
+{
+  "passed": false,
+  "has_direct_finding": true,
+  "plausible_read_fraction": 0.6,
+  "raw_findings": 4,
+  "released_findings": 2,
+  "finding_grades": [
+    {
+      "text": "“Adaptive binning schemes lead to more stablity of metric rank ordering when the number of bins vary, and is also recommended.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Adaptive binning schemes lead to more stablity of metric rank ordering when the number of bins vary, and is also recommended.\"",
+      "reason": "The excerpt directly supports the finding by stating that adaptive binning schemes improve the stability of metric rank ordering, which is relevant to evaluating probability calibration in scenarios with varying numbers of bins.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.”",
+      "refs": [
+        2
+      ],
+      "direct": true,
+      "witness": "We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.",
+      "reason": "The excerpt directly supports the finding by stating that conditioning on the class and using the L2 norm improve calibration evaluations and metric consistency.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "conditioning on the class",
+          "margin": 0.8835477828979492,
+          "responds": true
+        }
+      ]
+    },
+    {
+      "text": "“As a first approach, we focus on the task of confidence scaling, specifically on post-hoc methods that generalize Temperature Scaling, which we refer to as the Adaptive Temperature Scaling family.”",
+      "refs": [
+        9
+      ],
+      "direct": false,
+      "witness": "As a first approach, we focus on the task of confidence scaling, specifically on post-hoc methods that generalize Temperature Scaling, which we refer to as the Adaptive Temperature Scaling family.",
+      "reason": "The excerpt directly supports the finding by identifying and referring to post-hoc methods that generalize Temperature Scaling, which are part of the Adaptive Temperature Scaling family, as a first approach to evaluating model probability calibration.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "post-hoc methods that generalize Temperature Scaling",
+          "margin": -6.3835015296936035,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We then show how under this ideal data conditions the more expressive methods learn a relationship between the entropy of a prediction and its level of overconfidence, and based on this observation, we propose Entropy-based Temperature Scaling, a simple method that scales the confidence of a prediction according to this relationship.”",
+      "refs": [
+        10
+      ],
+      "direct": true,
+      "witness": "We then show how under this ideal data conditions the more expressive methods learn a relationship between the entropy of a prediction and its level of overconfidence, and based on this observation, we propose Entropy-based Temperature Scaling, a simple method that scales the confidence of a prediction according to this relationship.",
+      "reason": "The excerpt directly supports the finding by explaining how expressive methods learn a relationship between entropy and overconfidence, and how this leads to the proposal of Entropy-based Temperature Scaling for scaling prediction confidence.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Entropy-based Temperature Scaling",
+          "margin": 0.18348264694213867,
+          "responds": true
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Adaptive binning schemes lead to more stablity of metric rank ordering when the number of bins vary, and is also recommended.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that adaptive binning schemes lead to more stability of metric rank ordering when the number of bins vary, which is consistent with the claim that adaptive binning schemes are recommended."
+      },
+      {
+        "text": "“We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that conditioning on the class leads to more effective calibration evaluations and that using the L2 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency."
+      },
+      {
+        "text": "“As a first approach, we focus on the task of confidence scaling, specifically on post-hoc methods that generalize Temperature Scaling, which we refer to as the Adaptive Temperature Scaling family.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning Adaptive Temperature Scaling as a post-hoc method for confidence scaling, which is relevant to evaluating probability calibration in models with few examples in confidence bins."
+      },
+      {
+        "text": "“We then show how under this ideal data conditions the more expressive methods learn a relationship between the entropy of a prediction and its level of overconfidence, and based on this observation, we propose Entropy-based Temperature Scaling, a simple method that scales the confidence of a prediction according to this relationship.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by showing how expressive methods learn a relationship between the entropy of a prediction and its level of overconfidence, which is the basis for proposing Entropy-based Temperature Scaling."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Adaptive temperature scaling with no temperature scaling, measuring improved calibration of deep neural networks.",
+        "basis": "The proposal draws on the sources' discussion of confidence scaling and temperature scaling methods, suggesting a comparison between Adaptive temperature scaling and no temperature scaling.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare beta calibration with logistic calibration, measuring superior performance for a wide range of classifiers.",
+        "basis": "The proposal draws on the source text's extensive experiments showing beta calibration's superiority over logistic calibration for various classifiers.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Deep Neural Networks and Class Imbalanced Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Measuring Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Calibration in Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model calibration and evaluation in machine learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Classifier calibration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Probability Calibration and Calibration Methods",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Adaptive temperature scaling and deep neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "model evaluation and calibration",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluating probability calibration in imbalanced confidence bins",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "model evaluation and probability calibration",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "model calibration and evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Few-Shot Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Model Evaluation and Calibration",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Model Calibration and Uncertainty Quantification",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Machine Learning and Model Evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model calibration evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Model Calibration and Evaluation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "model calibration evaluation",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Metagenomics and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "model calibration evaluation",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [
+      {
+        "text": "“We find that conditioning on the class leads to more effective calibration evaluations, and that using the L2 norm rather than the L1 norm improves both optimization for calibration metrics and the rank correlation measuring metric consistency.”",
+        "refs": [
+          2
+        ]
+      },
+      {
+        "text": "“We then show how under this ideal data conditions the more expressive methods learn a relationship between the entropy of a prediction and its level of overconfidence, and based on this observation, we propose Entropy-based Temperature Scaling, a simple method that scales the confidence of a prediction according to this relationship.”",
+        "refs": [
+          10
+        ]
+      }
+    ],
+    "hypotheses": [],
+    "limitations": [
+      "What is the optimal binning scheme for deep learning models when the number of examples per bin varies?",
+      "How does the choice of temperature scaling method affect the calibration of deep neural networks?"
+    ]
+  },
+  "query": "How can a model's probability calibration be evaluated when some confidence bins contain few examples?",
+  "index": 7,
+  "family": "probabilistic-calibration",
+  "seed": 0,
+  "arm": "ranked",
+  "checkpoint_sha256": null
+}

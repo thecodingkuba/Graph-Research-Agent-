@@ -1,0 +1,144 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.8,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Despite its simplicity, our model outperforms the existing baselines by a large margin in the task of community recovery.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The finding states that the model outperforms existing baselines in community recovery, but it does not specify which objectives or scale parameters change the communities recovered. The excerpt only mentions the model outperforming baselines in community (or,",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.\"",
+      "reason": "The excerpt directly supports the finding by stating that the model is robust to hyperparameter settings, which includes objectives and scale parameters.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Despite its simplicity, our model outperforms the existing baselines by a large margin in the task of community recovery.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the model outperforms existing baselines in community recovery, which is relevant to the question about objectives and scale parameters that affect community recovery."
+      },
+      {
+        "text": "“We establish through an extensive experimental evaluation that the proposed model is effective, scalable and robust to hyperparameter settings.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that the proposed model is effective, scalable, and robust to hyperparameter settings, which includes objectives and scale parameters."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Monte Carlo (MC) methods with existing baselines, measuring community recovery performance improvement.",
+        "basis": "The proposal suggests comparing Monte Carlo (MC) methods with existing baselines to measure community recovery performance improvement. However, the source text emphasizes the importance of adopting an appropriate representation for the phenomenon of",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare scaling factor approach with data-driven normalisation, measuring parameter estimation accuracy.",
+        "basis": "The proposal draws on the existing understanding of scaling factors and data-driven normalisation from the sources provided.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      3
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Parameter estimation in large-scale systems biology models",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graph theory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Overlapping Community Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graph theory",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning or Graph Theory",
+          "plausible": false
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Graph Theory and Community Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "System Biology and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "community detection in graphs and network analysis",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

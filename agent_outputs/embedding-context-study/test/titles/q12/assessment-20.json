@@ -1,0 +1,382 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.9,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.",
+      "reason": "The excerpt directly supports the finding by describing a two-level ensemble model used for sensor fusion, which improves classification performance.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "two-level ensemble model",
+          "margin": -2.8400747776031494,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Taking advantage of measurements from all individual sensors, our algorithm is robust enough to various visual failure, LiDAR-degenerated scenarios, and is able to run in real time on an on-board computation platform, as shown by extensive experiments conducted in indoor, outdoor, and mixed environments of different scale (see attached video).”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "Taking advantage of measurements from all individual sensors, our algorithm is robust enough to various visual failure, LiDAR-degenerated scenarios, and is able to run in real time on an on-board computation platform, as shown by extensive experiments conducted in indoor, outdoor, and mixed environments of different scale (see attached video).",
+      "reason": "The excerpt directly supports the finding by stating that the multimodal model's robustness is due to combining measurements from all individual sensors, even when one sensor is unreliable or missing.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "Taking advantage of measurements from all individual sensors, our algorithm",
+          "margin": -7.455735206604004,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“Then we analyze the deficiencies associated with the reviewed approaches and formulate some future research considerations.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"Then we analyze the deficiencies associated with the reviewed approaches and formulate some future research considerations.\"",
+      "reason": "The excerpt directly addresses the finding by mentioning the analysis of deficiencies and future research considerations related to multimodal models combining measurements from unreliable or missing sensors.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To deal with these multiple-location measurements, we propose a modified track-to-track fusion scheme.”",
+      "refs": [
+        16
+      ],
+      "direct": false,
+      "witness": "\"To deal with these multiple-location measurements, we propose a modified track-to-track fusion scheme.\"",
+      "reason": "The excerpt directly supports the finding by stating that a modified track-to-track fusion scheme is proposed to handle multiple-location measurements, which includes dealing with unreliable or missing sensor data.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Existing accelerometer-based human activity recognition (HAR) benchmark datasets that were recorded during free living suffer from non-fixed sensor placement, the usage of only one sensor, and unreliable annotations.”",
+      "refs": [
+        23
+      ],
+      "direct": false,
+      "witness": "Existing accelerometer-based human activity recognition (HAR) benchmark datasets that were recorded during free living suffer from non-fixed sensor placement, the usage of only one sensor, and unreliable annotations.",
+      "reason": "The excerpt directly addresses the issue of multimodal models needing to combine measurements when one sensor is unreliable or missing, by mentioning that existing HAR datasets suffer from unreliable annotations due to the usage of only one sensor and non-unre",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "annotations",
+          "margin": -6.089264392852783,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We adopt a two-level ensemble model to combine class-probabilities of multiple sensor modalities, and demonstrate that a classifier-level sensor fusion technique can improve the classification performance.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a two-level ensemble model is used to combine class-probabilities from multiple sensor modalities, which improves classification performance. This directly addresses how multimodal models can handle unreliable or missing sensor data."
+      },
+      {
+        "text": "“Taking advantage of measurements from all individual sensors, our algorithm is robust enough to various visual failure, LiDAR-degenerated scenarios, and is able to run in real time on an on-board computation platform, as shown by extensive experiments conducted in indoor, outdoor, and mixed environments of different scale (see attached video).”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing evidence of a robust algorithm that combines measurements from multiple sensors (visual and LiDAR) to handle failures and run in real-time, as demonstrated in various environments."
+      },
+      {
+        "text": "“Then we analyze the deficiencies associated with the reviewed approaches and formulate some future research considerations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by mentioning the analysis of deficiencies and future research considerations, which are relevant to understanding how multimodal models handle unreliable or missing sensor data."
+      },
+      {
+        "text": "“To deal with these multiple-location measurements, we propose a modified track-to-track fusion scheme.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that a modified track-to-track fusion scheme is proposed to deal with multiple-location measurements, which aligns with the claim about multimodal models combining measurements."
+      },
+      {
+        "text": "“Existing accelerometer-based human activity recognition (HAR) benchmark datasets that were recorded during free living suffer from non-fixed sensor placement, the usage of only one sensor, and unreliable annotations.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning that existing accelerometer-based HAR datasets suffer from non-fixed sensor placement, the usage of only one sensor, and unreliable annotations. This directly addresses how multimodal models might need to combine measurements when one sensor is,"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare a modified track-to-track fusion scheme with original method, measuring robust localization results, even when one of the trackers fails.",
+        "basis": "The proposal is based on the source text which suggests using a modified track-to-track fusion scheme to handle unreliable or missing measurements.",
+        "motivated": true,
+        "tentative": true
+      },
+      {
+        "text": "Compare a human skeleton tracking system using the Kalman filter framework with single Kinect sensor, measuring correct inaccurate tracking data from a single Kinect sensor.",
+        "basis": "The sources mention existing datasets with unreliable annotations and non-fixed sensor placement, which suggests a need for a method to improve tracking accuracy. The proposal compares a human skeleton tracking system using the Kalman filter, which, ",
+        "motivated": false,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      10,
+      14
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Sensor Data Acquisition and Multimodal Sensor Fusion for Human Activity Recognition Using Deep Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion in the presence of missing or unreliable data in multimodal systems",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "LiDAR, Inertial Measurement, and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "multi-sensor fusion and SLAM",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and missing data",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Sensor Fusion and Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Simultaneous Localization and Mapping (SLAM) with Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "LiDAR-Inertial-Visual Fusion for Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "underwater robotics and sensor fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "missing data imputation and sensor reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Simultaneous Localization and Mapping (SLAM) in Agriculture",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Single-cell analysis and multimodal data integration",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Robust Vision-Based Relative-Localization",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Multimodal Sensor Integration and Fall Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Simultaneous State Initialization and Gyroscope Bias Calibration in Visual Inertial Aided Navigation",
+          "plausible": false
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Multimodal Sensor Fusion and Data Imputation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Human Skeleton Tracking and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Multimodal Data and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Multimodal Data Fusion and Sensor Reliability",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Depth Perception and Sensor Fusion",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Federated Learning and Fall Detection",
+          "plausible": true
+        },
+        "search": {
+          "topic": "sensor fusion and data robustness",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 20,
+  "budget": 20
+}

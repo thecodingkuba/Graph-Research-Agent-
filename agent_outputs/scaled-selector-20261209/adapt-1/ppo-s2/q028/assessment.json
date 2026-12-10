@@ -1,0 +1,196 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 1.0,
+  "raw_findings": 4,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“In this paper, we provide a novel multimodal transformer to fuse clinical notes and structured EHR data for better prediction of in-hospital mortality.”",
+      "refs": [
+        3
+      ],
+      "direct": false,
+      "witness": "\"In this paper, we provide a novel multimodal transformer to fuse clinical notes and structured EHR data for better prediction of in-hospital mortality.\"",
+      "reason": "The excerpt directly supports the finding by stating that the paper introduces a novel multimodal transformer for improving in-hospital mortality prediction.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Methods: Two case studies are examined using a machine learning algorithm on unstructured clinical and psychiatric notes to predict intensive care unit (ICU) mortality and 30-day psychiatric readmission with respect to race, gender, and insurance payer type as a proxy for socioeconomic status.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "Methods: Two case studies are examined using a machine learning algorithm on unstructured clinical and psychiatric notes to predict intensive care unit (ICU) mortality and 30-day psychiatric readmission with respect to race, gender, and insurance payer type as a proxy for socioeconomic status.",
+      "reason": "The excerpt directly supports the finding by stating that machine learning algorithms were used on unstructured clinical and psychiatric notes to predict ICU mortality and psychiatric readmission, considering race, gender, and insurance payer type as a proxy.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "unstructured clinical and psychiatric notes",
+          "margin": -7.254631996154785,
+          "responds": false
+        }
+      ]
+    },
+    {
+      "text": "“We observed that data-driven models used on an extended dataset can outperform conventional models for prognosis, without data preprocessing or imputing missing values.”",
+      "refs": [
+        7
+      ],
+      "direct": false,
+      "witness": "\"We observed that data-driven models used on an extended dataset can outperform conventional models for prognosis, without data preprocessing or imputing missing values.\"",
+      "reason": "The excerpt directly supports the finding by stating that data-driven models outperform conventional models for prognosis without requiring data preprocessing or imputing missing values.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We also found that data-driven models allow identification of novel prognostic variables; that the absence of values for particular variables carries meaning, and can have significant implications for prognosis; and that variables often have a nonlinear association with mortality, which discretised Cox models and random forests can elucidate.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"We also found that data-driven models allow identification of novel prognostic variables; that the absence of values for particular variables carries meaning, and can have significant implications for prognosis; and that variables often have a nonlinear association with mortality, which discretised Cox models and random forests can elucidate.\"",
+      "reason": "The excerpt directly supports the finding by stating that data-driven models can identify novel prognostic variables, that the absence of values for variables has significant implications for prognosis, and that variables often have a nonlinear association, as",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“In this paper, we provide a novel multimodal transformer to fuse clinical notes and structured EHR data for better prediction of in-hospital mortality.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the paper provides a novel multimodal transformer to fuse clinical notes and structured EHR data for better prediction of in-hospital mortality."
+      },
+      {
+        "text": "“Methods: Two case studies are examined using a machine learning algorithm on unstructured clinical and psychiatric notes to predict intensive care unit (ICU) mortality and 30-day psychiatric readmission with respect to race, gender, and insurance payer type as a proxy for socioeconomic status.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by describing the use of a machine learning algorithm on unstructured clinical and psychiatric notes to predict ICU mortality and psychiatric readmission, with race, gender, and insurance payer type as a proxy for socioeconomic status."
+      },
+      {
+        "text": "“We observed that data-driven models used on an extended dataset can outperform conventional models for prognosis, without data preprocessing or imputing missing values.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that data-driven models outperform conventional models for prognosis without requiring data preprocessing or imputing missing values, which is exactly what the claim asserts."
+      },
+      {
+        "text": "“We also found that data-driven models allow identification of novel prognostic variables; that the absence of values for particular variables carries meaning, and can have significant implications for prognosis; and that variables often have a nonlinear association with mortality, which discretised Cox models and random forests can elucidate.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by mentioning that data-driven models allow identification of novel prognostic variables, the significance of the absence of values for particular variables, and the nonlinear association of variables with mortality, which can be elucidated by discretised Cox"
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare fusing clinical notes and structured EHR data with using data from all available patients, measuring improved prediction of in-hospital mortality.",
+        "basis": "The proposal draws on the provided sources, which suggest using a multimodal transformer to fuse clinical notes and structured EHR data for better prediction of in-hospital mortality. The sources provide a recognizable basis for the proposed method.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare data-driven models with conventional models, measuring outperforming conventional models for prognosis.",
+        "basis": "The proposal draws on the sources' findings that data-driven models can outperform conventional models for prognosis without preprocessing and can identify novel prognostic variables.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Machine Learning in Healthcare and Mortality Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning and healthcare, specifically mortality prediction in intensive care units",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "machine learning and healthcare, specifically in predicting mortality",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in healthcare, specifically mortality prediction in ICU",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Machine Learning and Hospital Mortality Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in healthcare, specifically mortality prediction in ICU",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "machine learning in healthcare",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in healthcare, specifically mortality prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Machine Learning in Healthcare, specifically Mortality Prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in healthcare, specifically mortality prediction",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Machine learning in healthcare, specifically electronic health records and mortality prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "machine learning in healthcare, specifically mortality prediction",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "clicked_source_read": false,
+  "clicked_source_offered": false,
+  "query": "machine learning hospital mortality prediction",
+  "index": 28,
+  "family": "Machine Learning in Healthcare",
+  "seed": 2,
+  "arm": "ppo",
+  "checkpoint_sha256": "73653aa1ced96b04d4b8ea67d0608b387489ec44da69bad3e1fac126db6de569"
+}

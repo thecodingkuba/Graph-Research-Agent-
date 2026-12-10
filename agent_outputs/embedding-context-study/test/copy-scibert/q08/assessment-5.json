@@ -1,0 +1,145 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.6,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“Investigating such behavior in detail requires measuring and controlling populations at the single-cell level alongside precisely specified interactions and environmental characteristics.”",
+      "refs": [
+        1
+      ],
+      "direct": false,
+      "witness": "\"Investigating such behavior in detail requires measuring and controlling populations at the single-cell level alongside precisely specified interactions and environmental characteristics.\"",
+      "reason": "The excerpt directly supports the finding by stating that detailed investigation of cell behavior requires single-cell measurements and specified interactions and environmental conditions, which is relevant to linking individual cells over time, especially in",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We demonstrate that this problem can be solved efficiently in practice and yields good reconstructions, as we show on several synthetic and real data sets.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"We demonstrate that this problem can be solved efficiently in practice and yields good reconstructions, as we show on several synthetic and real data sets.\"",
+      "reason": "The excerpt directly supports the finding by stating that the problem can be solved efficiently and yields good reconstructions using synthetic and real data sets.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“Investigating such behavior in detail requires measuring and controlling populations at the single-cell level alongside precisely specified interactions and environmental characteristics.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by stating that investigating such behavior requires measuring and controlling populations at the single-cell level alongside precisely specified interactions and environmental characteristics, which is relevant to the question of how microscopy pipelines can"
+      },
+      {
+        "text": "“We demonstrate that this problem can be solved efficiently in practice and yields good reconstructions, as we show on several synthetic and real data sets.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt from the source text directly supports the claim by demonstrating that the problem of linking individual cells over time, especially when objects overlap or divide, can be efficiently solved and yields good reconstructions using both synthetic and real data sets."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare developing TypeTracker with no AI-enabled cell tracking, measuring identification of cell fates and trajectory inference.",
+        "basis": "The proposal draws on the development of TypeTracker, which is described in the source text as an AI-enabled cell tracking method.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare efficient trajectory inference with inexact or no trajectory inference, measuring good reconstructions of cell trajectories.",
+        "basis": "The problem described in the sources is relevant to the proposed experiment, as it addresses the challenge of reconstructing cell trajectories from single-cell RNA-sequencing data.",
+        "motivated": true,
+        "tentative": true
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      2,
+      4
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Microscopy and Cell Tracking",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms for time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Organoid cell fate dynamics in space and time",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Microscopy and Cell Trajectories",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Microscopy and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Cellular Dynamics and Imaging",
+          "plausible": true
+        },
+        "search": {
+          "topic": "cell tracking algorithms in time-lapse microscopy",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "facet_grades": [
+    0,
+    0,
+    0
+  ],
+  "actual_reads": 5,
+  "budget": 5
+}

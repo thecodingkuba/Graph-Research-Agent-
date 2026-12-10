@@ -1,0 +1,316 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 2,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“We introduced a dense connection into the GNN and built a super-deep GNN with 27 graph convolutional layers to capture the local and global structure of the compound simultaneously.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "",
+      "reason": "The excerpt discusses the introduction of a dense connection and the construction of a super-deep GNN with 27 graph convolutional layers to capture the local and global structure of the compound. This method does not directly address how to check whether a sub",
+      "source_judge_direct": false,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“We also developed a novel visual explanation method, gradient-weighted affinity activation mapping (Grad-AAM), to analyze a deep learning model from the chemical perspective.”",
+      "refs": [
+        5
+      ],
+      "direct": false,
+      "witness": "We also developed a novel visual explanation method, gradient-weighted affinity activation mapping (Grad-AAM), to analyze a deep learning model from the chemical perspective.",
+      "reason": "The excerpt directly supports the finding by stating the development of a novel visual explanation method, which aligns with the requested method for checking subgraph explanations in the context of deep learning models.",
+      "source_judge_direct": true,
+      "witness_verified": true,
+      "extractive_checks": [
+        {
+          "span": "gradient-weighted affinity activation mapping (Grad-AAM), to analyze a deep learning model from the chemical perspective",
+          "margin": -3.9772050380706787,
+          "responds": false
+        }
+      ]
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“We introduced a dense connection into the GNN and built a super-deep GNN with 27 graph convolutional layers to capture the local and global structure of the compound simultaneously.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a method (introducing a dense connection and building a super-deep GNN with 27 layers) to capture both local and global structures of compounds, which is relevant to checking how a subgraph explanation captures the driving factors of a graph model's prediction."
+      },
+      {
+        "text": "“We also developed a novel visual explanation method, gradient-weighted affinity activation mapping (Grad-AAM), to analyze a deep learning model from the chemical perspective.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt supports the claim by providing a novel visual explanation method (Grad-AAM) developed for analyzing a deep learning model from a chemical perspective, which directly addresses the question of how to check subgraph explanations in the context of deep learning models."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare develop a novel visual explanation method with no visual explanation method, measuring model interpretability improvement.",
+        "basis": "The proposed experiment does not directly use the source text's method or connection. The source text discusses a specific method (Grad-AAM) but does not provide a comparison with another method.",
+        "motivated": false,
+        "tentative": true
+      },
+      {
+        "text": "Compare introduce dense connection and build a super-deep GNN with no dense connection or super-deep GNN, measuring model performance improvement.",
+        "basis": "The proposed experiment draws on the source text's method of introducing dense connections and building a super-deep GNN, suggesting a comparison with a simpler model.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      4,
+      13,
+      19
+    ],
+    "drifting_searches": [],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Graph models and chemical reactions",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Graph Neural Networks and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in graph neural networks",
+          "plausible": true
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Causal Representation Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Sparse Graph Attention Networks",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in causal representation learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Neural Networks and Attribution in Chemistry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "causal representation learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Graph models and molecular toxicity prediction",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Graph Neural Networks in Chemistry",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in causal representation learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Graph Theory and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in causal representation learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Causal Inference and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Graph Neural Networks and Explainable AI",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "causal inference and causal discovery",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in causal representation learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Network Analysis and Subgraph Explanations",
+          "plausible": false
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in causal representation learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Machine Learning and Graph Theory",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Graph Neural Networks and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Graph Neural Networks and Subgraph Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in causal representation learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "graph neural networks",
+          "plausible": true
+        },
+        "search": {
+          "topic": "evaluation metrics for subgraph explanations in causal representation learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "causal inference and model transfer",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Meta-analytic methods and cross-study validation in omics prediction analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Graph Theory and Machine Learning",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "query": "How can researchers check whether a subgraph explanation captures what actually drove a graph model's prediction?",
+  "index": 5,
+  "family": "graph-explanations",
+  "seed": 0,
+  "arm": "prior",
+  "checkpoint_sha256": "03db6b0b2bfa790ffa741f743d4de8b103815651dab817d80d17f72568a80f55"
+}

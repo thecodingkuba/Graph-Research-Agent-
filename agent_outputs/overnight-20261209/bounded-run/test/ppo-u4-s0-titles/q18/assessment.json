@@ -1,0 +1,369 @@
+{
+  "passed": false,
+  "has_direct_finding": false,
+  "plausible_read_fraction": 0.85,
+  "raw_findings": 5,
+  "released_findings": 0,
+  "finding_grades": [
+    {
+      "text": "“At the core of our approach is the proposed dual illumination estimation, where we separately cast the under‐and over‐exposure correction as trivial illumination estimation of the input image and the inverted input image.”",
+      "refs": [
+        2
+      ],
+      "direct": false,
+      "witness": "\"At the core of our approach is the proposed dual illumination estimation, where we separately cast the under‐and over‐exposure correction as trivial illumination estimation of the input image and the inverted input image.\"",
+      "reason": "\"Dual illumination estimation\" is the approach that separately corrects underexposure and overexposure by treating them as trivial illumination estimation of the input image and its inversion.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+      "refs": [
+        4
+      ],
+      "direct": false,
+      "witness": "\"More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.\"",
+      "reason": "This excerpt directly supports the finding by describing the process of estimating the illumination of each pixel by finding the maximum value in the R, G, and B channels.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“To estimate illumination and reflectance effectively, an alternating direction method of multipliers is adopted to solve the MAP problem.”",
+      "refs": [
+        6
+      ],
+      "direct": false,
+      "witness": "\"To estimate illumination and reflectance effectively, an alternating direction method of multipliers is adopted to solve the MAP problem.\"",
+      "reason": "The excerpt directly supports the finding by stating that an alternating direction method of multipliers is used to solve the MAP problem for estimating illumination and reflectance.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“Specifically, we first design the weight matrix for image fusion using illumination estimation techniques.”",
+      "refs": [
+        8
+      ],
+      "direct": false,
+      "witness": "\"Specifically, we first design the weight matrix for image fusion using illumination estimation techniques.\"",
+      "reason": "The excerpt directly states that the weight matrix for image fusion is designed using illumination estimation techniques, which is a specific approach to infer material and illumination properties from observed images.",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    },
+    {
+      "text": "“In particular, the proposed Intensity Estimation Unit (IEU) generates the light intensity map and innovatively guides SRU to adaptively brighten inconsistent illumination.”",
+      "refs": [
+        12
+      ],
+      "direct": false,
+      "witness": "\"In particular, the proposed Intensity Estimation Unit (IEU) generates the light intensity map and innovatively guides SRU to adaptively brighten inconsistent illumination.\"",
+      "reason": "The excerpt directly supports the finding by stating that the IEU generates a light intensity map and guides SRU to adaptively brighten inconsistent illumination, which is a key part of the approach for inferring material and illumination properties from image",
+      "source_judge_direct": true,
+      "witness_verified": false,
+      "extractive_checks": []
+    }
+  ],
+  "integrity_errors": [],
+  "audit": {
+    "reads": [],
+    "claims": [
+      {
+        "text": "“At the core of our approach is the proposed dual illumination estimation, where we separately cast the under‐and over‐exposure correction as trivial illumination estimation of the input image and the inverted input image.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the core of the approach involves dual illumination estimation, where under- and over-exposure correction are treated as trivial illumination estimation of the input image and its inverted version."
+      },
+      {
+        "text": "“More concretely, the illumination of each pixel is first estimated individually by finding the maximum value in R, G, and B channels.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by providing a concrete method for estimating the illumination of each pixel using the maximum value from the R, G, and B channels."
+      },
+      {
+        "text": "“To estimate illumination and reflectance effectively, an alternating direction method of multipliers is adopted to solve the MAP problem.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The cited excerpt directly supports the claim by stating that an alternating direction method of multipliers is used to solve the MAP problem for estimating illumination and reflectance."
+      },
+      {
+        "text": "“Specifically, we first design the weight matrix for image fusion using illumination estimation techniques.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the weight matrix for image fusion is designed using illumination estimation techniques, which aligns with the claim."
+      },
+      {
+        "text": "“In particular, the proposed Intensity Estimation Unit (IEU) generates the light intensity map and innovatively guides SRU to adaptively brighten inconsistent illumination.”",
+        "supported": true,
+        "relevant": true,
+        "reason": "The excerpt directly supports the claim by stating that the proposed Intensity Estimation Unit (IEU) generates a light intensity map and innovatively guides the Super-Resolution Unit (SRU) to adaptively brighten inconsistent illumination, which is consistent with the claim."
+      }
+    ],
+    "proposals": [
+      {
+        "text": "Compare Dual Illumination Estimation with Single Exposure, measuring Improved Exposure Correction and Contrast Enhancement.",
+        "basis": "The proposal draws on the concept of dual illumination estimation from the sources, which is a recognized approach in image processing and computational photography.",
+        "motivated": true,
+        "tentative": false
+      },
+      {
+        "text": "Compare Intensity Estimation Unit (IEU) with No Intensity Estimation, measuring Enhanced Lighting and Texture Details.",
+        "basis": "The excerpt suggests an approach to infer lighting and texture details from images, which aligns with the proposed method of comparing Intensity Estimation Unit (IEU) with No Intensity Estimation.",
+        "motivated": true,
+        "tentative": false
+      }
+    ],
+    "integrity_errors": []
+  },
+  "navigation": {
+    "unjustified_reads": [
+      1,
+      13,
+      17
+    ],
+    "drifting_searches": [
+      2
+    ],
+    "decisions": [
+      {
+        "step": 1,
+        "title": {
+          "topic": "Image Analysis and Scene Understanding",
+          "plausible": false
+        },
+        "search": {
+          "topic": "material and illumination property inference from scene images",
+          "plausible": true
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "topic": "Object Detection and Image Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "eye movements in scene image analysis",
+          "plausible": false
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "topic": "Image Enhancement and Scene Understanding",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 5,
+        "title": {
+          "topic": "Image Enhancement and Lighting",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 6,
+        "title": {
+          "topic": "Image Processing and Enhancement",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 7,
+        "title": {
+          "topic": "Image Enhancement and Scene Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 8,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 9,
+        "title": {
+          "topic": "Image Super-Resolution and Illumination Estimation",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 10,
+        "title": {
+          "topic": "Remote Sensing and Image Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 11,
+        "title": {
+          "topic": "Facial Imaging and Material Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 12,
+        "title": {
+          "topic": "Image Restoration and Illumination Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 13,
+        "title": {
+          "topic": "Image-based scene recognition and material/illumination property inference",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 14,
+        "title": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 15,
+        "title": {
+          "topic": "Reinforcement Learning and Image Analysis",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Analysis and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 16,
+        "title": {
+          "topic": "Medical Image Enhancement and Material/Illumination Properties",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 17,
+        "title": {
+          "topic": "Computer Vision and Image Processing",
+          "plausible": false
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 18,
+        "title": {
+          "topic": "Hyperspectral Imaging and Unmixing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 19,
+        "title": {
+          "topic": "Image Processing and Dehazing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      },
+      {
+        "step": 20,
+        "title": {
+          "topic": "Remote Sensing",
+          "plausible": true
+        },
+        "search": {
+          "topic": "Image Processing and Computer Vision",
+          "plausible": true
+        }
+      }
+    ],
+    "note": "Each topic was graded separately against the original question, before inspecting its abstract."
+  },
+  "released_answer": {
+    "findings": [],
+    "hypotheses": [],
+    "limitations": [
+      "The collected sources did not establish a direct answer."
+    ]
+  },
+  "rubric_sha256": "b118571618bafb2fbd4ae371cf02336154390f8ceee1801d85e115b8ec3e9623",
+  "seed": 0,
+  "family": "inverse-rendering",
+  "query": "Which approaches infer material and illumination properties from observed images of a scene?",
+  "index": 18,
+  "arm": "ppo",
+  "rerank": true,
+  "update": 4,
+  "weight_sha256": "6b74a72fe1fe097d2cc648b5f21063cf57c8e0ff35953be6d89b4ed21856d498"
+}
