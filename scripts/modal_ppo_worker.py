@@ -54,7 +54,7 @@ root = Path(__file__).resolve().parents[1]
 image = base_image
 if modal.is_local():
     image = image.add_local_dir(root / "src", "/opt/project/src", ignore=["**/__pycache__/**", "**/*.pyc"])
-    for filename in ("train_research_policy.py", "run_research.py"):
+    for filename in ("train_research_policy.py", "run_research.py", "review_read_abstracts.py"):
         image = image.add_local_file(root / "scripts" / filename, "/opt/project/scripts/" + filename)
 
 
@@ -95,7 +95,7 @@ def stage_inputs():
                     batch.put_file(path, name)
 
 
-def prepare():
+def prepare(*, confirmatory=False):
     import torch
 
     sys.path[:0] = ["/opt/project", "/opt/project/scripts"]
@@ -105,12 +105,21 @@ def prepare():
     torch.set_num_threads(1)
     bm_dir = Path.home() / ".cache/graph-research-agent/bm25"
     bm_dir.mkdir(parents=True, exist_ok=True)
-    for db in Path("/inputs/bm25").glob("*.db"):
+    db_dir = Path("/inputs/confirm/bm25" if confirmatory else "/inputs/bm25")
+    for db in db_dir.glob("*.db"):
         dest = bm_dir / db.name
         if not dest.exists():
             dest.symlink_to(db)
     encoder = SciBertEncoder(model_name="/inputs/scibert", device="cpu")
-    corpus = Corpus(Path("/inputs/data"), checkpoint=Path("/inputs/sage"), encoder=encoder)
+    if confirmatory:
+        folder = Path("/inputs/confirm/litsearch")
+        corpus = Corpus(folder, encoder=encoder, cutoff=2024)
+        corpus.graph = torch.load(folder / "sage-vectors.pt", weights_only=True)
+        corpus.paper_index = corpus.papers.set_index("openalex_id", verify_integrity=True)
+        if corpus.graph.shape[0] != len(corpus.ids):
+            raise ValueError("Graph features must align with corpus rows")
+    else:
+        corpus = Corpus(Path("/inputs/data"), checkpoint=Path("/inputs/sage"), encoder=encoder)
     # The Rust tokenizer mutates its truncation/padding settings internally.
     import threading
 
@@ -200,7 +209,7 @@ def episode(corpus, job, weights, base):
 
     clone = copy.copy(corpus)
     clone.lexical = copy.copy(corpus.lexical)
-    db = next(Path("/inputs/bm25").glob("*.db"))
+    db = next(Path("/inputs/confirm/bm25" if job.get("kind") == "confirmatory" else "/inputs/bm25").glob("*.db"))
     clone.lexical.db = sqlite3.connect(db.as_uri() + "?mode=ro&immutable=1", uri=True)
     # Give each independently scheduled rollout a recorded reproducible action stream.
     gen = torch.Generator().manual_seed(job.get("action_seed", job["seed"]))
@@ -211,10 +220,20 @@ def episode(corpus, job, weights, base):
             dist.sample = lambda: torch.multinomial(dist.probs, 1, generator=gen).squeeze(0)
             return dist, value
 
-    llm = ScopedRewardModel(base, cache_dir=Path("/tmp/research-llm-cache") / str(job["seed"]))
+    namespace = job["id"] if job.get("panel") == "regrade" else str(job["seed"])
+    llm = ScopedRewardModel(base, cache_dir=Path("/tmp/research-llm-cache") / namespace)
     try:
         with tempfile.TemporaryDirectory() as scratch:
             directory = Path(scratch)
+            if job.get("kind") == "online-native":
+                from src.research.online_study import collect_native
+                return collect_native(clone, job, weights, llm, gen)
+            if job.get("panel") == "regrade":
+                from src.research.confirmatory import regrade
+                return regrade(clone, job, llm)
+            if job.get("kind") == "confirmatory":
+                from src.research.confirmatory import run
+                return run(clone, job, weights, llm)
             if job.get("search_phase"):
                 from src.research.search_rollout import research_rollout
 
@@ -316,10 +335,18 @@ def collect(jobs, weights, deadline):
         stderr=log,
     )
     try:
-        corpus = prepare()
+        study = jobs[0].get("kind") == "confirmatory"
+        corpus = prepare(confirmatory=study)
+        if study and any(j.get("panel") == "regrade" for j in jobs):
+            with tarfile.open("/inputs/confirm/regrade-inputs.tar") as archive:
+                archive.extractall("/tmp/frozen-answers", filter="data")
+        if study and any(j.get("panel") == "secondary" for j in jobs):
+            import torch
+            corpus.study_surfaces = {label: torch.load(Path("/inputs/confirm/litsearch") / (label + "-vectors.pt"), weights_only=True)
+                                     for label in ("mlp", "gat", "walk")}
         from src.research.quality import protocol_digest
 
-        if len(corpus.ids) != 50000 or protocol_digest() != jobs[0]["protocol_sha256"]:
+        if len(corpus.ids) != (64183 if study else 50000) or protocol_digest() != jobs[0]["protocol_sha256"]:
             raise ValueError("Cloud corpus or protocol does not match checkpoint")
         while True:
             if proc.poll() is not None:
@@ -335,25 +362,28 @@ def collect(jobs, weights, deadline):
         offload = re.findall(r"offloaded (\d+)/(\d+) layers to GPU", boot)
         if not offload or int(offload[-1][0]) == 0 or offload[-1][0] != offload[-1][1]:
             raise RuntimeError("Could not confirm full GPU offload: " + boot[-2200:])
-        for seed in weights:
+        for seed in (() if study or jobs[0].get("kind") == "online-native" else weights):
             archive = Path(f"/inputs/seed-caches/{seed}.tar.gz")
             if archive.exists():
                 target = Path("/tmp/research-llm-cache") / str(seed)
                 target.mkdir(parents=True, exist_ok=True)
                 with tarfile.open(archive, "r:gz") as cache:
                     cache.extractall(target, filter="data")
-        if any(j.get("kind") for j in jobs):
+        if any(j.get("kind") and j["kind"] != "online-native" for j in jobs):
             from src.research.answerability import load_answerability
 
             load_answerability("/inputs/answerability")
-        if any(j.get("rerank") for j in jobs):
+        if study or jobs[0].get("kind") == "online-native":
+            from src.research.search_selector import load_search_encoder
+            load_search_encoder("/inputs/title-reranker")
+        if study or any(j.get("rerank") for j in jobs):
             from src.research.title_reranker import load_reranker
 
             load_reranker("/inputs/title-reranker")
         yield {"ready": time.time(), "start": start, "offloaded_layers": offload[-1][0], "slots": slots}
         with concurrent.futures.ThreadPoolExecutor(max_workers=slots) as pool:
             futures = {
-                pool.submit(episode, corpus, j, weights[j["seed"]], "http://127.0.0.1:18946/v1"): j
+                pool.submit(episode, corpus, j, weights[j.get("weights_key", j["seed"])], "http://127.0.0.1:18946/v1"): j
                 for j in jobs
             }
             pending = set(futures)

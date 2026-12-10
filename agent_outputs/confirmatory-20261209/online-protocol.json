@@ -1,0 +1,13 @@
+{
+  "design": "Follow-up to the registered fixed-slate PPO result. Train on-policy on the actual eight-read native graph environment with the same frozen Qwen planner, reader and wide 50-candidate GraphSAGE route. Each new observation includes the adaptive gap, actual read history and remaining budget. Start from each of the three original wide PPO weights. Other model parameters outside the selector remain frozen.",
+  "train": "Six sequential updates per seed; each update draws 64 different native training questions without replacement. Assign distinct questions to the three seeds for 1,152 unique training sessions in total. A sampled paper earns 0.25 times the existing scoped 0\u20132 evidence gain and an additional 1 the first time a labeled clicked source is opened. The controller adds the click bonus after the picks return. The actor and Qwen never receive target IDs. Retain the six completed updates, with no checkpoint selection.",
+  "optimization": "Repository PPO with generalized advantage estimation (gamma 1, lambda .95), clipping .2, value coefficient .5, entropy .01, gradient norm .5, 3 passes, batch 64. Adam, shared title head .0001, eight context features .01. Compare final update 6 with its identical seed-specific initialization. Record behavior log-probability checks and source/reward coverage per update.",
+  "development": "64 fixed native development questions \u00d7 three seeds \u00d7 two policies. Greedy selection, equal eight-read budget. Development scores never trigger model selection.",
+  "test": "One deterministic representative from each of the 236 LitSearch gold-source groups excluded from the first 240 agent questions. The earlier static rankings included these queries. No prior adaptive trajectories exist for these groups. Pair initial vs final policy on exactly the same query, checkpoint-seed assignment and budget. Primary endpoint is opening any labeled source in eight reads; existing evidence-first source-grounded answer is secondary. Keep the legacy grader for comparability.",
+  "inference": "Equal-weight source groups. One prespecified two-sided paired sign-flip test, 20,000 bootstrap resamples with 95% interval, wins/losses/ties; same 5-point practical margin. Do not claim equivalence unless uncertainty supports it. Report every seed and confirmatory/sensitivity panels separately. Zero significance-based stopping. Same original time and budget cutoff. Technical retries only.",
+  "counts": {
+    "train_sessions": 1152,
+    "development_sessions": 384,
+    "test_sessions": 472
+  }
+}

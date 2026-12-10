@@ -71,6 +71,8 @@ def main():
     p.add_argument(
         "--title-reranker", type=Path, help="experimental title reranking and source-qualified findings"
     )
+    p.add_argument("--evidence-first", action="store_true",
+                   help="choose exact passages from the papers already opened before writing the brief")
     p.add_argument("--reads", type=int, default=10)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--fixed-budget", action="store_true")
@@ -116,6 +118,8 @@ def main():
         "citation",
         "walk",
     )
+    if args.evidence_first and not checked:
+        p.error("The evidence-first writer requires a screened adaptive research session")
     first = out / "original" if checked else out
     first.mkdir(exist_ok=True)
     with local_endpoint() as endpoint:
@@ -127,17 +131,25 @@ def main():
             args.method,
             args.reads,
             policy=policy,
+            wide_policy=getattr(policy, "wide_policy", False),
             fixed_budget=args.fixed_budget,
             seed=args.seed,
             output=first,
         )
-        if args.title_reranker or (policy is not None and isinstance(policy, SearchSelector)):
+        if args.evidence_first or args.title_reranker or (policy is not None and isinstance(policy, SearchSelector)):
             from src.research.title_reranker import load_reranker
             encoder_path = args.title_reranker or Path.home() / ".cache/graph-research-agent/title-reranker"
             from scripts.review_read_abstracts import passage_queue
             from src.research.answerability import load_answerability
             from src.research.trajectory_assessment import assess
 
+            papers = corpus.papers.set_index("openalex_id", verify_integrity=True)
+            queue = passage_queue(state, papers, load_reranker(encoder_path))
+            save_json(out / "passages-for-review.json", queue)
+            if args.evidence_first:
+                from src.research.confirmatory import writer_view
+                state = writer_view(state, queue["passages_for_review"], llm)
+                state.update(writer_mode="evidence-first", original_reading_trace="original/trace.json")
             report = assess(
                 state, corpus, llm, load_answerability(encoder_path.parent / "answerability")
             )
@@ -149,9 +161,6 @@ def main():
             }
             state["source_review_status"] = "independent review pending"
             save_json(out / "trace.json", state)
-            papers = corpus.papers.set_index("openalex_id", verify_integrity=True)
-            queue = passage_queue(state, papers, load_reranker(encoder_path))
-            save_json(out / "passages-for-review.json", queue)
             brief = render(args.query, state["answer"], state["evidence"])
             title, _, body = brief.partition("\n")
             status = (

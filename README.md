@@ -11,6 +11,8 @@ paired tests. On 50k papers, GraphSAGE with an in-degree feature beats both SciB
 text-only model, including on cross-group links. See [Results so far](#results-so-far) and
 [Open tasks](#open-tasks).
 
+The paired research-agent study reports performance on held-out literature queries, compares graph retrieval surfaces, and tests whether PPO improves on supervised ranking. [Study and figures](agent_outputs/confirmatory-20261209/RESULTS.md)
+
 ## Setup
 
 ```bash

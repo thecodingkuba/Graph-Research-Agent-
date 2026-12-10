@@ -6,7 +6,19 @@ from .language import object_schema
 from .quality import audit, navigation
 
 
-def direct_finding(query, finding, evidence, llm, extractor):
+def canonical_witness(witness, sources):
+    """Strip one matched formatting quote only if the enclosed text occurs verbatim."""
+    if any(witness in s["excerpt"] for s in sources):
+        return witness
+    pairs = {'"': '"', "'": "'", "“": "”", "‘": "’"}
+    if len(witness) >= 2 and pairs.get(witness[0]) == witness[-1]:
+        inner = witness[1:-1]
+        if any(inner in s["excerpt"] for s in sources):
+            return inner
+    return witness
+
+
+def direct_finding(query, finding, evidence, llm, extractor, *, allow_quoted_witness=True):
     sources = [evidence[i] for i in finding["refs"] if i in evidence]
     if not sources:
         return {"direct": False, "witness": "", "reason": "No cited excerpt"}
@@ -33,7 +45,12 @@ def direct_finding(query, finding, evidence, llm, extractor):
             reason={"type": "string", "maxLength": 260},
         ),
     )
-    witness = verdict["witness"]
+    return verify_verdict(query, verdict, sources, llm, extractor, allow_quoted_witness=allow_quoted_witness)
+
+
+def verify_verdict(query, verdict, sources, llm, extractor, *, allow_quoted_witness=True):
+    raw_witness = verdict["witness"]
+    witness = canonical_witness(raw_witness, sources) if allow_quoted_witness else raw_witness
     matched = len(witness.split()) >= 4 and any(witness in s["excerpt"] for s in sources)
     checks = []
     if verdict["direct"] and matched:
@@ -73,6 +90,8 @@ def direct_finding(query, finding, evidence, llm, extractor):
             checks.append({**answer, "responds": responds})
     return {
         **verdict,
+        "witness": witness,
+        **({"raw_witness": raw_witness} if witness != raw_witness else {}),
         "source_judge_direct": verdict["direct"],
         "direct": any(c["responds"] for c in checks),
         "witness_verified": matched,
@@ -80,13 +99,13 @@ def direct_finding(query, finding, evidence, llm, extractor):
     }
 
 
-def assess(state, corpus, llm, extractor):
+def assess(state, corpus, llm, extractor, *, allow_quoted_witness=True):
     report = audit(state, corpus, llm, grade_reads=False)
     route = navigation(state, llm)
     evidence = {e["evidence_id"]: e for e in state["evidence"]}
     supported = {c["text"] for c in report["claims"] if c["supported"] and c["relevant"]}
     grades = [
-        dict(text=f["text"], refs=f["refs"], **direct_finding(state["query"], f, evidence, llm, extractor))
+        dict(text=f["text"], refs=f["refs"], **direct_finding(state["query"], f, evidence, llm, extractor, allow_quoted_witness=allow_quoted_witness))
         for f in state["answer"]["findings"]
     ]
     findings = [

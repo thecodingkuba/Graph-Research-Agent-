@@ -1,0 +1,26 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "batch": 64,
+  "supervised_epochs": 8,
+  "ppo_epochs": 12,
+  "draws": 8,
+  "supervised_lr": [
+    0.0003,
+    0.01
+  ],
+  "ppo_lr": [
+    8e-05,
+    0.002
+  ],
+  "clip": 0.2,
+  "value_weight": 0.5,
+  "entropy_weight": 0.005,
+  "reference_kl": 0.02,
+  "ppo_passes": 2,
+  "metric": "validation Hit@8, then reciprocal rank, then earlier epoch",
+  "reward": "first labeled source at rank r earns 1/log2(1+r); zero if absent"
+}

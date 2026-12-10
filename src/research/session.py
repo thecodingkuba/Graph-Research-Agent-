@@ -56,6 +56,7 @@ def run_session(
     checkpoints=(),
     shared_rankers=None,
     focused_retry=False,
+    wide_policy=False,
 ):
     if not query.strip() or budget < 1:
         raise ValueError("Provide a nonempty research question and a positive reading budget")
@@ -63,6 +64,8 @@ def run_session(
         raise ValueError("Training requires a policy")
     if policy is not None and method != "gnn":
         raise ValueError("The PPO comparison uses adaptive fused text + GNN candidates")
+    if wide_policy and (policy is None or focused_retry):
+        raise ValueError("Wide selection requires a policy on the fused graph shortlist")
     rng = np.random.default_rng(seed)
     initial_tokens = llm.tokens
     adaptive = method in ("gnn", "text", "walk", "citation")
@@ -144,7 +147,7 @@ def run_session(
             stop = "candidate pool exhausted"
             break
         screened_types = {}
-        if screened:
+        if screened and not wide_policy:
             offered = list(shortlist.nodes)
             ratings = llm.screen(query, gap, [corpus.titles[i] for i in offered])
             if focused_retry:

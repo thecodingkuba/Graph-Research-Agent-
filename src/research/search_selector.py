@@ -149,6 +149,7 @@ def from_bundle(bundle, *, graph=False):
     else:
         model = SearchSelector().eval()
     model.load_state_dict(weights)
+    model.wide_policy = bundle.get("phase") in ("wide-supervised", "wide-ppo", "online-ppo")
     return model
 
 

@@ -89,9 +89,9 @@ class Corpus:
             self.walk = F.normalize(bundle["vectors"])
 
     @torch.inference_mode()
-    def _load_model(self, path):
+    def _load_model(self, path, *, inductive=False):
         cfg = json.loads((path / "config.json").read_text())
-        if cfg["split_meta"]["num_nodes"] != len(self.ids):
+        if not inductive and cfg["split_meta"]["num_nodes"] != len(self.ids):
             raise ValueError("Use a checkpoint trained on this corpus build")
         if self.cutoff < max(cfg["split_meta"]["years"]["train"]):
             raise ValueError("The checkpoint used training papers after this cutoff")
