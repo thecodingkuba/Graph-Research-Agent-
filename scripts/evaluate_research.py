@@ -67,6 +67,10 @@ def main():
     p.add_argument("--mlp-run", type=Path, default=ROOT / "runs/mlp_deg_s0")
     p.add_argument("--budgets", type=int, nargs="+", default=[5, 10, 15, 20])
     p.add_argument("--seed", type=int, default=0)
+    p.add_argument(
+        "--embedding-vectors", type=Path, default=ROOT / "runs/embedding-context-vectors",
+        help="aligned vector tables for an embedding-rank PPO checkpoint",
+    )
     corpus_args(p)
     args = p.parse_args()
     tests = [r for r in questions(args.questions) if r["split"] == "test"]
@@ -76,19 +80,18 @@ def main():
         p.error("Provide distinct arms, positive budgets and at least one test query")
     if "ppo" in args.arms and not args.policy:
         p.error("PPO requires --policy")
-    policy = load_selector(args.policy) if "ppo" in args.arms else None
-    if policy:
-        meta = torch.load(args.policy, map_location="cpu", weights_only=True)
-        used_families = {f.strip().casefold() for f in meta["families"]}
-        used_queries = {q.strip().casefold() for q in meta["training_queries"]}
-        used_hashes = set(meta.get("training_query_hashes", "").splitlines())
-        if meta.get("schema") == "scientific-search-selector-v1":
-            os.environ.setdefault("RESEARCH_RETRIEVAL", meta["retrieval_protocol"])
+    policy_meta = None
+    if "ppo" in args.arms:
+        policy_meta = torch.load(args.policy, map_location="cpu", weights_only=True)
+        used_families = {f.strip().casefold() for f in policy_meta["families"]}
+        used_queries = {q.strip().casefold() for q in policy_meta["training_queries"]}
+        used_hashes = set(policy_meta.get("training_query_hashes", "").splitlines())
+        if policy_meta.get("schema") == "scientific-search-selector-v1":
+            os.environ.setdefault("RESEARCH_RETRIEVAL", policy_meta["retrieval_protocol"])
         if any(t["family"] in used_families or t["query"].casefold() in used_queries or query_hash(t["query"]) in used_hashes for t in tests):
             p.error("Test queries or families overlap the PPO checkpoint training/validation set")
     torch.set_num_threads(4)
     corpus = Corpus(args.data_dir, cutoff=args.cutoff, walk_file=args.walk_index)
-    policy_corpus = corpus_for_selector(corpus, policy)
     runs = {
         "sage": args.checkpoint or ROOT / "runs/sage_deg_knn100_s0",
         "gat": args.gat_run,
@@ -110,6 +113,8 @@ def main():
     # Fail early on incompatible checkpoints before generating any model calls.
     for method in sorted(needed):
         activate(method)
+    policy = load_selector(args.policy, corpus, args.embedding_vectors) if policy_meta else None
+    policy_corpus = corpus_for_selector(corpus, policy)
     args.out.mkdir(parents=True, exist_ok=args.resume)
     config = {
         k: str(v) if isinstance(v, Path) else v

@@ -38,8 +38,13 @@ def load_corpus(args, method):
     return corpus
 
 
-def load_selector(path):
+def load_selector(path, corpus=None, embedding_vectors=None):
     bundle = torch.load(path, map_location="cpu", weights_only=True)
+    from src.research.embedding_policy import EmbeddingRankSelector, selector_from_bundle
+    if bundle.get("schema") == EmbeddingRankSelector.schema:
+        if corpus is None or embedding_vectors is None:
+            raise ValueError("Embedding-rank PPO loading requires a corpus and --embedding-vectors")
+        return selector_from_bundle(bundle, corpus, embedding_vectors)
     from src.research.search_selector import SCHEMA, from_bundle
 
     if bundle["schema"] == SCHEMA:
@@ -72,6 +77,11 @@ def main():
         ),
     )
     p.add_argument("--method", choices=CONTROLLERS + RANKERS, default="gnn")
+    p.add_argument(
+        "--embedding-vectors", type=Path,
+        default=ROOT / "runs/embedding-context-vectors",
+        help="aligned vector tables for an embedding-rank PPO checkpoint",
+    )
     selection = p.add_mutually_exclusive_group()
     selection.add_argument("--policy", type=Path, help="trained PPO checkpoint")
     selection.add_argument("--ranked", action="store_true", help="use the first screened paper as a baseline")
@@ -101,7 +111,7 @@ def main():
         from src.research.title_reranker import RerankedCorpus, load_reranker
 
         corpus = RerankedCorpus(corpus, load_reranker(args.title_reranker))
-    policy = load_selector(args.policy) if args.policy else None
+    policy = load_selector(args.policy, corpus, args.embedding_vectors) if args.policy else None
     if policy is not None:
         from src.research.search_selector import SearchCorpus, SearchSelector, load_search_encoder
 

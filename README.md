@@ -59,6 +59,8 @@ During training a frozen local judge receives the original query, prior evidence
 
 **Other methods.** The CLI exposes all 14 ranking configurations and six research controllers via `--method`; the evaluator accepts them via `--arms`. Pass matching GAT and MLP checkpoints to the evaluator with `--gat-run` and `--mlp-run`. A 50k GAT comparison requires a 50k GAT fit; the archived GAT screen is 8k. Build DeepWalk on the same corpus and cutoff with `scripts/build_walk_index.py --data-dir data/processed_50k --out runs/walk-50k.pt`, then pass `--walk-index runs/walk-50k.pt`. [Architecture and evaluation plan](agent_outputs/plan.md)
 
+**PPO embedding-method ablation.** To compare how Part One’s SciBERT, MLP, GraphSAGE, GAT and DeepWalk paper representations affect a separately trained PPO reader, see the [protocol and commands](docs/ppo-embedding-method-ablation.md). The harness evaluates all methods and a joint-rank policy on shared held-out questions, using distinct supported facets per abstract read; it only reports measured outcomes after the runs finish.
+
 ## Run
 
 ```bash

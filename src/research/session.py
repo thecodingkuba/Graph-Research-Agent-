@@ -179,6 +179,10 @@ def run_session(
             remaining = (budget - step) / budget
             if isinstance(policy, PaperGraphSelector):
                 features = policy.candidate_features(corpus, query, gap, shortlist, read, remaining)
+            elif hasattr(policy, "candidate_features"):
+                features = policy.candidate_features(
+                    corpus, query, gap, shortlist, read, remaining, anchors=anchors
+                )
             else:
                 features = corpus.features(query, gap, shortlist, read, remaining)
             with torch.no_grad():

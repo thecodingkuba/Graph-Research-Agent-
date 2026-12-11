@@ -13,6 +13,9 @@ from run_research import corpus_args, load_corpus
 import torch
 from src.research.language import LanguageModel, local_endpoint, object_schema
 from src.research.policy import Decision, PaperGraphSelector, Selector, ppo_update
+from src.research.embedding_policy import (
+    EMBEDDING_METHODS, EmbeddingRankSelector, load_embedding_vectors,
+)
 from src.research.quality import protocol_digest
 from src.research.reward import ScopedRewardModel
 from src.research.session import run_session, save_json
@@ -97,8 +100,19 @@ def main():
     p.add_argument("--through-update", type=int, help="yield after this update for round-robin scheduling")
     p.add_argument("--collect-first", type=int, help="save this many first-update episodes before yielding")
     p.add_argument("--paper-graph", action="store_true", help="learn from title/abstract and graph vectors")
+    p.add_argument(
+        "--advice-embedding", choices=EMBEDDING_METHODS,
+        help="replace the PPO embedding-rank feature with this Part One embedding ranking",
+    )
+    p.add_argument(
+        "--embedding-vectors", type=Path,
+        default=Path(__file__).resolve().parents[1] / "runs/embedding-context-vectors",
+        help="aligned vector tables created by scripts/prepare_context_vectors.py",
+    )
     corpus_args(p)
     args = p.parse_args()
+    if args.paper_graph and args.advice_embedding:
+        p.error("--paper-graph and --advice-embedding are separate selector ablations")
     if min(args.episodes, args.updates, args.reads) < 1:
         p.error("updates, episodes and reads must be positive")
     records = questions(args.questions)
@@ -110,7 +124,14 @@ def main():
     torch.manual_seed(args.seed)
     rng = random.Random(args.seed)
     corpus = load_corpus(args, "gnn")
-    selector = PaperGraphSelector(corpus.graph.shape[1]) if args.paper_graph else Selector()
+    embedding_manifest_sha = None
+    if args.advice_embedding:
+        vectors, embedding_manifest_sha = load_embedding_vectors(
+            corpus, args.embedding_vectors, args.advice_embedding
+        )
+        selector = EmbeddingRankSelector(args.advice_embedding, vectors, embedding_manifest_sha)
+    else:
+        selector = PaperGraphSelector(corpus.graph.shape[1]) if args.paper_graph else Selector()
     optimizer = torch.optim.Adam(selector.parameters(), lr=3e-4)
     cap = args.updates if args.through_update is None else args.through_update
     if not 1 <= cap <= args.updates:
@@ -123,6 +144,11 @@ def main():
     }
     if not args.paper_graph:
         config.pop("paper_graph")
+    if args.advice_embedding is None:
+        config.pop("advice_embedding")
+        config.pop("embedding_vectors")
+    else:
+        config["embedding_manifest_sha256"] = embedding_manifest_sha
     if args.reward_protocol == "gain-v1":
         config.pop("reward_protocol")
     else:
@@ -218,8 +244,10 @@ def main():
             stats.update(update=update, validation_coverage=score)
             history.append(stats)
             bundle = {
-                "schema": selector.schema if args.paper_graph else "paper-selector-v1",
+                "schema": selector.schema if args.paper_graph or args.advice_embedding else "paper-selector-v1",
                 **({"graph_dim": selector.graph_dim} if args.paper_graph else {}),
+                **({"advice_embedding": args.advice_embedding,
+                    "embedding_manifest_sha256": embedding_manifest_sha} if args.advice_embedding else {}),
                 "retrieval_protocol": protocol,
                 "model": selector.state_dict(),
                 "update": update,
