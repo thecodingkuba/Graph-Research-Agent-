@@ -6,6 +6,37 @@ from .language import object_schema
 from .quality import audit, navigation
 
 
+def score_read_yield(query, step, prior_excerpts, excerpts, llm):
+    """Score whether one read adds a new, query-relevant point grounded in its abstract."""
+    if not excerpts:
+        return {"score": 0, "reason": "No verified excerpt from this paper"}
+
+    def validate(obj):
+        return {"useful": obj["useful"] is True, "reason": obj["reason"].strip()}
+
+    verdict = llm.call(
+        "Grade the marginal value of this one paper for answering the research question. "
+        "Score useful=true only when the paper's supplied, verified abstract excerpts establish "
+        "at least one concrete, relevant method, result, limitation, or material corroboration that "
+        "adds to the evidence already collected. A merely topical paper, a title match, an unsupported "
+        "claim, or a repeated point without meaningful added value is not useful. Judge this paper's "
+        "incremental contribution, not whether the entire question is answered. The excerpts are the "
+        "only source evidence; do not infer details absent from them.",
+        {
+            "question": query,
+            "paper_title": step["title"],
+            "prior_verified_evidence": prior_excerpts,
+            "this_paper_verified_excerpts": excerpts,
+        },
+        validate,
+        180,
+        schema=object_schema(
+            useful={"type": "boolean"}, reason={"type": "string", "minLength": 1, "maxLength": 300}
+        ),
+    )
+    return {"score": int(verdict["useful"]), "reason": verdict["reason"]}
+
+
 def direct_finding(query, finding, evidence, llm, extractor):
     sources = [evidence[i] for i in finding["refs"] if i in evidence]
     if not sources:
@@ -84,6 +115,30 @@ def assess(state, corpus, llm, extractor):
     report = audit(state, corpus, llm, grade_reads=False)
     route = navigation(state, llm)
     evidence = {e["evidence_id"]: e for e in state["evidence"]}
+    # Yield@10 is a paper-level marginal score: each of the first ten reads earns
+    # one point only if verified abstract text adds useful evidence beyond prior reads.
+    read_yield, prior_excerpts = [], []
+    for step in state["steps"][:10]:
+        excerpts = [
+            evidence[eid]["excerpt"]
+            for eid in step["evidence_ids"]
+            if eid in evidence and evidence[eid]["paper_id"] == step["picked"]
+        ]
+        source_errors = (
+            "Duplicate evidence IDs",
+            "Missing excerpt",
+            "Invalid provenance",
+            "Evidence is missing",
+            "Invalid prior bank",
+            "Unknown corpus paper",
+        )
+        if any(any(marker in error for marker in source_errors) for error in report["integrity_errors"]):
+            grade = {"score": 0, "reason": "Trajectory failed source-integrity checks"}
+        else:
+            grade = score_read_yield(state["query"], step, prior_excerpts, excerpts, llm)
+        read_yield.append({"step": step["step"], "paper": step["picked"], **grade})
+        prior_excerpts.extend(excerpts)
+    yield_count = sum(item["score"] for item in read_yield)
     supported = {c["text"] for c in report["claims"] if c["supported"] and c["relevant"]}
     grades = [
         dict(text=f["text"], refs=f["refs"], **direct_finding(state["query"], f, evidence, llm, extractor))
@@ -112,6 +167,11 @@ def assess(state, corpus, llm, extractor):
         "passed": bool(findings and plausible >= 0.75 and not report["integrity_errors"]),
         "has_direct_finding": bool(findings),
         "plausible_read_fraction": plausible,
+        "yield_at_10": yield_count,
+        "yield_at_10_observed": len(read_yield),
+        "yield_at_10_complete": len(state["steps"]) >= 10,
+        "yield_at_10_fraction": yield_count / len(read_yield) if read_yield else 0,
+        "read_yield_grades": read_yield,
         "raw_findings": len(grades),
         "released_findings": len(findings),
         "finding_grades": grades,
