@@ -84,8 +84,11 @@ def run_training(args):
                 "--updates", str(args.updates), "--episodes", str(args.episodes),
                 "--reads", str(args.reads), "--seed", str(seed),
                 "--advice-embedding", method, "--embedding-vectors", str(args.embedding_vectors),
+                "--data-dir", str(args.data_dir), "--checkpoint", str(args.checkpoint),
                 "--resume",
             ]
+            if args.cutoff is not None:
+                command.extend(("--cutoff", str(args.cutoff)))
             if args.reward_protocol:
                 command.extend(("--reward-protocol", args.reward_protocol))
             print(f"Training {method}, seed {seed}", flush=True)
